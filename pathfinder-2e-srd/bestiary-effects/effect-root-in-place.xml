@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-root-in-place" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Enraizar no Lugar</name>
+  <name-en>Effect: Root in Place</name-en>
+  <descricao>
+    <p>Sua Velocidade é reduzida para 0 e você ganha um bônus de circunstância +1 ao AC e 2 pontos de Vida temporários.</p>
+  </descricao>
+</item>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="stone-of-controlling-earth-elementals" source="Livro do Jogador">
+  <name>Pedra do Controle dos Elementais da Terra</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Se a pedra estiver tocando o chão, você pode usar uma ação para falar sua palavra de comando e invocar um elemental da terra, como se você tivesse lançado uma magia conjurar elemental. A pedra não poderá ser usada desta forma novamente até o próximo amanhecer. Uma pedra pesa 5 quilos.</description>
+</item>

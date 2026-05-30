@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="ghost">
+  <name>Fantasma</name>
+  <meta>Morto-Vivo Médio, qualquer tendência</meta>
+  <categories>
+    <category>Morto-vivo</category>
+    <category>Médio</category>
+    <category>qualquer tendência</category>
+  </categories>
+  <stats>
+    <armor-class>11</armor-class>
+    <hit-points>45 (10d8)</hit-points>
+    <speed>0 m, voo 12 m (flutuar)</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">7 (-2)</attribute>
+    <attribute name="DEX">13 (+1)</attribute>
+    <attribute name="CON">10 (+0)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">17 (+3)</attribute>
+  </attributes>
+  <details>
+    <damage-resistances>ácido, fogo, eletricidade, trovão; concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <damage-immunities>frio, necrótico, veneno</damage-immunities>
+    <condition-immunities>enfeitiçado, exaustão, assustado, agarrado, paralisado, petrificado, envenenado, caído, impedido</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 11</senses>
+    <languages>qualquer idiomas it knew in life</languages>
+    <challenge>4 (1.100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="ethereal-sight">
+      <name>Visão Eterna</name>
+      <description> O espírito pode ver 18 metros no Plano Eteral quando está no Plano Material, e vice-versa. </description>
+    </trait>
+    <trait id="incorporeal-movement">
+      <name>Movimento Incorporal</name>
+      <description> O fantasma pode se mover através de outras criaturas e objetos como se fossem terreno difícil. Ele leva 5 (1d10) dano de força se termina sua vez dentro de um objeto. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="withering-touch">
+      <name>Toque de Desintegração</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 17 (4d6 + 3) de dano necrótico. </description>
+    </action>
+    <action id="etherealness">
+      <name>Eteralidade</name>
+      <description> O fantasma entra no Plano Eteral do Plano Máterial, ou vice-versa. É visível no Plano Máterial enquanto está na Fronteira Eteral e vice-versa, mas não pode afetar ou ser afetado por nada em outro plano. </description>
+    </action>
+    <action id="horrifying-visage">
+      <name>Rosto Horroroso</name>
+      <description> Cada criatura não-undeada dentro de 18 metros do fantasma que possa vê-lo deve ter sucesso em uma jogos de salvação de Sabedoria DC 13 ou ficar assustado por 1 minuto. Se a salva falhar em 5 ou mais, o alvo também envelhece em 1d4 × 10 anos. Um alvo assustado pode repetir o jogo de salvação no final de cada uma de suas rodadas, encerrando a condição assustada nele mesmo com um sucesso. Se o jogo de salvação do alvo for bem-sucedido ou o efeito terminar para ele, o alvo é imune à Visagem Aterrorizante desse fantasma por mais 24 horas. O efeito de envelhecimento pode ser revertido com um *restauração maior* feitiço, mas apenas dentro de 24 horas dele ocorrer. </description>
+    </action>
+    <action id="possession-recharge-6">
+      <name>Possessão (Recarga 6) (Possession (Recharge 6))</name>
+      <description> Um humanoide que o fantasma possa ver dentro de 1,5 m dele deve ter sucesso em um teste de salvação de Carisma com DC 13 ou ser possuído pelo fantasma; o fantasma então desaparece e o alvo fica incapacitado e perde o controle do seu corpo. O fantasma agora controla o corpo, mas não priva o alvo da consciência. O fantasma não pode ser atingido por nenhum ataque, feitiço ou outro efeito, exceto aqueles que voltam os mortos para a vida, e ele mantém sua alinhamento, Inteligência, Sabedoria, Carisma e imunidade à encantação e ao medo. Ele usa as estatísticas do alvo de outra forma, mas não ganha acesso às habilidades do alvo, características da classe ou proficiências. </description>
+    </action>
+  </actions>
+</monster>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ammunition-3" source="Livro do Jogador">
+  <name>Munição, +3</name>
+  <summary>Arma (qualquer munição), muito rara</summary>
+  <metadata>
+    <category>Ammunition (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Arma (qualquer munição), muito rara
+Você tem um bônus de +3 nas jogadas de ataque e dano feitas com esta munição mágica. Depois de atingir um alvo, a munição não é mais mágica.</description>
+</item>

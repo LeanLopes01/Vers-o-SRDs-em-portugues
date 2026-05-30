@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="spiritual-servants" source="Player's Handbook">
+  <name>Servo Invisível</name>
+  <summary>Um feitiço que cria servos invisíveis.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Conjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>1 hour</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você cria múltiplos servos invisíveis insubstanciais que podem carregar coisas leves para você. Cada servo pode carregar até 10 libras.</description>
+
+  <notes>
+    <note>Duração: 1 hora</note>
+  </notes>
+</spell>

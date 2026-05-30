@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="true-resurrection" source="Player's Handbook">
+  <name>Ressurreição Verdadeira</name>
+  <summary>Um feitiço de 9º nível que ressuscita como nenhum outro pode.</summary>
+  
+  <metadata>
+    <level>9</level>
+    <school>Necromancy</school>
+    <casting-time>1 hour</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a sprinkle of holy water and diamonds worth at least 25,000 gp total, which the spell consumes)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Artificer</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+    </classes>
+  </metadata>
+
+  <description>Você restaura completamente uma criatura em perfeita forma. Se a criatura morreu há mais tempo, você ainda pode trazê-la de volta.</description>
+
+  <notes>
+    <note>A ressurreição mais poderosa possível</note>
+  </notes>
+</spell>

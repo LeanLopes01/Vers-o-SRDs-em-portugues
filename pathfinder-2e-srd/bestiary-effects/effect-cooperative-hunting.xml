@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-cooperative-hunting" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Caça Cooperativa</name>
+  <name-en>Effect: Cooperative Hunting</name-en>
+  <descricao>
+    <p>Você ganha um bônus circunstancial de +2 em seu próximo ataque de golpe.</p>
+  </descricao>
+</item>

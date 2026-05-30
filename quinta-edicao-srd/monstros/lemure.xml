@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="lemure">
+  <name>Lemure</name>
+  <meta>Corruptor (Devil) Médio, Leal e Mau</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>7</armor-class>
+    <hit-points>13 (3d8)</hit-points>
+    <speed>4,5 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">10 (+0)</attribute>
+    <attribute name="DEX">5 (-3)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">3 (-4)</attribute>
+  </attributes>
+  <details>
+    <damage-resistances>frio</damage-resistances>
+    <damage-immunities>fogo, veneno</damage-immunities>
+    <condition-immunities>enfeitiçado, assustado, envenenado</condition-immunities>
+    <senses>visão no escuro 36 m, Percepção Passiva 10</senses>
+    <languages>understands Infernal but can’t speak</languages>
+    <challenge>0 (10 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="devils-sight">
+      <name>Visão do Diabo</name>
+      <description> Magia escura não prejudica a visão noturna do lemure. </description>
+    </trait>
+    <trait id="hellish-rejuvenation">
+      <name>Renovação Infernal</name>
+      <description> Um lemure que morre nos Nove Infernos volta à vida com todos seus pontos de vida em 1d10 dias, a menos que seja morto por uma criatura alinhada ao bem com um feitiço *bless* lançado sobre ela ou suas cinzas forem espalhadas com água benta. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="fist">
+      <name>Punho</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 2 (1d4) de dano de concussão. </description>
+    </action>
+  </actions>
+</monster>

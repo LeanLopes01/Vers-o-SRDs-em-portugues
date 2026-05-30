@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="polearm-master" source="Player's Handbook">
+  <name>Mestre de Armas de Haste</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você é exceptionally skilled com armas de haste.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>CON</attribute>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Quando você faz um ataque corpo-a-corpo com uma arma de haste, você pode usar um bônus de ação para fazer um ataque corpo-a-corpo com a ponta da haste. O dano para esse ataque é 1d4 mais seu modificador de Força. Esta arma tem a propriedade alcance 10 pés ou 15 pés se o d20 role é 5 ou menos, haste.
+    
+    Enquanto você está segurando uma arma de haste ou uma lança, outras criaturas têm desvantagem em testes de ataque corpo-a-corpo contra você, já que você pode usar testes de ataque de oportunidade contra elas quando elas tentam se aproximar.
+  </description>
+  <benefits>
+    <benefit type="misc">Ataque bônus com ponta de haste</benefit>
+    <benefit type="misc">Desvantagem em ataques contra você com haste/lança</benefit>
+  </benefits>
+</feat>

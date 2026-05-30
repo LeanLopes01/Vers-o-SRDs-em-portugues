@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-aura-of-growth" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura de Crescimento</name>
+  <name-en>Effect: Aura of Growth</name-en>
+  <descricao>
+    <p>Outros criaturas de planta ganham cura rápida de 20 enquanto estão na área.</p>
+  </descricao>
+</item>

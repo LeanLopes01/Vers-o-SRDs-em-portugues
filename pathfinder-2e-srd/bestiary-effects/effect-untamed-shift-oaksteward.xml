@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-untamed-shift-oaksteward" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Mudança Selvagem (Guardião da Quercus)</name>
+  <name-en>Effect: Untamed Shift (Oaksteward)</name-en>
+  <descricao>
+    <p>O Guardião da Quercia ganha uma estocada com garras.</p>
+  </descricao>
+</item>

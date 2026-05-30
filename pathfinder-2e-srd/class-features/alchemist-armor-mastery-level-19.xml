@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="alchemist-armor-mastery-level-19" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Mestria de Armadura do Alquimista (Nível 19)</name>
+  <name-en>Alchemist Armor Mastery (Level 19)</name-en>
+  <descricao>
+    <p>Seu domínio sobre armaduras leves e médias melhora, aumentando sua capacidade de evitar golpes. Seus graus de habilidade para defesa desarmada, armadura leve e armadura média aumentam a mestre.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

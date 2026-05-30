@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="universal-solvent" source="Livro do Jogador">
+  <name>Solvente Universal</name>
+  <summary>Item maravilhoso, lendário</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Lendário</rarity>
+  </metadata>
+  <description>Item maravilhoso, lendário
+Este tubo contém um líquido leitoso com forte cheiro de álcool. Você pode usar uma ação para despejar o conteúdo do tubo em uma superfície ao seu alcance. O líquido dissolve instantaneamente até 30 centímetros quadrados de adesivo que toca, incluindo cola soberana.</description>
+</item>

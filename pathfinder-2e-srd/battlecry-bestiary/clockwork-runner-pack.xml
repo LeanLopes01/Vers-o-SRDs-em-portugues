@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="clockwork-runner-pack" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Pacote de Correio Robótico</name>
+  <name-en>Clockwork Runner Pack</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>clockwork</trait>
+    <trait>construct</trait>
+    <trait>mindless</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

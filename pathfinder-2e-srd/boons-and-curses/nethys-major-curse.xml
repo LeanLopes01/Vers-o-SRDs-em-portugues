@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="nethys-major-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Nethys - Maldição Maior</name>
+  <name-en>Nethys - Major Curse</name-en>
+  <descricao>
+    <p>Nethys corta sua conexão com a magia. Você perde todas suas habilidades de feitiçaria e não pode ganhar futuras habilidades de feitiçaria.</p>
+  </descricao>
+</item>

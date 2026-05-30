@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-resistance-thunder" source="Livro do Jogador">
+  <name>Resistência ao Anel do Trovão</name>
+  <summary>Anel, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Anel (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Anel, raro (requer sintonização)
+Você tem resistência a danos de trovão enquanto usa este anel de espinélio.</description>
+</item>

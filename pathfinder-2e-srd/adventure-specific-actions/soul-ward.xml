@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="soul-ward" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Prestar Vigilância ao Alma</name>
+  <name-en>Soul Ward</name-en>
+  <descricao>
+    <p>Frequência uma vez Ativação Você adquiriria o ou condição, ou você seria destruído Efeito Você recupera ] Pontos de Vida, até o seu máximo de Pontos de Vida. Todas as resistências e pontos de vida temporários concedidos a você por Geb terminam imediatamente.</p>
+  </descricao>
+</item>

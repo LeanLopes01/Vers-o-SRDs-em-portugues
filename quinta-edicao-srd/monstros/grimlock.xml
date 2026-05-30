@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="grimlock">
+  <name>Grimlock</name>
+  <meta>Humanoide (Grimlock) Médio, Neutro e Mau</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>11</armor-class>
+    <hit-points>11 (2d8 + 2)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">12 (+1)</attribute>
+    <attribute name="INT">9 (-1)</attribute>
+    <attribute name="WIS">8 (-1)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Atletismo +5, Percepção +3, Furtividade +3</skills>
+    <condition-immunities>cego</condition-immunities>
+    <senses>percepção cega 9 m or 3 m while deafened (blind beyond this radius), Percepção Passiva 13</senses>
+    <languages>Subcomum</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="blind-senses">
+      <name>Sentidos Cegos</name>
+      <description> O grimlock não pode usar sua visão cega enquanto estiver surdo e incapaz de sentir o cheiro. </description>
+    </trait>
+    <trait id="keen-hearing-and-smell">
+      <name>Audição e Olfato Aguçados</name>
+      <description> O grimlock tem vantagem em verificação de Percepção (Sabedoria) que dependem da audição ou do olfato. </description>
+    </trait>
+    <trait id="stone-camouflage">
+      <name>Camuflagem de Pedra</name>
+      <description> O grimlock tem vantagem em verificações de Destreza (Furtividade) feitas para se esconder em terreno rochoso. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="spiked-bone-club">
+      <name>Clube de Ossos Espinhosados</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. *Acerto:* 5 (1d4 + 3) de dano de concussão mais 2 (1d4) de dano perfurante. </description>
+    </action>
+  </actions>
+</monster>

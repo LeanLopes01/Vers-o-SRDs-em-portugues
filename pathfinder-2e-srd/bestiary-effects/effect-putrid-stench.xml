@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-putrid-stench" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fedor Pútrido</name>
+  <name-en>Effect: Putrid Stench</name-en>
+  <descricao>
+    <p>A criatura recebe uma penalidade de 1,5 metros ao seu Status em Velocidades.</p>
+  </descricao>
+</item>

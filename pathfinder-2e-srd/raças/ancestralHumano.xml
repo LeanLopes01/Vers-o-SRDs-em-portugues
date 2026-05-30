@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="human" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Humano</name>
+  <name-en>Human</name-en>
+  <summary>Incontroláveis e variados como qualquer outro povo de Golarion, os humanos têm excepcional força motriz e capacidade para suportar e expandir-se. Embora muitas civilizações tenham florescido antes do surgimento da humanidade à eminência, eles construíram algumas das maiores e mais terríveis sociedades ao longo da história, e hoje em dia são o povo mais populoso nos reinos ao redor do Mar Interior.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pés">25</speed>
+    <size>Médio</size>
+    <reach unit="pés">5</reach>
+    <vision>normal</vision>
+    <attribute-boosts>
+      <boost type="livre"/>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+    </languages>
+    <traits>
+      <trait>human</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Incontroláveis e variados como qualquer outro povo de Golarion, os humanos têm excepcional força motriz e capacidade para suportar e expandir-se. Embora muitas civilizações tenham florescido antes do surgimento da humanidade à eminência, eles construíram algumas das maiores e mais terríveis sociedades ao longo da história, e hoje em dia são o povo mais populoso nos reinos ao redor do Mar Interior.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Player Core</publication>
+</ancestry>

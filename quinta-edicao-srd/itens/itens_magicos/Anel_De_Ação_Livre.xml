@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-free-action" source="Livro do Jogador">
+  <name>Anel de Ação Livre</name>
+  <summary>Anel, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Anel, raro (requer sintonização)
+Enquanto você usa este anel, terrenos difíceis não custam movimento extra. Além disso, a magia não pode reduzir sua velocidade nem fazer com que você fique paralisado ou restringido.</description>
+</item>

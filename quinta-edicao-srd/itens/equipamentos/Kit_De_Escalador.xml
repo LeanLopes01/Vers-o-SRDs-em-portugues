@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="climbers-kit" source="Livro do Jogador">
+  <name>Kit de escada rolante</name>
+  <summary>O kit de uma escada rolante inclui pitons especiais, pontas de botas, luvas e arnês. Você pode usar o kit de escada rolante como uma ação para se ancorar; ao fazer isso, você não pode cair mais de 25 pés do ponto onde se ancorau e não pode subir mais de 25 pés desse ponto sem desfazer a âncora.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>12</weight>
+    <cost>25 gp</cost>
+  </metadata>
+  <description>O kit de uma escada rolante inclui pitons especiais, pontas de botas, luvas e arnês. Você pode usar o kit de escada rolante como uma ação para se ancorar; ao fazer isso, você não pode cair mais de 25 pés do ponto onde se ancorau e não pode subir mais de 25 pés desse ponto sem desfazer a âncora.</description>
+</item>

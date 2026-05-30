@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="alchemical-weapon-expertise" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Especialista em Armas Químicas</name>
+  <name-en>Alchemical Weapon Expertise</name-en>
+  <descricao>
+    <p>Você se treinou para manusear com mais eficiência as armas que encontra em seu laboratório. Sua habilidade em armas simples, bombas alquímicas e ataques sem armas aumentam para especialista.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

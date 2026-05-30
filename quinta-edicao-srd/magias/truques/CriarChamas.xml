@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="produce-flame" source="Player's Handbook">
+  <name>Criar Chamas</name>
+  <summary>Um truque que cria chamas em sua mão ou as dispara contra um alvo.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Conjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>10 minutes</duration>
+    <classes>
+      <class>Druid</class>
+    </classes>
+  </metadata>
+
+  <description>Uma chama no tamanho de sua mão aparece em sua mão (aberta). O fogo está inofensivo. Ele ilumina o espaço conforme uma tocha. Enquanto a chama persistir, você pode usar uma ação para lançá-la contra um alvo no alcance de 30 pés. O alvo deve fazer um teste de Destreza. Se falhar, recebe 1d8 de dano de fogo.</description>
+
+  <notes>
+    <note>O dano aumenta para 2d8 no 5º nível, 3d8 no 11º e 4d8 no 17º</note>
+    <note>A chama não queima seus itens mágicos</note>
+  </notes>
+</spell>

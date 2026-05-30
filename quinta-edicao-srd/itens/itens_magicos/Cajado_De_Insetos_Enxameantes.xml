@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="staff-of-swarming-insects" source="Livro do Jogador">
+  <name>Cajado de Insetos Enxameantes</name>
+  <summary>Cajado, muito raro (requer iniciação de um bardo, clérigo, druida, feiticeiro, feiticeiro ou mago)</summary>
+  <metadata>
+    <category>Cajado (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Cajado, muito raro (requer iniciação de um bardo, clérigo, druida, feiticeiro, feiticeiro ou mago)
+Este cajado tem 10 cargas e recupera 1d6 + 4 cargas gastas diariamente ao amanhecer. Se você gastar a última carga, jogue um d20. Com 1, um enxame de insetos consumidos e destrutivos o cajado, depois se dispersam.
+***Feitiços.*** Enquanto segura o cajado, você pode usar uma ação para gastar algumas de suas cargas para lançar um dos seguintes feitiços dele, usando seu CD de resistência de feitiço: inseto gigante (4 cargas) ou praga de insetos (5 cargas).
+***Nuvem de Insetos.*** Enquanto seguro ou cajado, você pode usar uma ação e gastar 1 carga para fazer com que um enxame de insetos voadores inofensivos se espalhe em um raio de 9 metros de você. Os insetos permanecem por 10 minutos, tornando uma área fortemente obscura para outras criaturas além de você. O exame se move com você, permanecendo centrado em você. Um vento de pelo menos 16 milhas por hora dispersa o enxame e encerra o efeito.</description>
+</item>

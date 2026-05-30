@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<race id="dragonborn" source="Player's Handbook">
+  <name>Draconato</name>
+  <summary>Humanoides dracônicos, os draconatos possuem respirar dragão e resistência ao dano elementar.</summary>
+
+  <metadata>
+    <size>Medium</size>
+    <speed unit="ft">30</speed>
+    <alignment>Tende a ser legal neutro</alignment>
+    <age>Adulto aos 15, lifespan ~80 anos</age>
+    <average-height>5'6"-6'6"</average-height>
+    <average-weight>175-250 lbs</average-weight>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <appearance>
+    <description>Draconatos são humanoides altos com traços dracônicos, incluindo escamas, chifres e cauda. Seus olhos são sólidos uma cor.</description>
+    <notable-features>
+      <feature>Escamas duras</feature>
+      <feature>Chifres e cauda</feature>
+      <feature>Traços faciais dracônicos</feature>
+    </notable-features>
+  </appearance>
+
+  <languages>
+    <language>Comum</language>
+    <language>Dracônico</language>
+  </languages>
+
+  <ability_scores>
+    <ability name="STR" mod="2"/>
+    <ability name="CHA" mod="1"/>
+  </ability_scores>
+
+  <traits>
+    <trait id="draconic-ancestry">
+      <name>Ancestralidade Dracônica</name>
+      <description>Você é descendente de dragões. Escolha um tipo de dragão. Você tem resistência ao dano do tipo associado ao seu dragão.</description>
+    </trait>
+
+    <trait id="draconic-resilience">
+      <name>Resiliência Dracônica</name>
+      <description>Quando você não está usando armadura, sua CA é 13 + seu modificador de Destreza. Você pode usar um escudo e ainda ganhar esse benefício.</description>
+    </trait>
+
+    <trait id="breath-weapon">
+      <name>Arma de Respiração</name>
+      <description>Você pode usar uma ação para exalar uma destruição dracônica. Cada criatura em uma linha de 15 pés deve fazer uma salvaguarda. Você causa dano de 2d6 do tipo de seu dragão (3d6 no nível 6, 4d6 no nível 11, 5d6 no nível 16).</description>
+      <usage>
+        <type>LongRest</type>
+        <limit>1</limit>
+      </usage>
+    </trait>
+
+    <trait id="damage-resistance">
+      <name>Resistência ao Dano</name>
+      <description>Você tem resistência ao dano do tipo correspondente ao seu ancestral dragão.</description>
+    </trait>
+  </traits>
+
+  <notes>
+    Draconatos são frequentemente guerreiros e paladinos fortes. Sua origem dracônica os torna naturalmente inclinados à agressão física e magia poderosa. Muitos lutam contra sua natureza predatória para se tornar heróis.
+  </notes>
+</race>

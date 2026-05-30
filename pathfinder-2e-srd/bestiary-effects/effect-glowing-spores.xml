@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-glowing-spores" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Esporas Brilhantes</name>
+  <name-en>Effect: Glowing Spores</name-en>
+  <descricao>
+    <p>A criatura paga um -4 de desvantagem em verificações de Furtividade.</p>
+  </descricao>
+</item>

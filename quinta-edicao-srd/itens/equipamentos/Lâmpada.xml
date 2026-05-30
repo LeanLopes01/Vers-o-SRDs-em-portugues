@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="lamp" source="Livro do Jogador">
+  <name>Lâmpada</name>
+  <summary>Uma lâmpada emite luz brilhante em um raio de 4,5 metros e luz fraca por mais 9 metros adicionais. Uma vez aceso, queima por 6 horas em um frasco (1 litro) de óleo.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>1</weight>
+    <cost>5 sp</cost>
+  </metadata>
+  <description>Uma lâmpada emite luz brilhante em um raio de 4,5 metros e luz fraca por mais 9 metros adicionais. Uma vez aceso, queima por 6 horas em um frasco (1 litro) de óleo.</description>
+</item>

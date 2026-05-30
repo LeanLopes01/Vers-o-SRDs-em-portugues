@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="gorgon">
+  <name>Gorgone</name>
+  <meta>Monstruosidade Grande, imparcial</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>19 (armadura natural)</armor-class>
+    <hit-points>114 (12d10 + 48)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">20 (+5)</attribute>
+    <attribute name="DEX">11 (+0)</attribute>
+    <attribute name="CON">18 (+4)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +4</skills>
+    <condition-immunities>petrificado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 14</senses>
+    <languages>—</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="trampling-charge">
+      <name>Carga de Pisoteamento</name>
+      <description> Se o gorgo se mover pelo menos 6 metros retos em direção a uma criatura e então atingi-la com um ataque de corneta na mesma rodada, esse alvo deve ter sucesso em uma jogada de salva de Força com DC 16 ou ficar caído. Se o alvo estiver caído, o gorgo pode fazer um ataque com suas unhas contra ele como ação bônus. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="gore">
+      <name>Escornar</name>
+      <description> Ataque Corpo a Corpo com Arma: +8 para atingir, alcance 1,5 m, um alvo. Acerto: 18 (2d12 + 5) de dano perfurante. </description>
+    </action>
+    <action id="hooves">
+      <name>Cascos</name>
+      <description> Ataque Corpo a Corpo com Arma: +8 para atingir, alcance 1,5 m, um alvo. Acerto: 16 (2d10 + 5) de dano de concussão. </description>
+    </action>
+    <action id="petrifying-breath-recharge-56">
+      <name>Petrifying Breath (Recarga 5-6)
+
+Nota: A tradução foi iniciada, por favor forneça o restante do texto para continuação. (Petrifying Breath (Recharge 5–6))</name>
+      <description> A gorgona exala gases petrificantes em uma concha de 9 metros. Cada criatura nessa área deve ter sucesso em um teste de resistência de Constituição com DC 13. Em caso de falha, o alvo começa a se transformar em pedra e é restringido. O alvo restringido deve repetir o teste de resistência no final do seu próximo turno. Em caso de sucesso, o efeito termina no alvo. Em caso de falha, o alvo fica petrificado até ser libertado pelo *restauração maior* ou outra magia. </description>
+    </action>
+  </actions>
+</monster>

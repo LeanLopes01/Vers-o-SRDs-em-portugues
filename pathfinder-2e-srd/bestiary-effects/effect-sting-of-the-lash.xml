@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-sting-of-the-lash" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Picada da Cadeira de Aço.</name>
+  <name-en>Effect: Sting of the Lash</name-en>
+  <descricao>
+    <p>A criatura ganha 5 pontos de dano temporários.</p>
+  </descricao>
+</item>

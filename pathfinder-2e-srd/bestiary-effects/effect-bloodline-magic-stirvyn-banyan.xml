@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bloodline-magic-stirvyn-banyan" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Magia da Linha Sanguínea (Stirvyn Banyan)</name>
+  <name-en>Effect: Bloodline Magic (Stirvyn Banyan)</name-en>
+  <descricao>
+    <p>Quando Stirvyn lança um feitiço da linhagem sanguínea, uma onda de memórias ancestrais concede a ele ou ao alvo do feitiço um bônus de status +1 em verificações de habilidades por 1 rodada.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-undead-mastery" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Mestre dos Mortos</name>
+  <name-en>Effect: Undead Mastery</name-en>
+  <descricao>
+    <p>O criatura ganha um bônus de circunstância (+1) para jogadas de ataque, rolamentos de dano, CA e testes de habilidade.</p>
+  </descricao>
+</item>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="hunter-mark" source="Player's Handbook">
+  <name>Marca do Caçador</name>
+  <summary>Um feitiço de 1º nível que marca uma criatura para dano aumentado.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Divination</school>
+    <casting-time>1 bonus action</casting-time>
+    <range>90 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Concentration, up to 1 hour</duration>
+    <classes>
+      <class>Ranger</class>
+    </classes>
+  </metadata>
+
+  <description>Você marca uma criatura que você consegue ver no alcance. Sempre que você acertar a criatura com um ataque de arma de alcance, ela sofre 1d6 de dano adicional do mesmo tipo. Abaixo de um minuto, você pode usar uma ação bônus para marcar aquela criatura estivesse em alcance.</description>
+
+  <notes>
+    <note>Requer concentração até 1 hora</note>
+  </notes>
+</spell>

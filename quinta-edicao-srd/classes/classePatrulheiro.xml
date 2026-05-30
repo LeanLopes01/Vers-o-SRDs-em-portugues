@@ -1,0 +1,1225 @@
+<?xml version='1.0' encoding='utf-8'?>
+<class id="ranger" source="Player's Handbook">
+  <name>Patrulheiro</name>
+  <summary>Um guerreiro solitário que caça seus inimigos como predadores, conhecendo as terras selvagens como se fossem sua própria pele.</summary>
+  <metadata>
+    <hit-die>d10</hit-die>
+    <hp>
+      <description>Cálculo de PV da classe: no 1º nível use o valor máximo do dado de vida + modificador de Constituição; do 2º nível em diante use 1 dado de vida da classe (ou valor médio da mesa) + modificador de Constituição por nível.</description>
+      <formula id="1" when="level==1">hitDieMax+CON</formula>
+      <formula id="2" when="level!=1">hitDieRollOrAverage+CON</formula>
+    </hp>
+    <primary-abilities>
+      <ability>DEX</ability>
+    </primary-abilities>
+    <saving-throws>
+      <save>STR</save>
+      <save>DEX</save>
+    </saving-throws>
+    <armor-proficiencies>
+      <armor>Light</armor>
+      <armor>Medium</armor>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon>All simple weapons</weapon>
+      <weapon>All martial weapons</weapon>
+    </weapon-proficiencies>
+    <tool-proficiencies>
+      <tool>None</tool>
+    </tool-proficiencies>
+    <skill-choices count="3">
+      <option>Animal Handling</option>
+      <option>Athletics</option>
+      <option>Insight</option>
+      <option>Investigation</option>
+      <option>Nature</option>
+      <option>Perception</option>
+      <option>Stealth</option>
+      <option>Survival</option>
+    </skill-choices>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+  <equipment>
+    <choice text="(a) Uma arma simples e uma arma marcial ou (b) Duas armas simples">
+      <option id="simple-weapon">Uma arma simples e uma arma marcial</option>
+      <option id="simple-weapon">Duas armas simples</option>
+    </choice>
+    <choice text="(a) Uma besta leve e 20 virotes ou (b) Um equipamento de caça">
+      <option id="crossbow-light">Uma besta leve e 20 virotes</option>
+      <option id="hunting-trap">Um equipamento de caça</option>
+    </choice>
+    <choice text="(a) Um pacote de dungeon delver ou (b) Um pacote de explorador">
+      <option id="dungeoneering-pack">Um pacote de dungeon delver</option>
+      <option id="explorer-pack">Um pacote de explorador</option>
+    </choice>
+    <fixed>
+      <item>Armadura de couro, um arco longo e uma aljava com 20 flechas</item>
+    </fixed>
+  </equipment>
+  <features>
+    <feature id="favored-enemy">
+      <name>Inimigo Favorito</name>
+      <level>1</level>
+      <description>Começando no 1º nível, você possui experiência significante em combate contra um tipo específico de inimigo. Escolha um tipo de besta para ser seu inimigo favorito. Você causa dano extra a este tipo de inimigo com suas armas.</description>
+    </feature>
+    <feature id="natural-explorer">
+      <name>Explorador Natural</name>
+      <level>1</level>
+      <description>No 1º nível, você escolhe um tipo de terreno que será seu terreno favorito. Enquanto viaja dentro do seu terreno favorito, você adquire vários bênçãos: você deixa-me rastrear sem deixar rastros, você se desloca com silêncio, você tem vantagem em testes de Sobrevivência.</description>
+    </feature>
+    <feature id="fighting-style-ranger">
+      <name>Estilo de Combate</name>
+      <level>1</level>
+      <description>Você escolhe um estilo de combate. Você pode escolher entre Arquivo, Duas Armas ou Defesa.</description>
+    </feature>
+    <feature id="spellcasting-ranger">
+      <name>Conjuração (Spellcasting)</name>
+      <level>1</level>
+      <description>Começando no 1º nível, você conhece dois truques de sua escolha da lista de magias de patrulheiro. Você preparar magias usando um processo modificado de preparação que é baseado em seu nível.</description>
+    </feature>
+    <feature id="rangers-archetypes">
+      <name>Arquétipos de Patrulheiro</name>
+      <level>3</level>
+      <description>No 3º nível, você escolhe um Arquétipo de Patrulheiro que formata sua prática subsequente de magia e capacidades de combate. Essa escolha concede-lhe características no 3º nível e novamente no 5º, 9º, 13º e 17º níveis.</description>
+    </feature>
+    <feature id="extra-attack-ranger">
+      <name>Ataque Extra</name>
+      <level>5</level>
+      <description>Começando no 5º nível, você pode atacar duas vezes, em vez de uma, quando fizer a ação de Ataque em seu turno.</description>
+    </feature>
+    <feature id="land-stride">
+      <name>Passada por Terra</name>
+      <level>8</level>
+      <description>A partir do 8º nível, movimentação através de terreno difícil não custará você pé de movimento em seu terreno favorito.</description>
+    </feature>
+    <feature id="hide-in-plain-sight">
+      <name>Esconder-se à Vista</name>
+      <level>10</level>
+      <description>A partir do 10º nível, você pode gastar 1 minuto criar uma cobertura improvisada. Você tem vantagem em testes de Furtividade feitos para esconder-se nestas condições.</description>
+    </feature>
+    <feature id="vanish">
+      <name>Desaparecer</name>
+      <level>14</level>
+      <description>Começando no 14º nível, você pode usar a ação Encolher-se como uma ação bônus em seu turno. Além disso, não deixando rastro de suas movimentações.</description>
+    </feature>
+    <feature id="feral-senses">
+      <name>Sentidos Ferozes</name>
+      <level>18</level>
+      <description>No 18º nível, você tem vantagem em testes de percepção e em testes de sabedoria (Percepção). Você pode sentir a presença de criaturas lívidas ou que se escondem no escuro.</description>
+    </feature>
+    <feature id="foe-slayer">
+      <name>Matador de Inimigos</name>
+      <level>20</level>
+      <description>No 20º nível, você se torna um matador perfeito de seus inimigos favoritos. Uma vez por turno, quando você acertar um ataque contra um inimigo favorito, você pode anfitrião dano radiante extra ao ataque.</description>
+    </feature>
+
+    <feature id="ability-improvement">
+      <name>Melhoria de Atributo</name>
+      <level>4</level>
+      <description>Você pode aumentar um atributo em 2 pontos ou dois atributos em 1 ponto cada, ou escolha um talento. Não pode exceder 20 em nenhum atributo.</description>
+    </feature>
+  </features>
+  <spellcasting>
+    <spell-slots>
+      <level-1>
+        <spell-level-0>0</spell-level-0>
+      </level-1>
+      <level-2>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>2</spell-level-1>
+      </level-2>
+      <level-3>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>3</spell-level-1>
+      </level-3>
+      <level-4>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>3</spell-level-1>
+      </level-4>
+      <level-5>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>2</spell-level-2>
+      </level-5>
+      <level-6>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>2</spell-level-2>
+      </level-6>
+      <level-7>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+      </level-7>
+      <level-8>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+      </level-8>
+      <level-9>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>2</spell-level-3>
+      </level-9>
+      <level-10>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>2</spell-level-3>
+      </level-10>
+      <level-11>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+      </level-11>
+      <level-12>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+      </level-12>
+      <level-13>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>1</spell-level-4>
+      </level-13>
+      <level-14>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>1</spell-level-4>
+      </level-14>
+      <level-15>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>2</spell-level-4>
+      </level-15>
+      <level-16>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>2</spell-level-4>
+      </level-16>
+      <level-17>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+      </level-17>
+      <level-18>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+      </level-18>
+      <level-19>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+      </level-19>
+      <level-20>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+      </level-20>
+    </spell-slots>
+    <spells-per-level>
+      <class-level-1>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-1>
+      <class-level-2>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-2>
+      <class-level-3>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-3>
+      <class-level-4>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-4>
+      <class-level-5>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-5>
+      <class-level-6>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-6>
+      <class-level-7>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-7>
+      <class-level-8>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-8>
+      <class-level-9>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-9>
+      <class-level-10>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-10>
+      <class-level-11>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-11>
+      <class-level-12>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-12>
+      <class-level-13>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-13>
+      <class-level-14>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-14>
+      <class-level-15>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-15>
+      <class-level-16>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-16>
+      <class-level-17>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-17>
+      <class-level-18>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-18>
+      <class-level-19>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-19>
+      <class-level-20>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Bom Fruto" />
+          <spell name="Marca do Caçador" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-5>
+          <spell name="Despertar" />
+        </spell-level-5>
+      </class-level-20>
+    </spells-per-level>
+    <all-available-spells>
+      <level-1>
+        <spell name="Amizade Animal" />
+        <spell name="Bom Fruto" />
+        <spell name="Constrição" />
+        <spell name="Curar Ferimentos" />
+        <spell name="Detectar Veneno e Doença" />
+        <spell name="Falar com Animais" />
+        <spell name="Marca do Caçador" />
+        <spell name="Passos Longos" />
+        <spell name="Purificar Alimentos e Bebidas" />
+        <spell name="Retira Acelerada" />
+      </level-1>
+      <level-2>
+        <spell name="Detectar Armadilhas" />
+        <spell name="Localizar Animais ou Plantas" />
+        <spell name="Localizar Objeto" />
+        <spell name="Mensageiro Animal" />
+        <spell name="Visão no Escuro" />
+      </level-2>
+      <level-3>
+        <spell name="Andar na Água" />
+        <spell name="Círculo Mágico" />
+        <spell name="Dissipar Magia" />
+        <spell name="Invocar Criatura" />
+      </level-3>
+      <level-5>
+        <spell name="Despertar" />
+      </level-5>
+    </all-available-spells>
+  </spellcasting>
+  <level-progression>
+    <level number="1">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="favored-enemy" />
+        <feature-ref id="natural-explorer" />
+        <feature-ref id="fighting-style-ranger" />
+        <feature-ref id="spellcasting-ranger" />
+      </features>
+    </level>
+    <level number="2">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">2</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>2</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="3">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="rangers-archetypes" />
+      </features>
+      <spell-slots>
+        <slot level="1">3</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>3</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="4">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">3</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>3</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="5">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="extra-attack-ranger" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">2</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>4</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="6">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">2</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>4</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="7">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>5</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="8">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+        <feature-ref id="land-stride" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>5</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="9">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">2</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>6</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="10">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="hide-in-plain-sight" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">2</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>6</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="11">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>7</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="12">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>7</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="13">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">1</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>8</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="14">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="vanish" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">1</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>8</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="15">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">2</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>9</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="16">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">2</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>9</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="17">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">1</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>10</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="18">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="feral-senses" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">1</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>10</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="19">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>11</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="20">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="foe-slayer" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+      </spell-slots>
+      <known-spells>
+        <spells-known>11</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+  </level-progression>
+  <subclasses>
+    <subclass id="hunter">
+      <name>Caçador (Hunter)</name>
+      <summary>O caminho do Caçador é um caminho de exploração selvagem, adaptabilidade e combate implacável.</summary>
+      <level-gain>3</level-gain>
+      <features>
+        <feature id="hunters-prey">
+          <name>Presa do Caçador</name>
+          <level>3</level>
+          <description>No 3º nível, você pode usar a ação Atacar para atacar sua presa favorita com vantagem. Se você atingir sua presa, você pode fazer um ataque desarmado adicional como parte da mesma ação.</description>
+        </feature>
+        <feature id="extra-atack-hunter">
+          <name>Ataque Extra Adicional</name>
+          <level>5</level>
+          <description>No 5º nível, você pode atacar três vezes ao invés de duas quando você fizer a ação de Ataque em seu turno.</description>
+        </feature>
+        <feature id="defensive-tactics">
+          <name>Táticas Defensivas</name>
+          <level>7</level>
+          <description>No 7º nível, você choose tactic que oferece benefícios defensivos, como contra-possessões ou esquivas, quando você é atacado.</description>
+        </feature>
+        <feature id="multiattack">
+          <name>Multiataques</name>
+          <level>11</level>
+          <description>No 11º nível, você pode usar múltiplos ataques de ranged como parte da mesma ação, visando múltiplos inimigos.</description>
+        </feature>
+        <feature id="superior-hunters-defense">
+          <name>Defesa Superior do Caçador</name>
+          <level>15</level>
+          <description>No 15º nível, você aprende tática ofensiva que permite que você retire dano de seus inimigos em combate.</description>
+        </feature>
+      </features>
+    </subclass>
+    <subclass id="beast-master">
+      <name>Mestre de Besta (Beast Master)</name>
+      <summary>O caminho do Mestre de Besta o liga de forma inseparável a uma criatura selvagem, lutando como um único ser.</summary>
+      <level-gain>3</level-gain>
+      <features>
+        <feature id="beast-companion">
+          <name>Companheiro de Besta</name>
+          <level>3</level>
+          <description>No 3º nível, você trata uma besta selvagem como sua companhia. A besta obedece seus comandos e combate ao seu lado. Você pode comandar sua besta a fazer ataques como parte da mesma ação.</description>
+        </feature>
+        <feature id="bestial-fury">
+          <name>Fúria Bestial</name>
+          <level>5</level>
+          <description>No 5º nível, quando você ataca, sua besta pode atacar como uma reação.</description>
+        </feature>
+        <feature id="share-spells">
+          <name>Compartilhar Magias</name>
+          <level>7</level>
+          <description>No 7º nível, quando você conjura uma magia de uma vítima que você pode tocar.</description>
+        </feature>
+        <feature id="beast-strike">
+          <name>Ataque de Besta</name>
+          <level>11</level>
+          <description>No 11º nível, seus ataques com sua besta infligem dano extra.</description>
+        </feature>
+        <feature id="bestial-bond">
+          <name>Vínculo Bestial</name>
+          <level>15</level>
+          <description>No 15º nível, você e sua besta aparecem como uma unidade em combate, compartilhando reflexos e defesa.</description>
+        </feature>
+      </features>
+    </subclass>
+  </subclasses>
+  <notes>
+    O Patrulheiro é um guerreiro versátil que combina combate corpo-a-corpo e de ranged com magia primal. Com acesso a Inimigo Favorito e Explorador Natural no 1º nível, os patrulheiros são construídos para exploração, rastreamento e combate no ambiente selvagem. A escolha de seu Arquétipo de Patrulheiro no 3º nível oferece especializações únicas, desde caçadores versáteis até mestres de bestas que lutam ao lado de companheiros selvagens.
+  </notes>
+</class>

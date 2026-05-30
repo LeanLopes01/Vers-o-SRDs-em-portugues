@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="eidolon-unarmed-mastery" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Eidolon Unarmed Mastery</name>
+  <name-en>Eidolon Unarmed Mastery</name-en>
+  <descricao>
+    <p>Your eidolon truly masters its unarmed attacks, reaching greater heights. Its proficiency rank for unarmed attacks increases to master.</p>
+  </descricao>
+  <traits>
+    <trait>summoner</trait>
+  </traits>
+</item>

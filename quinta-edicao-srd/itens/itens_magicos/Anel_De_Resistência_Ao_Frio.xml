@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-resistance-cold" source="Livro do Jogador">
+  <name>Anel de Resistência ao Frio</name>
+  <summary>Anel, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Anel (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Anel, raro (requer sintonização)
+Você tem resistência a danos causados pelo frio enquanto usa este anel de turmalina.</description>
+</item>

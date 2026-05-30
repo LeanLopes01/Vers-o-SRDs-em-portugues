@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="wind-barrier" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Barreira do Vento</name>
+  <name-en>Wind Barrier</name-en>
+  <descricao>
+    <p>Aspecto Ar: Ativa 1 Concentrar Efeito Uma barreira invisível de ar desvia ataques à distância, concedendo-lhe um bônus circunstancial de +2 para AC contra ataques à distância até o início do seu próximo turno. Ao nível 13, isso aumenta a um bônus circunstancial de +3 para AC contra ataques à distância.</p>
+  </descricao>
+  <traits>
+    <trait>air</trait>
+  </traits>
+</item>

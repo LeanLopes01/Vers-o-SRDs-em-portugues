@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="sailor" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Marinheiro</name>
+  <name-en>Sailor</name-en>
+  <descricao>
+    <p>Você ouviu o chamado do mar desde uma idade jovem. Talvez tenha assinado em um navio mercante, juntou-se à marinha, ou até caiu com a tripulação de piratas e desordeiros. Escolha dois atributos aumentados. Um deve ser para Força ou Destreza, e o outro é um aumento livre de atributo. Você está treinado em habilidades de Atletismo e Conhecimento do Mar. Você ganha o feito de habilidade.</p>
+  </descricao>
+</item>

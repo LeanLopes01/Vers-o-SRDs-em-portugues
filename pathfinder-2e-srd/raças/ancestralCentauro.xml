@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="centaur" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Centauro</name>
+  <name-en>Centaur</name-en>
+  <summary>Os centauros são nômades orgulhosos que percorrem seus territórios ancestrais em uma ampla área de expansão, protegendo suas terras contra exploração e intrusão. São sobreviventes que forjam laços estreitos com a família e comunidade e permanecem firmes frente ao perigo. Muitos são caçadores habilidosos, rastreadores e guerreiros que lutam com arco, foice e pés. Corajosos e obstinados, eles estão </summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pés">30</speed>
+    <size>Grande</size>
+    <reach unit="pés">5</reach>
+    <vision>Visão no Escuro</vision>
+    <attribute-boosts>
+      <boost>FOR</boost>
+      <boost>SAB</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CAR</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>fey</language>
+    </languages>
+    <additional-languages count="0">
+      <language>arboreal</language>
+      <language>cyclops</language>
+      <language>dwarven</language>
+      <language>elven</language>
+      <language>gnomish</language>
+      <language>halfling</language>
+      <language>jotun</language>
+    </additional-languages>
+    <traits>
+      <trait>beast</trait>
+      <trait>centaur</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os centauros são nômades orgulhosos que percorrem seus territórios ancestrais em uma ampla área de expansão, protegendo suas terras contra exploração e intrusão. São sobreviventes que forjam laços estreitos com a família e comunidade e permanecem firmes frente ao perigo. Muitos são caçadores habilidosos, rastreadores e guerreiros que lutam com arco, foice e pés. Corajosos e obstinados, eles estão dispostos a enfrentar até os inimigos mais ferozes e as maiores forças para proteger suas casas, parentes e o território dentro de seu domínio.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Mount">
+      <name>Montar</name>
+      <name-en>Mount</name-en>
+    </feature>
+    <feature level="1" uuid="Robust">
+      <name>Resistência</name>
+      <name-en>Robust</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Howl of the Wild</publication>
+</ancestry>

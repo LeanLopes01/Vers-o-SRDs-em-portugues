@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="osprey-spellcaster" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Mágico de Gavião-Pelegrino</name>
+  <name-en>Osprey Spellcaster</name-en>
+  <descricao>
+    <p>Independentemente de sua intuição ou estudo, a magia é uma de suas habilidades mais notáveis. Seu entendimento das tradições do antigo Thassilão o ajudou a aprender idiomas associados àquela nação. O anciano Ordwi teme que possa haver alguma forma de aflição mágica se espalhando em Porto de Ferro, e ela precisa da sua expertise para ajudá-la a determinar a ameaça.</p>
+    <p>Escolha duas melhorias de atributo. Uma delas deve ser à Inteligência ou Sabedoria, e a outra é uma melhoria de atributo livre. Você está treinado em sua escolha das habilidades Arcana, Natureza, Ocultismo ou Religião, e ganha Thassilônio como um idioma bônus. Além disso, você também ganha o feito da habilidade.</p>
+  </descricao>
+</item>

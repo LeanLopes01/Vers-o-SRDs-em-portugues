@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="nethys-moderate-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Maldição Moderada de Nethys</name>
+  <name-en>Nethys - Moderate Curse</name-en>
+  <descricao>
+    <p>Seu feitiçaria luta contra si mesma como as metades de duelos de Nethys.  vez que você lança um feitiço, tente um . Em caso de falha, se o seu feitiço foi prejudicial, em vez disso lança um feitiço benéfico do mesmo nível nos seus alvos pretendidos e se ele foi benéfico, em vez disso lança um feitiço prejudicial do mesmo nível nos seus alvos pretendidos. Se o feitiço beneficou alguns alvos e prejudicou outros, você lança um feitiço do mesmo nível que muda quem se beneficiou (por exemplo, mudando um feitiço que feriu os mortos e curou os vivos para um feitiço que curou os mortos e feriu os vivos). Você ainda perde o escudo de magia pelo feitiço que você tentava lançar.</p>
+  </descricao>
+</item>

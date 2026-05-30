@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-solidarity" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Solidariedade</name>
+  <name-en>Effect: Solidarity</name-en>
+  <descricao>
+    <p>Enquanto lidera uma manifestação, o organizador sindical concede a si e aos seus aliados um bônus de circunstância de +1 para jogos de salvação contra fadiga e efeitos mentais.</p>
+  </descricao>
+</item>

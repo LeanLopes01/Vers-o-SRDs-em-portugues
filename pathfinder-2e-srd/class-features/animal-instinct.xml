@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="animal-instinct" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Instinto Animal</name>
+  <name-en>Animal Instinct</name-en>
+  <descricao>
+    <p>The fury of a wild predator fills you when you Rage, granting you ferocious unarmed attacks. Cultures that revere vicious animals (such as apes or bears) give rise to barbarians with this instinct. You might also be at war with an uncontrollable, animalistic side of your personality, or you might be a descendant of a werewolf or another werecreature. Select an animal from the Animal Instincts table that best matches your chosen animal.</p>
+    <p>Instinct Ability—Bestial Rage While raging, you gain your chosen animal's unarmed attack (or attacks), but you're unable to use weapons. The specific attack gained, the damage it deals, and its traits are listed in the Animal Instincts table. These attacks are in the brawling group. Your Rage action gains the morph and primal traits.</p>
+    <p>Specialization Ability (7th) Increase the damage die size for the unarmed attacks granted by your chosen animal by one step, and increase the additional damage from Rage from 2 to 5 for your chosen animal's unarmed attacks. If you have greater weapon specialization, increase the damage from Rage from 5 to 12 for your chosen animal's unarmed attacks.</p>
+    <p>Raging Resistance (9th) You resist piercing and slashing damage.Animal InstinctsAnimalAttackDamageTraitsAnkylosaurusTail1d10 BRazing, unarmedAntMandibles1d10 PGrapple, unarmedApeFist1d10 BGrapple, unarmedBatFangs1d10 PUnarmedWings1d4 PParry, unarmedBearJaws1d10 PUnarmedClaw1d6 SAgile, unarmedBirdBeak1d10 PUnarmedTalon1d6 SAgile, unarmedBrontosaurusTail1d10 BTrip, unarmedBullHorn1d10 PShove, unarmedCatJaws1d10 PUnarmedClaw1d6 SAgile, unarmedCrabClaw1d10 BRazing, unarmedClaw1d4 SParry, unarmedCrocodileJaws1d10 PUnarmedTail1d6 BAgile, unarmedDeerAntler1d10 PGrapple, unarmedFrogJaws1d10 BUnarmedTongue1d6 BAgile, unarmedOrcaJaws1d8 PForceful, unarmedScorpionStinger1d6 PReach, unarmed, venomousPincer1d4 SParry, unarmedSealJaws1d10 PGrapple, unarmedSharkJaws1d10 PGrapple, unarmedSnakeFangs1d10 PGrapple, unarmedSpiderFangs1d8 PGrapple, unarmed, venomousWebSpecial*Range increment 15 feetTyrannosaurusJaws1d8 PDeadly d12, unarmedTail1d6 BAgile, unarmedWaspStinger1d4 PBackstabber, deadly d8, unarmed, venomousWolfJaws1d10 PTrip, unarmed
+*The spider's web attack deals no damage, but the target takes a –10-foot circumstance penalty to its Speeds for 1 round on a hit. If a target is hit a second time by the same character's web attack while they have this penalty, they're instead  until they succeed at a check to  against your class DC.</p>
+  </descricao>
+  <traits>
+    <trait>barbarian</trait>
+  </traits>
+</item>

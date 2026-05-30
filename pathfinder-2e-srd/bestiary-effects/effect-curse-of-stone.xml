@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-curse-of-stone" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Maldição da Pedra</name>
+  <name-en>Effect: Curse of Stone</name-en>
+  <descricao>
+    <p>O criatura ganha um bônus de estado (+status) de +1 à sua Defesa.</p>
+  </descricao>
+</item>

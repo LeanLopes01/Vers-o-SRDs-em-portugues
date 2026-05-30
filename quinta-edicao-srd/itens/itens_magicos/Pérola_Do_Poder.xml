@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="pearl-of-power" source="Livro do Jogador">
+  <name>Pérola do Poder</name>
+  <summary>Item maravilhoso, incomum (requer sintonização com um conjurador)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (requer sintonização com um conjurador)
+Enquanto esta pérola estiver com você, você pode usar uma ação para falar sua palavra de comando e recuperar um espaço de magia gasto. Se o slot gasto for de 4º nível ou superior, o novo slot será de 3º nível. Depois de usar a pérola, ela não poderá ser usada novamente até o próximo amanhecer.</description>
+</item>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="shisk" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Shisk</name>
+  <name-en>Shisk</name-en>
+  <summary>Os shiks são montanheses secretos, seres humanoides com penas de ossos que habitam túneis e cavernas escuros subterrâneos. Sua fascínio em coletar e proteger conhecimento esotérico é um dos poucos motivos que os fazem explorar o mundo externo.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pés">25</speed>
+    <size>Médio</size>
+    <reach unit="pés">5</reach>
+    <vision>Visão no Escuro</vision>
+    <attribute-boosts>
+      <boost>INT</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+    </attribute-flaws>
+    <languages>
+      <language>mwangi</language>
+      <language>shisk</language>
+    </languages>
+    <additional-languages count="0">
+      <language>common</language>
+      <language>draconic</language>
+      <language>dwarven</language>
+      <language>elven</language>
+      <language>fey</language>
+      <language>gnomish</language>
+      <language>goblin</language>
+      <language>halfling</language>
+      <language>jotun</language>
+      <language>orcish</language>
+      <language>sakvroth</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>shisk</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os shiks são montanheses secretos, seres humanoides com penas de ossos que habitam túneis e cavernas escuros subterrâneos. Sua fascínio em coletar e proteger conhecimento esotérico é um dos poucos motivos que os fazem explorar o mundo externo.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Lost Omens The Mwangi Expanse</publication>
+</ancestry>

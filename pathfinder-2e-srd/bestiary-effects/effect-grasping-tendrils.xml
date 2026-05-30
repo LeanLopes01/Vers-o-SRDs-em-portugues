@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-grasping-tendrils" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Tentáculos Agarradores</name>
+  <name-en>Effect: Grasping Tendrils</name-en>
+  <descricao>
+    <p>O ákata ganha um bônus circunstancial de +2 nas jogadas de ataque contra alvos dentro da área dos seus garras agarradoras.</p>
+  </descricao>
+</item>

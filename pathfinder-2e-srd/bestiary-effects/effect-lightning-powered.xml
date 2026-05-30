@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-lightning-powered" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Alimentado por Raios</name>
+  <name-en>Effect: Lightning Powered</name-en>
+  <descricao>
+    <p>Para cada zumbi choque dentro de 30 metros, o zumbi choque ganha regeneração rápida 2 (com um máximo de regeneração rápida 10).</p>
+  </descricao>
+</item>

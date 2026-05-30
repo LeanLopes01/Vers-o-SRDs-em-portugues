@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="set-traps" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Definir Armadilhas</name>
+  <name-en>Set Traps</name-en>
+  <descricao>
+    <p>Ao estabelecer um número de armadilhas rapidamente construídas nas florestas circundantes ou em vielas estreitas, os PCs podem dificultar o movimento dos atacantes e até mesmo ferir alguns deles. Estabelecer Armadilhas requer um teste de Sobrevivência (treinado).</p>
+    <p>Sucesso Crítico Ao final de cada turno durante a Batalha por Tatzlford, uma legião inimiga escolhida pelo grupo dos PCs se torna atolada 1 e sofre 1 ponto de dano.</p>
+    <p>Sucesso Ao final de cada turno durante a Batalha por Tatzlford, uma legião inimiga escolhida pelo grupo dos PCs se torna atolada 1 ou sofre 1 ponto de dano. Falha Crítica O esforço para estabelecer armadilhas não só falha como uma delas explode com um barulho espetacular durante a montagem: Um PC que tenta encaixar madeira forrada com pontas erra o alvo, e acaba sendo atirado contra a parede de uma construção. Esse PC sofre 5d6[esmagamento]]{5d6 perfuração e 5d6 esmagamento} de dano.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

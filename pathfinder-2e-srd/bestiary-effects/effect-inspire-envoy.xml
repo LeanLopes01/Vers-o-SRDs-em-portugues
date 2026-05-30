@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-inspire-envoy" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Inspire o Embaixador</name>
+  <name-en>Effect: Inspire Envoy</name-en>
+  <descricao>
+    <p>O criado ganha um bônus de status em jogadas de ataque, CA ou todos os seguintes: Percepção, salvos de Volição e verificações de habilidades baseadas na Carisma. O valor do bônus depende da criatura específica que está concedendo esse efeito.</p>
+  </descricao>
+</item>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="feather-token" source="Livro do Jogador">
+  <name>Ficha de Pena</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Este pequeno objeto parece uma pena. Existem diferentes tipos de fichas de pena, cada uma com um efeito diferente de uso único. O Mestre escolhe o tipo de ficha ou determina-o aleatoriamente.
+| d100 | Ficha de Pena |
+|---|---|
+| 01-20 | Âncora |
+| 21-35 | Pássaro |
+| 36-50 | Ventilador |
+| 51-65 | Barco cisne |
+| 66-90 | Árvore |
+| 91-100 | Chicote |
+***Âncora.*** Você pode usar uma ação para encostar a ficha em um barco ou navio. Nas próximas 24 horas, o embarque não poderá ser movido de forma alguma. Tocar a ficha no recipiente novamente encerra o efeito. Quando o efeito termina, a ficha desaparece.
+***Pássaro.*** Você pode usar uma ação para lançar uma ficha a 1,5 metro de altura. A ficha desaparece e um enorme pássaro multicolorido toma o seu lugar. O pássaro tem estatísticas de uma rocha, mas obedece aos seus comandos simples e não pode atacar. Ele pode carregar até 500 libras enquanto voa em sua velocidade máxima (16 milhas por hora para um máximo de 144 milhas por dia, com uma hora de descanso para cada 3 horas de voo), ou 1.000 libras na metade dessa velocidade. O pássaro desaparece após voar sua distância máxima por um dia ou se cair para 0 pontos de vida. Você pode dispensar o pássaro com uma ação.
+***Ventilador.*** Se você estiver em um barco ou navio, você pode usar uma ação para lançar a ficha até 3 metros no ar. A ficha desaparece e um leque gigante toma seu lugar. O ventilador flutua e cria um vento forte o suficiente para encher as velas de um navio, aumentando sua velocidade em 8 quilômetros por hora durante 8 horas. Você pode dispensar o leite como uma ação.
+***Barco Cisne.*** Você pode usar uma ação para tocar a ficha em um corpo de água com pelo menos 18 metros de diâmetro. A ficha falha e um barco de 15 metros de comprimento e 6 metros de largura em forma de cisne toma seu lugar. O barco é automotor e se move pela água a uma velocidade de 6 milhas por hora. Você pode usar uma ação enquanto estiver na barra para ordenar que ele se mova ou gire até 90 graus. O barco pode transportar até trinta e duas criaturas médias ou menores. Uma criatura Grande conta como quatro criaturas Médias, enquanto uma criatura Enorme conta como nove. O barco permanece 24 horas e depois desaparece. Você pode dispensar o barco com uma ação.
+***Árvore.*** Você deve estar ao ar livre para usar este token. Você pode usar uma ação para tocá-lo em um espaço ocupado no chão. A ficha desaparece e em seu lugar surge um carvalho não-mágico. A árvore tem 18 metros de altura e um tronco de 1,5 metro de diâmetro, e seus galhos no topo se espalham em um raio de 6 metros.
+***Chicote.*** Você pode usar uma ação para lançar a ficha em um ponto a até 3 metros de você. A ficha desaparece e um chicote flutuante toma seu lugar. Você pode então usar um bônus de ação para realizar um ataque mágico corpo a corpo contra uma criatura a até 3 metros do chicote, com um bônus de ataque de +9. Se acertar, o alvo sofre 1d6 + 5 de dano de força.
+Como uma ação bônus em seu turno, você pode direcionar o chicote para voar até 6 metros e repetir o ataque contra uma criatura a até 3 metros dele. O chicote desaparece após 1 hora, quando você usa uma ação para dispensá-lo, ou quando você fica incapacitado ou morre.</description>
+</item>

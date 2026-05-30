@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="practical-research" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Pesquisa Prática</name>
+  <name-en>Practical Research</name-en>
+  <descricao>
+    <p>Requisito Você é um conversante ou falante de lenda. Você identifica algo interessante no campo e realiza pesquisas especiais sobre ele. Isso requer uma verificação apropriada, que o GM descreverá quando surgir a oportunidade. Os resultados da verificação variam. Embora eles incluam geralmente todos os benefícios do atividade de Estudo, algumas oportunidades para Pesquisa Prática oferecem também benefícios únicos, como acesso a novas opções de personagem.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+  </traits>
+</item>

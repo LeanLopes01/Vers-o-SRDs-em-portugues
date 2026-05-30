@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="belt-of-giant-strength-hill" source="Livro do Jogador">
+  <name>Força Gigante do Cinturão da Colina</name>
+  <summary>Item maravilhoso, raro (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro (solicite sintonização)
+Enquanto estiver usando este cinto, seu valor de Força muda para 21. Se sua Força já for igual ou maior que o valor do cinto, o item não terá efeito sobre você.</description>
+</item>

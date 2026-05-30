@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="spellbook" source="Livro do Jogador">
+  <name>Livro de feitiços</name>
+  <summary>Essencial para os magos, um livro de feitiços é um livro encadernado em couro com 100 páginas de pergaminho em branco, adequado para registrar feitiços.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>3</weight>
+    <cost>50 gp</cost>
+  </metadata>
+  <description>Essencial para os magos, um livro de feitiços é um livro encadernado em couro com 100 páginas de pergaminho em branco, adequado para registrar feitiços.</description>
+</item>

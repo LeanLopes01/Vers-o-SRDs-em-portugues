@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-soul-crush-healing" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Soul Crush (Curativo)</name>
+  <name-en>Effect: Soul Crush (Healing)</name-en>
+  <descricao>
+    <p>O thanadaemon ganha cura rápida 15 por 1 minuto.</p>
+  </descricao>
+</item>

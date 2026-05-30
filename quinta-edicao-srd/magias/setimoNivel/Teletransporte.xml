@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="teleport" source="Player's Handbook">
+  <name>Teletransporte</name>
+  <summary>Um feitiço de 7º nível que teleporta você para outro local.</summary>
+  
+  <metadata>
+    <level>7</level>
+    <school>Conjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>10 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Esta magia o vincula teleporta você e criaturas que você escolher dentro de 15 pés para outro local que você está familiarizado.</description>
+
+  <notes>
+    <note>Um dos feitiços de viagem mais importantes</note>
+  </notes>
+</spell>

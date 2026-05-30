@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="boots-of-levitation" source="Livro do Jogador">
+  <name>Botas de Levitação</name>
+  <summary>Item maravilhoso, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro (requer sintonização)
+Enquanto você usa essas botas, você pode usar uma ação para lançar o feitiço levitar em si mesmo à vontade.</description>
+</item>

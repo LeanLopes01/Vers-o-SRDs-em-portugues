@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-field-of-unholy-undeath" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Campo da Morte Desoladora</name>
+  <name-en>Effect: Field of Unholy Undeath</name-en>
+  <descricao>
+    <p>Alvos dentro da área recebem um bônus de status de +1 em rolos de ataque e em salvaguardas. Se o alvo tiver cura do vazio, também ganha regeneração rápida 5.</p>
+  </descricao>
+</item>

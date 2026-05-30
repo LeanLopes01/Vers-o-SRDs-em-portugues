@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="knock" source="Player's Handbook">
+  <name>Arrombar</name>
+  <summary>Um feitiço de 2º nível que abre portas e cadeados fechados.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Escolha um objeto que você consegue ver no alcance. A fechadura que fechar está aberta. Portas barricadas são danificadas. Qualquer magia bloqueando acessos é suprimida.</description>
+
+  <notes>
+    <note>Instantâneo - sem duração</note>
+  </notes>
+</spell>

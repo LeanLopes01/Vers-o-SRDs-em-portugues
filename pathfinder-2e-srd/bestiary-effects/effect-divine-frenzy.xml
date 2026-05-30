@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-divine-frenzy" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fúria Divina</name>
+  <name-en>Effect: Divine Frenzy</name-en>
+  <descricao>
+    <p>Você leva um -2 penalidade nas verificações de Percepção e nos salvamentos com Vontade, além de ganhar um bônus de status +2 em seu DC para encantamentos e no modificador de ataque aos feitiços. Você não pode usar ações com o traço Concentrar, a menos que esteja lançando um Encantamento ou Procurando.</p>
+  </descricao>
+</item>

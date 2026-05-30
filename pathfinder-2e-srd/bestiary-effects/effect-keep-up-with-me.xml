@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-keep-up-with-me" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Mantenha-se comigo!</name>
+  <name-en>Effect: Keep Up With Me!</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status de +3 em seu lance de ataque na próxima Ação de Ataque que você realizar ou no DC da próxima habilidade defensiva offensiva se você for uma tropa.</p>
+  </descricao>
+</item>

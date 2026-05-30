@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-take-them-down" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Derrubem-nos!</name>
+  <name-en>Effect: Take Them Down!</name-en>
+  <descricao>
+    <p>O criado ganha um bônus de status de +1 nas rodadas de ataque e dano.</p>
+  </descricao>
+</item>

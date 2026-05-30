@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="lamia">
+  <name>Lâmia</name>
+  <meta>Monstruosidade Grande, Caótico e Mau</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Grande</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>13 (armadura natural)</armor-class>
+    <hit-points>97 (13d10 + 26)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">13 (+1)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">14 (+2)</attribute>
+    <attribute name="WIS">15 (+2)</attribute>
+    <attribute name="CHA">16 (+3)</attribute>
+  </attributes>
+  <details>
+    <skills>Enganação +7, Intuição +4, Furtividade +3</skills>
+    <senses>visão no escuro 18 m, Percepção Passiva 12</senses>
+    <languages>Abissal, Comum</languages>
+    <challenge>4 (1.100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> A habilidade nativa do lamia para lançar feitiços é Carisma (DC de resistência ao feitiço 13). Ela pode lançar os seguintes feitiços de forma inata, sem necessidade de componentes materiais. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O texto fornecido é incompleto, mas vou traduzir o que foi fornecido até agora:
+
+The lamia makes two attacks: one with its claws and one with its dagger or Intoxicating Touch.
+
+Tradução:
+A lâmina faz dois ataques: um com suas garras e outro com sua adaga ou Toque Envenenador. </description>
+    </action>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 14 (2d10 + 3) de dano cortante. </description>
+    </action>
+    <action id="dagger">
+      <name>Adaga</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (1d4 + 3) de dano perfurante. </description>
+    </action>
+    <action id="intoxicating-touch">
+      <name>Toque Envenenador</name>
+      <description> Ataque Corpo a Corpo com Magia:* +5 para atingir, alcance 1,5 m, um criatura. *Acerto:* O alvo é magicamente amaldiçoado por 1 hora. Até que o feitiço termine, o alvo tem desvantagem em jogos de sabedoria e em todos os testes de habilidade. </description>
+    </action>
+  </actions>
+</monster>

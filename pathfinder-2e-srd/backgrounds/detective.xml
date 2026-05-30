@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="detective" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Investigador</name>
+  <name-en>Detective</name-en>
+  <descricao>
+    <p>Você resolveu crimes como inspetor de polícia ou aceitou empregos para clientes ricos como investigador particular. Você pode ter se tornado um aventureiro como parte do seu próximo grande mistério, mas provavelmente foi devido às consequências ou ao posterior de um caso anterior. Escolha dois aumentos de atributo. Um deve ser para Inteligência ou Sabedoria e o outro é um aumento de atributo livre. Você está treinado nas habilidades Sociedade e Conhecimento do Submundo. Ganhe o feito da habilidade.</p>
+  </descricao>
+</item>

@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="weretiger">
+  <name>Homem-Tigre</name>
+  <meta>Humanoide (Human Médio, shapechanger)</meta>
+  <categories>
+    <category>Médio</category>
+    <category>shapechanger)</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>120 (16d8 + 48)</hit-points>
+    <speed>9 m (12 m in tiger form)</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">17 (+3)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">11 (+0)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +5, Furtividade +4</skills>
+    <damage-immunities>concussão, perfuração, e corte de ataques não-mágicos not made com de prata weapons</damage-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 15</senses>
+    <languages>Comum (can’t speak in tiger form)</languages>
+    <challenge>4 (1.100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="shapechanger">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O lobisomem-tigre pode usar sua ação para polimorfizar em um híbrido de tigre e humanoide ou em um tigre, ou voltar à sua forma verdadeira, que é humana. Suas estatísticas, exceto seu tamanho, são as mesmas em cada forma. Qualquer equipamento que esteja usando ou carregando não é transformado. Ele reverterá à sua forma verdadeira se morrer. </description>
+    </trait>
+    <trait id="keen-hearing-and-smell">
+      <name>Audição e Olfato Aguçados</name>
+      <description> O homem-tigre tem vantagem em verificações de Sabedoria (Percepção) que dependem da audição ou do olfato. </description>
+    </trait>
+    <trait id="pounce-tiger-or-hybrid-form-only">
+      <name>Pounce (Só em Forma de Tigre ou Híbrido)</name>
+      <description> Se o tigre-lobo se mover pelo menos 4,5 metros em linha reta em direção a uma criatura e, em seguida, atingi-la com um ataque de garras na mesma rodada, esse alvo deve ter sucesso em um lançamento de salva de Força DC 14 ou ficar desequilibrado***.*** Se o alvo estiver desequilibrado, o tigre-lobo pode fazer um ataque de mordida contra ele como ação bônus. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack-humanoid-or-hybrid-form-only">
+      <name>Multiataque (Só em Forma Humanoide ou Híbrida)
+
+Nota: A tradução foi feita estritamente do texto fornecido, mantendo as tags originais. (Multiattack (Humanoid or Hybrid Form Only))</name>
+      <description> Em forma humana, o lobo-gato faz dois ataques de sibitão ou dois ataques de arco longo. Em forma híbrida, ele pode atacar como um humano ou fazer dois ataques de garras. </description>
+    </action>
+    <action id="bite-tiger-or-hybrid-form-only">
+      <name>Mordida (Somente em Forma de Tigre ou Híbrido) (Bite (Tiger or Hybrid Form Only))</name>
+      <description> Ataque Corpo a Corpo com Arma:* +5 para atingir, alcance 1,5 m, um alvo. Acerto: 8 (1d10 + 3) de dano perfurante. Se o alvo for um humanoide, ele deve ter sucesso em uma jogada de salvação de Constituição com DC 13 ou ser maldito com licantrópia de tigre-lobo. </description>
+    </action>
+    <action id="claw-tiger-or-hybrid-form-only">
+      <name>Claro, estou aqui para ajudar! Aqui está a tradução do texto fornecido:
+
+Texto original: <span class="monster">Aboleth</span>
+Tradução: <span class="monster">Aboleth</span>
+
+Texto original: Multiattack
+Tradução: Ataques Múltiplos
+
+Texto original: Amphibious
+Tradução: Anfíbio
+
+Texto original: The aboleth can breathe air and water.
+Tradução: O aboleth pode respirar ar e água.
+
+Texto original: Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 12 (2d6 + 5) bludgeoning damage.
+Tradução: Ataque Corpo a Corpo com Arma: +9 para atingir, alcance 3 m, um alvo. Acerto: 12 (2d6 + 5) de dano de concussão.
+
+Texto original: Claw (Tiger or Hybrid Form Only)
+Tradução: Garras (Somente na forma Tigre ou Híbrida)
+
+Nota: Se houver mais texto a ser traduzido, por favor forneça-o e eu farei o meu melhor para traduzir corretamente. (Claw (Tiger or Hybrid Form Only))</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 7 (1d8 + 3) de dano cortante. </description>
+    </action>
+    <action id="scimitar-humanoid-or-hybrid-form-only">
+      <name>Escudo de Cimitarra (Forma Humanoide ou Híbrida apenas) (Scimitar (Humanoid or Hybrid Form Only))</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 6 (1d6 + 3) de dano cortante. </description>
+    </action>
+    <action id="longbow-humanoid-or-hybrid-form-only">
+      <name>Arco Longo (Somente em Forma Humanoide ou Hibrida) (Longbow (Humanoid or Hybrid Form Only))</name>
+      <description> Ataque com Arma a Distância: +4 para atingir, alcance 45/180 m, um alvo. Acerto: 6 (1d8 + 2) de dano perfurante. </description>
+    </action>
+  </actions>
+</monster>

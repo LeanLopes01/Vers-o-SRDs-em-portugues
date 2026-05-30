@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="issue-challenge" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Desafio de Problema</name>
+  <name-en>Issue Challenge</name-en>
+  <descricao>
+    <p>Espero estar correto. Aqui vai a tradução:</p>
+    <p>Você passa um dia promovendo suas habilidades em combate, insultando seus adversários, chamando atenção para os líderes do Clube dos Gladiadores, ou realizando feitos públicos de bravura para compelir o mestre do Clube dos Gladiadores a aceitar seu desafio para governar a arena. Esta ação está diretamente relacionada à Tarefa 3: Sangue na Areia. Faça um teste de Inteligência, , , ou uma habilidade de Investigação relevante. Sucesso Crítico Você provoca Bshez Shak a aceitar seu desafio. Sucesso Moderado Você enfraque a resolução de Bshez. Para os próximos 7 dias, seus testes para Desafiar ganharão um bônus circunstancial acumulativo (máximo +4). Insucesso Crítico Sua bradaria acidentalmente leva à vergonha que enfraque sua autoridade. Você perde qualquer bônus circunstancial que tenha adquirido como resultado de desafios bem-sucedidos e não pode Desafiar o próximo dia.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+  </traits>
+</item>

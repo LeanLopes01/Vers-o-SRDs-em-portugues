@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-viscous-trap" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Armadilha Viscosa</name>
+  <name-en>Effect: Viscous Trap</name-en>
+  <descricao>
+    <p>O criado sofre uma penalidade de circunstância de -15 pés para todos os Velocidades.</p>
+  </descricao>
+</item>

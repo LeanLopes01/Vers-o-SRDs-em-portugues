@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="smooth-the-path" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Suavizar o Caminho</name>
+  <name-en>Smooth the Path</name-en>
+  <descricao>
+    <p>Requisito O jogador conseguiu infiltrar a propriedade. Com o sucesso dessa fuga, o jogador ajuda um aliado que está tentando se infiltrar. Eles descrevem como ajudam e dão ao aliado os benefícios de Seguir o Especialista. O GM pode exigir que o jogador faça uma habilidade relevante (geralmente DC 32) para Suavizar a Rota.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+  </traits>
+</item>

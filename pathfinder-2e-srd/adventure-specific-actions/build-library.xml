@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="build-library" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Crie Biblioteca</name>
+  <name-en>Build Library</name-en>
+  <descricao>
+    <p>Requisitos: Artefato de Feiticeiro (mestre), qualquer Conhecimento (mestre) ou livro-caça; especialistas organizados Escolha uma sala no Citadela Altaerein para servir como biblioteca. Uma vez concluída, a biblioteca concede um bônus circunstancial +2 em verificações de habilidades realizadas para Empréstimo de Feitiçaria, Criação de Falsificação, Decifrar Escrita, Identificação de Alquimia, Identificação de Magia, Aprender uma Feitiçaria ou Conhecimento Esquecido, desde que o PC executando a ação esteja no local. Essa melhoria leva 20 dias de trabalho e uma verificação em Artefato de Feiticeiro (mestre) ou qualquer Conhecimento (mestre).</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

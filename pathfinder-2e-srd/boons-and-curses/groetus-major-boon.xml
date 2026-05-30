@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="groetus-major-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção Maior de Groetus</name>
+  <name-en>Groetus - Major Boon</name-en>
+  <descricao>
+    <p>Seu toque desfaz coisas que sobreviveram além de seu tempo previsto, segundo a contagem de Groetus. Um tal criatura ou objeto sofre ] dano por rodada enquanto você continuará a tocá-lo; o dano ignora todas as Hardness e pode destruir objetos não vivos, criaturas imunes a efeitos de vazio, inclusive mortos-vivos ou outras criaturas com cura de vazio. Este benção ainda poderia ser capaz de destruir alguns artefatos que sobreviveram além do seu tempo.</p>
+  </descricao>
+</item>

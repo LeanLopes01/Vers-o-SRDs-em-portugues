@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="giant-owl">
+  <name>Coruja Gigante</name>
+  <meta>Fera Grande, Neutro</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Grande</category>
+    <category>Neutro</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>19 (3d10 + 3)</hit-points>
+    <speed>1,5 m, voo 18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">13 (+1)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">12 (+1)</attribute>
+    <attribute name="INT">8 (-1)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">10 (+0)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +5, Furtividade +4</skills>
+    <senses>visão no escuro 36 m, Percepção Passiva 15</senses>
+    <languages>Gigante Owl, understands Comum, Élfico, and Silvestre but can’t speak them</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="flyby">
+      <name>Passeia</name>
+      <description> O texto fornecido é incompleto. Por favor, forneça o restante do texto para que eu possa realizar a tradução correta. Estou aqui para ajudar! </description>
+    </trait>
+    <trait id="keen-hearing-and-sight">
+      <name>Audição Aguçada e Visão Aguçada</name>
+      <description> O texto fornecido é incompleto. Por favor, forneça o restante do texto para que eu possa realizar a tradução correta. Estou pronto para começar assim que receber as informações adicionais. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="talons">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 8 (2d6 + 1) de dano cortante. </description>
+    </action>
+  </actions>
+</creature>

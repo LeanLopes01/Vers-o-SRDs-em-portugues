@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="crystal-ball" source="Livro do Jogador">
+  <name>Bola de Cristal</name>
+  <summary>Item maravilhoso, muito raro ou lendário (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro ou lendário (solicite sintonização)
+Uma típica bola de cristal, um item muito raro, tem cerca de 15 centímetros de diâmetro. Ao tocá-lo, você pode lançar a magia vidência (CD de resistência 17) com ele.
+As seguintes variantes de bola de cristal são itens lendários e possuem propriedades adicionais.
+***Bola de Cristal da Leitura da Mente.*** Você pode usar uma ação para lançar o feitiço detectar pensamentos (CD de resistência 17) enquanto estiver vidente com a bola de cristal, movimentos criaturas que você pode ver a até 9 metros do sensor do feitiço. Você não precisa se concentrar na detecção de pensamentos para mantê-la nesta durante sua duração, mas ela termina se a vidência terminar.
+***Bola de Cristal da Telepatia.*** Enquanto usa a vidência com a bola de cristal, você pode se comunicar telepaticamente com criaturas que você pode ver a até 9 metros do sensor do feitiço. Você também pode usar uma ação para lançar a magia sugestão (CD de resistência 17) através do sensor em uma dessas criaturas. Você não precisa se concentrar na sugestão para mantê-la durante sua duração, mas ela termina se a vidência terminar. Uma vez usado, o poder de sugestão da bola de cristal não poderá ser usado novamente até o próximo amanhecer.
+***Bola de Cristal da Visão Verdadeira.*** Enquanto usa a vidência com a bola de cristal, você tem visão verdadeira com um raio de 36 metros centrado no sensor do feitiço.</description>
+</item>

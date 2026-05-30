@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="winged-boots" source="Livro do Jogador">
+  <name>Botas Aladas</name>
+  <summary>Item maravilhoso, incomum (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (solicite sintonização)
+Enquanto você usa essas botas, você terá uma posição de voo igual à sua posição de caminhada. Você pode usar botas para voar por até 4 horas, todas as vezes ou em vários voos mais curtos, cada um utilizando no mínimo 1 minuto de duração. Se você estiver balançando quando a duração expirar, você descerá a uma velocidade de 9 metros por rodada até pit.
+As botas recuperam 2 horas de capacidade de voo para cada 12 horas sem uso.</description>
+</item>

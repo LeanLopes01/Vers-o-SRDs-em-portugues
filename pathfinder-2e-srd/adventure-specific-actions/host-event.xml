@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="host-event" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Evento Anfitrião</name>
+  <name-en>Host Event</name-en>
+  <descricao>
+    <p>Dedicará um dia para planejar e organizar um evento especial, como uma festa, um pequeno festival ou apresentação pública. Isso requer o gasto de 250 gp. Tente um , , ou check de Conhecimento apropriado. O resultado determina o impacto dos seus esforços. Ganhará um bônus circunstancial cumulativo de +1 para este check (máximo +4) por cada adicional 250 gp gasto no evento. Sucesso Crítico Cada jogador ganha um bônus circunstancial de +2 aos check de habilidades ao realizar atividades durante o período de descanso nos próximos 3 dias, além disso reduz 1 ponto de apoio de duas guildas diferentes escolhidas. Sucesso Cada jogador ganha um bônus circunstancial de +1 aos check de habilidades para realizar atividades durante o período de descanso no dia seguinte. Além disso, reduza 1 ponto de apoio de uma guilda escolhida. Falha Crítica O grupo é um desastre. Cada jogador leva uma penalidade circunstancial de -2 aos check de habilidades para realizar atividades durante o período de descanso no dia seguinte.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+  </traits>
+</item>

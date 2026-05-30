@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-dagger-defense" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Defesa com Adaga</name>
+  <name-en>Effect: Dagger Defense</name-en>
+  <descricao>
+    <p>O regimento de arqueiros ganha um bônus circunstancial de +1 no CA até o início do seu próximo turno.</p>
+  </descricao>
+</item>

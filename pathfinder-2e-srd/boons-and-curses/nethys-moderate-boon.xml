@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="nethys-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Moderado de Nethys</name>
+  <name-en>Nethys - Moderate Boon</name-en>
+  <descricao>
+    <p>Nethys lhe concede uma visão profunda nos segredos da magia. Adicione um feitiço de uma tradição diferente de magia ao seu elenco de feitiços. Você ainda precisa aprender ou adicioná-lo à sua repertório normalmente.</p>
+  </descricao>
+</item>

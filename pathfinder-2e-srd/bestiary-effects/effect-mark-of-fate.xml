@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-mark-of-fate" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Sinal de Destino</name>
+  <name-en>Effect: Mark of Fate</name-en>
+  <descricao>
+    <p>Você ganha fraqueza 10 contra imundos e uma penalidade de circunstância de -2 em testes de habilidades baseadas na Carisma contra seguidores de Urgathoa.</p>
+  </descricao>
+</item>

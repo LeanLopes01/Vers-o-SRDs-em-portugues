@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="war-caster" source="Player's Handbook">
+  <name>Lançador de Guerras</name>
+  <prerequisite>Capacidade de lançar pelo menos um feitiço</prerequisite>
+  <summary>Você aprendeu a fazer feitiços enquanto luta em combate.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>CON</attribute>
+      <attribute>INT</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Você ganha os seguintes benefícios:
+    
+    - Você ganhar vantagem em testes de salvaguarda de Constituição que você faz para manter sua concentração em um feitiço quando você sofre dano.
+    - Seus gestos de mão não são limitados pelas mãos que você usa segurando armas ou escudos. Você pode usar uma arma ou escudo que você está segurando na sua mão livre para executar o componente somático de um feitiço. Isso não impede você de usar sua arma ou escudo para o ataque.
+    - Quando um inimigo hostil se move para fora de seu alcance, você pode usar sua reação para fazer uma verificação de ataque de oportunidade contra ele.
+  </description>
+  <benefits>
+    <benefit type="misc">Vantagem em salvaguardas de concentração</benefit>
+    <benefit type="misc">Componentes somáticos sem mão livre</benefit>
+    <benefit type="misc">Ataques de oportunidade contra inimigos em fuga</benefit>
+  </benefits>
+</feat>

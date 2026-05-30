@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="explore-the-electric-castle" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Explorar o Castelo Elétrico</name>
+  <name-en>Explore the Electric Castle</name-en>
+  <descricao>
+    <p>Você se aproxima dos cantos e explora uma área no forte de Aslynn. Quando você Explorar o Castelo Elétrico, faça um teste de habilidade escolhendo entre as habilidades indicadas na área que está procurando. Outros testes de Conhecimentos podem ser apropriados à critério do GM. O DC da maioria dos testes de habilidade é 23 (DC 26 para níveis 9-10); Para os testes utilizando uma habilidade de Conhecimento apropriada, reduza o DC para 20 (DC 23 para níveis 9-10). Em vez de tentar um teste de habilidade, você pode usar. Se você usar um feitiço não cantrip apropriado à tarefa, você ganha um sucesso; se o feitiço for pelo menos do terceiro grau (ou quarto grau para níveis 9-10), em vez disso, você ganhará um sucesso crítico. Exemplos de feitiços que você pode lançar incluem invisibilidade ou neblina obscurecendo para ajudar a se esgueirar, moldagem em madeira ou moldagem em pedra para abrir uma passagem, ou subir escada de aranha ou portão dimensional para se movimentar em áreas difíceis. Com base nos resultados do seu teste, determine por quanto tempo leva chegar e explorar a sala. Sucesso Crítico Você reduz o tempo necessário por 5 minutos (para um mínimo de 15 minutos). Sucesso O tempo não é aumentado. Falha O tempo necessário aumenta em 5 minutos. Falha Crítica O tempo necessário aumenta em 10 minutos (até um máximo de 1 hora).</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+    <trait>secret</trait>
+  </traits>
+</item>

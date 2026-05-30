@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="hydra">
+  <name>Hidra</name>
+  <meta>Monstruosidade Enorme, imparcial</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Enorme</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura natural)</armor-class>
+    <hit-points>172 (15d12 + 75)</hit-points>
+    <speed>9 m, natação 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">20 (+5)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">20 (+5)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +6</skills>
+    <senses>visão no escuro 18 m, Percepção Passiva 16</senses>
+    <languages>—</languages>
+    <challenge>8 (3.900 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="hold-breath">
+      <name>Agarre a Respiração</name>
+      <description> O texto fornecido não está completo. Por favor, forneça o restante do texto para que eu possa realizar a tradução correta. Estou pronto para começar assim que receber as informações adicionais. </description>
+    </trait>
+    <trait id="multiple-heads">
+      <name>Cabeças Múltiplas</name>
+      <description> O hidra tem cinco cabeças. Enquanto tiver mais de uma cabeça, o hidra tem vantagem em jogos de salvação contra ser cego, encantado, desorientado, assustado, atordoado e inconsciente. </description>
+    </trait>
+    <trait id="reactive-heads">
+      <name>Cabeças Reativas</name>
+      <description> Para cada cabeça que a hídra tiver além da primeira, ela ganha uma reação adicional que pode ser usada apenas para ataques de oportunidade. </description>
+    </trait>
+    <trait id="wakeful">
+      <name>Despertado</name>
+      <description> Enquanto a hídra dorme, pelo menos uma de suas cabeças está acordada. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O hidra faz tantos ataques de mordida quanto tem cabeças. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +8 para atingir, alcance 3 m, um alvo. Acerto: 10 (1d10 + 5) de dano perfurante. </description>
+    </action>
+  </actions>
+</monster>

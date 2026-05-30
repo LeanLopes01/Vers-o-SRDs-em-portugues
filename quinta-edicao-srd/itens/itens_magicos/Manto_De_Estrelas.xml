@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="robe-of-stars" source="Livro do Jogador">
+  <name>Manto de Estrelas</name>
+  <summary>Item maravilhoso, muito raro (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro (requer sintonização)
+Este manto preto ou azul escuro é bordado com pequenas estrelas brancas ou prateadas. Você ganha um bônus de +1 em testes de resistência enquanto o usa.
+Seis estrelas, localizadas na parte frontal superior do manto, são particularmente grandes. Enquanto estiver vestindo este manto, você pode usar uma ação para retirar uma das estrelas e usá-la para lançar mísseis mágicos como uma magia de 5º nível. Diariamente ao anoitecer, 1d6 estrelas removidas reaparecem no manto.
+Enquanto estiver vestindo o manto, você pode usar uma ação para entrar no Plano Astral junto com tudo o que estiver vestindo e carregando. Você permanece lá até usar uma ação para retornar ao avião em que estava. Você reaparece no último espaço que ocupou ou, se esse espaço estiver ocupado, no espaço desocupado mais próximo.</description>
+</item>

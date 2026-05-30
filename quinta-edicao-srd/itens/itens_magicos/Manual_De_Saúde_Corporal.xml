@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="manual-of-bodily-health" source="Livro do Jogador">
+  <name>Manual de Saúde Corporal</name>
+  <summary>Item maravilhoso, muito raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro
+Este livro contém dicas de saúde e dieta, e suas palavras são transmitidas de magia. Se você passar 48 horas durante um período de 6 dias ou menos estudando o conteúdo do livro e praticando suas diretrizes, seu valor de Constituição aumentou em 2, assim como o máximo para esse valor. O manual perdeu então a sua magia, mas recuperou-a num século.</description>
+</item>

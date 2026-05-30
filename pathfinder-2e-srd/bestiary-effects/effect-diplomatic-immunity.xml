@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-diplomatic-immunity" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Imunidade Diplomática</name>
+  <name-en>Effect: Diplomatic Immunity</name-en>
+  <descricao>
+    <p>O atacante obtém fraqueza 2 a todos os danos dos aliados da embaixada enquanto a imunidade diplomática perdurar, independentemente de sua ataque ter sido interrompida ou não.</p>
+  </descricao>
+</item>

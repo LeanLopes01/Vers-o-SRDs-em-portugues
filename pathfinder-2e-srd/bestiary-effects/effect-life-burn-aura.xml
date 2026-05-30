@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-life-burn-aura" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura de Incêndio Vital</name>
+  <name-en>Effect: Life Burn Aura</name-en>
+  <descricao>
+    <p>Você está cercado por uma emanção de 9 metros. Enquanto a Aura de Queima de Vida estiver ativa, suas punhos golpeam causando 2 dados extras de dano de arma.</p>
+  </descricao>
+</item>

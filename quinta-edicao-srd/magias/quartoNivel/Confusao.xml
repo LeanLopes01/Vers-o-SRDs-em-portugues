@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="confusion" source="Player's Handbook">
+  <name>Confusão</name>
+  <summary>Um feitiço de 4º nível que confunde múltiplas criaturas.</summary>
+  
+  <metadata>
+    <level>4</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>90 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (three nut shells)</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Cada criatura em um raio de 10 pés de um ponto que você pode ver no alcance deve fazer um teste de Sabedoria. Se falhar, a criatura fica confusa. Uma criatura confusa usa sua ação para fazer um ataque corpo a corpo contra uma criatura aleatória próxima.</description>
+
+  <notes>
+    <note>Requer concentração até 1 minuto</note>
+  </notes>
+</spell>

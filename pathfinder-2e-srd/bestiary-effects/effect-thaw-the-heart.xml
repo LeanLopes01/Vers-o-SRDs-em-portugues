@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-thaw-the-heart" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Descongele o Coração</name>
+  <name-en>Effect: Thaw the Heart</name-en>
+  <descricao>
+    <p>Perdendo a imunidade à emoção e ficando lento 1</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bond-in-light" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Ameaçado pela Luz</name>
+  <name-en>Effect: Bond in Light</name-en>
+  <descricao>
+    <p>A criatura brilha com luz intensa em uma emanção de 20 pés e luz fraca até 40 pés, além de ter cura rápida de 10 pontos.</p>
+  </descricao>
+</item>

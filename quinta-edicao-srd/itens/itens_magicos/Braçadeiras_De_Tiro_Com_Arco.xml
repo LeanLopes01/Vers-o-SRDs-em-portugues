@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="bracers-of-archery" source="Livro do Jogador">
+  <name>Braçadeiras de Tiro com Arco</name>
+  <summary>Item maravilhoso, incomum (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (solicite sintonização)
+Enquanto estiver usando essas seguranças, você tem proficiência com o arco longo e o arco curto e ganha +2 de bônus nas jogadas de dano em ataques à distância feitos com tais armas.</description>
+</item>

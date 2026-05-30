@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="gozreh-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção Menor de Gozreh</name>
+  <name-en>Gozreh - Minor Boon</name-en>
+  <descricao>
+    <p>Gozreh concede sua orientação enquanto em alto mar. Você está sob os efeitos contínuos da habilidade **Comando** (ou outra habilidade de Percepção se já estiver treinado em Navegação) e torna-se especializado em Conhecimentos do Mar (ou outro Conhecimento, se já estiver especializado em Navegação).</p>
+  </descricao>
+</item>

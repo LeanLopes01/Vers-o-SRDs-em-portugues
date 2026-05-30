@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="elf" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Elfo</name>
+  <name-en>Elf</name-en>
+  <summary>Como povo antigo, os elfos presenciaram grandes mudanças e têm a perspectiva que só pode vir de assistir à trajetória da história. Após deixar o mundo em tempos antigos, eles retornaram a uma terra modificada, e ainda lutam para reivindicar suas casas ancestrais, especialmente das terríveis criaturas infernais que invadiram partes de seus territórios. Para alguns, os elfos são objetos de admiração</summary>
+  <metadata>
+    <hp>6</hp>
+    <speed unit="pes">30</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost>INT</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CON</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>elven</language>
+    </languages>
+    <additional-languages count="0">
+      <language>draconic</language>
+      <language>empyrean</language>
+      <language>fey</language>
+      <language>gnomish</language>
+      <language>goblin</language>
+      <language>kholo</language>
+      <language>orcish</language>
+    </additional-languages>
+    <traits>
+      <trait>elf</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Como povo antigo, os elfos presenciaram grandes mudanças e têm a perspectiva que só pode vir de assistir à trajetória da história. Após deixar o mundo em tempos antigos, eles retornaram a uma terra modificada, e ainda lutam para reivindicar suas casas ancestrais, especialmente das terríveis criaturas infernais que invadiram partes de seus territórios. Para alguns, os elfos são objetos de admiração - elegantes e belos, com talento imenso e conhecimento. Entre si, no entanto, os elfos colocam uma importância muito maior na liberdade pessoal do que em viver à altura dessas ideias.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Player Core</publication>
+</ancestry>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-aura-of-sophistry-unholy" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura de Sofística (Impuro)</name>
+  <name-en>Effect: Aura of Sophistry (Unholy)</name-en>
+  <descricao>
+    <p>Você leva uma penalidade de -1 nos testes e ganha os efeitos do feitiço quando Recorrer à Conhecimento; sempre que um criatura afetada Recorrer à Conhecimento, ela se torna Sonolenta 1 e ganha fraqueza 4 a danos mentais por [[/gmr 1d4 #rods]]{1d4 rodadas}.</p>
+  </descricao>
+</item>

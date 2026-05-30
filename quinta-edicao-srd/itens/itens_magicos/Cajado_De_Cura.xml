@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="staff-of-healing" source="Livro do Jogador">
+  <name>Cajado de Cura</name>
+  <summary>Cajado, raro (requer iniciação de um bardo, clérigo ou druida)</summary>
+  <metadata>
+    <category>Staff (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Cajado, raro (requer iniciação de um bardo, clérigo ou druida)
+Esta equipe tem 10 cargas. Enquanto estiver segurando-o, você pode usar uma ação para gastar 1 ou mais de suas cargas para conjurar uma das seguintes magias, usando sua CD para salvar feitiços e modificador de habilidade de conjuração: curar ferimentos (1 carga por nível de magia, até o 4º), restauração menor (2 cargas) ou curar ferimentos em massa (5 cargas).
+O cajado recupera 1d6 + 4 cargas gastas diariamente ao amanhecer. Se você gastar a última carga, jogue um d20. Com 1, o cajado desaparece em um flash de luz, perdido para sempre.</description>
+</item>

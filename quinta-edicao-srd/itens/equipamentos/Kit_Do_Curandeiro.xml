@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="healers-kit" source="Livro do Jogador">
+  <name>Kit do Curandeiro</name>
+  <summary>Este kit é uma bolsa de couro contendo bandagens, pomadas e talas. O kit tem dez utilizações. Como uma ação, você pode gastar um uso do kit para estabilizar uma criatura que tenha 0 pontos de vida, sem precisar fazer um teste de Sabedoria (Medicina).</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>3</weight>
+    <cost>5 gp</cost>
+  </metadata>
+  <description>Este kit é uma bolsa de couro contendo bandagens, pomadas e talas. O kit tem dez utilizações. Como uma ação, você pode gastar um uso do kit para estabilizar uma criatura que tenha 0 pontos de vida, sem precisar fazer um teste de Sabedoria (Medicina).</description>
+</item>

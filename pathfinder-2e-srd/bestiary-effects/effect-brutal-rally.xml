@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-brutal-rally" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Reunião Bruta</name>
+  <name-en>Effect: Brutal Rally</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância de +1 para rodadas de ataque.</p>
+  </descricao>
+</item>

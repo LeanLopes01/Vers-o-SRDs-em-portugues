@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-field-of-undeath" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Campo da Morte Inerte</name>
+  <name-en>Effect: Field of Undeath</name-en>
+  <descricao>
+    <p>Todas as aliadas dentro da aura que têm cura de vácuo ganham cura rápida.</p>
+  </descricao>
+</item>

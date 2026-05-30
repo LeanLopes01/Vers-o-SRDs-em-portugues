@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="sunburst" source="Player's Handbook">
+  <name>Raio Solar</name>
+  <summary>Um feitiço de 8º nível que explode em raio solar.</summary>
+  
+  <metadata>
+    <level>8</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>150 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a piece of sunstone)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma esfera de brilhante luz solar explode em um ponto que você consegue ver. Cada criatura no raio deve fazer um teste de Constituição, sofrendo 12d6 de dano radiante.</description>
+
+  <notes>
+    <note>Dano radiante devastador</note>
+  </notes>
+</spell>

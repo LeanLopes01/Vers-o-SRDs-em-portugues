@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-hasty-traps" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Armadilhas Apressadas</name>
+  <name-en>Effect: Hasty Traps</name-en>
+  <descricao>
+    <p>Você sofre uma penalidade de -5 pés ao seu deslocamento enquanto você estiver sendo afetado por dano persistente de sangramento.</p>
+  </descricao>
+</item>

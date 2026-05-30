@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="crossbow-expert" source="Player's Handbook">
+  <name>Especialista em Besta</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você é especialmente hábil com bestas e armas de disparo.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>DEX</attribute>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Você ignora o requisito de recarga de características de qualquer arma de disparo com a propriedade de recarga (já que você está carregando rapidamente).
+    
+    Ser dentro de 5 pés de uma criatura hostil não te impede fazer ataques de bestas com um arco curto ou arco longo.
+    
+    Quando você faz um ataque de alcance com uma arma, você pode usar uma ação adicional para fazer um atacar corpo-a-corpo com uma arma mágica.
+  </description>
+  <benefits>
+    <benefit type="misc">Ignora recarga de bestas</benefit>
+    <benefit type="misc">Ignora penalidade de inimigos próximos</benefit>
+    <benefit type="misc">Ação adicional para ataque corpo-a-corpo</benefit>
+  </benefits>
+</feat>

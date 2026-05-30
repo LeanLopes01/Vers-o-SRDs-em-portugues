@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-swimming" source="Livro do Jogador">
+  <name>Anel de Natação</name>
+  <summary>Anel, incomum</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Anel, incomum
+Você tem um deslocamento de natação de 12 metros enquanto usa este anel.</description>
+</item>

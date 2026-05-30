@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="gargoyle-wing" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Asa de Gargalo</name>
+  <name-en>Gargoyle Wing</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>beast</trait>
+    <trait>earth</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

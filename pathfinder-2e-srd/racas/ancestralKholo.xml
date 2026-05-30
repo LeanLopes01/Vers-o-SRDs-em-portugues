@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="kholo" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Kholo</name>
+  <name-en>Kholo</name-en>
+  <summary>Os kholo têm uma má reputação como raides brutais e adoradores de demônios. Muitos acreditam que os kholo são bruxas, canibais e pior. A verdade é mais complexa. Os kholo são caçadores e saqueadores eminentemente práticos e pragmáticos. Para eles, honra é apenas outra palavra para risco sem sentido. Qualquer perda de um kholo afeta não apenas o indivíduo, mas também seus companheiros de trote e pa</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>FOR</boost>
+      <boost>INT</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>SAB</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>kholo</language>
+    </languages>
+    <additional-languages count="0">
+      <language>draconic</language>
+      <language>elven</language>
+      <language>fey</language>
+      <language>iruxi</language>
+      <language>necril</language>
+      <language>orcish</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>kholo</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os kholo têm uma má reputação como raides brutais e adoradores de demônios. Muitos acreditam que os kholo são bruxas, canibais e pior. A verdade é mais complexa. Os kholo são caçadores e saqueadores eminentemente práticos e pragmáticos. Para eles, honra é apenas outra palavra para risco sem sentido. Qualquer perda de um kholo afeta não apenas o indivíduo, mas também seus companheiros de trote e parentes. Perder tempo com qualquer coisa além da vitória, seja misericórdia ou crueldade, é visto como quase imoral. Os kholo são mestres em emboscadas, manobras táticas e guerras psicológicas. Equamente mal compreendido é o culto dos ancestrais dos kholo e da endocanibalismo. Os kholo consomem seus mortos como um sinal de reverência, organizam uma grande festa e transformam os ossos em arte ou armas. Os kholo estendem essa honra a inimigos respeitados, esperando transmitir a astúcia ou força do inimigo para o clã.</p>
+  </descricao>
+  <features>
+    <feature level="0" uuid="Bite">
+      <name>Mordida</name>
+      <name-en>Bite</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Player Core 2</publication>
+</ancestry>

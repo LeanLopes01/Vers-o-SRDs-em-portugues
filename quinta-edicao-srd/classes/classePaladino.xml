@@ -1,0 +1,1262 @@
+<?xml version='1.0' encoding='utf-8'?>
+<class id="paladin" source="Player's Handbook">
+  <name>Paladino</name>
+  <summary>Um campeão tocado pela magia de uma promessa solene, um paladino canaliza a força dessa promessa em sua magia e em seus feitos de armas.</summary>
+  <metadata>
+    <hit-die>d10</hit-die>
+    <hp>
+      <description>Cálculo de PV da classe: no 1º nível use o valor máximo do dado de vida + modificador de Constituição; do 2º nível em diante use 1 dado de vida da classe (ou valor médio da mesa) + modificador de Constituição por nível.</description>
+      <formula id="1" when="level==1">hitDieMax+CON</formula>
+      <formula id="2" when="level!=1">hitDieRollOrAverage+CON</formula>
+    </hp>
+    <primary-abilities>
+      <ability>STR</ability>
+    </primary-abilities>
+    <saving-throws>
+      <save>WIS</save>
+      <save>CHA</save>
+    </saving-throws>
+    <armor-proficiencies>
+      <armor>All armor</armor>
+      <armor>Shield</armor>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon>All simple weapons</weapon>
+      <weapon>All martial weapons</weapon>
+    </weapon-proficiencies>
+    <tool-proficiencies>
+      <tool>None</tool>
+    </tool-proficiencies>
+    <skill-choices count="2">
+      <option>Athletics</option>
+      <option>Insight</option>
+      <option>Intimidation</option>
+      <option>Medicine</option>
+      <option>Persuasion</option>
+      <option>Religion</option>
+    </skill-choices>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+  <equipment>
+    <choice text="(a) Uma arma marcial e um escudo ou (b) Duas armas marciais">
+      <option id="martial-melee-weapon">Uma arma marcial e um escudo</option>
+      <option id="martial-melee-weapon">Duas armas marciais</option>
+    </choice>
+    <choice text="(a) Cinco dardos ou (b) Qualquer arma simples de corpo-a-corpo">
+      <option id="dart">Cinco dardos</option>
+      <option id="simple-melee-weapon">Qualquer arma simples de corpo-a-corpo</option>
+    </choice>
+    <choice text="(a) Um pacote de sacerdote ou (b) Um pacote de explorador">
+      <option id="priests-pack">Um pacote de sacerdote</option>
+      <option id="explorer-pack">Um pacote de explorador</option>
+    </choice>
+    <fixed>
+      <item>Armadura de placas e um símbolo sagrado de foco</item>
+    </fixed>
+  </equipment>
+  <features>
+    <feature id="divine-sense">
+      <name>Sentido Divino</name>
+      <level>1</level>
+      <description>Presença do celestial, infernal ou não-morto no raio de 18 metros você e o local específico do tipo de criatura. Você sente quando uma criatura abençoada ou amaldiçoada for tocada por magia divina.</description>
+    </feature>
+    <feature id="lay-on-hands">
+      <name>Imposição de Mãos</name>
+      <level>1</level>
+      <description>Como uma ação, você pode tocar uma criatura e gastar uma quantidade de pontos de ki (de um fundo de 1-5 por seu nível de paladino) para restaurar esse número + seu modificador de Carisma em pontos de vida. Você tem um fundo de cura igual a 5 vezes seu nível de paladino.</description>
+      <usage>
+        <type>Action</type>
+        <limit>Fundo de cura total</limit>
+      </usage>
+    </feature>
+    <feature id="fighting-style-paladin">
+      <name>Estilo de Combate</name>
+      <level>1</level>
+      <description>Você escolhe um estilo de combate conforme seu treinamento. Você pode escolher entre Campeão com Duas Armas ou Defesa.</description>
+    </feature>
+    <feature id="spellcasting-paladin">
+      <name>Conjuração (Spellcasting)</name>
+      <level>1</level>
+      <description>Começando no 1º nível, você pode conjurar magias de paladino preparadas. Sua capacidade de conjurar provém da sua promessa solene. Você usa Carisma como seu atributo de conjuração para magias de paladino.</description>
+    </feature>
+    <feature id="divine-smite">
+      <name>Ataque Divino</name>
+      <level>2</level>
+      <description>A partir do 2º nível, quando você atingir uma criatura com um ataque de arma, você pode gastar um espaço de magia para infligir dano radiante extra. Você causa 2d8 de dano radiante com um espaço de 1º nível, e um d8 extra para cada nível de magia acima de 1º nível.</description>
+    </feature>
+    <feature id="divine-health">
+      <name>Saúde Divina</name>
+      <level>3</level>
+      <description>Começando no 3º nível, você tem imunidade à doença.</description>
+    </feature>
+    <feature id="sacred-oath">
+      <name>Juramento Sagrado</name>
+      <level>3</level>
+      <description>No 3º nível, você escolhe um Juramento Sagrado. Your choice grants you características no 3º nível, 7º, 15º e 20º níveis.</description>
+    </feature>
+    <feature id="protection-fighting-style">
+      <name>Proteção via Escudo</name>
+      <level>5</level>
+      <description>No 5º nível, quando um criatura dentro de 1,5 metros de você é atacada, você pode usar sua reação para interromper o ataque com seu escudo.</description>
+    </feature>
+    <feature id="extra-attack-paladin">
+      <name>Ataque Extra</name>
+      <level>5</level>
+      <description>Começando no 5º nível, você pode atacar duas vezes, em vez de uma, quando fizer a ação de Ataque em seu turno.</description>
+    </feature>
+    <feature id="aura-of-protection">
+      <name>Aura de Proteção</name>
+      <level>6</level>
+      <description>A partir do 6º nível, sempre que você ou uma criatura amigável no raio de 3 metros fizerem um teste de salvaguarda de atributo, essa criatura pode adicionar seu modificador de Carisma a essas salvaguardas.</description>
+    </feature>
+    <feature id="aura-of-courage">
+      <name>Aura de Coragem</name>
+      <level>10</level>
+      <description>Começando no 10º nível, você e criaturas amigas no raio de 3 metros não podem ser assustadas enquanto você estiver consciente.</description>
+    </feature>
+    <feature id="improved-divine-smite">
+      <name>Ataque Divino Aprimorado</name>
+      <level>11</level>
+      <description>No 11º nível, você está tão imbuído de poder sagrado que todos os ataques de arma corpo-a-corpo que você fizer causam dano radiante extra.</description>
+    </feature>
+    <feature id="cleansing-touch">
+      <name>Toque de Limpeza</name>
+      <level>14</level>
+      <description>A partir do 14º nível, você pode usar uma ação para acabar com uma magia em vous-même ou em uma criatura que você toque. Você pode fazer isso um número de vezes durante um descanso longo igual ao seu modificador de Carisma (mínimo 1).</description>
+    </feature>
+
+    <feature id="ability-improvement">
+      <name>Melhoria de Atributo</name>
+      <level>4</level>
+      <description>Você pode aumentar um atributo em 2 pontos ou dois atributos em 1 ponto cada, ou escolha um talento. Não pode exceder 20 em nenhum atributo.</description>
+    </feature>
+  </features>
+  <spellcasting>
+    <spell-slots>
+      <level-1>
+        <spell-level-0>0</spell-level-0>
+      </level-1>
+      <level-2>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>2</spell-level-1>
+      </level-2>
+      <level-3>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>3</spell-level-1>
+      </level-3>
+      <level-4>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>3</spell-level-1>
+      </level-4>
+      <level-5>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>2</spell-level-2>
+      </level-5>
+      <level-6>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>2</spell-level-2>
+      </level-6>
+      <level-7>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+      </level-7>
+      <level-8>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+      </level-8>
+      <level-9>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>2</spell-level-3>
+      </level-9>
+      <level-10>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>2</spell-level-3>
+      </level-10>
+      <level-11>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+      </level-11>
+      <level-12>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+      </level-12>
+      <level-13>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>1</spell-level-4>
+      </level-13>
+      <level-14>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>1</spell-level-4>
+      </level-14>
+      <level-15>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>2</spell-level-4>
+      </level-15>
+      <level-16>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>2</spell-level-4>
+      </level-16>
+      <level-17>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+      </level-17>
+      <level-18>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+      </level-18>
+      <level-19>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+      </level-19>
+      <level-20>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+      </level-20>
+    </spell-slots>
+    <spells-per-level>
+      <class-level-1>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-1>
+      <class-level-2>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-2>
+      <class-level-3>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-3>
+      <class-level-4>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-4>
+      <class-level-5>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-5>
+      <class-level-6>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-6>
+      <class-level-7>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-7>
+      <class-level-8>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-8>
+      <class-level-9>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-9>
+      <class-level-10>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-10>
+      <class-level-11>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-11>
+      <class-level-12>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-12>
+      <class-level-13>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-13>
+      <class-level-14>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-14>
+      <class-level-15>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-15>
+      <class-level-16>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-16>
+      <class-level-17>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-17>
+      <class-level-18>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-18>
+      <class-level-19>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-19>
+      <class-level-20>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Retira Acelerada" />
+          <spell name="Destruição Colérica" />
+          <spell name="Heroísmo" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Duelo Compelido" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Destruição Trovejante" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Zona da Verdade" />
+          <spell name="Encontrar Montaria" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-8>
+          <spell name="Aura Sagrada" />
+        </spell-level-8>
+      </class-level-20>
+    </spells-per-level>
+    <all-available-spells>
+      <level-1>
+        <spell name="Auxílio Divino" />
+        <spell name="Bênção" />
+        <spell name="Comando" />
+        <spell name="Curar Ferimentos" />
+        <spell name="Destruição Colérica" />
+        <spell name="Destruição Trovejante" />
+        <spell name="Detectar o Bem e Mal" />
+        <spell name="Duelo Compelido" />
+        <spell name="Escudo da Fé" />
+        <spell name="Heroísmo" />
+        <spell name="Proteção contra o Bem e Mal" />
+        <spell name="Purificar Alimentos e Bebidas" />
+        <spell name="Retira Acelerada" />
+      </level-1>
+      <level-2>
+        <spell name="Arma Mágica" />
+        <spell name="Encontrar Montaria" />
+        <spell name="Zona da Verdade" />
+      </level-2>
+      <level-3>
+        <spell name="Círculo Mágico" />
+        <spell name="Dissipar Magia" />
+      </level-3>
+      <level-4>
+        <spell name="Banimento" />
+      </level-4>
+      <level-8>
+        <spell name="Aura Sagrada" />
+      </level-8>
+    </all-available-spells>
+  </spellcasting>
+  <level-progression>
+    <level number="1">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="divine-sense" />
+        <feature-ref id="lay-on-hands" />
+        <feature-ref id="fighting-style-paladin" />
+        <feature-ref id="spellcasting-paladin" />
+      </features>
+    </level>
+    <level number="2">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="divine-smite" />
+      </features>
+      <spell-slots>
+        <slot level="1">2</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="3">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="divine-health" />
+        <feature-ref id="sacred-oath" />
+      </features>
+      <spell-slots>
+        <slot level="1">3</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="4">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">3</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="5">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="extra-attack-paladin" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">2</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="6">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="aura-of-protection" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">2</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="7">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="8">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="9">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">2</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="10">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="aura-of-courage" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">2</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="11">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="improved-divine-smite" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="12">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="13">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">1</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="14">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="cleansing-touch" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">1</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="15">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">2</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="16">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">2</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="17">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">1</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="18">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">1</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="19">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+    <level number="20">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+      </spell-slots>
+      <known-spells>
+        <prepared>CAR + metade do Nível de Paladino (mínimo 1)</prepared>
+      </known-spells>
+    </level>
+  </level-progression>
+  <subclasses>
+    <subclass id="oath-of-devotion">
+      <name>Juramento de Devoção (Oath of Devotion)</name>
+      <summary>O Juramento de Devoção liga um paladino aos ideais mais altos de justiça, virtude e ordem.</summary>
+      <level-gain>3</level-gain>
+      <features>
+        <feature id="devotion-spells">
+          <name>Magias de Devoção</name>
+          <level>3</level>
+          <description>No 3º nível, você prepara automaticamente as seguintes magias: Ação, Cura de Ferimentos.</description>
+        </feature>
+        <feature id="sacred-weapon">
+          <name>Arma Sagrada</name>
+          <level>3</level>
+          <description>Como uma ação bônus, você pode imbui-se com poder sagrado. Para os próximos 10 minutos, você adiciona seu modificador de Carisma aos testes de ataque com arma.</description>
+        </feature>
+        <feature id="blessed-warrior">
+          <name>Guerreiro Abençoado</name>
+          <level>7</level>
+          <description>No 7º nível, você pode adicionar seu acesso de Carisma aos testes de ataque com qualquer arma que esteja usando.</description>
+        </feature>
+        <feature id="purity-of-spirit">
+          <name>Pureza de Espírito</name>
+          <level>15</level>
+          <description>No 15º nível, você tem vantagem em testes de libertação para ser enganado.</description>
+        </feature>
+        <feature id="holy-nimbus">
+          <name>Auréola Sagrada</name>
+          <level>20</level>
+          <description>No 20º nível, você pode usar uma ação para emitir uma auréola de poder sagrado. Inimigos a até 3 metros de você que não compeçam no seu turno têm desvantagem em ataques corpo-a-corpo até o final do próximo turno.</description>
+        </feature>
+      </features>
+    </subclass>
+    <subclass id="oath-of-vengeance">
+      <name>Juramento de Vingança (Oath of Vengeance)</name>
+      <summary>O Juramento de Vingança vincula um paladino a lutar contra escuridão em qualquer forma em que ele se manifeste.</summary>
+      <level-gain>3</level-gain>
+      <features>
+        <feature id="vengeance-spells">
+          <name>Magias de Vingança</name>
+          <level>3</level>
+          <description>No 3º nível, você prepara automaticamente as seguintes magias: Visão no Escuro, Rastrear.</description>
+        </feature>
+        <feature id="avenging-angel">
+          <name>Anjo Vingador</name>
+          <level>3</level>
+          <description>No 3º nível, você pode canalizar sua fúria a sua velocidade. Quando você acerta com um ataque de arma, você pode gastar um ponto de Ki para causar dano extra radiante.</description>
+        </feature>
+        <feature id="relentless-avenger">
+          <name>Vingador Implacável</name>
+          <level>7</level>
+          <description>No 7º nível, você pode usar sua reação para se mover enquanto o seu alvo se move, permanecendo perto dele.</description>
+        </feature>
+        <feature id="soul-of-vengeance">
+          <name>Alma de Vingança</name>
+          <level>15</level>
+          <description>No 15º nível, seus ataques contra aqueles que o machucaram são mais precisos e causam dano extra.</description>
+        </feature>
+        <feature id="avenging-angel-form">
+          <name>Forma de Anjo Vingador</name>
+          <level>20</level>
+          <description>No 20º nível, você pode usar uma ação para tomar a forma de um anjo vingador, ganhando asas de energia e capacidades de combate aprimoradas por 1 minuto.</description>
+        </feature>
+      </features>
+    </subclass>
+  </subclasses>
+  <notes>
+    O Paladino é um guerreiro versátil que combina combate com poderes curativos e oferensivos. Com a maior morte de pontos de vida entre os conjuradores, o paladino é resistente, versátil e potente. A escolha de seu Juramento Sagrado no 3º nível oferece caminhos especializados que definem sua filosofia e capacidades.
+  </notes>
+</class>

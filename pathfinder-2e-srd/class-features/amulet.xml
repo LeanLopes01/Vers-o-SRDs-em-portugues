@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="amulet" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Coleteira</name>
+  <name-en>Amulet</name-en>
+  <descricao>
+    <p>Os amuletos são itens carregados em busca de boa sorte e proteção. Seu amuleto pode ser um diagrama mágico, um símbolo religioso, uma parte do corpo preservada, como o pé de coelho, ou uma moeda sortuda. As implementações de amuleto estão associadas à armadura Harrow, ao conjunto de escudos e aos sinais astrológicos da ponte e do ogro.</p>
+    <p>Benefício de Iniciante:
+Benefício do Adepto: Intensificar Vulnerabilidade
+Seu amuleto repele os esforços do criatura para lhe causar dano. Você ganha um bônus de status +2 à AC e economia contra o alvo da sua Exploit Vulnerabilidade.</p>
+    <p>Benefício do Parágrafo:</p>
+  </descricao>
+  <traits>
+    <trait>thaumaturge</trait>
+  </traits>
+</item>

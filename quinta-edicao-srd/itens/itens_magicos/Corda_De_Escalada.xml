@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="rope-of-climbing" source="Livro do Jogador">
+  <name>Corda de Escalada</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Esta corda de seda de 60 pés pesa 3 libras e pode suportar até 3.000 libras. Se você segurar uma ponta da corda e usar uma ação para falar a palavra de comando, a corda será animada. Como uma ação bônus, você pode comandar o outro lado para se mover na direção ao destino que você escolher. Essa ponta se move 3 metros no seu turno quando você a comanda pela primeira vez e 3 metros em cada um dos seus turnos até chegar ao seu destino, até sua distância máxima, ou até você pedir para ela parar. Você também pode dizer à corda para se prender com segurança a um objeto ou para se desamarrar, para dar um nó ou desatar ou para se enrolar para ser envolvido.
+Se você disser para a corda dar um nó, nós grandes aparecerão em intervalos de 30 centímetros ao longo da corda. Enquanto estiver com nós, a corda encurta para 15 metros de comprimento e concede vantagem nos testes feitos para escala-la.
+A corda tem CA 20 e 20 pontos de vida. Ele recupera 1 ponto de vida a cada 5 minutos, desde que tenha pelo menos 1 ponto de vida. Se a corda chegar a 0 pontos de vida, ela será destruída.</description>
+</item>

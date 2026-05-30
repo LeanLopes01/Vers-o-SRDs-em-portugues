@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="restore-the-orrery" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Restabelecer o Orreio</name>
+  <name-en>Restore the Orrery</name-en>
+  <descricao>
+    <p>Você tenta retornar as peças da estrela não iluminada ao seu lugar apropriado dentro do Orrério da Luz. Para isso, é necessário um check de habilidade com DC 18. Você pode tentar um check para forçar uma peça voltar a um lugar apropriado; ou um para afinar as peças com o magia do orrério, ou um para modificar os mecanismos do orrério para aceitar as peças. O número de peças que você consegue retornar depende do seu resultado.</p>
+    <p>Sucesso Crítico Você retorna 4 peças ao orrério.</p>
+    <p>Sucesso Você retorna 2 peças ao orrério.</p>
+    <p>Falha Você retorna apenas uma peça ao orrério.</p>
+    <p>Falha Crítica Você não consegue fazer progresso algum e não retira nenhuma peça do orrério.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

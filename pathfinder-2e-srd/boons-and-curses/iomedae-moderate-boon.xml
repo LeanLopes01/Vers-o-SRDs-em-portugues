@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="iomedae-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Boa de Iomedae - Benefício Moderado</name>
+  <name-en>Iomedae - Moderate Boon</name-en>
+  <descricao>
+    <p>Seu coração lateja com um valor determinado. Uma vez, Iomedae remove todos os efeitos negativos que afetam você, a menos que eles sejam de um artefato, divindade ou uma fonte poderosa semelhante; ela também restaura todos os Pontos de Vida perdidos e reabastece seus feitiços, Pontos de Foco e outras ressourcias diárias.</p>
+  </descricao>
+</item>

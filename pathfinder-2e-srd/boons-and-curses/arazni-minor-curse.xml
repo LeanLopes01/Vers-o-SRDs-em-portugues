@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="arazni-minor-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Encantamento Mínimo de Arazni</name>
+  <name-en>Arazni - Minor Curse</name-en>
+  <descricao>
+    <p>Alguém que você prejudicou obtém informações desejadas sobre você, com os efeitos de um sucesso crítico no ritual.</p>
+  </descricao>
+</item>

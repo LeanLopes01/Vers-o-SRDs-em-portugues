@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="deer">
+  <name>Cervo</name>
+  <meta>Fera Média, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>13</armor-class>
+    <hit-points>4 (1d8)</hit-points>
+    <speed>15 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">11 (+0)</attribute>
+    <attribute name="DEX">16 (+3)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">14 (+2)</attribute>
+    <attribute name="CHA">5 (-3)</attribute>
+  </attributes>
+  <details>
+    <senses>Percepção Passiva 12</senses>
+    <languages>—</languages>
+    <challenge>0 (10 XP)</challenge>
+  </details>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +2 para atingir, alcance 1,5 m, um alvo. Acerto: 2 (1d4) de dano perfurante. </description>
+    </action>
+  </actions>
+</creature>

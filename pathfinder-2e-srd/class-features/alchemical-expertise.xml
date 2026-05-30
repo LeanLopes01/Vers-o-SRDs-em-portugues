@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="alchemical-expertise" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Especialização Alquímica</name>
+  <name-en>Alchemical Expertise</name-en>
+  <descricao>
+    <p>A prática constante aumentou a eficácia de suas misturas. Sua habilidade de especialização para o DC da classe alquimista aumenta para perita. Além disso, quando você coleta ingredientes durante o modo exploração, pode recuperar três frascos em vez de dois.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

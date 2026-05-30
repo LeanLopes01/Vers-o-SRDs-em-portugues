@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="gozreh-major-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção Maior de Gozreh</name>
+  <name-en>Gozreh - Major Boon</name-en>
+  <descricao>
+    <p>O gozo de Gozreh lhe concedeu vento em seus passos. Você ganha um bônus de status de 9 metros no seu Velocidade e você ganha uma Velocidade de Voo igual à sua Velocidade Terrestre.</p>
+  </descricao>
+</item>

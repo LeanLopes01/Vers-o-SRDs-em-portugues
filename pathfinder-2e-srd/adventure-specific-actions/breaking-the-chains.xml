@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="breaking-the-chains" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Quebrar as Correntes</name>
+  <name-en>Breaking the Chains</name-en>
+  <descricao>
+    <p>Requisitos Os PCs ultrapassaram os outros três Obstáculos desta fase. Superar 2 sucessos; , Os prisioneiros estão selados atrás de grades e encadeados às paredes. Os PCs desfazem essas ligaduras o mais silenciosamente possível. Uma vez que os PCs superarem esse Obstrução, eles libertarão Exavisu e um de seus assistentes e poderão iniciar a Fase 4: Extração. Verifique a Complicação Not That Everyone.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+  </traits>
+</item>

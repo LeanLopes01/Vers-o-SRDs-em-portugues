@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="barbed-devil">
+  <name>Barroco Demônio</name>
+  <meta>Corruptor (Devil) Médio, Leal e Mau</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura natural)</armor-class>
+    <hit-points>110 (13d8 + 52)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">17 (+3)</attribute>
+    <attribute name="CON">18 (+4)</attribute>
+    <attribute name="INT">12 (+1)</attribute>
+    <attribute name="WIS">14 (+2)</attribute>
+    <attribute name="CHA">14 (+2)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>For +6, Con +7, Sab +5, Car +5</saving-throws>
+    <skills>Enganação +5, Intuição +5, Percepção +8</skills>
+    <damage-resistances>frio; concussão, perfuração, e corte de ataques não-mágicos que aren’t de prata</damage-resistances>
+    <damage-immunities>fogo, veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão no escuro 36 m, Percepção Passiva 18</senses>
+    <languages>Infernal, telepatia 36 m</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="barbed-hide">
+      <name>Pele de Espinhos</name>
+      <description> No início de cada uma das suas rodadas, o demônio espinhoso causa 5 (1d10) dano perfurante a qualquer criatura que esteja grudada nele. </description>
+    </trait>
+    <trait id="devils-sight">
+      <name>Visão do Diabo</name>
+      <description> Magia não interfere com a visão noturna do demônio. </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O diabo tem vantagem em lançamentos de dados para evitar feitiços e outros efeitos mágicos. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O demônio faz três ataques corpo a corpo com arma: um com sua cauda e dois com suas garras. Alternativamente, ele pode usar Lançar Chama duas vezes. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 6 (1d6 + 3) de dano perfurante. </description>
+    </action>
+    <action id="tail">
+      <name>Cauda</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 10 (2d6 + 3) de dano perfurante. </description>
+    </action>
+    <action id="hurl-flame">
+      <name>Lançar Fogo</name>
+      <description> Ataque de Magia à Distância com Arma:* +5 para atingir, alcance 45 m, um alvo. *Acerto:* 10 (3d6) de dano de fogo. Se o alvo for um objeto inflamável que não está sendo usado ou carregado, ele também pega fogo. </description>
+    </action>
+  </actions>
+</monster>

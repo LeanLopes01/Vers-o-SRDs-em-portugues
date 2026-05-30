@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="disciplined-mind" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Disciplined Mind</name>
+  <name-en>Disciplined Mind</name-en>
+  <descricao>
+    <p>You've steeled your mind with resolve. Your proficiency rank for Will saves increases to master. When you roll a success on a Will save, you get a critical success instead.</p>
+  </descricao>
+  <traits>
+    <trait>thaumaturge</trait>
+  </traits>
+</item>

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="lich">
+  <name>Lich</name>
+  <meta>Morto-vivo Médio, Qualquer Tendência Maligna</meta>
+  
+  <stats>
+    <armor-class>17 (Armadura Natural)</armor-class>
+    <hit-points>135 (18d8 + 54)</hit-points>
+    <speed>9 metros</speed>
+  </stats>
+  
+  <attributes>
+    <attribute name="STR">11 (+0)</attribute>
+    <attribute name="DEX">16 (+3)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">20 (+5)</attribute>
+    <attribute name="WIS">14 (+2)</attribute>
+    <attribute name="CHA">16 (+3)</attribute>
+  </attributes>
+
+  <details>
+    <saving-throws>Con +10, Int +12, Sab +9</saving-throws>
+    <skills>Arcanismo +19, História +12, Percepção +9</skills>
+    <damage-resistances>Frio, Elétrico, Necrótico</damage-resistances>
+    <damage-immunities>Veneno; Bludgeoning, Piercing, e Slashing de armas não mágicas</damage-immunities>
+    <condition-immunities>Enfeitiçado, Exaustão, Amedrontado, Paralisado, Envenenado</condition-immunities>
+    <senses>Visão Verdadeira 36m, Percepção Passiva 19</senses>
+    <languages>Comum e até outros cinco idiomas</languages>
+    <challenge>21 (33.000 XP)</challenge>
+  </details>
+
+  <traits>
+    <trait id="rejuvenation">
+      <name>Rejuvenescimento</name>
+      <description><![CDATA[ Se o lich for destruído e sua filactéria estiver intacta, ele ganha um novo corpo em 1d10 dias. ]]></description>
+    </trait>
+  </traits>
+
+  <actions>
+    <action id="paralyzing-touch">
+      <name>Toque Paralisante</name>
+      <description><![CDATA[ <i>Ataque Corpo a Corpo com Magia:</i> +12 para atingir, alcance 1,5m, uma criatura. <i>Acerto:</i> 10 (3d6) de dano de frio. O alvo deve ser bem-sucedido num teste de resistência de Constituição CD 18 ou ficará paralisado. ]]></description>
+    </action>
+  </actions>
+
+  <legendary-actions>
+    <action id="cantrip">
+      <name>Truque</name>
+      <description><![CDATA[ O lich conjura um truque (cantrip). ]]></description>
+    </action>
+  </legendary-actions>
+</monster>

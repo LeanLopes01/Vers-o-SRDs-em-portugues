@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="gnome" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Gnomo</name>
+  <name-en>Gnome</name-en>
+  <summary>Há muito tempo atrás, os ancestrais gnomos emigraram para o Primeiro Mundo, domínio das fadas. Embora não seja claro por que os primeiros gnomos vagaram para Golarion, essa linhagem manifesta-se nos gnomos modernos como raciocínios estranhos, excêntricos, tendências obsessivas e o que alguns veem como ingenuidade. Essas qualidades são refletidas ainda mais em suas características físicas, como mem</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Pequeno</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>CAR</boost>
+      <boost>CON</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>FOR</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>fey</language>
+      <language>gnomish</language>
+    </languages>
+    <additional-languages count="0">
+      <language>draconic</language>
+      <language>dwarven</language>
+      <language>elven</language>
+      <language>goblin</language>
+      <language>jotun</language>
+      <language>orcish</language>
+    </additional-languages>
+    <traits>
+      <trait>gnome</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Há muito tempo atrás, os ancestrais gnomos emigraram para o Primeiro Mundo, domínio das fadas. Embora não seja claro por que os primeiros gnomos vagaram para Golarion, essa linhagem manifesta-se nos gnomos modernos como raciocínios estranhos, excêntricos, tendências obsessivas e o que alguns veem como ingenuidade. Essas qualidades são refletidas ainda mais em suas características físicas, como membros esguios, cabelo de cor vibrante e feições faciais infantis e extremamente expressivas que refletem seus origens outrasworldly.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Player Core</publication>
+</ancestry>

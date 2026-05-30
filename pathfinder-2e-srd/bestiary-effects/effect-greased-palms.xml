@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-greased-palms" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Dedos Untuosos</name>
+  <name-en>Effect: Greased Palms</name-en>
+  <descricao>
+    <p>Você ganha um bônus de Status +2 para Coletar Informações no povoado da delegacia.</p>
+  </descricao>
+</item>

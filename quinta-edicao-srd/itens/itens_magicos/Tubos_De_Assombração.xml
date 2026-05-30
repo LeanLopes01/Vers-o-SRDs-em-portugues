@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="pipes-of-haunting" source="Livro do Jogador">
+  <name>Tubos de Assombração</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Você deve ter proficiência com instrumentos de sopro para usar esses tubos. Eles têm 3 cobranças. Você pode usar uma ação para tocá-los e gastar 1 carga para criar uma melodia misteriosa e fascinante. Cada criatura a até 9 metros de você que ouvir você tocar deve ser bem sucedida em um teste de resistência de Sabedoria CD 15 ou ficará com medo de você por 1 minuto. Se desejar, todas as criaturas na área que não sejam hostis a você serão automaticamente bem-sucedidas no teste de resistência. Uma criatura que apresenta falha no teste de resistência pode repeti-la no final de cada um de seus turnos, encerrando o efeito sobre si mesma se obtendo sucesso. Uma criatura que obteve sucesso em seu teste de resistência fica imune ao efeito desses canos por 24 horas. Os canos recuperam 1d3 cargas gastas diariamente ao amanhecer.</description>
+</item>

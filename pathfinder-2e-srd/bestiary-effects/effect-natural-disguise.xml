@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-natural-disguise" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Disfarce Natural</name>
+  <name-en>Effect: Natural Disguise</name-en>
+  <descricao>
+    <p>Você ganha um bônus de item +2 em verificações de Furtividade enquanto estiver em um ambiente natural até sua próxima preparação diária ou até que seu disfarce seja arruinado, o que vier primeiro.</p>
+  </descricao>
+</item>

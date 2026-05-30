@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="giant-hyena">
+  <name>Hiena Gigante</name>
+  <meta>Fera Grande, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>45 (6d10 + 12)</hit-points>
+    <speed>15 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +3</skills>
+    <senses>Percepção Passiva 13</senses>
+    <languages>—</languages>
+    <challenge>1 (200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="rampage">
+      <name>Furor de Massa</name>
+      <description> Quando o hiena reduz um criatura a 0 pontos de dano com um ataque corpo a corpo em sua vez, o hiena pode realizar uma ação bônus para se mover até metade da velocidade e fazer um ataque de mordida. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 10 (2d6 + 3) de dano perfurante. </description>
+    </action>
+  </actions>
+</creature>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="vanara" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Vanara</name>
+  <name-en>Vanara</name-en>
+  <summary>As vandras são seres humanóides semelhantes a macacos, curiosos e travessos, com pelos curtos e macios, olhos expressivos e caudas longas, preensíveis. Seus pés semelhantes às mãos e suas construções ágeis servem-nos bem nos reinos da floresta onde a maioria das vandras vive.</summary>
+  <metadata>
+    <hp>6</hp>
+    <speed unit="pes">25</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>normal</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>vanara</language>
+    </languages>
+    <additional-languages count="0">
+      <language>diabolic</language>
+      <language>elven</language>
+      <language>fey</language>
+      <language>gnomish</language>
+      <language>goblin</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>vanara</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>As vandras são seres humanóides semelhantes a macacos, curiosos e travessos, com pelos curtos e macios, olhos expressivos e caudas longas, preensíveis. Seus pés semelhantes às mãos e suas construções ágeis servem-nos bem nos reinos da floresta onde a maioria das vandras vive.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Prehensile Tail">
+      <name>Cauda Preensil</name>
+      <name-en>Prehensile Tail</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens Impossible Lands</publication>
+</ancestry>

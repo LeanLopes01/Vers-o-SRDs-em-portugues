@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="xorn">
+  <name>Xorn</name>
+  <meta>Elemental Médio, Neutro</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Neutro</category>
+  </categories>
+  <stats>
+    <armor-class>19 (armadura natural)</armor-class>
+    <hit-points>73 (7d8 + 42)</hit-points>
+    <speed>6 m, escavação 6 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">17 (+3)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">22 (+6)</attribute>
+    <attribute name="INT">11 (+0)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">11 (+0)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +6, Furtividade +3</skills>
+    <damage-resistances>perfuração e corte de ataques não-mágicos que aren’t adamantine</damage-resistances>
+    <senses>visão no escuro 18 m, sentido sísmico 18 m, Percepção Passiva 16</senses>
+    <languages>Terrano</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="earth-glide">
+      <name>Glide da Terra</name>
+      <description> O xorn pode cavar através da terra e pedra não mágicas e não trabalhadas. Enquanto faz isso, o xorn não perturba a matéria que ele se move. </description>
+    </trait>
+    <trait id="stone-camouflage">
+      <name>Camuflagem de Pedra</name>
+      <description> O xorn tem vantagem em verificações de Destreza (Furtividade) feitas para se esconder em terreno rochoso. </description>
+    </trait>
+    <trait id="treasure-sense">
+      <name>Percepção de Tesouros</name>
+      <description> O xorn pode identificar, por meio do odor, a localização de metais preciosos e pedras preciosas, como moedas e gemas, dentro de 18 metros dele. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O xorn faz três ataques com garras e um ataque de mordida. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 6 (1d6 + 3) de dano cortante. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (3d6 + 3) de dano perfurante. </description>
+    </action>
+  </actions>
+</monster>

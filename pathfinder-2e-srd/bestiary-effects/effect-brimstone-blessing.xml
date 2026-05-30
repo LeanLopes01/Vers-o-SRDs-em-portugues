@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-brimstone-blessing" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Abençoe de enxofre</name>
+  <name-en>Effect: Brimstone Blessing</name-en>
+  <descricao>
+    <p>O tridente inflige um dano de fogo adicional de 2d6, ganha o traço impuro e ganha os efeitos de uma runa que retorna.</p>
+  </descricao>
+</item>

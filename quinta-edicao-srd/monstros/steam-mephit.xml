@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="steam-mephit">
+  <name>Vapor de Mefita</name>
+  <meta>Elemental Pequeno, Neutro e Mau</meta>
+  <categories>
+    <category>Pequeno</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>10</armor-class>
+    <hit-points>21 (6d6)</hit-points>
+    <speed>9 m, voo 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">5 (-3)</attribute>
+    <attribute name="DEX">11 (+0)</attribute>
+    <attribute name="CON">10 (+0)</attribute>
+    <attribute name="INT">11 (+0)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">12 (+1)</attribute>
+  </attributes>
+  <details>
+    <damage-immunities>fogo, veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 10</senses>
+    <languages>Aquático, Ígneo</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="death-burst">
+      <name>Explosão da Morte</name>
+      <description> Quando o mephite morre, ele explode em uma nuvem de vapor. Cada criatura dentro de 1,5 metros do mephite deve ter sucesso em um teste de salvação de Destreza com DC 10 ou sofrer 4 (1d8) de dano de fogo. </description>
+    </trait>
+    <trait id="innate-spellcasting-1day">
+      <name>Innato Casting de Feitiços (1/Vez)
+
+Nota: A tradução "Innato" foi escolhida para manter a equivalência com o termo em inglês, pois não há uma palavra exata no português que capture a ideia de "inherentemente capaz de lançar feitiços".</name>
+      <description> O mephite pode lançar *turbilhão* inerentemente, não necessitando de componentes materiais. Sua habilidade de lançamento de feitiços inerente é Carisma. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +2 para atingir, alcance 1,5 m, um criatura.*Acerto:* 2 (1d4) de dano cortante mais 2 (1d4) de dano de fogo. </description>
+    </action>
+    <action id="steam-breath-recharge-6">
+      <name>Steam Breath (Recarregável em 6)
+
+Nota: A tradução "Recarregável" foi mantida, pois não há equivalente direto para "Recharge" no português do Brasil. Se necessário, posso sugerir uma opção alternativa. (Steam Breath (Recharge 6))</name>
+      <description> O mephite exala um cone de vapor quente de 4,5 metros. Cada criatura nessa área deve fazer um salto de Destreza com DC 10, sofrendo 4 (1d8) de dano de fogo em caso de falha ou metade disso em caso de sucesso. </description>
+    </action>
+  </actions>
+</monster>

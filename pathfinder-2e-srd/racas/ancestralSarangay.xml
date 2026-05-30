@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="sarangay" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Sarangay</name>
+  <name-en>Sarangay</name-en>
+  <summary>Os sarangay são um povo de cabeça de carabau que sobreviveu profundamente nas florestas em toda a Tian Xia há muito tempo. Muitos aventureiros os consideraram monstros à primeira vista, mas os sarangay não passam de uma sociedade próspera que valoriza sua comunidade e seus espíritos acima de tudo. Suas culturas são construídas sobre o intenso desejo de proteger suas comunidades e seu líder escolhi</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>normal</vision>
+    <attribute-boosts>
+      <boost>FOR</boost>
+      <boost>CAR</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>SAB</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+    </languages>
+    <additional-languages count="0">
+      <language>empyrean</language>
+      <language>fey</language>
+      <language>nagaji</language>
+      <language>petran</language>
+      <language>pyric</language>
+      <language>sussuran</language>
+      <language>thalassic</language>
+      <language>yaksha</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>sarangay</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os sarangay são um povo de cabeça de carabau que sobreviveu profundamente nas florestas em toda a Tian Xia há muito tempo. Muitos aventureiros os consideraram monstros à primeira vista, mas os sarangay não passam de uma sociedade próspera que valoriza sua comunidade e seus espíritos acima de tudo. Suas culturas são construídas sobre o intenso desejo de proteger suas comunidades e seu líder escolhido. Seus chifres são dizimados serem em forma de lua crescente, e suas estaturas gigantes são ditas terem vindo dos ancestrais esticados para tão alto que alcançassem o Pai Lua enquanto a Mãe Terra os mantinha perto do seu seio. Eles reverenciam o grande Pai Lua, sua Primeira Ancestralidade, e buscam proteger e exaltar a natureza acima de tudo, pois eles entendem que fazem parte dela.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Head Gem">
+      <name>Cabeca de Jade</name>
+      <name-en>Head Gem</name-en>
+    </feature>
+    <feature level="1" uuid="Horns (Sarangay)">
+      <name>Corno (Sarangay)</name>
+      <name-en>Horns (Sarangay)</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens Tian Xia Character Guide</publication>
+</ancestry>

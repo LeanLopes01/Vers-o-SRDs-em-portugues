@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="contact-steel-falcons" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Entre em contato com os Filhos da Açoada.</name>
+  <name-en>Contact Steel Falcons</name-en>
+  <descricao>
+    <p>Superar , Contatar os Falcoes de Aço em Katapesh de forma surrada. Sucesso O PC arranja um encontro com os Falcoes de Aço. Eles estão ansiosos para combinar forças com operativos poderosos como o(s) PC(s) no nome da libertação dos oprimidos, e eles podem fornecer informações sobre a próxima leilão equivalente a um sucesso em Obter Informações. Além disso, os Falcoes de Aço concedem ao(s) PC(s) 1 Ponto de Desvantagem. Falha O PC falha em entrar em contato. Fraca Sucedida O tentativa desajeitada do PC assusta os Falcoes de Aço. Tentativas futuras dessa atividade sofrem uma penalidade de circunstância -2. Especial Se os PCs não conseguirem superar essa Oportunidade, os Falcoes de Aço decidem independentemente lançar seu próprio golpe que se sobrepõe e potencialmente interfere com o golpe dos PCs.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+  </traits>
+</item>

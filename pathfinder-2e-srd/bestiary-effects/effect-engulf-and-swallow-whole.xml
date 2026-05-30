@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-engulf-and-swallow-whole" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Engolfar e Engulir Inteiro</name>
+  <name-en>Effect: Engulf and Swallow Whole</name-en>
+  <descricao>
+    <p>Concedido por ou Você é agarrado, lentificado 1 e precisa segurar o fôlego ou começa a sufocar. Você só pode atacar a origem com ataques desarmados ou com armas de Bulk leve (ou menos), e a origem está off-guard contra o ataque. Se a origem receber dano cortante ou perfurante igual ou maior que o valor da Ruptura, você se liberta.</p>
+  </descricao>
+</item>

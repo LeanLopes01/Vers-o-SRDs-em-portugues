@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="marvelous-pigments" source="Livro do Jogador">
+  <name>Pigmentos Maravilhosos</name>
+  <summary>Item maravilhoso, muito raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro
+Normalmente encontrados em potes de 1d4 dentro de uma fina caixa de madeira com um pincel (pesando 1 quilo no total), esses pigmentos permitem criar objetos tridimensionais pintando-os em duas dimensões. A tinta flui do pincel para formar o objeto desejado conforme você se concentre em sua imagem.
+Cada pote de tinta é suficiente para cobrir 1.000 pés quadrados de superfície, o que permite criar objetos inanimados ou características do terreno – como uma porta, um poço, flores, árvores, celas, salas ou armas – de até 10.000 pés cúbicos. Leva 10 minutos para cobrir 100 pés quadrados.
+Quando você completa a pintura, o objeto ou característica do terreno retratado se torna um objeto real e não mágico. Assim, pintar uma porta na parede cria uma porta real que pode ser aberta para tudo o que está além. Pintar um buraco no chão cria um buraco real, e sua profundidade conta na área total dos objetos que você cria.
+Nada criado pelos pigmentos pode ter um valor superior a 25 po. Se você pintar um objeto de maior valor (como um diamante ou uma pilha de ouro), o objeto parecerá autêntico, mas uma inspeção mais detalhada revela que é feito de massa, osso ou algum outro material sem valor.
+Se você pintar uma forma de energia como fogo ou relâmpago, uma energia aparecerá, mas se dissipará assim que você terminar a pintura, sem causar danos a nada.</description>
+</item>

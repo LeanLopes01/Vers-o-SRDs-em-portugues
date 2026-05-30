@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-leaders-command" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Comando do Líder</name>
+  <name-en>Effect: Leader's Command</name-en>
+  <descricao>
+    <p>Os criaturas ganham a escolha do líder de um bônus de +2 ao Status em lançamentos de ataques ou um bônus de +10 pés ao seu Velocidade.</p>
+  </descricao>
+</item>

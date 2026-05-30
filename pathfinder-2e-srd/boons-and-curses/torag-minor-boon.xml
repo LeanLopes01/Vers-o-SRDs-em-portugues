@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="torag-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênus de Torag - Bônus Menor</name>
+  <name-en>Torag - Minor Boon</name-en>
+  <descricao>
+    <p>Torag conserta o seu equipamento para que possa continuar a vossa vigília. Uma vez, um escudo, uma arma ou outro item que está segurando ou usando recupera todas as suas Unidades de Danos. A Rigididade do item é duplicada por 1 minuto. Torag pode conceder esta benção justamente quando o item estivesse sendo destruído, evitando a destruição do item. ocasionalmente, ele concede essa benção para restaurar um item importante para a história dos nibelungos que já foi completamente destruído.</p>
+  </descricao>
+</item>

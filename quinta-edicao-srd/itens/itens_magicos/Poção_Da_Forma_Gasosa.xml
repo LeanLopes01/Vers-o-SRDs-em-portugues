@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-gaseous-form" source="Livro do Jogador">
+  <name>Poção da Forma Gasosa</name>
+  <summary>Poção, rara</summary>
+  <metadata>
+    <category>Potion (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Poção, rara
+Ao beber esta poção, você ganha o efeito da magia forma gasosa por 1 hora (sem necessidade de concentração) ou até encerrar o efeito como uma ação bônus. O recipiente desta poção parece conter uma névoa que se move e escorre como água.</description>
+</item>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="jug-or-pitcher" source="Livro do Jogador">
+  <name>Jarro ou jarro</name>
+  <summary>Item importado do SRD.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>4</weight>
+    <cost>2 cp</cost>
+  </metadata>
+  <description>Sem descrição.</description>
+</item>

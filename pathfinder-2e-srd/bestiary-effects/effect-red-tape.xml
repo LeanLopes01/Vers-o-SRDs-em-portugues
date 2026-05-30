@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-red-tape" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fita Vermelha</name>
+  <name-en>Effect: Red Tape</name-en>
+  <descricao>
+    <p>Você sofre uma penalidade de estátus de -2 em arremessos contra efeitos linguísticos.</p>
+  </descricao>
+</item>

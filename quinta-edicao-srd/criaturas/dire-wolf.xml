@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="dire-wolf">
+  <name>Lobo Atroz</name>
+  <meta>Fera Grande, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>14 (armadura natural)</armor-class>
+    <hit-points>37 (5d10 + 10)</hit-points>
+    <speed>15 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">17 (+3)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +3, Furtividade +4</skills>
+    <senses>Percepção Passiva 13</senses>
+    <languages>—</languages>
+    <challenge>1 (200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-hearing-and-smell">
+      <name>Audição e Olfato Aguçados</name>
+      <description> O lobo tem vantagem em verificações de Sabedoria (Percepção) que dependem da audição ou do olfato. </description>
+    </trait>
+    <trait id="pack-tactics">
+      <name>Táticas de Matilha</name>
+      <description> O lobo tem vantagem em um lance de ataque contra uma criatura se, pelo menos, um dos aliados do lobo estiver a menos de 1,5 metros da criatura e o aliado não estiver incapacitado. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +5 para atingir, alcance 1,5 m, um alvo. *Acerto:* 10 (2d6 + 3) de dano perfurante. Se o alvo for uma criatura, ela deve fazer um salto de Força DC 13 ou ser derrubada. </description>
+    </action>
+  </actions>
+</creature>

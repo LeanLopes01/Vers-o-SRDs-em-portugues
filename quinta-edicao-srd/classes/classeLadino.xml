@@ -1,0 +1,377 @@
+<?xml version='1.0' encoding='utf-8'?>
+<class id="rogue" source="Player's Handbook">
+  <name>Ladino</name>
+  <summary>Um mestre da furtividade, truques e ataques precisos, que usa astúcia e habilidade para superar os inimigos e escapar do perigo.</summary>
+
+  <metadata>
+    <hit-die>d8</hit-die>
+    <hp>
+      <description>Cálculo de PV da classe: no 1º nível use o valor máximo do dado de vida + modificador de Constituição; do 2º nível em diante use 1 dado de vida da classe (ou valor médio da mesa) + modificador de Constituição por nível.</description>
+      <formula id="1" when="level==1">hitDieMax+CON</formula>
+      <formula id="2" when="level!=1">hitDieRollOrAverage+CON</formula>
+    </hp>
+    <primary-abilities>
+      <ability>DEX</ability>
+    </primary-abilities>
+    <saving-throws>
+      <save>DEX</save>
+      <save>INT</save>
+    </saving-throws>
+    <armor-proficiencies>
+      <armor>Light</armor>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon>Simple weapons</weapon>
+      <weapon>Hand crossbows</weapon>
+      <weapon>Longswords</weapon>
+      <weapon>Rapiers</weapon>
+      <weapon>Shortswords</weapon>
+    </weapon-proficiencies>
+    <tool-proficiencies>
+      <tool>Thieves' tools</tool>
+    </tool-proficiencies>
+    <skill-choices count="4">
+      <option>Acrobatics</option>
+      <option>Athletics</option>
+      <option>Deception</option>
+      <option>Insight</option>
+      <option>Intimidation</option>
+      <option>Investigation</option>
+      <option>Perception</option>
+      <option>Performance</option>
+      <option>Persuasion</option>
+      <option>Sleight of Hand</option>
+      <option>Stealth</option>
+    </skill-choices>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <equipment>
+    <choice text="(a) Uma rapieira ou (b) uma espada curta">
+      <option id="rapier">Uma rapieira</option>
+      <option id="shortsword">Uma espada curta</option>
+    </choice>
+    <choice text="(a) Um arco curto e uma aljava com 20 flechas ou (b) uma espada curta">
+      <option id="shortbow">Um arco curto e uma aljava com 20 flechas</option>
+      <option id="shortsword">Uma espada curta</option>
+    </choice>
+    <choice text="(a) Um pacote de ladrão, (b) um pacote de aventureiro ou (c) um pacote de explorador">
+      <option id="burglar-pack">Um pacote de ladrão</option>
+      <option id="adventurer-pack">Um pacote de aventureiro</option>
+      <option id="explorer-pack">Um pacote de explorador</option>
+    </choice>
+    <fixed>
+      <item>Armadura de couro, duas adagas e ferramentas de ladrão</item>
+    </fixed>
+  </equipment>
+
+  <features>
+    <feature id="expertise">
+      <name>Especialização</name>
+      <level>1</level>
+      <description>Escolha duas de suas perícias em que seja proficiente (ou suas ferramentas de ladrão). Seu bônus de proficiência é dobrado para qualquer teste de habilidade que as use. No 6º nível, escolha mais duas perícias.</description>
+    </feature>
+
+    <feature id="sneak-attack">
+      <name>Ataque Furtivo</name>
+      <level>1</level>
+      <description>Uma vez por turno, você pode causar dano extra a uma criatura que atingir com um ataque de arma se tiver vantagem na jogada. O ataque deve usar uma arma de acuidade ou à distância. Dano extra começa em 1d6 e aumenta conforme o nível.</description>
+      <effects>
+        <effect type="damage-scaling">1d6 → 10d6 (nível 1–19)</effect>
+      </effects>
+    </feature>
+
+    <feature id="thieves-cant">
+      <name>Gíria de Ladrão</name>
+      <level>1</level>
+      <description>Você conhece a linguagem secreta usada por ladinos, permitindo comunicação disfarçada em mensagens curtas dentro de conversas comuns.</description>
+    </feature>
+
+    <feature id="cunning-action">
+      <name>Ação Ardilosa</name>
+      <level>2</level>
+      <description>Você pode usar uma ação bônus em cada turno para realizar uma ação de Disparar, Desengajar ou Esconder-se.</description>
+    </feature>
+
+    <feature id="roguish-archetype">
+      <name>Arquétipo de Ladino</name>
+      <level>3</level>
+      <description>Escolha um arquétipo que reflita seu estilo de trapaça, como Ladrão, Assassino ou Trapaceiro Arcano.</description>
+    </feature>
+
+    <feature id="asi">
+      <name>Melhoria de Atributo</name>
+      <level>4</level>
+      <description>Você pode aumentar um atributo em 2 pontos ou dois atributos em 1 ponto cada, ou escolha um talento. Não pode exceder 20 em nenhum atributo.</description>
+    </feature>
+
+    <feature id="uncanny-dodge">
+      <name>Esquiva Sobrenatural</name>
+      <level>5</level>
+      <description>Quando um atacante que você pode ver atinge você com um ataque, você pode usar sua reação para reduzir o dano pela metade.</description>
+    </feature>
+
+    <feature id="evasion">
+      <name>Evasão</name>
+      <level>7</level>
+      <description>Quando é alvo de um efeito que exige um teste de Destreza para reduzir o dano à metade, sofre nenhum dano se passar, e metade se falhar.</description>
+    </feature>
+
+    <feature id="reliable-talent">
+      <name>Talento Confiável</name>
+      <level>11</level>
+      <description>Quando fizer um teste de habilidade que inclua seu bônus de proficiência, considere o resultado no d20 como 10 se rolar menos que isso.</description>
+    </feature>
+
+    <feature id="blindsense">
+      <name>Sentido Cego</name>
+      <level>14</level>
+      <description>Se não estiver cego ou surdo, você percebe qualquer criatura escondida ou invisível a até 3 metros de você.</description>
+    </feature>
+
+    <feature id="slippery-mind">
+      <name>Mente Escorregadia</name>
+      <level>15</level>
+      <description>Ganha proficiência em testes de resistência de Sabedoria.</description>
+    </feature>
+
+    <feature id="elusive">
+      <name>Esquivo</name>
+      <level>18</level>
+      <description>Nenhum ataque tem vantagem contra você, desde que não esteja incapacitado.</description>
+    </feature>
+
+    <feature id="stroke-of-luck">
+      <name>Golpe de Sorte</name>
+      <level>20</level>
+      <description>Uma vez por descanso curto ou longo, se errar um ataque, pode tratar o resultado do d20 como 20, ou usar para garantir sucesso em um teste de habilidade.</description>
+      <usage>
+        <type>ShortRest</type>
+        <limit>1</limit>
+      </usage>
+    </feature>
+  </features>
+
+  <spellcasting /><level-progression>
+    <level number="1">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="expertise" />
+        <feature-ref id="sneak-attack" />
+        <feature-ref id="thieves-cant" />
+      </features>
+    </level>
+    <level number="2">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="cunning-action" />
+      </features>
+    </level>
+    <level number="3">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="roguish-archetype" />
+      </features>
+    </level>
+    <level number="4">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="asi" />
+      </features>
+    </level>
+    <level number="5">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="uncanny-dodge" />
+      </features>
+    </level>
+    <level number="6">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="expertise" />
+      </features>
+    </level>
+    <level number="7">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="evasion" />
+      </features>
+    </level>
+    <level number="8">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="asi" />
+      </features>
+    </level>
+    <level number="9">
+      <proficiency-bonus>+4</proficiency-bonus>
+    </level>
+    <level number="10">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="asi" />
+      </features>
+    </level>
+    <level number="11">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="reliable-talent" />
+      </features>
+    </level>
+    <level number="12">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="asi" />
+      </features>
+    </level>
+    <level number="13">
+      <proficiency-bonus>+5</proficiency-bonus>
+    </level>
+    <level number="14">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="blindsense" />
+      </features>
+    </level>
+    <level number="15">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="slippery-mind" />
+      </features>
+    </level>
+    <level number="16">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="asi" />
+      </features>
+    </level>
+    <level number="17">
+      <proficiency-bonus>+6</proficiency-bonus>
+    </level>
+    <level number="18">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="elusive" />
+      </features>
+    </level>
+    <level number="19">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="asi" />
+      </features>
+    </level>
+    <level number="20">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="stroke-of-luck" />
+      </features>
+    </level>
+  </level-progression>
+
+  <subclasses>
+    <subclass id="thief">
+      <name>Ladrão</name>
+      <summary>Um perito em furtar, escalar e usar itens com habilidade impressionante.</summary>
+      <level-gain>3</level-gain>
+      <features>
+        <feature id="fast-hands">
+          <name>Mãos Rápidas</name>
+          <level>3</level>
+          <description>Você pode usar sua Ação Ardilosa para fazer um teste de Destreza (Prestidigitação), usar ferramentas de ladrão ou usar um objeto.</description>
+        </feature>
+        <feature id="second-story-work">
+          <name>Agilidade de Escalada</name>
+          <level>3</level>
+          <description>Você ganha um deslocamento de escalada igual ao seu deslocamento normal e pode fazer saltos longos com maior facilidade.</description>
+        </feature>
+        <feature id="supreme-sneak">
+          <name>Furtividade Suprema</name>
+          <level>9</level>
+          <description>Você tem vantagem em testes de Destreza (Furtividade) se mover metade do seu deslocamento ou menos.</description>
+        </feature>
+        <feature id="use-magic-device">
+          <name>Usar Itens Mágicos</name>
+          <level>13</level>
+          <description>Você ignora todos os requisitos de classe, raça e nível ao usar itens mágicos.</description>
+        </feature>
+        <feature id="thief-reflexes">
+          <name>Reflexos de Ladrão</name>
+          <level>17</level>
+          <description>Você pode agir duas vezes na primeira rodada de qualquer combate (uma na sua iniciativa e outra com -10).</description>
+        </feature>
+      </features>
+    </subclass>
+
+    <subclass id="assassin">
+      <name>Assassino</name>
+      <summary>Um matador especialista em infiltração, disfarce e ataques letais.</summary>
+      <level-gain>3</level-gain>
+      <features>
+        <feature id="bonus-proficiencies">
+          <name>Proficiências Bônus</name>
+          <level>3</level>
+          <description>Você ganha proficiência com kits de disfarce e veneno.</description>
+        </feature>
+        <feature id="assassinate">
+          <name>Assassinar</name>
+          <level>3</level>
+          <description>Tem vantagem contra criaturas que ainda não agiram no combate, e qualquer ataque contra uma criatura surpreendida é um acerto crítico automático.</description>
+        </feature>
+        <feature id="infiltration-expertise">
+          <name>Perícia em Infiltração</name>
+          <level>9</level>
+          <description>Você pode criar identidades falsas convincentes, incluindo documentos e disfarces, com 7 dias e 25 po.</description>
+        </feature>
+        <feature id="impostor">
+          <name>Impostor</name>
+          <level>13</level>
+          <description>Você pode imitar a fala e os maneirismos de outra pessoa após estudá-la por 3 horas, enganando testes de Insight.</description>
+        </feature>
+        <feature id="death-strike">
+          <name>Golpe Mortal</name>
+          <level>17</level>
+          <description>Quando atinge uma criatura surpreendida, ela deve fazer um teste de resistência de Constituição (CD 8 + proficiência + Destreza) ou sofre o dobro do dano total do ataque.</description>
+        </feature>
+      </features>
+    </subclass>
+
+    <subclass id="arcane-trickster">
+      <name>Trapaceiro Arcano</name>
+      <summary>Um ladino que mistura truques arcanos e furtividade para confundir seus inimigos.</summary>
+      <level-gain>3</level-gain>
+      <features>
+        <feature id="spellcasting">
+          <name>Conjuração</name>
+          <level>3</level>
+          <description>Você aprende a conjurar magias da lista de Mago, usando Inteligência como atributo de conjuração. No 3º nível conhece 3 truques e algumas magias de 1º nível.</description>
+        </feature>
+        <feature id="mage-hand-legerdemain">
+          <name>Mão Arcana Furtiva</name>
+          <level>3</level>
+          <description>Quando conjura Mão Mágica, pode torná-la invisível e realizar tarefas como roubar, destrancar e manipular objetos sem ser notado.</description>
+        </feature>
+        <feature id="magical-ambush">
+          <name>Emboscada Mágica</name>
+          <level>9</level>
+          <description>Se estiver escondido de uma criatura ao lançar uma magia nela, ela tem desvantagem nos testes de resistência contra a magia.</description>
+        </feature>
+        <feature id="versatile-trickster">
+          <name>Trapaceiro Versátil</name>
+          <level>13</level>
+          <description>Você pode usar sua Mão Mágica para distrair um inimigo e ganhar vantagem em ataques contra ele.</description>
+        </feature>
+        <feature id="spell-thief">
+          <name>Ladrão de Magias</name>
+          <level>17</level>
+          <description>Quando for alvo de uma magia, pode usar sua reação para tentar roubar a magia — anulando seu efeito e aprendendo-a temporariamente.</description>
+        </feature>
+      </features>
+    </subclass>
+  </subclasses>
+
+  <notes>
+    O Ladino é a classe da astúcia, mobilidade e precisão.  
+    Pode causar grandes danos com ataques furtivos, dominar perícias e infiltrar-se onde outros não conseguem.  
+    Seus arquétipos variam entre furtividade pura, assassinato e o uso de magia sutil.
+  </notes>
+</class>

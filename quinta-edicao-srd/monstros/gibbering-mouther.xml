@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="gibbering-mouther">
+  <name>Boca Matracante</name>
+  <meta>Aberração Média, Neutro</meta>
+  <categories>
+    <category>Aberração</category>
+    <category>Médio</category>
+    <category>Neutro</category>
+  </categories>
+  <stats>
+    <armor-class>9</armor-class>
+    <hit-points>67 (9d8 + 27)</hit-points>
+    <speed>3 m, natação 3 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">10 (+0)</attribute>
+    <attribute name="DEX">8 (-1)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <condition-immunities>caído</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 10</senses>
+    <languages>—</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="aberrant-ground">
+      <name>Solo de Aberrações</name>
+      <description> O texto original é:
+
+The ground in a 10-foot radius around the mouther is doughlike difficult terrain. Each creature that starts its turn in that area must succeed on a DC 10 Strength saving throw or have its speed reduced to 0 until the start of its next turn.
+
+A tradução direta para o português do Brasil é:
+
+O chão em um raio de 3 metros ao redor da mãe-de-sede é terreno difícil como massa. Cada criatura que começa sua vez nessa área deve ter sucesso em uma jogada de resistência de Força DC 10 ou ter sua velocidade reduzida a 0 até o início de sua próxima vez. </description>
+    </trait>
+    <trait id="gibbering">
+      <name>Gibelinante</name>
+      <description> O devorador baboula incoerentemente enquanto pode ver qualquer criatura e não está incapacitado. Cada criatura que começa sua vez dentro de 20 pés do devorador e pode ouvir o balbucio deve ter sucesso em um teste de salvação de Sabedoria com DC 10. Em caso de fracasso, a criatura não pode tomar reações até o início da próxima vez e rola um d8 para determinar o que ela faz durante sua vez. Em um 1 a 4, a criatura não faz nada. Em um 5 ou 6, a criatura não toma nenhuma ação ou ação de bonificação e usa toda sua movimentação para se mover em uma direção aleatoriamente determinada. Em um 7 ou 8, a criatura faz um ataque corpo a corpo contra uma criatura dentro do alcance aleatoriamente determinado ou não faz nada se ela não puder fazer tal ataque. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O babuído gibrante faz um ataque de mordida e, se puder, usa sua Espuma Cegante. </description>
+    </action>
+    <action id="bites">
+      <name>Mordidas</name>
+      <description> Ataque Corpo a Corpo com Arma:* +2 para atingir, alcance 1,5 m, um criatura. *Acerto:* 17 (5d6) de dano perfurante. Se o alvo for Médio ou menor, ele deve ter sucesso em uma jogada de resistência de Força com DC 10 ou ser derrubado. Se o alvo for morto por esse dano, é absorvido pelo devorador. </description>
+    </action>
+    <action id="blinding-spittle-recharge-56">
+      <name>Blinding Spittle (Recarga 5-6)
+
+Nota: A tradução foi feita estritamente do texto fornecido, mantendo as tags originais. (Blinding Spittle (Recharge 5–6))</name>
+      <description> O matador cuspe uma bola química em um ponto que ele possa ver dentro de 4,5 metros dele. A bola explode em uma explosão cegante de luz ao impacto. Cada criatura dentro de 1,5 metro da explosão deve fazer um teste de salvação de Destreza com DC 13 ou ficar cega até o final do próximo turno do matador. </description>
+    </action>
+  </actions>
+</monster>

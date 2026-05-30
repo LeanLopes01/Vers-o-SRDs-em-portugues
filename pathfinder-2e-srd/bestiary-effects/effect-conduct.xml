@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-conduct" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Conduta</name>
+  <name-en>Effect: Conduct</name-en>
+  <descricao>
+    <p>O sapo concertista e todos os aliados dentro de 60 pés ganham um dos seguintes três efeitos até o início da próxima rota do sapo concertista: Vermelho Concede um bônus de status de +10 pés às Velocidades. Azul Concede um bônus de status de +1 ao CA (Caixa de Armadura) e em jogos de preservação de Fortitude. Amarelo Os aliados ganham um bônus de status de +1 em jogos de ataque e infligem mais 1d4 de dano sonoro em ataques corpo-a-corpo bem-sucedidos.</p>
+  </descricao>
+</item>

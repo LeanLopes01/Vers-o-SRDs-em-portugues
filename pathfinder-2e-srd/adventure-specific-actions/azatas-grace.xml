@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="azatas-grace" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Benção da Azata</name>
+  <name-en>Azata's Grace</name-en>
+  <descricao>
+    <p>Aspecto celestial Ativar 2 comandos, Interagir Frequência uma vez por dia Efeito O monarca abre um canal para o palácio de Cynosure de Desna e infunde sua alma com a graça dos azatas que dançam e se divertem nele. Ganha 50 pontos de vida adicionais, aumentando tanto seu máximo quanto seu atual pontos de vida, bem como fraqueza 10 ao dano legal. Você também ganha os efeitos do presente, sem gastar o uso diário desse presente. Pode Desligar o efeito. Se você faz isso, libera uma onda de poder caótico na forma de um pulso de luz como um arco-íris, causando que a reliquia lance . Os efeitos dessa lançamento de padrão cintilante não afetam seus aliados.</p>
+  </descricao>
+  <traits>
+    <trait>divine</trait>
+  </traits>
+</item>

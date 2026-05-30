@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<companion id="bear" source="Player's Handbook" type="animal">
+  <name>Urso</name>
+  <category>Ranger/Druid Companion</category>
+  <summary>Um urso poderoso, combatente resistente e protetor.</summary>
+
+  <description>
+    Um urso grande e musculoso, treinado para ser um protetor leal e combatente poderoso em aventuras perigosas.
+  </description>
+
+  <attributes>
+    <size>Large</size>
+    <type>Beast</type>
+    <armor-class>11</armor-class>
+    <hit-points>34</hit-points>
+    <speed unit="ft">40</speed>
+  </attributes>
+
+  <ability-scores>
+    <str>19</str>
+    <dex>10</dex>
+    <con>15</con>
+    <int>2</int>
+    <wis>12</wis>
+    <cha>5</cha>
+  </ability-scores>
+
+  <special-traits>
+    <trait id="keen-smell">
+      <name>Olfato Aguçado</name>
+      <description>O urso tem vantagem em testes de Percepção que dependem de olfato.</description>
+    </trait>
+  </special-traits>
+
+  <actions>
+    <action id="claw">
+      <name>Garra</name>
+      <attack-bonus>+6</attack-bonus>
+      <damage>1d8+4</damage>
+      <damage-type>Cortante</damage-type>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <attack-bonus>+6</attack-bonus>
+      <damage>1d8+4</damage>
+      <damage-type>Perfurante</damage-type>
+    </action>
+  </actions>
+
+  <uses>
+    <use>Ranger - Companheiro Animal</use>
+    <use>Druida - Forma Selvagem</use>
+    <use>Monge - Forma Monástica</use>
+  </uses>
+
+  <notes>
+    Ursos são companheiros de combate resistentes e poderosos, oferecendo proteção e dano consistente. Ideais para enfrentar múltiplos inimigos.
+  </notes>
+</companion>

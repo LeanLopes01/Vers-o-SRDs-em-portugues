@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-stoke-the-fervent" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Inflama o Ardente</name>
+  <name-en>Effect: Stoke the Fervent</name-en>
+  <descricao>
+    <p>Cada aliado que ouve o chamado ganha um bônus de status +1 nas jogadas de ataque, dano e arremesso de salvamento, e sofre uma penalidade de status -1 ao AC. Os aliados afetados devem usar pelo menos uma ação para Acertar em cada rodada, se possível (mesmo que isso signifique atacar um aliado, objeto ou o vazio). A duração da efeito foi definida para a duração média de 2d4 rodadas. Defina a duração correta quando o efeito for adicionado.</p>
+  </descricao>
+</item>

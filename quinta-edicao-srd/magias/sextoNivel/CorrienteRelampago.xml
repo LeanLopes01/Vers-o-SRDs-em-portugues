@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="chain-lightning" source="Player's Handbook">
+  <name>Corrente de Relâmpagos</name>
+  <summary>Um feitiço de 6º nível que lança relâmpago em cadeia.</summary>
+  
+  <metadata>
+    <level>6</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>150 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a bit of fur; a piece of amber, glass, or a crystal rod; and three silver pins)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Um relâmpago dispara de um ponto no alcance e atinge um alvo que você escolher. Cada alvo em um raio de 30 pés toma dano de trovejante. A descarga salta para criaturas adicionais.</description>
+
+  <notes>
+    <note>Dano em cadeia</note>
+  </notes>
+</spell>

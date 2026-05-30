@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="wand-of-fireballs" source="Livro do Jogador">
+  <name>Varinha de Bolas de Fogo</name>
+  <summary>Varinha, rara (requer sintonização com um conjurador)</summary>
+  <metadata>
+    <category>Varinha (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Varinha, rara (requer sintonização com um conjurador)
+Esta varinha tem 7 cargas. Enquanto estiver segurando o, você pode usar uma ação para gastar 1 ou mais de suas cargas para lançar a bola mágica de fogo (CD de resistência 15) dele. Por 1 carga, você conjura a versão de 3º nível da magia. Você pode aumentar o nível do espaço de feitiço em um para cada carga adicional gasta.
+A varinha recupera 1d6 + 1 carga gasta diariamente ao amanhecer. Se você gastar a última carga da varinha, jogue um d20. Com um 1, a varinha se transforma em cinzas e é destruída.</description>
+</item>

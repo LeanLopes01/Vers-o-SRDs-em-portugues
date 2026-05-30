@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<race id="human" source="Core">
+  <name>Humano</name>
+  <summary>Humanos são versáteis e ambiciosos.</summary>
+  <metadata>
+    <size>Medium</size>
+    <speed unit="ft">30</speed>
+    <alignment>Any</alignment>
+    <age>Adult at 18, lifespan ~80 years</age>
+    <average-height>5'4\"–6'2\"</average-height>
+    <average-weight>120–220 lb</average-weight>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <appearance>
+    <description>Humanos têm grande diversidade em aparência, cor de pele, cabelos e altura.</description>
+  </appearance>
+
+  <languages>
+    <language>Common</language>
+    <language>One extra language</language>
+  </languages>
+
+  <ability_scores>
+    <!-- Versão variante pode distribuir +1 em todas ou escolher +2/+1 -->
+    <ability name="STR" mod="1"/>
+    <ability name="DEX" mod="1"/>
+    <ability name="CON" mod="1"/>
+    <ability name="INT" mod="1"/>
+    <ability name="WIS" mod="1"/>
+    <ability name="CHA" mod="1"/>
+  </ability_scores>
+
+  <traits>
+    <trait id="versatility">
+      <name>Versatility</name>
+      <description>Humanos ganham +1 em todos os scores de habilidade (ou outra variação).</description>
+    </trait>
+  </traits>
+
+  <features>
+    <feature id="bonus-skill">
+      <name>Bonus Skill</name>
+      <description>Recebe proficiência em uma perícia adicional à escolha.</description>
+    </feature>
+  </features>
+</race>

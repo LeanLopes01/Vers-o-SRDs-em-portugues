@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="disintegrate" source="Player's Handbook">
+  <name>Desintegração</name>
+  <summary>Um feitiço que converte uma criatura ou objeto em pó.</summary>
+  
+  <metadata>
+    <level>6</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a lodestone and a pinch of dust)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Um raio fino de brilho escorrião-azul apontando de seu dedo em direção a um alvo que você possa ver dentro do alcance. A criatura deve fazer uma salvaguarda de Destreza. Uma criatura sofre 10d8 de dano de força se falhar na salvaguarda. Se isto reduzir a criatura a 0 pontos de vida, ela é desintegrada.</description>
+
+  <notes>
+    <note>Feitiço de dano massivo</note>
+    <note>Pode desintegrar completamente uma criatura</note>
+    <note>Dano de força puro</note>
+  </notes>
+</spell>

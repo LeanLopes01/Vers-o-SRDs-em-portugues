@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="giant-shark">
+  <name>Shark Gigante</name>
+  <meta>Fera Enorme, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Enorme</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>13 (armadura natural)</armor-class>
+    <hit-points>126 (11d12 + 55)</hit-points>
+    <speed>0 m, natação 15 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">23 (+6)</attribute>
+    <attribute name="DEX">11 (+0)</attribute>
+    <attribute name="CON">21 (+5)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">5 (-3)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +3</skills>
+    <senses>percepção cega 18 m, Percepção Passiva 13</senses>
+    <languages>—</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="blood-frenzy">
+      <name>Fúria Sanguinária</name>
+      <description> O tubarão tem vantagem em ataques corpo a corpo contra qualquer criatura que não tenha todos os seus pontos de vida. </description>
+    </trait>
+    <trait id="water-breathing">
+      <name>Respiração Aquática</name>
+      <description> O tubarão pode respirar apenas sob água. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +9 para atingir, alcance 1,5 m, um alvo. Acerto: 22 (3d10 + 6) de dano perfurante. </description>
+    </action>
+  </actions>
+</creature>

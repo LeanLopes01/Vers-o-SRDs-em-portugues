@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-stink-sap" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Suor Azedo</name>
+  <name-en>Effect: Stink Sap</name-en>
+  <descricao>
+    <p>Criaturas e seu equipamento recobertos pela resina têm um cheiro horroroso. Criaturas na aura devem realizar uma tentativa de salvação. Em caso de fracasso, a criatura fica Envenenada 1, e em caso de falha crítica, a criatura também está Atordoada 1. Durante que estiver dentro da aura, a criatura sofre uma penalidade circunstancial de -2 nas tentativas de salvação para se recuperar do estado envenenado. Uma criatura que conseguir sua salvação é imune à resina de cheiro por 1 minuto. As criaturas não realizam nenhuma tentativa de salvação contra esse efeito em modo de exploração e não ficam temporariamente imunes, mas as criaturas com resina de cheiro nelas devem realizar uma rolagem contra sua própria aura quando rolarem a iniciativa no modo de encontro. A resina se dissipará após 10 horas; gastar 10 minutos limpando o sapo da resina com sabão e água reduz a duração por 1 hora.</p>
+  </descricao>
+</item>

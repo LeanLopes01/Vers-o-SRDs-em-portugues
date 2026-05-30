@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-inextinguishable-aura" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Áurea Imune ao Extinção</name>
+  <name-en>Effect: Inextinguishable Aura</name-en>
+  <descricao>
+    <p>Quando você tenta um verificação plana para terminar o dano de fogo persistente, ele deve rolar duas vezes e tomar o pior resultado.</p>
+  </descricao>
+</item>

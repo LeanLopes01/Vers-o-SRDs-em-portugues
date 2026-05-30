@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="sorcerer" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Feiticeiro</name>
+  <name-en>Sorcerer</name-en>
+  <summary>Você não escolheu se tornar um lançador de feitiços - você nasceu assim. Há magia em seu sangue, seja uma divindade que tenha tocado em algum dos seus antepassados, ou algum ancestral ter tido contatos com criaturas primais, ou ainda, algum ritual oculto poderoso influenciou sua linhagem. A reflexão e o estudo permitem-lhe refinar suas habilidades mágicas inerentes e desbloquear novas, mais potentes capacidades. O poder em seu sangue traz um risco, contudo, e você enfrenta constantemente a escol</summary>
+  <metadata>
+    <hp-por-nivel>6</hp-por-nivel>
+    <key-abilities>
+      <ability>CAR</ability>
+    </key-abilities>
+    <saving-throws>
+      <save name="Fortitude" proficiency="treinado"/>
+      <save name="Reflexo" proficiency="treinado"/>
+      <save name="Vontade" proficiency="especialista"/>
+    </saving-throws>
+    <perception proficiency="treinado"/>
+    <armor-proficiencies>
+      <armor name="Armadura Pesada" proficiency="sem-treinamento"/>
+      <armor name="Armadura Leve" proficiency="sem-treinamento"/>
+      <armor name="Armadura Média" proficiency="sem-treinamento"/>
+      <armor name="Sem Armadura" proficiency="treinado"/>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon name="Armas Avançadas" proficiency="sem-treinamento"/>
+      <weapon name="Armas Marciais" proficiency="sem-treinamento"/>
+      <weapon name="Armas Simples" proficiency="treinado"/>
+      <weapon name="Desarmado" proficiency="treinado"/>
+    </weapon-proficiencies>
+    <trained-skills additional="2"/>
+    <spellcasting proficiency="treinado"/>
+  </metadata>
+  <descricao>
+    <p>Você não escolheu se tornar um lançador de feitiços - você nasceu assim. Há magia em seu sangue, seja uma divindade que tenha tocado em algum dos seus antepassados, ou algum ancestral ter tido contatos com criaturas primais, ou ainda, algum ritual oculto poderoso influenciou sua linhagem. A reflexão e o estudo permitem-lhe refinar suas habilidades mágicas inerentes e desbloquear novas, mais potentes capacidades. O poder em seu sangue traz um risco, contudo, e você enfrenta constantemente a escolha de se tornar ou não um lançador de feitiços hábil.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Spell Repertoire">
+      <name>Repertório Mágico</name>
+      <name-en>Spell Repertoire</name-en>
+    </feature>
+    <feature level="1" uuid="Sorcerous Potency">
+      <name>Poder Arcanista</name>
+      <name-en>Sorcerous Potency</name-en>
+    </feature>
+    <feature level="1" uuid="Sorcerer Spellcasting">
+      <name>Encantamento de Magia do Feiticeiro</name>
+      <name-en>Sorcerer Spellcasting</name-en>
+    </feature>
+    <feature level="1" uuid="Bloodline">
+      <name>Linha Sanguínea</name>
+      <name-en>Bloodline</name-en>
+    </feature>
+    <feature level="1" uuid="Bloodline Spells">
+      <name>Linha Sanguínea (de Árvore de Poder)</name>
+      <name-en>Bloodline Spells</name-en>
+    </feature>
+    <feature level="3" uuid="Signature Spells">
+      <name>Feitiços de Cunho</name>
+      <name-en>Signature Spells</name-en>
+    </feature>
+    <feature level="5" uuid="Magical Fortitude">
+      <name>Resistência Mágica</name>
+      <name-en>Magical Fortitude</name-en>
+    </feature>
+    <feature level="7" uuid="Expert Spellcaster">
+      <name>Feiticeiro Especialista</name>
+      <name-en>Expert Spellcaster</name-en>
+    </feature>
+    <feature level="9" uuid="Reflex Expertise">
+      <name>Habilidades de Experto - Reflexos</name>
+      <name-en>Reflex Expertise</name-en>
+    </feature>
+    <feature level="11" uuid="Perception Expertise">
+      <name>Experiência na Percepção</name>
+      <name-en>Perception Expertise</name-en>
+    </feature>
+    <feature level="11" uuid="Weapon Expertise">
+      <name>Especialista de Armas</name>
+      <name-en>Weapon Expertise</name-en>
+    </feature>
+    <feature level="13" uuid="Weapon Specialization">
+      <name>Especialização de Arma</name>
+      <name-en>Weapon Specialization</name-en>
+    </feature>
+    <feature level="13" uuid="Defensive Robes">
+      <name>Vestimenta Defensiva</name>
+      <name-en>Defensive Robes</name-en>
+    </feature>
+    <feature level="15" uuid="Master Spellcaster">
+      <name>Mestre dos Feitiços</name>
+      <name-en>Master Spellcaster</name-en>
+    </feature>
+    <feature level="17" uuid="Majestic Will">
+      <name>Vontade Majestosa</name>
+      <name-en>Majestic Will</name-en>
+    </feature>
+    <feature level="19" uuid="Bloodline Paragon">
+      <name>Linha Sanguínea Parágonica</name>
+      <name-en>Bloodline Paragon</name-en>
+    </feature>
+    <feature level="19" uuid="Legendary Spellcaster">
+      <name>Castaçoe Lendário</name>
+      <name-en>Legendary Spellcaster</name-en>
+    </feature>
+  </features>
+  <feat-levels>
+    <feat-type type="ancestry" levels="1,5,9,13,17"/>
+    <feat-type type="class" levels="2,4,6,8,10,12,14,16,18,20"/>
+    <feat-type type="general" levels="3,7,11,15,19"/>
+    <feat-type type="skill" levels="2,4,6,8,10,12,14,16,18,20"/>
+  </feat-levels>
+  <skill-increase-levels>3,5,7,9,11,13,15,17,19</skill-increase-levels>
+  <publication>Pathfinder Player Core 2</publication>
+</class>

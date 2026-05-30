@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="boots-of-striding-and-springing" source="Livro do Jogador">
+  <name>Botas de avanço e salto</name>
+  <summary>Item maravilhoso, incomum (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (requer sintonização)
+Enquanto você usar essas botas, seu deslocamento de caminhada se tornará 9 metros, a menos que seu deslocamento de caminhada seja maior, e seu deslocamento não será reduzido se você estiver sobrecarregado ou usando armadura pesada. Além disso, você pode pular três vezes a distância normal, embora não possa pular mais longe do que o movimento restante permitiria.</description>
+</item>

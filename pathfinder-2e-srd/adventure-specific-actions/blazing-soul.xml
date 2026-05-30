@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="blazing-soul" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Alma Enchimada</name>
+  <name-en>Blazing Soul</name-en>
+  <descricao>
+    <p>Descrição do item:
+Aspecto fogo: O magia de fogo enche o seu corpo e alma, protegendo-o das chamas menores e permitindo que ele desencadeie até os pequenos espalhos em infernos poderosos. Você ganha resistência ao fogo 10. A primeira vez por hora que você for alvo de um efeito de fogo que causaria dano, você recupera [] Hit Points por grau do contração do efeito, além do dano que você toma. Ativar r (concentrate) Desencadear Um criatura dentro de 60 pés é crítico atingida ou falha crítica em um lançamento salva contra um efeito de fogo e não é reduzido a 0 Hit Points Efeito As chamas rugem a partir da criatura que desencadeou, causando [] dano a todas as criaturas no centro dela, incluindo essa criatura. Você não é afetado pela ativação, embora seus aliados sejam afetados. Se esse dano reduz a criatura que desencadeou a 0 Hit Points, ela é reduzida a uma pó fina, mas sua roupa permanece. Não pode usar essa ativação novamente por [[/r 1d4 #Recharge Blazing Soul]] rodadas.</p>
+  </descricao>
+  <traits>
+    <trait>fire</trait>
+  </traits>
+</item>

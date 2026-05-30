@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-consume-memories" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Consumir Memórias</name>
+  <name-en>Effect: Consume Memories</name-en>
+  <descricao>
+    <p>Vordakai ganha um bônus de status (+1) em todos os controles de habilidades durante 1 minuto, resultado das memórias consumidas.</p>
+  </descricao>
+</item>

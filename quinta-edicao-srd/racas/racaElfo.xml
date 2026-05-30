@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<race id="elf" source="Core">
+    <name>Elfo</name>
+    <summary>Elfos são graciosos, imortais e ligados à natureza e magia.</summary>
+    <metadata>
+      <size>Medium</size>
+      <speed unit="ft">30</speed>
+      <alignment>Tend to be chaotic good or neutral</alignment>
+      <age>Adult at 100, lifespan 750+ years</age>
+      <average-height>5'0\"–6'0\"</average-height>
+      <average-weight>100–145 lb</average-weight>
+      <origem>Livro do Jogador</origem>
+    </metadata>
+
+    <appearance>
+      <description>Orelhas pontiagudas, aspecto esguio e traços finos.</description>
+    </appearance>
+
+    <languages>
+      <language>Common</language>
+      <language>Elvish</language>
+    </languages>
+
+    <ability_scores>
+      <ability name="DEX" mod="2"/>
+    </ability_scores>
+
+    <proficiencies>
+      <skill>Perception</skill>
+      <weapon>Longsword</weapon>
+      <weapon>Shortsword</weapon>
+      <weapon>Longbow</weapon>
+    </proficiencies>
+
+    <traits>
+      <trait id="darkvision">
+        <name>Darkvision</name>
+        <description>Você consegue enxergar no escuro até 60 pés.</description>
+        <mechanics>
+          <range unit="ft">60</range>
+        </mechanics>
+      </trait>
+
+      <trait id="fey-ancestry">
+        <name>Fey Ancestry</name>
+        <description>Vantagem em testes contra ser enfeitiçado e resistência a sono mágico.</description>
+      </trait>
+
+      <trait id="tranquility">
+        <name>Trance</name>
+        <description>Elfos meditam profundamente por 4 horas em vez de dormir.</description>
+      </trait>
+    </traits>
+
+    <subraces>
+      <subrace id="high-elf">
+        <name>High Elf</name>
+        <summary>Sub-raça com inclinação arcana.</summary>
+        <ability_scores>
+          <ability name="INT" mod="1"/>
+        </ability_scores>
+        <features>
+          <feature id="cantrip">
+            <name>Cantrip</name>
+            <description>Você conhece um cantrip à sua escolha do conjurador arcano.</description>
+            <usage>
+              <type>At-will</type>
+            </usage>
+          </feature>
+        </features>
+      </subrace>
+
+      <subrace id="wood-elf">
+        <name>Wood Elf</name>
+        <ability_scores>
+          <ability name="WIS" mod="1"/>
+        </ability_scores>
+        <features>
+          <feature id="fleet-of-foot">
+            <name>Fleet of Foot</name>
+            <description>Seu deslocamento base aumenta em 5 pés.</description>
+            <mechanics>
+              <speed_bonus unit="ft">5</speed_bonus>
+            </mechanics>
+          </feature>
+        </features>
+      </subrace>
+    </subraces>
+</race>

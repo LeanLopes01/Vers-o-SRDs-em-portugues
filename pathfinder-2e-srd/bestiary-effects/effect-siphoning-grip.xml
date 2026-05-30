@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-siphoning-grip" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Coroa Sonegadora</name>
+  <name-en>Effect: Siphoning Grip</name-en>
+  <descricao>
+    <p>Você ganha pontos de dano temporários.</p>
+  </descricao>
+</item>

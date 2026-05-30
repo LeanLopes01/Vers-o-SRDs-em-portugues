@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-disturbing-vision" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Visão Despertadora</name>
+  <name-en>Effect: Disturbing Vision</name-en>
+  <descricao>
+    <p>As visões duram [[/gmr 1d4#rodadas]]{1d4 rodadas}. Durante esse tempo, todos os criaturas maus na área ganham um bônus de status de +1 em todas as verificações.</p>
+  </descricao>
+</item>

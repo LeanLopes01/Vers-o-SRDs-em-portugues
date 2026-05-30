@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="bone-devil">
+  <name>Demônio de Ossos</name>
+  <meta>Corruptor (Devil) Grande, Leal e Mau</meta>
+  <categories>
+    <category>Grande</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>19 (armadura natural)</armor-class>
+    <hit-points>142 (15d10 + 60)</hit-points>
+    <speed>12 m, voo 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">16 (+3)</attribute>
+    <attribute name="CON">18 (+4)</attribute>
+    <attribute name="INT">13 (+1)</attribute>
+    <attribute name="WIS">14 (+2)</attribute>
+    <attribute name="CHA">16 (+3)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Int +5, Sab +6, Car +7</saving-throws>
+    <skills>Enganação +7, Intuição +6</skills>
+    <damage-resistances>frio; concussão, perfuração, e corte de ataques não-mágicos que aren’t de prata</damage-resistances>
+    <damage-immunities>fogo, veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão no escuro 36 m, Percepção Passiva 12</senses>
+    <languages>Infernal, telepatia 36 m</languages>
+    <challenge>9 (5.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="devils-sight">
+      <name>Visão do Diabo</name>
+      <description> Magia não interfere com a visão noturna do demônio. </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O diabo tem vantagem em lançamentos de dados para evitar feitiços e outros efeitos mágicos. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O diabo faz três ataques: dois com suas garras e um com sua picada. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +8 para atingir, alcance 3 m, um alvo. Acerto: 8 (1d8 + 4) de dano cortante. </description>
+    </action>
+    <action id="sting">
+      <name>Agulha</name>
+      <description> Ataque Corpo a Corpo com Arma:* +8 para atingir, alcance 3 m, um alvo. *Acerto:* 13 (2d8 + 4) de dano perfurante mais 17 (5d6) de dano por veneno, e o alvo deve ter sucesso em uma jogada de salvação de Constituição DC 14 ou ficar envenenado por 1 minuto. O alvo pode repetir a jogada de salvação ao final de cada uma de suas rodadas, encerrando o efeito sobre si mesmo com um sucesso. </description>
+    </action>
+  </actions>
+</monster>

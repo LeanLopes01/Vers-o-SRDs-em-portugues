@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="alchemy" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Aristocracia da Alquimia</name>
+  <name-en>Alchemy</name-en>
+  <descricao>
+    <p>Entende as reações entre todos os tipos de reagentes e pode criar itens químicos para atender às suas necessidades. Pode fazer isso usando reagentes normais e a atividade Artesanato, ou pode usar substâncias preparadas especialmente que permitem que você crie itens temporários rapidamente e sem custo algum. Com o tempo, pode criar cada vez mais itens químicos gratuitamente, e uma vez que cada um deles se torna cada vez mais poderoso, seu poder aumenta dramaticamente, deixando para trás aqueles que não entendem sua estranha ciência. Ganha a Feat, e pode identificar automaticamente itens químicos que você tem o formulário.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

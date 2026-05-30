@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-witchflame-failure" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fogo da Feiticeira (Falha)</name>
+  <name-en>Effect: Witchflame (Failure)</name-en>
+  <descricao>
+    <p>A criatura adquire fraqueza 5 contra fogo.</p>
+  </descricao>
+</item>

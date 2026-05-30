@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-harness-wickedness" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Armadilha da Maldade</name>
+  <name-en>Effect: Harness Wickedness</name-en>
+  <descricao>
+    <p>Seus ataques causam um dano adicional num dado e ganham o traço inominável (unholy). Você também ganha 10 pontos de vida temporários, um bônus de +5 pés a sua Velocidade e fraqueza 5 ao sagrado.</p>
+  </descricao>
+</item>

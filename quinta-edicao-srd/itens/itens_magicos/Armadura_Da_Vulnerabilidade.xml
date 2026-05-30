@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="armor-of-vulnerability" source="Livro do Jogador">
+  <name>Armadura da Vulnerabilidade</name>
+  <summary>Armadura (placa), rara (requer sintonização)</summary>
+  <metadata>
+    <category>Armor (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Armadura (placa), rara (requer sintonização)
+Enquanto estiver usando esta armadura, você terá resistência a um dos seguintes tipos de dano: concussão, perfurante ou cortante. O Mestre escolhe o tipo ou determina-o aleatoriamente.
+***Maldição.*** Esta armadura é amaldiçoada, um fato que só é revelado quando um feitiço de identificação é lançado na armadura ou quando você se sintoniza com ela. Sintonizar-se com a armadura amaldiçoa você até que você seja alvo do feitiço remover maldição ou magia semelhante; remover a armadura não acaba com a maldição. Enquanto amaldiçoado, você tem vulnerabilidade a dois dos três tipos de dano associados à armadura (não aquele ao qual ela concede resistência).</description>
+</item>

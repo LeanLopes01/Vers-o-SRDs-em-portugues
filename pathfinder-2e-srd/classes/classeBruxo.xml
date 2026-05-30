@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8'?>
+<class id="witch" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Bruxo</name>
+  <name-en>Witch</name-en>
+  <summary>Comandam poderoso feitiçaria, não através de estudo ou devoto, mas como agente para um patrocinador sobrenatural que mesmo você não entende completamente. Este entidade pode ser uma divindade dissimulada, uma potência fada, um espírito antigo, ou qualquer outra poderosa ser supra-natural — mas sua natureza é provavelmente tão grande o mistério para você quanto o é aos outros. Por meio de um familiar especial, seu patrocinador concede-lhe feitiços versáteis e hexes poderosos para usar à sua conve</summary>
+
+  <metadata>
+    <hp-por-nivel>6</hp-por-nivel>
+    <key-abilities>
+      <ability>INT</ability>
+    </key-abilities>
+    <saving-throws>
+      <save name='Fortitude' proficiency='treinado' />
+      <save name='Reflexo' proficiency='treinado' />
+      <save name='Vontade' proficiency='especialista' />
+    </saving-throws>
+    <perception proficiency='treinado' />
+    <armor-proficiencies>
+      <armor name='Armadura Pesada' proficiency='sem-treinamento' />
+      <armor name='Armadura Leve' proficiency='sem-treinamento' />
+      <armor name='Armadura Média' proficiency='sem-treinamento' />
+      <armor name='Sem Armadura' proficiency='treinado' />
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon name='Armas Avançadas' proficiency='sem-treinamento' />
+      <weapon name='Armas Marciais' proficiency='sem-treinamento' />
+      <weapon name='Armas Simples' proficiency='treinado' />
+      <weapon name='Desarmado' proficiency='treinado' />
+    </weapon-proficiencies>
+    <trained-skills additional='3' />
+    <spellcasting proficiency='treinado' />
+  </metadata>
+
+  <descricao>
+    <p>Comandam poderoso feitiçaria, não através de estudo ou devoto, mas como agente para um patrocinador sobrenatural que mesmo você não entende completamente. Este entidade pode ser uma divindade dissimulada, uma potência fada, um espírito antigo, ou qualquer outra poderosa ser supra-natural — mas sua natureza é provavelmente tão grande o mistério para você quanto o é aos outros. Por meio de um familiar especial, seu patrocinador concede-lhe feitiços versáteis e hexes poderosos para usar à sua conveniência, embora você nunca esteja certo se está apenas servindo ao plano maior do seu patrocinador. Feiticeiro</p>
+  </descricao>
+
+  <features>
+    <feature level='1' uuid='Witch Spellcasting'>
+      <name>Feitiçaria da Magia.</name>
+      <name-en>Witch Spellcasting</name-en>
+    </feature>
+    <feature level='1' uuid='Familiar (Witch)'>
+      <name>Animal amigável (feitiçaria)</name>
+      <name-en>Familiar (Witch)</name-en>
+    </feature>
+    <feature level='1' uuid='Hex Spells'>
+      <name>Magias da Árvore</name>
+      <name-en>Hexes</name-en>
+    </feature>
+    <feature level='1' uuid='Patron'>
+      <name>Bisbilhotice</name>
+      <name-en>Patron</name-en>
+    </feature>
+    <feature level='5' uuid='Magical Fortitude'>
+      <name>Resistência Mágica</name>
+      <name-en>Magical Fortitude</name-en>
+    </feature>
+    <feature level='7' uuid='Expert Spellcaster'>
+      <name>Casta Experto na Feitiçaria</name>
+      <name-en>Expert Spellcaster</name-en>
+    </feature>
+    <feature level='9' uuid='Reflex Expertise'>
+      <name>Espera e Conhecimento</name>
+      <name-en>Reflex Expertise</name-en>
+    </feature>
+    <feature level='11' uuid='Weapon Expertise'>
+      <name>Especialista em Armas</name>
+      <name-en>Weapon Expertise</name-en>
+    </feature>
+    <feature level='11' uuid='Perception Expertise'>
+      <name>Mestre de Percepção</name>
+      <name-en>Perception Expertise</name-en>
+    </feature>
+    <feature level='13' uuid='Defensive Robes'>
+      <name>Vestimentas Defensivas</name>
+      <name-en>Defensive Robes</name-en>
+    </feature>
+    <feature level='13' uuid='Weapon Specialization'>
+      <name>Especialização em Arma</name>
+      <name-en>Weapon Specialization</name-en>
+    </feature>
+    <feature level='15' uuid='Master Spellcaster'>
+      <name>Mestre Feiticeiro</name>
+      <name-en>Master Spellcaster</name-en>
+    </feature>
+    <feature level='17' uuid='Will of the Pupil'>
+      <name>Volta à Verdade</name>
+      <name-en>Will of the Pupil</name-en>
+    </feature>
+    <feature level='19' uuid='Legendary Spellcaster'>
+      <name>Feiticeiro Lendário</name>
+      <name-en>Legendary Spellcaster</name-en>
+    </feature>
+    <feature level='19' uuid='Patron's Gift'>
+      <name>Dom de Patrona</name>
+      <name-en>Patron's Gift</name-en>
+    </feature>
+  </features>
+
+  <feat-levels>
+    <feat-type type='ancestry' levels='1,5,9,13,17' />
+    <feat-type type='class' levels='2,4,6,8,10,12,14,16,18,20' />
+    <feat-type type='general' levels='3,7,11,15,19' />
+    <feat-type type='skill' levels='2,4,6,8,10,12,14,16,18,20' />
+  </feat-levels>
+
+  <skill-increase-levels>3,5,7,9,11,13,15,17,19</skill-increase-levels>
+
+  <publication>Pathfinder Player Core</publication>
+</class>

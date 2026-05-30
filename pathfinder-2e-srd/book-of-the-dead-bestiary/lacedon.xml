@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="lacedon" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Lacedon</name>
+  <name-en>Lacedon</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>amphibious</trait>
+    <trait>chaotic</trait>
+    <trait>evil</trait>
+    <trait>ghoul</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

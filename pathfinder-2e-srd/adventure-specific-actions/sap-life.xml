@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="sap-life" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Vida Sanguínea (feat)</name>
+  <name-en>Sap Life</name-en>
+  <descricao>
+    <p>Como alguns mortos-vivos têm fome de vida, você sente o desejo de extrair vitalidade dos vivos. Faça um Ataque Desarmado contra um inimigo. Se acertar, inflige dano e restaure pontos de vida para si mesmo.</p>
+  </descricao>
+  <traits>
+    <trait>occult</trait>
+    <trait>void</trait>
+  </traits>
+</item>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="block-of-incense" source="Livro do Jogador">
+  <name>Bloco de incenso</name>
+  <summary>Um bloco de incenso, normalmente encontrado na mochila de um padre.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>0</weight>
+    <cost>0 cp</cost>
+  </metadata>
+  <description>Um bloco de incenso, normalmente encontrado na mochila de um padre.</description>
+</item>

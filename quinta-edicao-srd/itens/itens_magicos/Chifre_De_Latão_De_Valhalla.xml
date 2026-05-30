@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="horn-of-valhalla-brass" source="Livro do Jogador">
+  <name>Chifre de Latão de Valhalla</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Você pode usar uma ação para tocar esta buzina. Em resposta, 3d4 + 3 espíritos guerreiros do Valhalla aparecem a até 18 metros de você. Eles usam as estatísticas de um berserker. Eles retornam para Valhalla após 1 hora ou quando caem para 0 pontos de vida. Depois de usar a buzina, ela não poderá ser usada novamente antes de 7 dias.
+Se você tocar a buzina sem ter proficiência com todas as armas simples, os furiosos invocados atacarão você. Se você atender aos requisitos, eles serão amigáveis ​​com você e seus companheiros e seguirão seus comandos.</description>
+</item>

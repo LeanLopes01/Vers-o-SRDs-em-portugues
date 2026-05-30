@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="spellguard-shield" source="Livro do Jogador">
+  <name>Escudo de Guarda Mágica</name>
+  <summary>Armadura (escudo), muito rara (requer sintonização)</summary>
+  <metadata>
+    <category>Armadura (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Armadura (escudo), muito rara (requer sintonização)
+Enquanto este escudo é seguro, você tem vantagem em testes de resistência contra magias e outros efeitos mágicos, e ataques de magia têm desvantagens contra você.</description>
+</item>

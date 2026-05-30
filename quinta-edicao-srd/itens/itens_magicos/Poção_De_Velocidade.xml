@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-speed" source="Livro do Jogador">
+  <name>Poção de Velocidade</name>
+  <summary>Poção, muito rara</summary>
+  <metadata>
+    <category>Poção (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Poção, muito rara
+Ao beber esta poção, você ganha o efeito do feitiço hidratante por 1 minuto (sem necessidade de concentração). O fluido amarelo da poção é listrado de preto e gira sozinho.</description>
+</item>

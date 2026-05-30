@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="life-everlasting" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Eterno Viver</name>
+  <name-en>Life Everlasting</name-en>
+  <descricao>
+    <p>Aspecto da vida Ativar 2 (concentrar) Frequência uma vez por dia Efeito Montanhas de energia vital surge em seu entorno. Por um minuto, você emite energia vital centrada nele. Ao final de sua ação, você e criaturas aliadas vivas na área recuperam ] Pontos de Vida. Se você ou uma criatura aliada morreria devido a valor aumentado, pode Desligar a ativação como ação gratuita para evitar a morte; se fizer isso, o seu valor de morte não aumenta.</p>
+  </descricao>
+  <traits>
+    <trait>healing</trait>
+    <trait>vitality</trait>
+  </traits>
+</item>

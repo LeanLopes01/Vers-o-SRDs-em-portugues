@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="basilisk">
+  <name>Basilisco</name>
+  <meta>Monstruosidade Média, imparcial</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura natural)</armor-class>
+    <hit-points>52 (8d8 + 16)</hit-points>
+    <speed>6 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">8 (-1)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">8 (-1)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+  <details>
+    <senses>visão no escuro 18 m, Percepção Passiva 9</senses>
+    <languages>—</languages>
+    <challenge>3 (700 XP)</challenge>
+  </details>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 10 (2d6 + 3) de dano perfurante mais 7 (2d6) de dano por veneno. </description>
+    </action>
+  </actions>
+</monster>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="necklace-of-adaptation" source="Livro do Jogador">
+  <name>Colar de Adaptação</name>
+  <summary>Item maravilhoso, incomum (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (requer sintonização)
+Ao usar este colar, você pode respirar normalmente em qualquer ambiente e tem vantagem em testes de resistência feitos contra gases e vapores nocivos (como efeitos de nuvens mortas e nuvens fedorentas, venenos inalados e sopros de alguns dragões).</description>
+</item>

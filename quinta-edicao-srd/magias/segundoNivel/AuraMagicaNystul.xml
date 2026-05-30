@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="nystuls-magic-aura" source="Player's Handbook">
+  <name>Aura Mágica de Nystul</name>
+  <summary>Um feitiço de 2º nível que mascara a aura mágica de um objeto.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>24 hours</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você toca um objeto. Por 24 horas, a aura mágica do objeto é mascarada. Qualquer um que usar Detectar Magia receberá informações falsas sobre a aura.</description>
+
+  <notes>
+    <note>Duração: 24 horas</note>
+  </notes>
+</spell>

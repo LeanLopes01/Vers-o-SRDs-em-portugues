@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="dancing-sword" source="Livro do Jogador">
+  <name>Espada Dançante</name>
+  <summary>Arma (qualquer espada), muito rara (requer sintonização)</summary>
+  <metadata>
+    <category>Weapon (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Arma (qualquer espada), muito rara (requer sintonização)
+Você pode usar uma ação bônus para lançar esta espada mágica no ar e falar a palavra de comando. Ao fazer isso, a espada começa a pairar, voa até 9 metros e ataca uma criatura de sua escolha a até 1,5 metros dela. A espada usa sua jogada de ataque e modificador de pontuação de habilidade para jogadas de dano.
+Enquanto a espada paira, você pode usar uma ação bônus para fazê-la voar até 9 metros para outro local a até 9 metros de você. Como parte da mesma ação bônus, você pode fazer com que a espada ataque uma criatura a até 1,5 metro dela.
+Após a espada flutuante atacar pela quarta vez, ela voa até 9 metros e tenta retornar para sua mão. Se você não tiver a mão livre, ela cairá no chão aos seus pés. Se a espada não tiver um caminho desobstruído até você, ela se moverá o mais próximo possível de você e cairá no chão. Ele também para de pairar se você segurá-lo ou se afastar mais de 9 metros dele.</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-pyres-mercy" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: A Morte da Chama.</name>
+  <name-en>Effect: Pyre's Mercy</name-en>
+  <descricao>
+    <p>Ganhe fraqueza ao fogo de nível 5 enquanto estiver assustado.</p>
+  </descricao>
+</item>

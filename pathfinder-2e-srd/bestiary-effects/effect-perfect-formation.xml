@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-perfect-formation" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Formação Perfeita</name>
+  <name-en>Effect: Perfect Formation</name-en>
+  <descricao>
+    <p>O batalhão ganha um bônus de item de +2 para AC e um bônus de status de +2 em salvamentos reflexivos.</p>
+  </descricao>
+</item>

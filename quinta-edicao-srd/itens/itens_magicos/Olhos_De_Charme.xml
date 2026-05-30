@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="eyes-of-charming" source="Livro do Jogador">
+  <name>Olhos de Charme</name>
+  <summary>Item maravilhoso, incomum (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (solicite sintonização)
+Essas lentes de cristal se ajustam aos olhos. Eles têm 3 cobranças. Enquanto estiver usando-os, você pode gastar 1 carga como uma ação para lançar a magia encantar pessoa (CD de resistência 13) em um humanóide a até 9 metros de você, desde que você e o alvo possam se ver. As lentes recuperam todas as cargas gastas diariamente ao amanhecer.</description>
+</item>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="wrathful-smite" source="Player's Handbook">
+  <name>Destruição Colérica</name>
+  <summary>Um feitiço de 1º nível que potencializa seu ataque com ira divina.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Evocation</school>
+    <casting-time>1 bonus action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Paladin</class>
+    </classes>
+  </metadata>
+
+  <description>Seu próximo ataque de arma neste turno é infundido com ira. Se o alvo falhar em um teste de Sabedoria CD contra sua CD de salvamento, ele recebe 1d6 de dano extra psíquico e tem desvantagem em ataques contra você até o final do seu próximo turno.</description>
+
+  <notes>
+    <note>O dano aumenta quando você ganha níveis de Paladino</note>
+  </notes>
+</spell>

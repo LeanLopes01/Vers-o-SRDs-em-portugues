@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="healing-kit" source="Livro do Jogador">
+  <name>Kit de Primeiros Socorros</name>
+  <summary>Suprimentos para curar ferimentos.</summary>
+  
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>3</weight>
+    <cost>5 gp</cost>
+    <rarity>Comum</rarity>
+    <uses>10</uses>
+  </metadata>
+
+  <description>Um kit com ataduras, unguentos e ferramentas para curar ferimentos, com 10 usos.</description>
+</item>

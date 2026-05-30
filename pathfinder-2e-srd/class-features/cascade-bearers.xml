@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="cascade-bearers" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Cascade Bearers</name>
+  <name-en>Cascade Bearers</name-en>
+  <descricao>
+    <p>Cascade Bearers spend considerable time studying the qualities of magic itself as they seek to advance magical theory. They prize imagination and often bring a sense of playful curiosity to what would otherwise be intense inquiries at the borders of known magic. Of all the branches, these students are most likely to become teachers and to continue their research after graduation. In fact, some Cascade Bearers never leave the Magaambya, whether or not they attain an official teaching or research post. Their coursework draws broadly across the uses of magic, including attacking, protecting, manipulating objects, and seeing through matter.</p>
+    <p>Additional Curriculumcantrips: 1st: , 2nd: 3rd: 4th: 5th: 6th: 7th: , 8th: 9th:</p>
+  </descricao>
+  <traits>
+    <trait>wizard</trait>
+  </traits>
+</item>

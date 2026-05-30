@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="cold-spot" type="hazard" source="Pathfinder 2e" lang="pt-br">
+  <name>Ponto Gelado</name>
+  <name-en>Cold Spot</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>haunt</trait>
+  </traits>
+</item>

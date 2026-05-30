@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="champion-mastery" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Champion Mastery</name>
+  <name-en>Champion Mastery</name-en>
+  <descricao>
+    <p>You've mastered your arsenal of champion techniques and divine spells. Your proficiency ranks for your champion class DC and for divine spell attack rolls and spell DCs increase to master.</p>
+  </descricao>
+  <traits>
+    <trait>champion</trait>
+  </traits>
+</item>

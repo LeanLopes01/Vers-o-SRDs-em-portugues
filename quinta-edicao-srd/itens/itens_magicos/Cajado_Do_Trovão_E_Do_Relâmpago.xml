@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="staff-of-thunder-and-lightning" source="Livro do Jogador">
+  <name>Cajado do Trovão e do Relâmpago</name>
+  <summary>Cajado, muito raro (requer sintonização)</summary>
+  <metadata>
+    <category>Cajado (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Cajado, muito raro (requer sintonização)
+Este cajado pode ser empunhado como um cajado mágico que concede um bônus de +2 nas jogadas de ataque e dano feito com ele. Ele também possui as seguintes propriedades adicionais. Quando uma dessas propriedades é usada, ela não poderá ser usada novamente até o próximo amanhecer.
+***Relâmpago.*** Quando você acerta um ataque corpo a corpo usando o cajado, você pode fazer com que o alvo sofra 2d6 de dano elétrico extra.
+***Trovão.*** Quando você acerta um ataque corpo a corpo usando o cajado, você pode fazer com que o cajado emita um trovão, audível a até 90 metros de distância. O alvo que você atingir deve ser bem sucedido em um teste de resistência da Constituição CD 17 ou ficar atordoado até o final do seu próximo turno.
+***Relâmpago.*** Você pode usar uma ação para fazer com que um raio salte da ponta do cajado em uma linha de 1,5 metro de largura e 36 metros de comprimento. Cada criatura dessa linha deve realizar um teste de resistência de Destreza CD 17, sofrendo 9d6 de dano elétrico se falhar na resistência, ou metade desse dano se obtiver sucesso.
+***Trovão.*** Você pode usar uma ação para fazer com que o cajado emita um trovão ensurdecedor, audível a até 180 metros. Cada criatura a até 18 metros de você (não incluindo você) deve realizar um teste de resistência de Constituição CD 17. Se falhar na resistência, uma criatura sofre 2d6 de dano trovejante e fica surda por 1 minuto. Se obtiver sucesso, a criatura sofre metade do dano e não fica surda.
+***Trovão e Relâmpago.*** Você pode usar uma ação para usar as propriedades Relâmpago e Trovão ao mesmo tempo. Fazer isso não gasta o uso diário dessas propriedades, apenas o uso desta.</description>
+</item>

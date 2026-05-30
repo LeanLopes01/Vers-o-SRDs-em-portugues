@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-commanding-aura" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura Comandante</name>
+  <name-en>Effect: Commanding Aura</name-en>
+  <descricao>
+    <p>Você ganha 8 pontos de dano temporário.</p>
+  </descricao>
+</item>

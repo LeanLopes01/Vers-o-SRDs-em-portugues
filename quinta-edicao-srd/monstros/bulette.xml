@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="bulette">
+  <name>Bulette</name>
+  <meta>Monstruosidade Grande, imparcial</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>94 (9d10 + 45)</hit-points>
+    <speed>12 m, escavação 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">19 (+4)</attribute>
+    <attribute name="DEX">11 (+0)</attribute>
+    <attribute name="CON">21 (+5)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">5 (-3)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +6</skills>
+    <senses>visão no escuro 18 m, sentido sísmico 18 m, Percepção Passiva 16</senses>
+    <languages>—</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="standing-leap">
+      <name>Salto em Pulo</name>
+      <description> O salto longo do bullete pode alcançar até 9 metros e seu salto alto pode alcançar até 4,5 metros, com ou sem partida de corrida. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 30 (4d12 + 4) de dano perfurante. </description>
+    </action>
+    <action id="deadly-leap">
+      <name>Salto Mortal</name>
+      <description> Se o bulette saltar pelo menos 4,5 metros como parte de sua movimentação, ele pode então usar essa ação para pousar nos pés em um espaço que contenha uma ou mais outras criaturas. Cada uma dessas criaturas deve ter sucesso em um teste de salvação de Força ou Destreza (escolha do alvo) com DC 16 ou ser derrubada e levar 14 (3d6 + 4) de dano de concussão mais 14 (3d6 + 4) de dano cortante. Em um teste bem-sucedido, a criatura leva apenas metade do dano, não é derrubada e é empurrada 1,5 metros para fora do espaço do bulette em um espaço vazio da escolha da criatura. Se nenhum espaço vazio estiver dentro de alcance, a criatura em vez disso cai no espaço do bulette. </description>
+    </action>
+  </actions>
+</monster>

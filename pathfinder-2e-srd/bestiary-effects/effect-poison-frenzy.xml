@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-poison-frenzy" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Loucura Venenosa</name>
+  <name-en>Effect: Poison Frenzy</name-en>
+  <descricao>
+    <p>O consumidor de veneno entra em um frenesi que dura 1 minuto. Enquanto estiver no frenesi, o consumidor de veneno ganha um bônus de status +1 às jogadas de ataque com Strike meleia, ganha um bônus de status +4 às jogadas de dano com Strike melee e tem até ao final do frenesi 20 pontos de vida temporários. Além disso, ele sofre uma penalidade de status -2 ao AC.</p>
+  </descricao>
+</item>

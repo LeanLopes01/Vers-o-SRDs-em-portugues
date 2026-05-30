@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="flare-bolt" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Projétil de Lâmpada</name>
+  <name-en>Flare Bolt</name-en>
+  <descricao>
+    <p>Aspecto fogo Ativar 2 (concentrar, manipular) Efeito Uma bala de chamas sai do artefato queimando. Faça um ataque de magia com seu artefato contra uma alvo dentro de 30 pés. O tiro causa ] dano por cada 2 níveis do artefato (mínimo 1d6). Sucesso Crítico O tiro causa o dobro do dano, mais ] dano por nível do artefato. Sucesso O tiro causa o dano completo.</p>
+  </descricao>
+  <traits>
+    <trait>fire</trait>
+  </traits>
+</item>

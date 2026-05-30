@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="devise-a-stratagem" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Devise a Stratagem</name>
+  <name-en>Devise a Stratagem</name-en>
+  <descricao>
+    <p>You can play out a battle in your head, using brains rather than brawn to execute an attack.</p>
+    <p>You gain the  action.</p>
+  </descricao>
+  <traits>
+    <trait>investigator</trait>
+  </traits>
+</item>

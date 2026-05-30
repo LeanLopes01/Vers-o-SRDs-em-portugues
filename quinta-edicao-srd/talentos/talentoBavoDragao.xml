@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="dragon-fear" source="Player's Handbook">
+  <name>Bavo de Dragão</name>
+  <prerequisite>Você deve ter traço de Respiração de Dragão</prerequisite>
+  <summary>Você aprendeu a usar seu poder de respiração de forma mais agressiva.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>CON</attribute>
+      <attribute>WIS</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Quando você usa sua arma de respiração, cada criatura na área pode fazer um teste de salvaguarda. Depois de um sucesso, a criatura recebe metade do dano e não sofre os efeitos adicionais. Antes de usar novamente, você deve terminar um descanso curto ou longo.
+    
+    Além disso, quando você causa dano com sua arma de respiração, você pode escolher uma criatura no cone. Essa criatura faz um teste de salvaguarda de Sabedoria. Em um fracasso, a criatura fica assustada de você até o fim do seu próximo turno.
+  </description>
+  <benefits>
+    <benefit type="misc">Testes de salvaguarda para resistir a respiração de dragão</benefit>
+    <benefit type="misc">Possibilidade de assustar com a respiração de dragão</benefit>
+  </benefits>
+</feat>

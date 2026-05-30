@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<action-macros id="perform-play-string-instrument-performance" source="Pathfinder 2e">
+  <name>Executar música de cordas: Desempenho</name>
+</action-macros>

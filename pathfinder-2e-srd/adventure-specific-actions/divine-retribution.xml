@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="divine-retribution" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Retribuição Divina</name>
+  <name-en>Divine Retribution</name-en>
+  <descricao>
+    <p>Aspecto celestial Requisitos Pré-requisitos O relicário é uma arma. Ativar 2 comando Efeito Através da fúria divina, você destaca um alvo que o danificou ou alguém próximo a ele dentro do último turno e enche seu relicário de vingança divina contra eles. Faça um Strike contra esse inimigo, causando um dado de dano adicional em um acerto. Se o alvo é mau, também está Enfeblecido 1 até o início do seu próximo turno em um acerto (ou Enfeblecido 2 em um golpe crítico).</p>
+  </descricao>
+</item>

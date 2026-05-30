@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="scorching-ray" source="Player's Handbook">
+  <name>Raio Escaldante</name>
+  <summary>Um feitiço que cria múltiplos raios de fogo.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>120 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você cria três raios de fogo e os arremessa em criaturas dentro do alcance. Você pode direcionar os raios para o mesmo alvo ou vários. Faça um ataque de magia à distância para cada raio. Se acertar, a criatura sofre 2d6 de dano de fogo.</description>
+
+  <notes>
+    <note>Três raios no nível 2 do feitiço</note>
+    <note>Raios adicionais em níveis de feitiço mais altos</note>
+    <note>Requer ataque de magia</note>
+  </notes>
+</spell>

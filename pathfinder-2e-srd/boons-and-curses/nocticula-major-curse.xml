@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="nocticula-major-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Maldição Maior da Nocticula</name>
+  <name-en>Nocticula - Major Curse</name-en>
+  <descricao>
+    <p>Você está exilado da companhia. Não pode comunicar-se com nenhuma outra criatura, nem sentir o toque de outras criaturas.</p>
+  </descricao>
+</item>

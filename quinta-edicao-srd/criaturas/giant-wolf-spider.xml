@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="giant-wolf-spider">
+  <name>Wolf Spider Gigante</name>
+  <meta>Fera Média, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>13</armor-class>
+    <hit-points>11 (2d8 + 2)</hit-points>
+    <speed>12 m, escalada 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">12 (+1)</attribute>
+    <attribute name="DEX">16 (+3)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">4 (-3)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +3, Furtividade +7</skills>
+    <senses>percepção cega 3 m, visão no escuro 18 m, Percepção Passiva 13</senses>
+    <languages>—</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="spider-climb">
+      <name>Escalada de Aranha</name>
+      <description> O aranha pode escalar superfícies difíceis, incluindo para cima em teto, sem precisar fazer um teste de habilidade. </description>
+    </trait>
+    <trait id="web-sense">
+      <name>Percepção da Web</name>
+      <description> Enquanto estiver em contato com uma teia, o aranha conhece exatamente a localização de qualquer outra criatura em contato com a mesma teia. </description>
+    </trait>
+    <trait id="web-walker">
+      <name>Perambulador da Web</name>
+      <description> A aranha ignora as restrições de movimento causadas pela teia. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +3 para atingir, alcance 1,5 m, um criatura. *Acerto:* 4 (1d6 + 1) de dano perfurante, e o alvo deve fazer uma jogada de salva de Constituição DC 11, sofrendo 7 (2d6) de dano de veneno em caso de falha na salva, ou metade desse dano em caso de sucesso. Se o dano de veneno reduzir o alvo a 0 pontos de vida, o alvo fica estável mas envenenado por 1 hora, mesmo após recuperar pontos de vida, e fica paralisado enquanto estiver assim envenenado. </description>
+    </action>
+  </actions>
+</creature>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="locking-door" type="hazard" source="Pathfinder 2e" lang="pt-br">
+  <name>Porta Trancada (Hábitat)</name>
+  <name-en>Locking Door</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>haunt</trait>
+  </traits>
+</item>

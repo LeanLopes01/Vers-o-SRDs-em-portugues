@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="counterspell" source="Player's Handbook">
+  <name>Contramágica</name>
+  <summary>Um feitiço que bloqueia outra magia sendo lançada.</summary>
+  
+  <metadata>
+    <level>3</level>
+    <school>Abjuration</school>
+    <casting-time>1 reaction (when you see a creature within 60 feet cast a spell)</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você tenta interromper uma criatura em processo de lançar uma magia. Se o alvo for lançando uma magia de 3º nível ou menor, o feitiço falha e não tem efeito. Se a magia do alvo for nível 4 ou superior, faça um teste de habilidade usando seu modificador de conjurador.</description>
+
+  <notes>
+    <note>Reação quando alguém lança uma magia</note>
+    <note>Teste necessário contra magias de nível superior</note>
+    <note>Um dos feitiços defensivos mais úteis</note>
+  </notes>
+</spell>

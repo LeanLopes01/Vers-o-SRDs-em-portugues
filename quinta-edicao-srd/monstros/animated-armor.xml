@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="animated-armor">
+  <name>Armadura Animada</name>
+  <meta>Constructo Médio, imparcial</meta>
+  <categories>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>18 (armadura natural)</armor-class>
+    <hit-points>33 (6d8 + 6)</hit-points>
+    <speed>7,5 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">14 (+2)</attribute>
+    <attribute name="DEX">11 (+0)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">3 (-4)</attribute>
+    <attribute name="CHA">1 (-5)</attribute>
+  </attributes>
+  <details>
+    <damage-immunities>veneno, psíquico</damage-immunities>
+    <condition-immunities>cego, enfeitiçado, surdo, exaustão, assustado, paralisado, petrificado, envenenado</condition-immunities>
+    <senses>percepção cega 18 m (blind beyond this radius), Percepção Passiva 6</senses>
+    <languages>—</languages>
+    <challenge>1 (200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="antimagic-susceptibility">
+      <name>Susceptibilidade à Anti-magia</name>
+      <description> O armadura está incapacitado enquanto estiver na área de um campo de antimágica. Se for alvo de um desfazer magia, o armadura deve ter sucesso em um teste de resistência. </description>
+    </trait>
+    <trait id="false-appearance">
+      <name>Aparência Falsa</name>
+      <description> Enquanto o armadura permanece imóvel, ela é indistinguível de um conjunto de armadura normal. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O armadura faz duas ataques corpo a corpo. </description>
+    </action>
+    <action id="slam">
+      <name>Pancada</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (1d6 + 2) de dano de concussão. </description>
+    </action>
+  </actions>
+</monster>

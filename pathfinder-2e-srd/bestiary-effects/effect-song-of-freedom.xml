@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-song-of-freedom" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Canção da Liberdade</name>
+  <name-en>Effect: Song of Freedom</name-en>
+  <descricao>
+    <p>A resistência ao efeito mental da tropa aumenta para +29 contra todos os efeitos mentais.</p>
+  </descricao>
+</item>

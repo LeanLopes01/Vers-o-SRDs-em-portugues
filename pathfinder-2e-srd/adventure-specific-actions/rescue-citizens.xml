@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="rescue-citizens" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Salvar Cidadãos</name>
+  <name-en>Rescue Citizens</name-en>
+  <descricao>
+    <p>Você se concentra em ajudar os cidadãos a escaparem ou recuperarem de ferimentos. Faça um or check para direcionar os cidadãos à segurança, um check para tratar sobreviventes feridos ou um check para saber sobre rotas de escape inusitadas até a segurança do prédio e das ruas adjacentes.</p>
+    <p>Sucesso Crítico: Seus esforços são incrivelmente bem-sucedidos. Faça um lançamento [[/r {2d6}]]{2d6}. Esse é o número de cidadãos presos no prédio que você leva à segurança ou o número de cidadãos que sucumbiram durante esta ou a fase anterior, aos quais você conseguiu recuperação de vida do limite da morte, dividindo-se de qualquer maneira desejada.</p>
+    <p>Sucesso: Você salva [[/r 1d6 #Cidadãos Resgatados]]{1d6 cidadãos} das chamas.</p>
+    <p>Falha: Você não consegue resgatar nenhum cidadão do incêndio e leva ] de dano de fogo.</p>
+    <p>Falha Crítica: Você leva ] de dano, pois uma explosão de fogo e detritos caídos atinge você. Para cada 5 de dano de fogo que você leva a partir disso, um cidadão ainda preso no prédio perece.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+    <trait>move</trait>
+  </traits>
+</item>

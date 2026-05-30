@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="inextinguishable" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Imortal</name>
+  <name-en>Inextinguishable</name-en>
+  <descricao>
+    <p>Conexão com a vida Você é mais difícil de ser eliminado pela força da vida do que os outros. Você morre com o estado de morte 5 em vez de morte 4. Se você rolar um sucesso num salvo contra efeito de morte ou vazio, ele se torna um sucesso crítico.</p>
+  </descricao>
+  <traits>
+    <trait>vitality</trait>
+  </traits>
+</item>

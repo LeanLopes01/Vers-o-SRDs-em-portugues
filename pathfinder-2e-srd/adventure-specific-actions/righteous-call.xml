@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="righteous-call" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Chamado Justo</name>
+  <name-en>Righteous Call</name-en>
+  <descricao>
+    <p>Aspecto celestial Ativação 2 (concentrar, manipular) Frequência uma vez por dia Efeito Magia sagrada enche seus armamentos, tornando-os verdadeiros armas contra o mal. Por um minuto, suas armas e ataques sem armas adquirem a ranura do arma sagrada enquanto você os segurar. Se um arma estiver no limite de propriedades em ranuras, pode escolher uma propriedade em ranuras da arma para que ela fique dormindo enquanto a ranura sagrada entra em vigor. Além disso, Ataques feitos por aliados seu, enquanto eles estão dentro de 30 pés de você, adquirem o atributo sagrado.</p>
+  </descricao>
+  <traits>
+    <trait>holy</trait>
+  </traits>
+</item>

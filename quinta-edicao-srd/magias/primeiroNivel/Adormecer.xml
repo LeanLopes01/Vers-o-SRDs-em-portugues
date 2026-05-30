@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="sleep" source="Player's Handbook">
+  <name>Adormecer</name>
+  <summary>Um feitiço que coloca criaturas em sono mágico.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>90 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a pinch of fine sand, rose petals, or a cricket)</component>
+    </components>
+    <duration>1 minute</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você insere criaturas que você possa ver dentro do alcance em um estado comatoso. Rolar 5d8. O total é quanto pontos de vida do sono você pode tirar. As criaturas com o menor número de pontos de vida são acompanhadas primeiro.</description>
+
+  <notes>
+    <note>Não funciona em criaturas despiertas voluntariamente</note>
+    <note>Alvo vulnerável a dano automático</note>
+    <note>Muito eficaz em baixos níveis</note>
+  </notes>
+</spell>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="horse-riding" source="Livro do Jogador">
+  <name>Passeios a cavalo</name>
+  <summary>Item importado do SRD.</summary>
+  <metadata>
+    <category>Montaria ou Veículo</category>
+    <cost>75 gp</cost>
+  </metadata>
+  <description>Sem descrição.</description>
+</item>

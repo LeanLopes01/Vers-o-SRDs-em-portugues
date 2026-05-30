@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="wand-of-magic-detection" source="Livro do Jogador">
+  <name>Varinha de Detecção Mágica</name>
+  <summary>Varinha, incomum</summary>
+  <metadata>
+    <category>Wand (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Varinha, incomum
+Esta varinha tem 3 cargas. Enquanto estiver segurando-o, você pode gastar 1 carga como uma ação para conjurar a magia detectar magia a partir dele. A varinha recupera 1d3 cargas gastas diariamente ao amanhecer.</description>
+</item>

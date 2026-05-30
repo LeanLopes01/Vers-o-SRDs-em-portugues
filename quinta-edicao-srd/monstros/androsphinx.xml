@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="androsphinx">
+  <name>Androsfínx</name>
+  <meta>Monstruosidade Grande, Leal e Neutro</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Grande</category>
+    <category>Leal e Neutro</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>199 (19d10 + 95)</hit-points>
+    <speed>12 m, voo 18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">22 (+6)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">20 (+5)</attribute>
+    <attribute name="INT">16 (+3)</attribute>
+    <attribute name="WIS">18 (+4)</attribute>
+    <attribute name="CHA">23 (+6)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +6, Con +11, Int +9, Sab +10</saving-throws>
+    <skills>Arcanismo +9, Percepção +10, Religião +15</skills>
+    <damage-immunities>psíquico; concussão, perfuração, e corte de ataques não-mágicos</damage-immunities>
+    <condition-immunities>enfeitiçado, assustado</condition-immunities>
+    <senses>visão verdadeira 36 m, Percepção Passiva 20</senses>
+    <languages>Comum, Sphinx</languages>
+    <challenge>17 (18.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="inscrutable">
+      <name>Incrível</name>
+      <description> O esfínx é imune a qualquer efeito que visse seus sentimentos ou lê seus pensamentos, bem como a qualquer feitiço de divinação que ele recuse. As verificações de Sabedoria (Percepção) realizadas para determinar as intenções ou sinceridade do esfínx têm desvantagem. </description>
+    </trait>
+    <trait id="magic-weapons">
+      <name>Armas Mágicas</name>
+      <description> As armas do espírito da esfinge são mágicas. </description>
+    </trait>
+    <trait id="spellcasting">
+      <name>Conjuração</name>
+      <description> O esfinge é um feiticeiro de nível 12. Sua habilidade para lançar feitiços é Sabedoria (DC de salvação mágica 18, +10 para atingir com ataques mágicos). Ele não precisa de componentes materiais para lançar seus feitiços. O esfinge tem os seguintes feitiços de clérigo preparados: </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> A esfinge faz duas ataques de garras. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +12 para atingir, alcance 1,5 m, um alvo. Acerto: 17 (2d10 + 6) de dano cortante. </description>
+    </action>
+    <action id="roar-3day">
+      <name>Rugir (3/Vez) (Roar (3/Day))</name>
+      <description> O esfínxio emite um rugido mágico. Cada vez que ele rugir antes de terminar uma longa descanso, o rugido é mais alto e o efeito é diferente, conforme detalhado abaixo. Cada criatura dentro de 500 pés do esfínxio e capaz de ouvir o rugido deve fazer um lançamento de salvação. </description>
+    </action>
+  </actions>
+  <legendary-actions>
+    <action id="claw-attack">
+      <name>Ataque de Garras</name>
+      <description> O espírito faz uma ataque com garras. </description>
+    </action>
+    <action id="teleport-costs-2-actions">
+      <name>Teleporte (Custa 2 Ações) (Teleport (Costs 2 Actions))</name>
+      <description> O esfinge teleporta magicamente, junto com qualquer equipamento que esteja usando ou carregando, até 36 metros para um espaço desocupado que ele possa ver. </description>
+    </action>
+    <action id="cast-a-spell-costs-3-actions">
+      <name>Lançar um Feitiço (Custa 3 Ações) (Cast a Spell (Costs 3 Actions))</name>
+      <description> O esfinge lança um feitiço da sua lista de feitiços preparados, usando uma fenda mágica como normal. </description>
+    </action>
+  </legendary-actions>
+</monster>

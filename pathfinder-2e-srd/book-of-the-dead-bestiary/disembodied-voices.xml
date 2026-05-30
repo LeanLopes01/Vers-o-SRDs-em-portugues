@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="disembodied-voices" type="hazard" source="Pathfinder 2e" lang="pt-br">
+  <name>Vozes Desencarnadas</name>
+  <name-en>Disembodied Voices</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>haunt</trait>
+  </traits>
+</item>

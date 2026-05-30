@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="mirror-image" source="Player's Handbook">
+  <name>Imagem Espelho</name>
+  <summary>Um feitiço que cria cópias ilusórias do conjurador.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Illusion</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>1 minute</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Três cópias ilusórias de você aparecem no seu espaço. Até o fim da magia, as cópias dividem qualquer dano que você sofra dividindo o dano entre você e as cópias. Se um ataque acertar você, jogue 1d20 para determinar se ele acerta você ou uma de suas cópias.</description>
+
+  <notes>
+    <note>Cria 3 cópias ilusórias</note>
+    <note>Divide o dano entre elas</note>
+    <note>Dura até 1 minuto</note>
+  </notes>
+</spell>

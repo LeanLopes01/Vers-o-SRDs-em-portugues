@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="vrock">
+  <name>Vrock</name>
+  <meta>Corruptor (Demon) Grande, Caótico e Mau</meta>
+  <categories>
+    <category>Grande</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura natural)</armor-class>
+    <hit-points>104 (11d10 + 44)</hit-points>
+    <speed>12 m, voo 18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">17 (+3)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">18 (+4)</attribute>
+    <attribute name="INT">8 (-1)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">8 (-1)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +5, Sab +4, Car +2</saving-throws>
+    <damage-resistances>frio, fogo, eletricidade; concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão no escuro 36 m, Percepção Passiva 11</senses>
+    <languages>Abissal, telepatia 36 m</languages>
+    <challenge>6 (2.300 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O vrock tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O vrock faz dois ataques: um com seu bico e outro com suas garras. </description>
+    </action>
+    <action id="beak">
+      <name>Bico</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 10 (2d6 + 3) de dano perfurante. </description>
+    </action>
+    <action id="talons">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 14 (2d10 + 3) de dano cortante. </description>
+    </action>
+    <action id="spores-recharge-6">
+      <name>Esporas (Recarregar 6) (Spores (Recharge 6))</name>
+      <description> Uma nuvem de 4,5 metros de diâmetro de esporos tóxicos se estende do vrock. Os esporos se espalham em volta das esquinas. Cada criatura nessa área deve fazer um salto de constituição DC 14 para não ficar envenenada. Enquanto estiver assim, o alvo leva 5 (1d10) de dano de veneno no início de cada uma de suas rodadas. O alvo pode repetir o salto de constituição no final de cada uma de suas rodadas, encerrando o efeito em si mesmo com um sucesso. Despejar um frasco de água santa sobre o alvo também termina o efeito nele. </description>
+    </action>
+    <action id="stunning-screech-1day">
+      <name>Stunning Screech (1/Dia)
+
+Nota: O texto fornecido parece ser incompleto, pois falta a descrição do efeito da habilidade "Stunning Screech". Se você puder fornecer o restante do texto, eu posso traduzir corretamente. (Stunning Screech (1/Day))</name>
+      <description> O vrock emite um horroroso grito. Cada criatura dentro de 6 metros dele que possa ouvi-lo e não seja um demônio deve ter sucesso em uma jogada de salvação de Constituição DC 14, ou ficará atordoado até o final do próximo turno do vrock. </description>
+    </action>
+  </actions>
+</monster>

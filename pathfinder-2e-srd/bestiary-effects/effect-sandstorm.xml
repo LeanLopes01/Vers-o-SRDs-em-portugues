@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-sandstorm" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Tempestade de Areia</name>
+  <name-en>Effect: Sandstorm</name-en>
+  <descricao>
+    <p>A criatura leva uma penalidade de circunstância de -4 para verificar percepção.</p>
+  </descricao>
+</item>

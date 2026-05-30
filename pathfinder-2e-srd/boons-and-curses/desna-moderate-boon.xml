@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="desna-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Favor de Desna - Bônus Moderado</name>
+  <name-en>Desna - Moderate Boon</name-en>
+  <descricao>
+    <p>A sorte se volta em seu favor graças a Desna. Uma vez por dia, após determinar o resultado de uma verificação, você pode reaver a verificação e aceitar o novo resultado.</p>
+  </descricao>
+</item>

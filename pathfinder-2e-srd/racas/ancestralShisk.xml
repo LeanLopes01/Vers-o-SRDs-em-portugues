@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="shisk" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Shisk</name>
+  <name-en>Shisk</name-en>
+  <summary>Os Shisks são habitantes das montanhas misteriosos, humanoides com penas de osso que se escondem em túneis e cavernas sombrias sob a terra. Suas fascinações com coletar e proteger conhecimento erudito é uma das poucas coisas que podem persuadi-los a explorar o mundo lá fora.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao no Escuro</vision>
+    <attribute-boosts>
+      <boost>INT</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+    </attribute-flaws>
+    <languages>
+      <language>mwangi</language>
+      <language>shisk</language>
+    </languages>
+    <additional-languages count="0">
+      <language>common</language>
+      <language>draconic</language>
+      <language>dwarven</language>
+      <language>elven</language>
+      <language>fey</language>
+      <language>gnomish</language>
+      <language>goblin</language>
+      <language>halfling</language>
+      <language>jotun</language>
+      <language>orcish</language>
+      <language>sakvroth</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>shisk</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os Shisks são habitantes das montanhas misteriosos, humanoides com penas de osso que se escondem em túneis e cavernas sombrias sob a terra. Suas fascinações com coletar e proteger conhecimento erudito é uma das poucas coisas que podem persuadi-los a explorar o mundo lá fora.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Lost Omens The Mwangi Expanse</publication>
+</ancestry>

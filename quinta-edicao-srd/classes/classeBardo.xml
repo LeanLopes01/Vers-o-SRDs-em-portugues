@@ -1,0 +1,2393 @@
+<?xml version='1.0' encoding='utf-8'?>
+<class id="bard" source="Player's Handbook">
+  <name>Bardo</name>
+  <summary>Um mestre das artes, cujas magias e inspirações ecoam através da música e da oratória.</summary>
+  <metadata>
+    <hit-die>d8</hit-die>
+    <hp>
+      <description>Cálculo de PV da classe: no 1º nível use o valor máximo do dado de vida + modificador de Constituição; do 2º nível em diante use 1 dado de vida da classe (ou valor médio da mesa) + modificador de Constituição por nível.</description>
+      <formula id="1" when="level==1">hitDieMax+CON</formula>
+      <formula id="2" when="level!=1">hitDieRollOrAverage+CON</formula>
+    </hp>
+    <primary-abilities>
+      <ability>CHA</ability>
+    </primary-abilities>
+    <saving-throws>
+      <save>DEX</save>
+      <save>CHA</save>
+    </saving-throws>
+    <armor-proficiencies>
+      <armor>Light</armor>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon>Simple weapons</weapon>
+      <weapon>Hand crossbows</weapon>
+      <weapon>Longswords</weapon>
+      <weapon>Rapiers</weapon>
+      <weapon>Shortswords</weapon>
+    </weapon-proficiencies>
+    <tool-proficiencies>
+      <tool>Três instrumentos musicais à sua escolha</tool>
+    </tool-proficiencies>
+    <skill-choices count="3">
+      <option>Acrobatics</option>
+      <option>Animal Handling</option>
+      <option>Arcana</option>
+      <option>Athletics</option>
+      <option>Deception</option>
+      <option>History</option>
+      <option>Insight</option>
+      <option>Intimidation</option>
+      <option>Investigation</option>
+      <option>Medicine</option>
+      <option>Nature</option>
+      <option>Perception</option>
+      <option>Performance</option>
+      <option>Persuasion</option>
+      <option>Religion</option>
+      <option>Sleight of Hand</option>
+      <option>Stealth</option>
+      <option>Survival</option>
+    </skill-choices>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+  <equipment>
+    <choice text="(a) Uma rapieira, (b) Uma espada longa ou (c) Uma arma simples à escolha">
+      <option id="rapier">Uma rapieira</option>
+      <option id="longsword">Uma espada longa</option>
+      <option id="club">Clava</option>
+      <option id="dagger">Adaga</option>
+      <option id="greatclub">Grande clube</option>
+      <option id="handaxe">Machado de mão</option>
+      <option id="javelin">Dardo (javelin)</option>
+      <option id="mace">Mace</option>
+      <option id="quarterstaff">Pessoal</option>
+      <option id="sickle">Foice</option>
+      <option id="spear">Lança</option>
+      <option id="crossbow-light">Besta leve</option>
+      <option id="dart">Dardo</option>
+      <option id="shortbow">Arco curto</option>
+      <option id="sling">Funda</option>
+    </choice>
+    <choice text="(a) Um pacote de diplomata ou (b) Um pacote de artista">
+      <option id="diplomat-pack">Um pacote de diplomata</option>
+      <option id="entertainer-pack">Um pacote de artista</option>
+    </choice>
+    <choice text="(a) Um alaúde ou (b) Outro instrumento musical">
+      <option id="lute">Um alaúde</option>
+      <option id="bagpipes">Gaita de foles</option>
+      <option id="drum">Tambor</option>
+      <option id="dulcimer">Dulcímero</option>
+      <option id="flute">Flauta</option>
+      <option id="horn">Buzina</option>
+      <option id="lyre">Lira</option>
+      <option id="pan-flute">Flauta de Pã</option>
+      <option id="shawm">Shawm</option>
+      <option id="viol">Viola</option>
+    </choice>
+    <fixed>
+      <item>Armadura de couro e uma adaga</item>
+    </fixed>
+  </equipment>
+  <features>
+    <feature id="spellcasting">
+      <name>Conjuração (Spellcasting)</name>
+      <level>1</level>
+      <description>Você aprendeu a alterar a malha da realidade em harmonia com seus desejos e música. Seu atributo de conjuração é o Carisma. Você usa seus instrumentos musicais como foco de conjuração.</description>
+    </feature>
+    <feature id="bardic-inspiration">
+      <name>Inspiração de Bardo</name>
+      <level>1</level>
+      <description>Você pode inspirar os outros com palavras ou música como uma ação bônus. A criatura ganha um dado de Inspiração de Bardo (um d6) que pode ser adicionado a um teste de habilidade, ataque ou salvaguarda nos próximos 10 minutos. O dado aumenta para d8 no nível 5, d10 no nível 10 e d12 no nível 15.</description>
+      <usage>
+        <type>LongRest</type>
+        <limit>Modificador de Carisma</limit>
+      </usage>
+    </feature>
+    <feature id="jack-of-all-trades">
+      <name>Faz-Tudo</name>
+      <level>2</level>
+      <description>Você pode adicionar metade de seu bônus de proficiência, arredondado para baixo, a qualquer teste de habilidade que fizer que ainda não inclua seu bônus de proficiência.</description>
+    </feature>
+    <feature id="song-of-rest">
+      <name>Canção de Descanso</name>
+      <level>2</level>
+      <description>Você pode usar música relaxante ou oratória para ajudar seus aliados a se recuperarem durante um descanso curto. Se eles gastarem Dados de Vida, recuperam 1d6 PV extras. O dado aumenta em níveis superiores (d8 no 9, d10 no 13, d12 no 17).</description>
+    </feature>
+    <feature id="bard-college">
+      <name>Colégio de Bardo</name>
+      <level>3</level>
+      <description>Você mergulha nas tradições avançadas de um colégio de bardos à sua escolha, como o Colégio do Conhecimento ou o Colégio da Bravura.</description>
+    </feature>
+    <feature id="expertise">
+      <name>Especialização</name>
+      <level>3</level>
+      <description>Escolha duas de suas proficiências em perícias. Seu bônus de proficiência é dobrado para qualquer teste de habilidade que você fizer com elas. No nível 10, você pode escolher mais duas perícias para este benefício.</description>
+    </feature>
+    <feature id="font-of-inspiration">
+      <name>Fonte de Inspiração</name>
+      <level>5</level>
+      <description>Você passa a recuperar todos os seus usos gastos de Inspiração de Bardo quando termina um descanso curto ou longo.</description>
+    </feature>
+    <feature id="countercharm">
+      <name>Contra-Encanto</name>
+      <level>6</level>
+      <description>Como uma ação, você pode iniciar uma performance que dura até o fim do seu próximo turno. Durante a performance, você e qualquer criatura amigável a até 9 metros têm vantagem em salvaguardas contra serem amedrontados ou enfeitiçados.</description>
+    </feature>
+    <feature id="magical-secrets">
+      <name>Segredos Mágicos</name>
+      <level>10</level>
+      <description>Você pilhou o conhecimento mágico de um amplo espectro de disciplinas. Escolha duas magias de qualquer classe, elas contam como magias de bardo para você. Você aprende magias adicionais dessa forma nos níveis 14 e 18.</description>
+    </feature>
+    <feature id="superior-inspiration">
+      <name>Inspiração Superior</name>
+      <level>20</level>
+      <description>Quando você rola a iniciativa e não tem mais nenhum uso de Inspiração de Bardo, você recupera um uso.</description>
+    </feature>
+
+    <feature id="ability-improvement">
+      <name>Melhoria de Atributo</name>
+      <level>4</level>
+      <description>Você pode aumentar um atributo em 2 pontos ou dois atributos em 1 ponto cada, ou escolha um talento. Não pode exceder 20 em nenhum atributo.</description>
+    </feature>
+  </features>
+  <spellcasting>
+    <spell-slots>
+      <level-1>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>2</spell-level-1>
+      </level-1>
+      <level-2>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>3</spell-level-1>
+      </level-2>
+      <level-3>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>2</spell-level-2>
+      </level-3>
+      <level-4>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+      </level-4>
+      <level-5>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>2</spell-level-3>
+      </level-5>
+      <level-6>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+      </level-6>
+      <level-7>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>1</spell-level-4>
+      </level-7>
+      <level-8>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>2</spell-level-4>
+      </level-8>
+      <level-9>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>1</spell-level-5>
+      </level-9>
+      <level-10>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+      </level-10>
+      <level-11>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+      </level-11>
+      <level-12>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+      </level-12>
+      <level-13>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+      </level-13>
+      <level-14>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+      </level-14>
+      <level-15>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+      </level-15>
+      <level-16>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+      </level-16>
+      <level-17>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+        <spell-level-9>1</spell-level-9>
+      </level-17>
+      <level-18>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>3</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+        <spell-level-9>1</spell-level-9>
+      </level-18>
+      <level-19>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>3</spell-level-5>
+        <spell-level-6>2</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+        <spell-level-9>1</spell-level-9>
+      </level-19>
+      <level-20>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>3</spell-level-5>
+        <spell-level-6>2</spell-level-6>
+        <spell-level-7>2</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+        <spell-level-9>1</spell-level-9>
+      </level-20>
+    </spell-slots>
+    <spells-per-level>
+      <class-level-1>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-1>
+      <class-level-2>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-2>
+      <class-level-3>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-3>
+      <class-level-4>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-4>
+      <class-level-5>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-5>
+      <class-level-6>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-6>
+      <class-level-7>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-7>
+      <class-level-8>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-8>
+      <class-level-9>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-9>
+      <class-level-10>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-10>
+      <class-level-11>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-11>
+      <class-level-12>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-12>
+      <class-level-13>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-13>
+      <class-level-14>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-14>
+      <class-level-15>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-15>
+      <class-level-16>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-16>
+      <class-level-17>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-17>
+      <class-level-18>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-18>
+      <class-level-19>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-19>
+      <class-level-20>
+        <spell-level-1>
+          <spell name="Sussurros Dissonantes" />
+          <spell name="Queda Leve" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Heroísmo" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Sono" />
+          <spell name="Amizade Animal" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Área Escorregadia" />
+          <spell name="Adormecer" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Ver o Invisível" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Porta Dimensional" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Sonho" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+          <spell name="Terremoto" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-20>
+    </spells-per-level>
+    <all-available-spells>
+      <level-0>
+        <spell name="Amizade" />
+        <spell name="Ataque Certeiro" />
+        <spell name="Bordão Mágico" />
+        <spell name="Conserto" />
+        <spell name="Globos de Luz" />
+        <spell name="Ilusão Menor" />
+        <spell name="Luz" />
+        <spell name="Manipulação Menor" />
+        <spell name="Mensagem" />
+        <spell name="Mão do Mago" />
+        <spell name="Orientação" />
+        <spell name="Proteção contra Lâminas" />
+        <spell name="Zombaria Malébola" />
+      </level-0>
+      <level-1>
+        <spell name="Adormecer" />
+        <spell name="Amizade Animal" />
+        <spell name="Curar Ferimentos" />
+        <spell name="Encantamento de Pessoa" />
+        <spell name="Escrita Ilusória" />
+        <spell name="Falar com Animais" />
+        <spell name="Fogo das Fadas" />
+        <spell name="Heroísmo" />
+        <spell name="Identificar" />
+        <spell name="Imagem Silenciosa" />
+        <spell name="Palavra Curativa" />
+        <spell name="Passos Longos" />
+        <spell name="Queda Leve" />
+        <spell name="Riso Histérico de Tasha" />
+        <spell name="Sono" />
+        <spell name="Sussurros Dissonantes" />
+        <spell name="Área Escorregadia" />
+      </level-1>
+      <level-2>
+        <spell name="Acalmar Emoções" />
+        <spell name="Arma Mágica" />
+        <spell name="Arrombar" />
+        <spell name="Boca Mágica" />
+        <spell name="Cativar" />
+        <spell name="Coroa da Loucura" />
+        <spell name="Detectar Pensamentos" />
+        <spell name="Imagem Espelho" />
+        <spell name="Invisibilidade" />
+        <spell name="Localizar Animais ou Plantas" />
+        <spell name="Localizar Objeto" />
+        <spell name="Mensageiro Animal" />
+        <spell name="Prender Pessoa" />
+        <spell name="Servo Invisível" />
+        <spell name="Ver o Invisível" />
+        <spell name="Visão no Escuro" />
+        <spell name="Zona da Verdade" />
+      </level-2>
+      <level-3>
+        <spell name="Amaldiçoar" />
+        <spell name="Andar na Água" />
+        <spell name="Círculo Mágico" />
+        <spell name="Dissipar Magia" />
+        <spell name="Imagem Maior" />
+        <spell name="Invocar Criatura" />
+      </level-3>
+      <level-4>
+        <spell name="Confusão" />
+        <spell name="Polimorfismo" />
+        <spell name="Porta Dimensional" />
+        <spell name="Porta Dimensional" />
+      </level-4>
+      <level-5>
+        <spell name="Conhecimento Lendário" />
+        <spell name="Despertar" />
+        <spell name="Restauração Maior" />
+        <spell name="Sonho" />
+      </level-5>
+      <level-6>
+        <spell name="Sugestão em Massa" />
+      </level-6>
+      <level-7>
+        <spell name="Teleportação" />
+        <spell name="Teletransporte" />
+      </level-7>
+      <level-8>
+        <spell name="Mente em Branco" />
+        <spell name="Terremoto" />
+      </level-8>
+      <level-9>
+        <spell name="Polimorfismo Verdadeiro" />
+        <spell name="Polimorfismo Verdadeiro" />
+        <spell name="Previsão" />
+        <spell name="Ressurreição" />
+      </level-9>
+    </all-available-spells>
+  </spellcasting>
+  <level-progression>
+    <level number="1">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="spellcasting" />
+        <feature-ref id="bardic-inspiration" />
+      </features>
+      <spell-slots>
+        <slot level="1">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>2</cantrips>
+        <spells-known>4</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="2">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="jack-of-all-trades" />
+        <feature-ref id="song-of-rest" />
+      </features>
+      <spell-slots>
+        <slot level="1">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>2</cantrips>
+        <spells-known>5</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="3">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="bard-college" />
+        <feature-ref id="expertise" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>2</cantrips>
+        <spells-known>6</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="4">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <spells-known>7</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="5">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="bardic-inspiration" />
+        <feature-ref id="font-of-inspiration" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <spells-known>8</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="6">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="countercharm" />
+        <feature-ref id="bard-college" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <spells-known>9</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="7">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <spells-known>10</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="8">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <spells-known>11</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="9">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="song-of-rest" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <spells-known>12</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="10">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="bardic-inspiration" />
+        <feature-ref id="expertise" />
+        <feature-ref id="magical-secrets" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>14</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="11">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>15</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="12">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>15</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="13">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="song-of-rest" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>16</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="14">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="magical-secrets" />
+        <feature-ref id="bard-college" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>18</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="15">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="bardic-inspiration" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>19</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="16">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>19</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="17">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="song-of-rest" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+        <slot level="9">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>20</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="18">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="magical-secrets" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">3</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+        <slot level="9">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>22</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="19">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">3</slot>
+        <slot level="6">2</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+        <slot level="9">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>22</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="20">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="superior-inspiration" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">3</slot>
+        <slot level="6">2</slot>
+        <slot level="7">2</slot>
+        <slot level="8">1</slot>
+        <slot level="9">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>22</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+  </level-progression>
+  <subclasses>
+    <subclass id="lore">
+      <name>Colégio do Conhecimento (College of Lore)</name>
+      <summary>Foca na coleta de contos, sabedoria arcana e na manipulação mágica através das palavras.</summary>
+      <level-gain>3</level-gain>
+      <features>
+        <feature id="bonus-proficiencies">
+          <name>Proficiências Adicionais</name>
+          <level>3</level>
+          <description>Você ganha proficiência em três perícias de sua escolha.</description>
+        </feature>
+        <feature id="cutting-words">
+          <name>Palavras Cortantes</name>
+          <level>3</level>
+          <description>Quando uma criatura que você pode ver a até 18 metros faz um ataque, dano ou teste de habilidade, você pode usar sua reação e gastar um dado de Inspiração de Bardo, subtraindo o resultado da rolagem da criatura.</description>
+        </feature>
+        <feature id="additional-magical-secrets">
+          <name>Descobertas Mágicas Adicionais</name>
+          <level>6</level>
+          <description>Você aprende duas magias de qualquer classe. Elas não contam no número de magias conhecidas de bardo.</description>
+        </feature>
+        <feature id="peerless-skill">
+          <name>Perícia Inigualável</name>
+          <level>14</level>
+          <description>Quando você faz um teste de habilidade, você pode gastar um uso de sua Inspiração de Bardo e rolar o dado adicionando-o ao seu teste. Você pode decidir fazer isso depois de rolar o d20 original.</description>
+        </feature>
+      </features>
+    </subclass>
+    <subclass id="valor">
+      <name>Colégio da Bravura (College of Valor)</name>
+      <summary>Bardos que cantam sobre feitos grandiosos de heróis antigos e lutam na linha de frente.</summary>
+      <level-gain>3</level-gain>
+      <features>
+        <feature id="bonus-proficiencies-valor">
+          <name>Proficiências Adicionais</name>
+          <level>3</level>
+          <description>Você ganha proficiência com armaduras médias, escudos e armas marciais.</description>
+        </feature>
+        <feature id="combat-inspiration">
+          <name>Inspiração de Combate</name>
+          <level>3</level>
+          <description>Uma criatura que tenha seu dado de Inspiração de Bardo pode rolá-lo e adicioná-lo à sua rolagem de dano com arma, ou usar sua reação para rolar o dado e adicioná-lo à sua CA contra um ataque que o atingiria.</description>
+        </feature>
+        <feature id="extra-attack">
+          <name>Ataque Extra</name>
+          <level>6</level>
+          <description>Você pode atacar duas vezes, em vez de uma, sempre que usar a ação de Ataque no seu turno.</description>
+        </feature>
+        <feature id="battle-magic">
+          <name>Magia de Batalha</name>
+          <level>14</level>
+          <description>Você dominou a arte de tecer magia e uso de armas em um só ato. Quando você usa sua ação para conjurar uma magia de bardo, você pode fazer um ataque com arma como uma ação bônus.</description>
+        </feature>
+      </features>
+    </subclass>
+  </subclasses>
+  <notes>
+    O Bardo é considerado uma das classes mais versáteis do D&amp;D. Com acesso à cura, magias de controle de grupo, suporte inigualável através de sua Inspiração e grande eficácia fora de combate (graças ao Faz-Tudo e Especialização), eles se adaptam a qualquer grupo.
+  </notes>
+</class>

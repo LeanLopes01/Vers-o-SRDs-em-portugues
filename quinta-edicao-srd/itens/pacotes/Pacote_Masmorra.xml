@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="dungeoneers-pack" source="Livro do Jogador">
+  <name>Pacote Explorador de Masmorras</name>
+  <summary>Equipamento essencial para exploradores de masmorras e catacumbas.</summary>
+  
+  <metadata>
+    <category>Pacote de equipamentos</category>
+    <weight>61.5</weight>
+    <cost>12 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <contents>
+    <item>Mochila</item>
+    <item>Rolo de Dormir</item>
+    <item>Corda de Cânhamo (50 pés)</item>
+    <item>Pino de Ferro (10)</item>
+    <item>Lanterna Fechada</item>
+    <item>Óleo de Lanterna (4 frascos)</item>
+    <item>Caixa de Isca</item>
+    <item>Rações (10 dias)</item>
+    <item>Odre de Água</item>
+    <item>Pé de Cabra</item>
+  </contents>
+
+  <description>Um pacote completo para exploradores de masmorras, com ferramentas de escalada, iluminação e equipamento de emergência.</description>
+</item>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="rug-of-smothering">
+  <name>Tapete do Sufocamento</name>
+  <meta>Constructo Grande, imparcial</meta>
+  <categories>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>33 (6d10)</hit-points>
+    <speed>3 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">17 (+3)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">10 (+0)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">3 (-4)</attribute>
+    <attribute name="CHA">1 (-5)</attribute>
+  </attributes>
+  <details>
+    <damage-immunities>veneno, psíquico</damage-immunities>
+    <condition-immunities>cego, enfeitiçado, surdo, assustado, paralisado, petrificado, envenenado</condition-immunities>
+    <senses>percepção cega 18 m (blind beyond this radius), Percepção Passiva 6</senses>
+    <languages>—</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="antimagic-susceptibility">
+      <name>Susceptibilidade à Anti-magia</name>
+      <description> O tapete está incapacitado enquanto estiver na área de um campo de antimágica. Se alvo de um desfazer magia, o tapete deve ter sucesso em uma jogada de resistência de Constituição contra a DC de resistência ao feitiço do lançador ou cair inconsciente por 1 minuto. </description>
+    </trait>
+    <trait id="damage-transfer">
+      <name>Transferência de Dano</name>
+      <description> Enquanto está agarrando uma criatura, o tapete leva apenas metade do dano causado a ele, e a criatura agarrada pelo tapete leva a outra metade. </description>
+    </trait>
+    <trait id="false-appearance">
+      <name>Aparência Falsa</name>
+      <description> Enquanto o tapete permanece imóvel, ele é indistinguível de um tapete normal. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="smother">
+      <name>Sufocar</name>
+      <description> Ataque Corpo a Corpo com Arma:* +5 para atingir, alcance 1,5 m, um criatura Média ou menor. *Acerto:* A criatura é agarrada (DC de escape 13). Até que essa agarrada termine, o alvo está restringido, cego e em risco de sufocamento, e a corda não pode sufocar outro alvo. Além disso, no início de cada turno do alvo, o alvo leva 10 (2d6 + 3) de dano de concussão. </description>
+    </action>
+  </actions>
+</monster>

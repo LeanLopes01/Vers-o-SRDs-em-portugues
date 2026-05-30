@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="liralarues-glimpse" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Visão de Liralarue</name>
+  <name-en>Liralarue's Glimpse</name-en>
+  <descricao>
+    <p>Frequência uma vez por dia Gatilho Você falha ou critica em um lance de salva-vela ou ataque. Requisitos Não está estuporado. Súbito você percebe que o que pensou ser um fracasso catastrófico seu era na verdade uma visão realista sobrenatural do seu futuro imediato. Rolar novamente a jogada de salva-vela ou ataque que ativou essa reação. Se você falhar no raro, você em vez disso acerta. Se você criticar o raro, você em vez disso apenas erra na rolagem. Embora você possa usar uma visão de Liralarue uma vez por dia, se você usar esta reação mais do que uma vez por semana, seu abuso dessas visões do futuro faz com que você também veja terríveis dores e desastres inevitáveis que você certamente experimentará no futuro. Essas visões não fornecem nenhum auxílio adicional ou benefício, mas sua natureza distraente torna-o Estuporado 1 e impede-o de usar Liralarue's Glimpse novamente por 7 dias.</p>
+  </descricao>
+  <traits>
+    <trait>arcane</trait>
+    <trait>fortune</trait>
+  </traits>
+</item>

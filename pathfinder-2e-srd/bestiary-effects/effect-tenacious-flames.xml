@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-tenacious-flames" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Chamas Indômitas</name>
+  <name-en>Effect: Tenacious Flames</name-en>
+  <descricao>
+    <p>Criaturas na eimanção não podem recuperar de dano por fogo persistente.</p>
+  </descricao>
+</item>

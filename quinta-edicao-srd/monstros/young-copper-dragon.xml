@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="young-copper-dragon">
+  <name>Young Copper Dragon</name>
+  <meta>Dragão Grande, Caótico e Bom</meta>
+  <categories>
+    <category>Dragão</category>
+    <category>Grande</category>
+    <category>Caótico e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>119 (14d10 + 42)</hit-points>
+    <speed>12 m, escalada 12 m, voo 24 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">19 (+4)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">17 (+3)</attribute>
+    <attribute name="INT">16 (+3)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">15 (+2)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +4, Con +6, Sab +4, Car +5</saving-throws>
+    <skills>Enganação +5, Percepção +7, Furtividade +4</skills>
+    <damage-immunities>ácido</damage-immunities>
+    <senses>percepção cega 9 m, visão no escuro 36 m, Percepção Passiva 17</senses>
+    <languages>Comum, Dracônico</languages>
+    <challenge>7 (2.900 XP)</challenge>
+  </details>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O dragão faz três ataques: um com a mordida e dois com as garras. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 3 m, um alvo. Acerto: 15 (2d10 + 4) de dano perfurante. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 11 (2d6 + 4) de dano cortante. </description>
+    </action>
+    <action id="breath-weapons-recharge-56">
+      <name>Breath Weapons (Recarregar 5-6) (Breath Weapons (Recharge 5–6))</name>
+      <description> O dragão usa uma das seguintes armas de respiração. </description>
+    </action>
+  </actions>
+</monster>

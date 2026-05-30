@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-i-am-the-law" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Sou a Lei!</name>
+  <name-en>Effect: I Am the Law!</name-en>
+  <descricao>
+    <p>Você pode usar sua reação para Agarrar, Atacar ou Derrubar com um bônus de status de +2.</p>
+  </descricao>
+</item>

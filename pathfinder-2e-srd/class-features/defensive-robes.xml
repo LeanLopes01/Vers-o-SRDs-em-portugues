@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="defensive-robes" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Defensive Robes</name>
+  <name-en>Defensive Robes</name-en>
+  <descricao>
+    <p>The flow of magic and your defensive training combine to help you get out of the way before an attack. Your proficiency rank in unarmored defense increases to expert.</p>
+  </descricao>
+  <traits>
+    <trait>sorcerer</trait>
+    <trait>summoner</trait>
+    <trait>witch</trait>
+    <trait>wizard</trait>
+  </traits>
+</item>

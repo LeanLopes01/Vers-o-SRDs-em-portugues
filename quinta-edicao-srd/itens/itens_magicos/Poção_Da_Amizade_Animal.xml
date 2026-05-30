@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-animal-friendship" source="Livro do Jogador">
+  <name>Poção da Amizade Animal</name>
+  <summary>Poção, incomum</summary>
+  <metadata>
+    <category>Potion (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Poção, incomum
+Quando você bebe esta poção, você pode lançar o feitiço amizade animal (CD de resistência 13) por 1 hora à vontade. Agitar esse líquido lamacento traz à vista pequenos pedaços: uma escama de peixe, uma língua de beija-flor, uma garra de gato ou um pêlo de esquilo.</description>
+</item>

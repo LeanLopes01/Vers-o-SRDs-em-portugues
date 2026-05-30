@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="cloak-of-the-manta-ray" source="Livro do Jogador">
+  <name>Manto da Arraia Manta</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Ao usar esta capa com o capuz levantado, você pode respirar debaixo d'água e tem uma cama de natação de 18 metros. Puxar o capô para cima ou para baixo requer uma ação.</description>
+</item>

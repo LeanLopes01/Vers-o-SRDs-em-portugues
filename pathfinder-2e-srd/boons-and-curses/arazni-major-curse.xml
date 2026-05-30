@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="arazni-major-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Maldição Majore</name>
+  <name-en>Arazni - Major Curse</name-en>
+  <descricao>
+    <p>Quando você recuperaria Pontos de Vida por efeito vitalício ou de vazio, perde aqueles mesmos Pontos de Vida em vez disso.</p>
+  </descricao>
+</item>

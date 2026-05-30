@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="arboreal-copse" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Bosque Arborário</name>
+  <name-en>Arboreal Copse</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>plant</trait>
+    <trait>troop</trait>
+    <trait>wood</trait>
+  </traits>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-surge-forward" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Saltar Adiante</name>
+  <name-en>Effect: Surge Forward</name-en>
+  <descricao>
+    <p>Você leva uma penalidade de circunstância de –1 ao seu próximo teste de habilidade para superar uma tarefa durante o evento Dreaded Downpour. Em um falha crítica, essa penalidade é de –2.</p>
+  </descricao>
+</item>

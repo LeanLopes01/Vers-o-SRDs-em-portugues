@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="torch" source="Livro do Jogador">
+  <name>Tocha</name>
+  <summary>Uma fonte de luz portátil para iluminar escuridão.</summary>
+  
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>1</weight>
+    <cost>1 cp</cost>
+    <rarity>Comum</rarity>
+    <duration>1 hour</duration>
+  </metadata>
+
+  <description>Uma tocha que queima por uma hora, iluminando um raio de 20 pés.</description>
+</item>

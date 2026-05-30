@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="gorum-major-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Feitiço - Maldição Maior</name>
+  <name-en>Gorum - Major Curse</name-en>
+  <descricao>
+    <p>Você não consegue manter o ritmo da batalha. O momento em que uma luta eclode, você se torna Piorado 1. Ao final de cada um dos seus turnos, sua condição aumenta em 1. Essas condições terminam apenas quando você não estiver mais em combate.</p>
+  </descricao>
+</item>

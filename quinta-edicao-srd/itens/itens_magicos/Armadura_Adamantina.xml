@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="adamantine-armor" source="Livro do Jogador">
+  <name>Armadura Adamantina</name>
+  <summary>Armadura (média ou pesada, mas não oculta), incomum</summary>
+  <metadata>
+    <category>Armadura (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Armadura (média ou pesada, mas não oculta), incomum
+Esta armadura é reforçada com adamantina, uma das substâncias mais duras que existem. Enquanto você estiver usando, qualquer acerto crítico contra você se tornará um acerto normal.</description>
+</item>

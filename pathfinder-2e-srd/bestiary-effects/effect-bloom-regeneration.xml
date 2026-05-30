@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bloom-regeneration" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Regeneração da Florada</name>
+  <name-en>Effect: Bloom Regeneration</name-en>
+  <descricao>
+    <p>Para os próximos 4 turnos, a criatura ganha regeneração de 10; essa regeneração pode ser desativada por ferro frio ou santo.</p>
+  </descricao>
+</item>

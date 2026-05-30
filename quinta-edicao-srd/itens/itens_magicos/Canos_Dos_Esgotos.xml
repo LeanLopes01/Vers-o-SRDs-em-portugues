@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="pipes-of-the-sewers" source="Livro do Jogador">
+  <name>Canos dos Esgotos</name>
+  <summary>Item maravilhoso, incomum (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (solicite sintonização)
+Você deve ter proficiência com instrumentos de sopro para usar esses tubos. Enquanto você estiver sintonizado com os canos, ratos comuns e ratos gigantes serão indiferentes a você e não atacarão você a menos que você os ameace ou machuque.
+Os tubos têm 3 cargas. Se você jogar as flautas como uma ação, você pode usar uma ação bônus para gastar de 1 a 3 cargas, invocando um enxame de ratos com cada carga gasta, desde que haja ratos suficientes dentro de um raio de oitocentos metros de você para serem chamados desta forma (conforme determinado pelo Mestre). Se não houver taxas suficientes para formar um enxame, a carga será desperdiçada. Os enxames chamados movem-se em direção à música pela rota mais curta disponível, mas de outra forma não estão sob seu controle. Os canos recuperam 1d3 cargas gastas diariamente ao amanhecer.
+Sempre que um exame de ratos que não utiliza sob o controle de outra criatura chegar a até 9 metros de você enquanto você está tocando flauta, você pode fazer um teste de Carisma contestado pelo teste de Sabedoria do enxame. Se você perder uma competição, o exame se comportará normalmente e não poderá ser influenciado pela música das flautas nas próximas 24 horas. Se você vencer uma disputa, o exame será influenciado pela música das flautas e se será amigável com você e seus companheiros enquanto você continua a tocar as flautas a cada rodada como uma ação. Um exame amigável obedece aos seus comandos. Se você não emitir comandos para um amigo, ele se defenderá, mas não realizará nenhuma ação. Se um enxame amigável inicie seu turno e não consiga ouvir a música da flauta, seu controle sobre esse enxame termina e o enxame se comporta normalmente e não pode ser influenciado pela música da flauta nas próximas 24 horas.</description>
+</item>

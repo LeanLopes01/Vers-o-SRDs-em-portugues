@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="stance-hunters-precision" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Postura: Precisão do Caçador</name>
+  <name-en>Stance: Hunter's Precision</name-en>
+  <descricao>
+    <p>Seus Golpes causam um dano de precisão adicional de 2d8, e o aumento de alcance para seus golpes com armas de fogo é 20 pés maior do que o normal. Em um Golpe Crítico com um Strike de arma, o alvo também sofre dano de sangramento persistente de 2d6.</p>
+  </descricao>
+</item>

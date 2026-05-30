@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="congelamento-total" source="Player's Handbook"><name>Congelamento Total</name><summary>Escolha um ponto que você possa ver até 120 pés. Cada criatura em um cone de 60 pés deve fazer um te...</summary><metadata><level>4</level><school>Evocação</school><classes><class>Wizard</class></classes></metadata><description>Escolha um ponto que você possa ver até 120 pés. Cada criatura em um cone de 60 pés deve fazer um teste de resistência de Constituição. Uma criatura que falha recebe 10d8 de dano de frio.</description></spell>

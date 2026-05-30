@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="white-dragon-wyrmling">
+  <name>White Dragon Wyrmling</name>
+  <meta>Dragão Médio, Caótico e Mau</meta>
+  <categories>
+    <category>Dragão</category>
+    <category>Médio</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>16 (armadura natural)</armor-class>
+    <hit-points>32 (5d8 + 10)</hit-points>
+    <speed>9 m, escavação 4,5 m, voo 18 m, natação 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">14 (+2)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">5 (-3)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">11 (+0)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +2, Con +4, Sab +2, Car +2</saving-throws>
+    <skills>Percepção +4, Furtividade +2</skills>
+    <damage-immunities>frio</damage-immunities>
+    <senses>percepção cega 3 m, visão no escuro 18 m, Percepção Passiva 14</senses>
+    <languages>Dracônico</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. *Acerto:* 7 (1d10 + 2) de dano perfurante mais 2 (1d4) de dano frio. </description>
+    </action>
+    <action id="cold-breath-recharge-56">
+      <name>Respiração Gelada (Recarregar 5-6) (Cold Breath (Recharge 5–6))</name>
+      <description> O dragão expele um jato gelado de granizo em uma concha de 4,5 metros. Cada criatura nessa área deve fazer uma jogada de salvação de Constituição com DC 12, tomando 44 (5d8 + 10) de dano frio em caso de falha ou metade disso em caso de sucesso. </description>
+    </action>
+  </actions>
+</monster>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-cleansing-earth" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Terra Purificada</name>
+  <name-en>Effect: Cleansing Earth</name-en>
+  <descricao>
+    <p>Você ganha 20 Pontos de Vitalidade Temporários.</p>
+  </descricao>
+</item>

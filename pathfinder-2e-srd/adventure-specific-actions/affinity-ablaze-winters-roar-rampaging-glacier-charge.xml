@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="affinity-ablaze-winters-roar-rampaging-glacier-charge" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>(Rampagia Quebradeira de Glaciar do Inverno)</name>
+  <name-en>(Affinity Ablaze) Winter's Roar: Rampaging Glacier Charge</name-en>
+  <descricao>
+    <p>Frequência: uma vez por dia
+Há poucas relações como as que existem entre lutadores que compartilham golpes em um ringue de luta e, ao fazê-lo, vêm a entender-se mutuamente. Você se concentra na sua conexão emocional com outra equipe de torneio e seu poder ressoa por ela até você como um fio aceso. Você usa a habilidade seguinte, que deve ter sido acessada originalmente da equipe. Emule o movimento inabalável de um glaciar. Anda para sua Velocidade e faça uma Strike em Melee. Independentemente de seu ataque acertar ou não, o caminho da sua Marcha é preenchido por um .</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>emotion</trait>
+    <trait>magical</trait>
+  </traits>
+</item>

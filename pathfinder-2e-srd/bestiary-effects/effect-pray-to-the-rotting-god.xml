@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-pray-to-the-rotting-god" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Preve a Deus Podre</name>
+  <name-en>Effect: Pray to the Rotting God</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status de +1 em ataques.</p>
+  </descricao>
+</item>

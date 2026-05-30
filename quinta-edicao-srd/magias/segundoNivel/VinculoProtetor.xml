@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="protective-bond" source="Player's Handbook">
+  <name>Vínculo Protetor</name>
+  <summary>Um feitiço de 2º nível que cria um vínculo protetor.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Abjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (two platinum rings worth 50 gp each)</component>
+    </components>
+    <duration>1 hour</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Cleric</class>
+    </classes>
+  </metadata>
+
+  <description>Você cria um vínculo mágico entre duas criaturas até que o feitiço termine. Danos causa a uma criatura é compartilhada com a outra.</description>
+
+  <notes>
+    <note>Duração: 1 hora</note>
+  </notes>
+</spell>

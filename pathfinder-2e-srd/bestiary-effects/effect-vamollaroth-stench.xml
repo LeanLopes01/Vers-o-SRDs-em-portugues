@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-vamollaroth-stench" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fedor de Vamollaroth</name>
+  <name-en>Effect: Vamollaroth Stench</name-en>
+  <descricao>
+    <p>A criatura sofre uma penalidade de circunstância de –2 nos salvamentos contra veneno e para se recuperar da condição.</p>
+  </descricao>
+</item>

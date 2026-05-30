@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language id="draconic" source="Player's Handbook">
+  <name>Dracônico</name>
+  <summary>A língua dos dragões, antiga e poderosa.</summary>
+  
+  <metadata>
+    <type>Exotic</type>
+    <speakers>Dragões, Homens-Lagarto</speakers>
+    <script>Draconic</script>
+    <origin>Dragão</origin>
+  </metadata>
+
+  <description>Dracônico é a língua dos dragões e outras criaturas draconidas. É uma das línguas mais antigas do mundo e contém poder inerente.</description>
+
+  <cultural-notes>
+    <note>Linguagem antiga e poderosa</note>
+    <note>Muitas magias arcanas usam palavras Dracônicas</note>
+    <note>Conhecimento de dragões e seus segredos</note>
+  </cultural-notes>
+
+  <sample-words>
+    <word translation="Dragão">Dragon</word>
+    <word translation="Poder">Power</word>
+    <word translation="Tesouro">Treasure</word>
+    <word translation="Magia">Magic</word>
+  </sample-words>
+</language>

@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="anzol-invisível" source="Player's Handbook"><name>Anzol Invisível</name><summary>Você coloca uma ilusão mágica em um objeto. Quando uma criatura tocar o objeto, ela deve fazer um te...</summary><metadata><level>3</level><school>Abjuração</school><classes><class>Wizard</class></classes></metadata><description>Você coloca uma ilusão mágica em um objeto. Quando uma criatura tocar o objeto, ela deve fazer um teste de resistência de Sabedoria. Se falhar, cai na ilusão e fica paralisada.</description></spell>

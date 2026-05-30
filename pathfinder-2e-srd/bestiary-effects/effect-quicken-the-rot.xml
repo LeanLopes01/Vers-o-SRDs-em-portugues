@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-quicken-the-rot" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Acelere a Decomposição</name>
+  <name-en>Effect: Quicken the Rot</name-en>
+  <descricao>
+    <p>Você ganha 30 Pontos de Dano Temporário.</p>
+  </descricao>
+</item>

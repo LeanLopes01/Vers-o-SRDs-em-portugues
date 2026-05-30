@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<race id="tiefling" source="Player's Handbook">
+  <name>Tiefling</name>
+  <summary>Descendentes de humanoides com herança infernal, os tieflings possuem poderes mágicos.</summary>
+
+  <metadata>
+    <size>Medium</size>
+    <speed unit="ft">30</speed>
+    <alignment>Tende a ser caótico</alignment>
+    <age>Adulto aos 18, lifespan ~100+ anos</age>
+    <average-height>5'0"-6'3"</average-height>
+    <average-weight>100-300 lbs</average-weight>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <appearance>
+    <description>Tieflings têm características infernais, incluindo chifres, cauda, pele colorida e olhos sem branco.</description>
+    <notable-features>
+      <feature>Chifres</feature>
+      <feature>Cauda</feature>
+      <feature>Pele colorida (roxa, azul, vermelha, etc)</feature>
+    </notable-features>
+  </appearance>
+
+  <languages>
+    <language>Comum</language>
+    <language>Infernal</language>
+  </languages>
+
+  <ability_scores>
+    <ability name="CHA" mod="2"/>
+    <ability name="INT" mod="1"/>
+  </ability_scores>
+
+  <traits>
+    <trait id="darkvision">
+      <name>Visão Noturna</name>
+      <description>Você consegue enxergar na penumbra até 60 pés como se fosse luz fraca, e na escuridão como se fosse penumbra.</description>
+      <mechanics>
+        <range unit="ft">60</range>
+      </mechanics>
+    </trait>
+
+    <trait id="hellish-resistance">
+      <name>Resistência Infernal</name>
+      <description>Você tem resistência a dano de fogo.</description>
+    </trait>
+
+    <trait id="infernal-legacy">
+      <name>Herança Infernal</name>
+      <description>Você conhece o truque Manipulação (Thaumaturgy). Quando atinge o nível 3, você pode lançar a magia Feitiço de Discernimento uma vez com este traço. Quando atinge o nível 5, você pode lançar Escuridão uma vez com este traço. Use sua Inteligência para estes feitiços, e volta a ter a capacidade de lançá-los quando termina um descanso longo.</description>
+    </trait>
+  </traits>
+
+  <notes>
+    Tieflings frequentemente sofrem preconceito por sua aparência e herança infernal. Apesar disso, muitos se tornam heróis notáveis. Sua magia inerente os torna frequentemente magicamente talentosos.
+  </notes>
+</race>

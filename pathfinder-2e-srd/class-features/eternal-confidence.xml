@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="eternal-confidence" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Eternal Confidence</name>
+  <name-en>Eternal Confidence</name-en>
+  <descricao>
+    <p>As a swashbuckler at the peak of your skill, you swell with confidence and bravado in every attack. Your proficiency rank for your swashbuckler class DC increases to master.</p>
+    <p>When you Strike as part of a finisher or , you can give the Strike the failure effect from the  action, including the increase from  if you have that feat.</p>
+    <p>You can do so only if the Strike uses a weapon or unarmed attack that you could use for Confident Finisher.</p>
+  </descricao>
+  <traits>
+    <trait>swashbuckler</trait>
+  </traits>
+</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="adept-benefit-amulet" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício do Adepto (Colar)</name>
+  <name-en>Adept Benefit (Amulet)</name-en>
+  <descricao>
+    <p>Seu amuleto oferece proteção contínua. Quando você usa , você ou seu aliado escolhe um tipo de dano causado pela ataque que desencadeou e ganha resistência 5 contra esse tipo de dano até o início do seu próximo turno. Ao alcançar o 15º nível, essa resistência persistente aumenta de 5 para 10.</p>
+  </descricao>
+  <traits>
+    <trait>thaumaturge</trait>
+  </traits>
+</item>

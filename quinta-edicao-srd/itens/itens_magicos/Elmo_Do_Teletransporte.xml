@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="helm-of-teleportation" source="Livro do Jogador">
+  <name>Elmo do Teletransporte</name>
+  <summary>Item maravilhoso, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro (requer sintonização)
+Este elmo tem 3 cargas. Enquanto estiver usando ele, você pode usar uma ação e gastar 1 carga para lançar o feitiço de teleporte a partir dele. O elmo recupera 1d3
+cargas gastas diariamente ao amanhecer.</description>
+</item>

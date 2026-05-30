@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="android" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Androide</name>
+  <name-en>Android</name-en>
+  <summary>Milagres tecnológicos de outro mundo, os androides têm corpos sintéticos e almas vivas. Sua natureza dupla os torna pensativos e calmos sob pressão, mas confortáveis na tranquilidade e no isolamento.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost>INT</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CAR</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>androffan</language>
+      <language>common</language>
+    </languages>
+    <additional-languages count="0">
+      <language>chthonian</language>
+      <language>draconic</language>
+      <language>dwarven</language>
+      <language>empyrean</language>
+      <language>sakvroth</language>
+      <language>utopian</language>
+    </additional-languages>
+    <traits>
+      <trait>android</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Milagres tecnológicos de outro mundo, os androides têm corpos sintéticos e almas vivas. Sua natureza dupla os torna pensativos e calmos sob pressão, mas confortáveis na tranquilidade e no isolamento.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Emotionally Unaware">
+      <name>Desconhecendo-se Emoções</name>
+      <name-en>Emotionally Unaware</name-en>
+    </feature>
+    <feature level="1" uuid="Constructed">
+      <name>Ancestral Construído</name>
+      <name-en>Constructed</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens Ancestry Guide</publication>
+</ancestry>

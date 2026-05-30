@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="divination" source="Player's Handbook">
+  <name>Adivinhação</name>
+  <summary>Um feitiço de 4º nível que fornece discernimento divino.</summary>
+  
+  <metadata>
+    <level>4</level>
+    <school>Divination</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (incense and a sacrificial offering appropriate to your deity)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+    </classes>
+  </metadata>
+
+  <description>O seu deus fornece uma resposta concisa e criptografada de uma pergunta futura.</description>
+
+  <notes>
+    <note>Um dos feitiços de adivinhação</note>
+  </notes>
+</spell>

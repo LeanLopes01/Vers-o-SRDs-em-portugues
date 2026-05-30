@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="check-the-walls" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Verifique as Parede</name>
+  <name-en>Check the Walls</name-en>
+  <descricao>
+    <p>A jogabilidade gasta um dia estudando as paredes e patrulhando-as. A jogabilidade tenta então uma verificação ou uma verificação crítica.</p>
+    <p>Sucesso Crítico
+A jogabilidade descobre uma irregularidade nas runas protetoras ao longo da parte ocidental da parede - uma distorção suave na pedra e na magia que é um sinal de esforço repetitivo, e embora não esteja claro a origem aparente desse esforço, as distorções sugerem que o local secreto está em algum lugar subterrâneo na área imediata. Infelizmente, mais pesquisas nos documentos da cidade e nas planificações arquitetônicas não revelam a existência de câmaras subterráneas na área, sugerindo que tal câmara não existe ou, se existir, os registros são errados ou estão faltando.</p>
+    <p>Sucesso 
+A jogabilidade descobre a irregularidade no barramento da parte ocidental da parede - o suficiente para confirmar as suspeitas do Alljoiner Garnis, ainda assim não é o suficiente para sugerir a origem do esforço.</p>
+    <p>Falha 
+Embora a jogabilidade consiga discernir informações básicas sobre os barreiros da cidade, isso não é o suficiente para encontrar falhas estruturais. Quando os PCs relatam para ela, o Alljoiner Garnis sugere que eles tentam novamente confirmar suspeitas suas, pois ainda sente que há mais a aprender.</p>
+    <p>Falha Crítica 
+A jogabilidade descobre o que acredita ser um defeito ao longo das paredes orientais que, na verdade, é apenas uma peculiaridade no design da antiga magia. Quando os PCs relatam essa descoberta para o Alljoiner Garnis, ela confronta o Arcimago Nalruven com a informação, e ele rapidamente inspeciona a área, apontando corretamente o erro dos PCs. Esse fracasso da jogabilidade resulta em ambos o Alljoiner Garnis e o Mountainheart Chiselrock tornando-se menos supportivos dos esforços dos PCs em Kovlar.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+    <trait>secret</trait>
+  </traits>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-engaging-duel" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Duelo Desafiador</name>
+  <name-en>Effect: Engaging Duel</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância de +1 em rolos de ataque por Strike e nos DCs contra a criatura marcada. Você sofre uma penalidade de circunstância de -1 em todos os testes e DCs contra qualquer outra criatura, exceto a marcada.</p>
+  </descricao>
+</item>

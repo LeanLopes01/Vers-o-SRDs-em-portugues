@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="prestidigitation" source="Player's Handbook">
+  <name>Manipulação Menor</name>
+  <summary>Um truque que realiza pequenos efeitos mágicos menores.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>10 feet</range>
+    <components>
+      <component type="somatic">S</component>
+    </components>
+    <duration>1 hour</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+      <class>Artificer</class>
+      <class>Warlock</class>
+    </classes>
+  </metadata>
+
+  <description>Este truque é um truque de mágico favorito entre os magos. Você cria um dos seguintes efeitos mágicos menores dentro do alcance: acende ou apaga uma chama, aquece ou esfria uma xícara de líquido, faz uma pequena mudança decorativa em um objeto.</description>
+
+  <notes>
+    <note>Efeitos são cosmésticos apenas</note>
+    <note>Não pode causar dano</note>
+    <note>Múltiplos efeitos podem estar ativos</note>
+  </notes>
+</spell>

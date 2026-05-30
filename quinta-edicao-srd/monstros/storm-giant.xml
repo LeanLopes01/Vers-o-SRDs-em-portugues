@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="storm-giant">
+  <name>Gigante Tempestuoso</name>
+  <meta>Gigante Enorme, Caótico e Bom</meta>
+  <categories>
+    <category>Gigante</category>
+    <category>Enorme</category>
+    <category>Caótico e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>16 (scale mail)</armor-class>
+    <hit-points>230 (20d12 + 100)</hit-points>
+    <speed>15 m, natação 15 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">29 (+9)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">20 (+5)</attribute>
+    <attribute name="INT">16 (+3)</attribute>
+    <attribute name="WIS">18 (+4)</attribute>
+    <attribute name="CHA">18 (+4)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>For +14, Con +10, Sab +9, Car +9</saving-throws>
+    <skills>Arcanismo +8, Atletismo +14, História +8, Percepção +9</skills>
+    <damage-resistances>frio</damage-resistances>
+    <damage-immunities>eletricidade, trovão</damage-immunities>
+    <senses>Percepção Passiva 19</senses>
+    <languages>Comum, Gigante</languages>
+    <challenge>13 (10.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="amphibious">
+      <name>Anfíbio</name>
+      <description> O gigante pode respirar ar e água. </description>
+    </trait>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> A habilidade nativa do gigante para lançar feitiços é Carisma (DC de salvação de feitiço 17). Ele pode lançar os seguintes feitiços de forma inata, sem necessidade de componentes materiais:
+
+(Notei que a tradução foi parcialmente fornecida. Se você precisar da tradução completa, por favor forneça o texto original completo.) </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O gigante faz duas ataques com grande espada. </description>
+    </action>
+    <action id="greatsword">
+      <name>Espada Grande</name>
+      <description> Ataque Corpo a Corpo com Arma: +14 para atingir, alcance 3 m, um alvo. Acerto: 30 (6d6 + 9) de dano cortante. </description>
+    </action>
+    <action id="rock">
+      <name>Pedra</name>
+      <description> Ataque com Arma a Distância: *+14 para atingir, alcance 18 m / 73 m, um alvo.* Acerto: *35 (4d12 + 9) de dano de concussão.* </description>
+    </action>
+    <action id="lightning-strike-recharge-56">
+      <name>Ataque de Relâmpago (Recarregar 5-6) (Lightning Strike (Recharge 5–6))</name>
+      <description> O gigante lança um raio de luz mágica em um ponto que ele possa ver dentro de 150 metros dele. Cada criatura dentro de 3 metros desse ponto deve fazer uma jogada de salvação de Destreza com DC 17, levando 216 (12d8) de dano de raio em caso de falha na salvação, ou metade do dano em caso de sucesso. </description>
+    </action>
+  </actions>
+</monster>

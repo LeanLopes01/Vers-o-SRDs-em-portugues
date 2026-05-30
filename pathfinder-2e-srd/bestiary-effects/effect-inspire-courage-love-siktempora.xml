@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-inspire-courage-love-siktempora" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Inspire Courage (Love Siktempora)</name>
+  <name-en>Effect: Inspire Courage (Love Siktempora)</name-en>
+  <descricao>
+    <p>O criado ganha um bônus de status de +2 nos lançamentos de ataque, nos lançamentos de dano e nas salvaguardas contra os efeitos do medo.</p>
+  </descricao>
+</item>

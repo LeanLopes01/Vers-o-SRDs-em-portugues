@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="navigate-steamgrotto" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Navegue pela Grotta de Vapor</name>
+  <name-en>Navigate Steamgrotto</name-en>
+  <descricao>
+    <p>Você passa tempo observando os padrões das erupções de géiseres na Grotta a Vapor, e depois planeja seus movimentos pela região da melhor forma possível para evitar se exponha ao perigo. Você pode tentar Navegar na Grotta a Vapor usando Natureza, Percepção ou Sobrevivência, fazendo um teste de sucesso com DC 35, mas usar Percepção não fornece maior compreensão da natureza do perigo e você sofre uma penalidade de circunstância de -4 como resultado.</p>
+    <p>Sucesso Crítico Você evita o perigo e qualquer quem Siga o Especialista ganha o dobro do bônus normal a seu lance concedido por essa atividade.</p>
+    <p>Sucesso Você evita o perigo.</p>
+    <p>Falha Você se aproxima um pouco demais de alguns géiseres e maltemporiza seus movimentos. Você leva ] dano ().</p>
+    <p>Falha Crítica Você julga mal seus movimentos e é atingido com força total por um geyser. Você leva ] dano ().</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>downtime</trait>
+  </traits>
+</item>

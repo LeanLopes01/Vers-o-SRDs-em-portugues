@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="relâmpago" source="Player's Handbook"><name>Relâmpago</name><summary>Um raio relâmpago salta para um ponto que você escolha até 150 pés de você. Cada criatura em um raio...</summary><metadata><level>6</level><school>Evocação</school><classes><class>Wizard</class></classes></metadata><description>Um raio relâmpago salta para um ponto que você escolha até 150 pés de você. Cada criatura em um raio de 5 pés deve fazer um teste de resistência de Destreza, recebendo 10d6 de dano elétrico.</description></spell>

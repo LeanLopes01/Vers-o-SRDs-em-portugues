@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="seasonal-boon-folklore-enthusiast" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Estacional (Enthousiasta de Folclore)</name>
+  <name-en>Seasonal Boon (Folklore Enthusiast)</name-en>
+  <descricao>
+    <p>Frequência apenas uma vez por temporada Desencadeador Você está prestes a fazer qualquer verificação para Recuperar Conhecimento Efeito Você tem um flash de intuição enquanto recupera um antigo parábola, lenda obscuro ou história aplicável à situação em questão. Esta verificação de Recuperar Conhecimento perde o atributo secreto. Aumente o resultado da sua verificação para Recuperar Conhecimento em uma grau de sucesso.</p>
+  </descricao>
+</item>

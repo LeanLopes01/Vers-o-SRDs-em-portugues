@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<companion id="horse" source="Player's Handbook" type="animal">
+  <name>Cavalo</name>
+  <category>Mount Companion</category>
+  <summary>Um cavalo treinado, excelente para viagens e mobilidade de combate.</summary>
+
+  <description>
+    Um cavalo robusto e bem treinado, fornecendo mobilidade superior e capacidade de transportar carga significativa.
+  </description>
+
+  <attributes>
+    <size>Large</size>
+    <type>Beast</type>
+    <armor-class>10</armor-class>
+    <hit-points>22</hit-points>
+    <speed unit="ft">60</speed>
+  </attributes>
+
+  <ability-scores>
+    <str>18</str>
+    <dex>10</dex>
+    <con>16</con>
+    <int>2</int>
+    <wis>12</wis>
+    <cha>6</cha>
+  </ability-scores>
+
+  <special-traits>
+    <trait id="hooves">
+      <name>Cascos</name>
+      <description>O cavalo pode usar seus cascos para atacar.</description>
+    </trait>
+  </special-traits>
+
+  <actions>
+    <action id="hooves">
+      <name>Cascos</name>
+      <attack-bonus>+6</attack-bonus>
+      <damage>1d4+4</damage>
+      <damage-type>Contundente</damage-type>
+    </action>
+  </actions>
+
+  <uses>
+    <use>Mount Universal</use>
+    <use>Paladin - Cavalo de Combate</use>
+    <use>Cavaleiro - Montaria</use>
+  </uses>
+
+  <notes>
+    Cavalos são excelentes para viagens rápidas e proporcionam vantagem tática em combate de larga escala. Requerem manutenção regular.
+  </notes>
+</companion>

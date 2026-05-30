@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="gauntlets-of-ogre-power" source="Livro do Jogador">
+  <name>Manoplas do Poder Ogro</name>
+  <summary>Item maravilhoso, incomum (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (requer sintonização)
+Seu valor de Força é 19 enquanto você usa essas manoplas. Eles não têm efeito sobre você se sua Força já for 19 ou superior.</description>
+</item>

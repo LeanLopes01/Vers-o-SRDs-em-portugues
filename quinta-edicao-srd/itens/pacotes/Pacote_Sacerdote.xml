@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="priests-pack" source="Livro do Jogador">
+  <name>Pacote Sacerdote</name>
+  <summary>Equipamento essencial para clérigos e curandeiros.</summary>
+  
+  <metadata>
+    <category>Pacote de equipamentos</category>
+    <weight>23</weight>
+    <cost>19 gp 5 sp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <contents>
+    <item>Mochila</item>
+    <item>Símbolo Sagrado</item>
+    <item>Rolo de Dormir</item>
+    <item>Kit de Primeiros Socorros</item>
+    <item>Caixa de Isca</item>
+    <item>Odre de Água</item>
+    <item>Tocha (2)</item>
+    <item>Rações (10 dias)</item>
+    <item>Vela (10)</item>
+    <item>Tinaja de Incenso</item>
+  </contents>
+
+  <description>Um pacote completo para clérigos e outros padres, incluindo símbolo sagrado, kit de curandeiro e itens rituais.</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-song-of-the-swamp" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Canto da Sombra (não existe tradução oficial no sistema de jogo, apenas "Song" é traduzido como "Canto")</name>
+  <name-en>Effect: Song of the Swamp</name-en>
+  <descricao>
+    <p>O criatura ganha um bônus de estatuto de +2 nas rolagens de dano e contra o medo.</p>
+  </descricao>
+</item>

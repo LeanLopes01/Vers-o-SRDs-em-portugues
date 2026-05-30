@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-curse-of-fire" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Maldição de Fogo</name>
+  <name-en>Effect: Curse of Fire</name-en>
+  <descricao>
+    <p>A criatura ganha fraqueza ao fogo 15.</p>
+  </descricao>
+</item>

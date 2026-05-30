@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="stone-giant">
+  <name>Gigante de Pedra</name>
+  <meta>Gigante Enorme, Neutro</meta>
+  <categories>
+    <category>Gigante</category>
+    <category>Enorme</category>
+    <category>Neutro</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>126 (11d12 + 55)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">23 (+6)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">20 (+5)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">9 (-1)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +5, Con +8, Sab +4</saving-throws>
+    <skills>Atletismo +12, Percepção +4</skills>
+    <senses>visão no escuro 18 m, Percepção Passiva 14</senses>
+    <languages>Gigante</languages>
+    <challenge>7 (2.900 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="stone-camouflage">
+      <name>Camuflagem de Pedra</name>
+      <description> O gigante tem vantagem em verificações de Destreza (Furtividade) feitas para se esconder em terreno rochoso. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O gigante faz dois ataques com grande clube. </description>
+    </action>
+    <action id="greatclub">
+      <name>Grande Clava</name>
+      <description> Ataque Corpo a Corpo com Arma: +9 para atingir, alcance 4,5 m, um alvo. Acerto: 19 (3d8 + 6) de dano de concussão. </description>
+    </action>
+    <action id="rock">
+      <name>Pedra</name>
+      <description> Ataque com Arma de Alcance: *+9 para atingir, alcance 18/72 m, um alvo.* Acerto:* 28 (4d10 + 6) de dano de concussão. Se o alvo for uma criatura, ela deve realizar um teste de salvação de Força com DC 17 ou ser jogada no chão. </description>
+    </action>
+    <action id="rock-catching">
+      <name>Pegar Pedra</name>
+      <description> Se um rochedo ou objeto semelhante for lançado contra o gigante, o gigante pode, com um sucesso em uma jogada de salvação de Destreza DC 10, agarrar a projétil e não sofrer dano de concussão. </description>
+    </action>
+  </actions>
+</monster>

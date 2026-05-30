@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="dragon-turtle">
+  <name>Tartaruga Dragão</name>
+  <meta>Dragão Imenso, Neutro</meta>
+  <categories>
+    <category>Dragão</category>
+    <category>Neutro</category>
+  </categories>
+  <stats>
+    <armor-class>20 (armadura natural)</armor-class>
+    <hit-points>341 (22d20 + 110)</hit-points>
+    <speed>6 m, natação 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">25 (+7)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">20 (+5)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">12 (+1)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +6, Con +11, Sab +7</saving-throws>
+    <damage-resistances>fogo</damage-resistances>
+    <senses>visão no escuro 36 m, Percepção Passiva 11</senses>
+    <languages>Aquático, Dracônico</languages>
+    <challenge>17 (18.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="amphibious">
+      <name>Anfíbio</name>
+      <description> O dragão tartaruga pode respirar ar e água. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O dragão tartaruga faz três ataques: um com sua mordida e dois com suas garras. Ele pode fazer um ataque de cauda em lugar dos dois ataques de garra. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +13 para atingir, alcance 4,5 m, um alvo. Acerto: 26 (3d12 + 7) de dano perfurante. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +13 para atingir, alcance 3 m, um alvo. Acerto: 16 (2d8 + 7) de dano cortante. </description>
+    </action>
+    <action id="tail">
+      <name>Cauda</name>
+      <description> Ataque Corpo a Corpo com Arma:* +13 para atingir, alcance 4,5 m, um alvo. *Acerto:* 26 (3d12 + 7) de dano de concussão. Se o alvo for uma criatura, ela deve fazer um salto de Força DC 20 ou ser empurrada até 3 metros de distância do tartaruga dragão e ficar prona. </description>
+    </action>
+    <action id="steam-breath-recharge-56">
+      <name>Steam Breath (Recarga 5-6)
+
+Nota: A tradução foi solicitada apenas para a expressão "Steam Breath" e não para o conteúdo completo da habilidade. Se você precisar de uma tradução completa, por favor forneça o texto correspondente. (Steam Breath (Recharge 5–6))</name>
+      <description> O tartaruga dragão expele vapor escaldante em uma concha de 18 m. Cada criatura nessa área deve fazer um teste de resistência de Constituição DC 18, levando 104 (30d6) de dano de fogo em caso de falha ou metade disso em caso de sucesso. Estar sob água não concede resistência contra esse dano. </description>
+    </action>
+  </actions>
+</monster>

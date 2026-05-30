@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="violet-fungus">
+  <name>Cogumelo Violeta</name>
+  <meta>Planta Média, imparcial</meta>
+  <categories>
+    <category>Planta</category>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>5</armor-class>
+    <hit-points>18 (4d8)</hit-points>
+    <speed>1,5 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">3 (-4)</attribute>
+    <attribute name="DEX">1 (-5)</attribute>
+    <attribute name="CON">10 (+0)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">3 (-4)</attribute>
+    <attribute name="CHA">1 (-5)</attribute>
+  </attributes>
+  <details>
+    <condition-immunities>cego, surdo, assustado</condition-immunities>
+    <senses>percepção cega 9 m (blind beyond this radius), Percepção Passiva 6</senses>
+    <languages>—</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="false-appearance">
+      <name>Aparência Falsa</name>
+      <description> Enquanto o fungo violeta permanece imóvel, é indistinguível de um fungo comum. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O fungo faz ataques com Toque Podre em 1d4. </description>
+    </action>
+    <action id="rotting-touch">
+      <name>Toque Podre</name>
+      <description> Ataque Corpo a Corpo com Arma: +2 para atingir, alcance 3 m, um criatura.* Acerto:* 4 (1d8) de dano necrótico. </description>
+    </action>
+  </actions>
+</monster>

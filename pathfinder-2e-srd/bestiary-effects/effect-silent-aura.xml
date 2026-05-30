@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-silent-aura" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura Silenciosa</name>
+  <name-en>Effect: Silent Aura</name-en>
+  <descricao>
+    <p>O caçador silencioso faz nenhum som, impedindo as criaturas de perceberem nele usando a audição ou um sentido semelhante sozinho. Esta silêncio interrompe todos os sons dentro dele ou passando por ele. O caçador silencioso e todas as criaturas na aura não podem usar ataques sonoros ou ações que têm o traço auditivo; isto impede as criaturas de lançar feitiços com componentes verbais ou ativar itens com componentes de comando.</p>
+  </descricao>
+</item>

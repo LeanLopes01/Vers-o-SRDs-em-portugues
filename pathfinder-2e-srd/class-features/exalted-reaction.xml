@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="exalted-reaction" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Exalted Reaction</name>
+  <name-en>Exalted Reaction</name-en>
+  <descricao>
+    <p>Your champion's reaction exalts nearby allies, allowing them to benefit as well. When you use your champion's reaction, you also get the effect listed for its exalted reaction.</p>
+  </descricao>
+  <traits>
+    <trait>champion</trait>
+  </traits>
+</item>

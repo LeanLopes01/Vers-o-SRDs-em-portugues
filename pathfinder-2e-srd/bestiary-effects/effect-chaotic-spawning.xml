@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-chaotic-spawning" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Despertar Caótico</name>
+  <name-en>Effect: Chaotic Spawning</name-en>
+  <descricao>
+    <p>A nuvem de vescavores se torna Gigante e acelerada. Ela pode usar apenas a ação adicional por turno para o ataque Ravenous Bite.</p>
+  </descricao>
+</item>

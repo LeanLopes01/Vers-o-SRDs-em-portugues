@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="magnifying-glass" source="Livro do Jogador">
+  <name>Lupa</name>
+  <summary>Esta lente permite uma visão mais próxima de pequenos objetos. Também é útil como substituto da pederneira e do aço ao iniciar incêndios. Acender um fogo com uma lupa requer luz tão brilhante quanto a luz do sol para focar, isca para acender e cerca de 5 minutos para o fogo acender.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>0</weight>
+    <cost>100 gp</cost>
+  </metadata>
+  <description>Esta lente permite uma visão mais próxima de pequenos objetos. Também é útil como substituto da pederneira e do aço ao iniciar incêndios. Acender um fogo com uma lupa requer luz tão brilhante quanto a luz do sol para focar, isca para acender e cerca de 5 minutos para o fogo acender.
+Uma lupa concede vantagem em qualquer teste de habilidade feito para avaliar ou funcionar um item que seja pequeno ou altamente detalhado.</description>
+</item>

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="apparatus-of-the-crab" source="Livro do Jogador">
+  <name>Aparelho do Caranguejo</name>
+  <summary>Item maravilhoso, lendário</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Lendário</rarity>
+  </metadata>
+  <description>Item maravilhoso, lendário
+Este item parece ser um grande barril de ferro selado pesando 500 libras. O barril tem uma trava escondida, que pode ser encontrada com um teste bem sucedido de Inteligência (Investigação) CD 20. Soltar a trava desbloqueia uma escotilha em uma extremidade do cano, permitindo que duas criaturas Médias ou menores rastejem para dentro. Dez alavancas são colocadas em uma fileira na extremidade, cada uma em uma posição neutra, capazes de se moverem para cima ou para baixo. Quando certas alavancas são usadas, o aparelho se transforma para parecer uma lagosta gigante.
+O aparelho do Caranguejo é um objeto Grande com as seguintes estatísticas:
+Classe de Armadura: 20
+Pontos de vida: 200
+Velocidade: 30 pés, nadar 30 pés (ou 0 pés para ambos se as pernas e a cauda não estiverem contínuas)
+Imunidade a danos: veneno, psíquico
+Para ser utilizado como veículo, o aparelho requer um piloto. Enquanto a escotilha do aparelho estiver fechada, o compartimento fica hermético e à prova d'água. O compartimento contém ar suficiente para 10 horas de respiração, dividido pelo número de criaturas que respiram dentro dele.
+O aparelho flutua na água. Ele também pode mergulhar até uma profundidade de 900 pés. Abaixo disso, o veículo sofre 2d6 de dano por concussão por minuto devido à pressão.
+Uma criatura no compartimento pode usar uma ação para mover até duas alavancas do aparelho para cima ou para baixo. Após cada utilização, uma alavanca volta à posição neutra. Cada alavanca, da esquerda para a direita, funciona conforme mostrado na tabela Aparelho das Alavancas Caranguejo.
+Aparelho das alavancas de caranguejo
+| Alavanca | Acima | Para baixo |
+|---|---|---|
+| 1 | Pernas e cauda se estendem, permitindo que o aparelho ande e nade. | As pernas e a cauda se retraem, acelerando a velocidade do aparelho a 0 e impossibilitando-o de se beneficiar dos bônus de velocidade. |
+| 2 | O obturador da janela anterior abre. | O obturador da janela anterior fecha. |
+| 3 | Persianas laterais abertas (duas de cada lado). | Fechamento das persianas laterais (duas de cada lado). |
+| 4 | Duas garras se estendem das laterais frontais do aparelho. | As garras se retraem. |
+| 5 | Cada garra continuou realizando o seguinte ataque com arma corpo a corpo: +8 para acertar, alcance 1,5 m, um alvo. Certo: 7 (2d6) de dano de concussão. | Cada garra continuou realizando o seguinte ataque com arma corpo a corpo: +8 para acertar, alcance 1,5 m, um alvo. Acerto: O alvo é agarrado (CD 15 para escapar). |
+| 6 | O aparelho caminha ou nada para frente. | O aparelho anda ou nada para trás. |
+| 7 | O aparelho gira 90 graus para a esquerda. | O aparelho gira 90 graus para a direita. |
+| 8 | Luminárias semelhantes a olhos emitem luz brilhante em um raio de 9 metros e luz fraca por mais 9 metros adicionais. | Uma luz apagada. |
+| 9 | O aparelho afunda até 6 metros sem líquido. | O aparelho sobe até 20 pés em líquido. |
+| 10 | A tampa traseira abre e abre. |  A escotilha traseira fecha e veda. |</description>
+</item>

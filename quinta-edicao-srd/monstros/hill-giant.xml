@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="hill-giant">
+  <name>Gigante da Colina</name>
+  <meta>Gigante Enorme, Caótico e Mau</meta>
+  <categories>
+    <category>Gigante</category>
+    <category>Enorme</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>13 (armadura natural)</armor-class>
+    <hit-points>105 (10d12 + 40)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">21 (+5)</attribute>
+    <attribute name="DEX">8 (-1)</attribute>
+    <attribute name="CON">19 (+4)</attribute>
+    <attribute name="INT">5 (-3)</attribute>
+    <attribute name="WIS">9 (-1)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +2</skills>
+    <senses>Percepção Passiva 12</senses>
+    <languages>Gigante</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O gigante faz dois ataques com grande clube. </description>
+    </action>
+    <action id="greatclub">
+      <name>Grande Clava</name>
+      <description> Ataque Corpo a Corpo com Arma: +8 para atingir, alcance 3 m, um alvo. Acerto: 18 (3d8 + 5) de dano de concussão. </description>
+    </action>
+    <action id="rock">
+      <name>Pedra</name>
+      <description> Ataque com Arma a Distância: *+8 para atingir, alcance 18 m / 72 m, um alvo.* Acerto: 21 (3d10 + 5) de dano de concussão. </description>
+    </action>
+  </actions>
+</monster>

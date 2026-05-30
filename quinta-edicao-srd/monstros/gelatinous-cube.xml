@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="gelatinous-cube">
+  <name>Cubo de Gelatina</name>
+  <meta>Limo Grande, imparcial</meta>
+  <categories>
+    <category>Limo</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>6</armor-class>
+    <hit-points>84 (8d10 + 40)</hit-points>
+    <speed>4,5 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">14 (+2)</attribute>
+    <attribute name="DEX">3 (-4)</attribute>
+    <attribute name="CON">20 (+5)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">6 (-2)</attribute>
+    <attribute name="CHA">1 (-5)</attribute>
+  </attributes>
+  <details>
+    <condition-immunities>cego, enfeitiçado, surdo, exaustão, assustado, caído</condition-immunities>
+    <senses>percepção cega 18 m (blind beyond this radius), Percepção Passiva 8</senses>
+    <languages>—</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="ooze-cube">
+      <name>Cubo de Bolor</name>
+      <description> O cubo ocupa todo o seu espaço. Outros criaturas podem entrar no espaço, mas uma criatura que faça isso está sujeita ao Engolfar do cubo e tem desvantagem no lançamento de um lance de salvação. </description>
+    </trait>
+    <trait id="transparent">
+      <name>Transparente</name>
+      <description> Mesmo quando o cubo está em plena vista, é necessário um teste de Percepção (Sabedoria) com DC 15 para detectar um cubo que não se moveu nem atacou. Um criatura que tenta entrar no espaço do cubo sem estar ciente da sua presença é surpreendida pelo cubo. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="pseudopod">
+      <name>Pseudópode</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um criatura.* Acerto:* 10 (3d6) de dano ácido. </description>
+    </action>
+    <action id="engulf">
+      <name>Engolfar</name>
+      <description> O cubo se move até sua velocidade. Enquanto faz isso, ele pode entrar nos espaços de criaturas grandes ou menores. Sempre que o cubo entra no espaço de uma criatura, a criatura deve fazer um teste de salvação de Destreza com DC 12. </description>
+    </action>
+  </actions>
+</monster>

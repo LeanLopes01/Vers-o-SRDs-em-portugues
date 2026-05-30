@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-hunters-onslaught" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Cauda do Caçador</name>
+  <name-en>Effect: Hunter's Onslaught</name-en>
+  <descricao>
+    <p>Você se fascina pelo animal marcado e ganha 10 pontos de vida temporários que duram o tempo todo em que a onda dura. Você ganha um bônus de status de +8 nos arremessos de dano contra o inimigo marcado, e aliados em uma aura de 9 metros ao redor do caçador ganham metade desse bônus.</p>
+  </descricao>
+</item>

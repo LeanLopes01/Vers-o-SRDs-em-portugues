@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="kurgess-minor-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Prega de Curva Mínima</name>
+  <name-en>Kurgess - Minor Curse</name-en>
+  <descricao>
+    <p>Dificuldade em carregar fardos é sinal de desaprovação divina. Seu limite de Peso Máximo e Peso Carregado são reduzidos em 2.</p>
+  </descricao>
+</item>

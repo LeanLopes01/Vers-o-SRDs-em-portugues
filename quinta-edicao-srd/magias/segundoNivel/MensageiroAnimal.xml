@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="animal-messenger" source="Player's Handbook">
+  <name>Mensageiro Animal</name>
+  <summary>Um feitiço de 2º nível que usa um animal como mensageiro.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (morsel of food)</component>
+    </components>
+    <duration>24 hours</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Druid</class>
+      <class>Ranger</class>
+    </classes>
+  </metadata>
+
+  <description>Você instruir uma besta que você consegue ver para levar uma mensagem até uma criatura que você nomeia. O animal segue suas instruções e entrega a mensagem.</description>
+
+  <notes>
+    <note>Duração: 24 horas</note>
+  </notes>
+</spell>

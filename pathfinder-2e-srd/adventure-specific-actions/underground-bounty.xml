@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="underground-bounty" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Prêmio Subterrâneo</name>
+  <name-en>Underground Bounty</name-en>
+  <descricao>
+    <p>Seu relicário produz metais e pedras para empoderar suas armas. Cada dia durante as suas preparações diárias, seu relicário conjura um fragmento mágico de prata, aço frio, ouro ou uma pedra ou metal sem valor da sua escolha (como bronze ou granito). Se o seu relicário for uma arma, ele absorve imediatamente o fragmento, fazendo com que ela ganhe um brilho mágico desse metal ou pedra até as suas próximas preparações diárias. Se o seu relicário não for uma arma, o fragmento não é usado imediatamente e você pode tocá-lo a uma arma de pedra ou metal usando uma Ação Interagir para dar-lhe um brilho mágico desse metal ou pedra por 10 minutos. Enquanto revestido no brilho mágico, a arma interage com fraquezas, resistências e coisas do tipo como se ela fosse feita de pedra ou metal da fragmento em vez de seu próprio. O brilho e o fragmento são claramente mágicos em natureza, e se você não usar o fragmento, ele desaparece quando fizer as suas próximas preparações diárias. Em nível 17, adicione adamantino e dawnsilver às opções disponíveis.</p>
+  </descricao>
+  <traits>
+    <trait>earth</trait>
+  </traits>
+</item>

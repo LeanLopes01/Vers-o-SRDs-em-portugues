@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-manipulate-luck-drusilla-good" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Manipular Sorte - Drusilla (Bom)</name>
+  <name-en>Effect: Manipulate Luck - Drusilla (Good)</name-en>
+  <descricao>
+    <p>O criatura afetada pode lançar duas vezes em uma única rolagem de um d20 no período de 24 horas e usar o resultado mais alto.</p>
+  </descricao>
+</item>

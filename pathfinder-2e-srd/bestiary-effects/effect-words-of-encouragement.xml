@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-words-of-encouragement" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Palavras de Encorajamento</name>
+  <name-en>Effect: Words of Encouragement</name-en>
+  <descricao>
+    <p>Você ignora qualquer penalidade de circunstância e status que tenha.</p>
+  </descricao>
+</item>

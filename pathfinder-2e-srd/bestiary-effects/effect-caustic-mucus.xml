@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-caustic-mucus" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Mucosidade Cáustica</name>
+  <name-en>Effect: Caustic Mucus</name-en>
+  <descricao>
+    <p>A criatura sofre uma penalidade de -5 pés em seu Status à Velocidade. Essa redução na velocidade termina com o dano ácido persistente.</p>
+  </descricao>
+</item>

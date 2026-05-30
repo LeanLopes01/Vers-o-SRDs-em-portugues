@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="ratfolk" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Gente-Rato</name>
+  <name-en>Ratfolk</name-en>
+  <summary>Os Ysoki são seres que a maioria dos humanóides que vivem na superfície se refere como "ratos de rua". Eles são uma comunidade que prefere condições congestionadas, com até 100 indivíduos morando em um lar específico. Se não conseguirem encontrar moradias nas cidades, os ratfolk podem viver em cavernas e complexos de cavernas, pois esses oferecem armazenamento magnífico para as muitas e diversas m</summary>
+  <metadata>
+    <hp>6</hp>
+    <speed unit="pes">25</speed>
+    <size>Pequeno</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost>INT</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>FOR</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>ysoki</language>
+    </languages>
+    <additional-languages count="0">
+      <language>aklo</language>
+      <language>draconic</language>
+      <language>dwarven</language>
+      <language>gnomish</language>
+      <language>goblin</language>
+      <language>halfling</language>
+      <language>kholo</language>
+      <language>orcish</language>
+      <language>sakvroth</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>ratfolk</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os Ysoki são seres que a maioria dos humanóides que vivem na superfície se refere como "ratos de rua". Eles são uma comunidade que prefere condições congestionadas, com até 100 indivíduos morando em um lar específico. Se não conseguirem encontrar moradias nas cidades, os ratfolk podem viver em cavernas e complexos de cavernas, pois esses oferecem armazenamento magnífico para as muitas e diversas mercadorias que eles trazem de volta das expedições comerciais.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Sharp Teeth">
+      <name>Dentes Ágeis</name>
+      <name-en>Sharp Teeth</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Player Core 2</publication>
+</ancestry>

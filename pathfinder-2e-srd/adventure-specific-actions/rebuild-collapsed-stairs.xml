@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="rebuild-collapsed-stairs" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Reconstruir Escadaria Desmoronada (ação)</name>
+  <name-en>Rebuild Collapsed Stairs</name-en>
+  <descricao>
+    <p>Requisitos Criação (especialista), Especialização em Criação de Objetos (pedreiro), ou pedreiro contratado; trabalhadores organizados Você trabalha para limpar entulho e reconstruir as escadas que conectam os andares do cidadela, exigindo um verificação.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

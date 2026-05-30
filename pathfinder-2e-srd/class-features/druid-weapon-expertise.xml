@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="druid-weapon-expertise" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Druid Weapon Expertise</name>
+  <name-en>Druid Weapon Expertise</name-en>
+  <descricao>
+    <p>You have become thoroughly familiar with the weapons of your trade. Your proficiency ranks for all simple weapons and unarmed attacks increase to expert.</p>
+  </descricao>
+  <traits>
+    <trait>druid</trait>
+  </traits>
+</item>

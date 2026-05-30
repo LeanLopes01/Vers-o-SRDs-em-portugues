@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-rapid-evolution-energy-gland" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Evolução Rápida - Glândula Energética</name>
+  <name-en>Effect: Rapid Evolution - Energy Gland</name-en>
+  <descricao>
+    <p>A criatura ganha resistência ao dano de energia semelhante ao tipo que desencadeou.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-belief-fortification-mark" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fortificação da Crença (Marcar)</name>
+  <name-en>Effect: Belief Fortification (Mark)</name-en>
+  <descricao>
+    <p>Marcar membros da facção de Garrholdio.</p>
+  </descricao>
+</item>

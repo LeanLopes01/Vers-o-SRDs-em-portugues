@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="resilient" source="Player's Handbook">
+  <name>Contenção</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você ganhou resistência extraordinária.</summary>
+  <metadata>
+    <category>Skill</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>WIS</attribute>
+      <attribute>DEX</attribute>
+      <attribute>CON</attribute>
+      <attribute>CHA</attribute>
+      <attribute>STR</attribute>
+      <attribute>INT</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Escolha um atributo de valor de salvaguarda: Força, Destreza, Constituição, Inteligência, Sabedoria ou Carisma. Você ganha os seguintes benefícios:
+    
+    - Aumentar a pontuação do atributo escolhido em 1, até um máximo de 20.
+    - Você ganhar proficiência no teste de salvaguarda ao usar esse atributo.
+  </description>
+  <benefits>
+    <benefit type="bonus">+1 no atributo escolhido</benefit>
+    <benefit type="misc">Proficiência em salvaguardas desse atributo</benefit>
+  </benefits>
+</feat>

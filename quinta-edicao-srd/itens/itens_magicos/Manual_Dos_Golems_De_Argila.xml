@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="manual-of-golems-clay" source="Livro do Jogador">
+  <name>Manual dos Golems de Argila</name>
+  <summary>Item maravilhoso, muito raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro
+Este tomo contém informações e encantamentos necessários para fazer um golem de argila. Para decifrar e usar o manual, você deve ser um conjurador com pelo menos dois espaços de magia de 5º nível. Uma criatura que não consegue usar um manual de golens e tenta lê-lo sofre 6d6 de dano psíquico.
+Para criar um golem, você deve passar 30 dias trabalhando sem interrupção com o manual em mãos e descansando no máximo 8 horas por dia. Você também deve pagar 65.000 po para comprar suprimentos.
+Assim que você terminar de criar o golem, o livro será consumido por chamas sobrenaturais. O golem fica animado quando as cinzas do manual são espalhadas sobre ele. Está sob seu controle e entende e obedece aos seus comandos falados.</description>
+</item>

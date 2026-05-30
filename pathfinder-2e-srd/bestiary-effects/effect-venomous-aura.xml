@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-venomous-aura" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura Venenosa</name>
+  <name-en>Effect: Venomous Aura</name-en>
+  <descricao>
+    <p>Você adquire fraqueza de 10 contra veneno (fraqueza de 15 em um falha crítica).</p>
+  </descricao>
+</item>

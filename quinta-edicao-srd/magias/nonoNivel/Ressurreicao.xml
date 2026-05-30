@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="resurrection" source="Player's Handbook">
+  <name>Ressurreição</name>
+  <summary>Um feitiço que ressuscita uma criatura morta.</summary>
+  
+  <metadata>
+    <level>9</level>
+    <school>Necromancy</school>
+    <casting-time>1 hour</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a diamond worth at least 500 gp)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+    </classes>
+  </metadata>
+
+  <description>Você toca uma criatura morta que está intacta que morreu há menos de um século. A criatura volta à vida com toda a sua saúde. Este feitiço sela ferimentos mortais mas não regenera partes perdidas.</description>
+
+  <notes>
+    <note>Feitiço de 9º nível</note>
+    <note>Toma 1 hora para lançar</note>
+    <note>Componentes caros</note>
+  </notes>
+</spell>

@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="dryad">
+  <name>Dríade</name>
+  <meta>Fada Média, Neutro</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Neutro</category>
+  </categories>
+  <stats>
+    <armor-class>11 (16 with *barkskin*)</armor-class>
+    <hit-points>22 (5d8)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">10 (+0)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">14 (+2)</attribute>
+    <attribute name="WIS">15 (+2)</attribute>
+    <attribute name="CHA">18 (+4)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +4, Furtividade +5</skills>
+    <senses>visão no escuro 18 m, Percepção Passiva 14</senses>
+    <languages>Élfico, Silvestre</languages>
+    <challenge>1 (200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> Aqui está a tradução do texto fornecido:
+
+The dryad's innate spellcasting ability is Charisma (spell save DC 14). The dryad can innately cast the following spells, requiring no material components:
+
+Tradução:
+A habilidade de magia inata da dríade é Carisma (DC de salvação por feitiço 14). A dríade pode lançar os seguintes feitiços de forma inata, sem componentes materiais: </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O texto fornecido é incompleto. Por favor, forneça o restante do texto para que eu possa realizar a tradução correta. Estou aqui para ajudar! </description>
+    </trait>
+    <trait id="speak-with-beasts-and-plants">
+      <name>Fale com Bichos e Plantas</name>
+      <description> A dryade pode comunicar-se com bichos e plantas como se compartilhassem uma língua. </description>
+    </trait>
+    <trait id="tree-stride">
+      <name>Pé da Árvore</name>
+      <description> Uma vez em sua vez, a dryade pode usar 10 pés de seu movimento para se teleportar magicamente em uma árvore viva dentro do alcance dela e emergir de uma segunda árvore viva dentro de 60 pés da primeira árvore, aparecendo em um espaço não ocupado dentro de 1,5 m da segunda árvore. Ambas as árvores devem ser Grandes ou maiores. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="club">
+      <name>Clava</name>
+      <description> Ataque Corpo a Corpo com Arma: +2 para atingir (+6 para atingir com *shillelagh*), alcance 1,5 m, um alvo. Acerto: 2 (1d4) de dano de concussão, ou 8 (1d8 + 4) de dano de concussão com *shillelagh*. </description>
+    </action>
+    <action id="fey-charm">
+      <name>Encanto de Fada</name>
+      <description> A dríade alvo um humanoide ou bicho que ela possa ver dentro de 9 metros de distância dela. Se o alvo puder ver a dríade, ele deve ter sucesso em uma jogada de salvação de Sabedoria com DC 14 ou ficar encantado magicamente. A criatura encantada considera a dríade como um amigo confiável a ser atendido e protegido. Embora o alvo não esteja sob o controle da dríade, ele aceita as solicitações ou ações da dríade de maneira favorável à ela. </description>
+    </action>
+  </actions>
+</monster>

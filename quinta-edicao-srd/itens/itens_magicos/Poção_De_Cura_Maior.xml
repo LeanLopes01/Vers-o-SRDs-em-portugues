@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-healing-greater" source="Livro do Jogador">
+  <name>Poção de Cura Maior</name>
+  <summary>Poção, incomum</summary>
+  <metadata>
+    <category>Poção (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Poção, incomum
+Você recupera 4d4 + 4 pontos de vida ao beber esta poção. O líquido da poção brilha quando agitado.</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-word-of-vigor" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Palavra de Fôlego Vital</name>
+  <name-en>Effect: Word of Vigor</name-en>
+  <descricao>
+    <p>Você ganha regeneração de 25 pontos.</p>
+  </descricao>
+</item>

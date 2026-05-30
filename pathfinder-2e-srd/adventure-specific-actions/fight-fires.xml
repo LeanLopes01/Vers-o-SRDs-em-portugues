@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="fight-fires" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Lutar contra o Fogo</name>
+  <name-en>Fight Fires</name-en>
+  <descricao>
+    <p>Você tenta apagar chamas batendo fora detritos queimados, sufocando fogueiras menores ou movendo itens não queimados fora do caminho das chamas. Faça um teste de resistência contra incêndio, habilidade de sobrevivência ou destreza para determinar o nível de sucesso da ação. Se usar água como parte desta ação, você ganha um bônus de item +2 a esse teste. Alternativamente, pode usar um feitiço para Lutar Contra Fogueiras fazendo um ataque mágico e passando a Desencantar, embora precise descrever como está usando o feitiço para o GM, que então decidirá se o plano tem chance de sucesso. Se o feitiço tiver a característica Água, você ganha um bônus circunstancial +2 a esse teste. Alguns feitiços, à critério do GM, podem automaticamente garantir um sucesso crítico ou apagar as chamas imediatamente. Sucesso Crítico Ganhe 2 pontos de Apagar Fogueira. Sucesso Ganhe 1 ponto de Apagar Fogueira. Falha Crítica Perca 1 ponto de Apagar Fogueira.</p>
+  </descricao>
+  <traits>
+    <trait>manipulate</trait>
+  </traits>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-tactical-command" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Comando Tático</name>
+  <name-en>Effect: Tactical Command</name-en>
+  <descricao>
+    <p>O criado ganha um bônus de status +2 em sua Investida se o nobre veterano já lidou com esse criado ou uma organização a que ele pertence, pois o nobre oferece conselhos táticos bem ganhos.</p>
+  </descricao>
+</item>

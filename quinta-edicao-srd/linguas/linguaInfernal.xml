@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language id="infernal" source="Player's Handbook">
+  <name>Infernal</name>
+  <summary>A língua dos diabos e infernais, afiada e precisa.</summary>
+  
+  <metadata>
+    <type>Exotic</type>
+    <speakers>Diabos, Infernais</speakers>
+    <script>Infernal</script>
+    <origin>Inferno</origin>
+  </metadata>
+
+  <description>Infernal é a língua dos diabos e seres infernais. É conhecida por sua precisão e lógica, mas também pela maldade que carrega.</description>
+
+  <cultural-notes>
+    <note>Linguagem dos diabos e inferno</note>
+    <note>Sons afiados e precisos</note>
+    <note>Conhecimento de contratos e magia diabólica</note>
+  </cultural-notes>
+
+  <sample-words>
+    <word translation="Diabo">Devil</word>
+    <word translation="Contrato">Contract</word>
+    <word translation="Poder">Power</word>
+    <word translation="Condenação">Damnation</word>
+  </sample-words>
+</language>

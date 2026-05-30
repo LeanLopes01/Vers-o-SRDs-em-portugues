@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-drain-luck-failure" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desviar Sorte (Falha)</name>
+  <name-en>Effect: Drain Luck (Failure)</name-en>
+  <descricao>
+    <p>Concedido por Draining of Good Fortune. Você deve rolar duas vezes e levar o pior resultado em todos os testes.</p>
+  </descricao>
+</item>

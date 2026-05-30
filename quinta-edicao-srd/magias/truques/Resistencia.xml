@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="resistance" source="Player's Handbook">
+  <name>Resistência</name>
+  <summary>Um truque que oferece resistência a um tipo de dano.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Abjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a miniature cloak)</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+    </classes>
+  </metadata>
+
+  <description>Uma criatura que você toca ganha resistência a um tipo de dano de sua escolha: ácido, frio, fogo, força, trovão, veneno, radiante, frio ou sangue (até uma semana).</description>
+
+  <notes>
+    <note>Requer concentração</note>
+    <note>Uma criatura não pode ter resistência a mais de um tipo de dano do mesmo truque</note>
+  </notes>
+</spell>

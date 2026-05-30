@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="inferno-planar" source="Player's Handbook"><name>Inferno Planar</name><summary>Uma coluna de fogo infernal desce sobre um ponto que você escolha. Cada criatura em um raio de 20 pé...</summary><metadata><level>7</level><school>Evocação</school><classes><class>Wizard</class></classes></metadata><description>Uma coluna de fogo infernal desce sobre um ponto que você escolha. Cada criatura em um raio de 20 pés deve fazer um teste de resistência de Destreza, recebendo 14d6 de dano de fogo.</description></spell>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="uniter-of-clans-enhancement" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Unificador dos Clãs</name>
+  <name-en>Uniter of Clans Enhancement</name-en>
+  <descricao>
+    <p>Aumentar o bônus de item da insígnia diplomática para Diplomacia em +2 para o Uniter of Clans.</p>
+  </descricao>
+</item>

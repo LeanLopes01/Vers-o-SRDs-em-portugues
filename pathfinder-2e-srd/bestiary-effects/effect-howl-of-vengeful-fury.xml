@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-howl-of-vengeful-fury" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Uivo de Fúria Vendicativa</name>
+  <name-en>Effect: Howl of Vengeful Fury</name-en>
+  <descricao>
+    <p>Crianças de Palha ganham 5 pontos temporários de vida e um bônus de status de +1 em seus Golpes e em suas jogadas de resistência.</p>
+  </descricao>
+</item>

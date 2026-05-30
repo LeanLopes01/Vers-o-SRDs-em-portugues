@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-feel-no-pain" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Sinta Nenhum Dolor</name>
+  <name-en>Effect: Feel No Pain</name-en>
+  <descricao>
+    <p>O enxame ganha 10 pontos de dano temporários.</p>
+  </descricao>
+</item>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="elements-of-creation" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Elementos da Criação</name>
+  <name-en>Elements of Creation</name-en>
+  <descricao>
+    <p>Ao ativar a chama criativa, você pode escolher chamar um espírito de fogo, um espírito da terra e um espírito do elemento em espaços vazios ao seu lado, além de um nuvem de fogo. Diferente de um típico espírito da terra, o espírito chamado tem a forma de uma pequena criatura de ferro que se parece com um martelo cruzado com uma barata cornuda. Como a nuvem de fogo, esses espíritos não atuam em combate mas podem ajudá-lo enquanto ele faz items. Enquanto todos os quatro espíritos estiverem ajudando, o bônus que você ganha da chama criativa é duplicado e seu resultado para veredictos relacionados a ferreiros é melhor do que sua rolagem em um grau. Além disso, estar sendo ajudado por todos os quatro espíritos substitui a necessidade de qualquer equipamento além das ferramentas de um ferreiro para fazer itens metálicos. Os espíritos duram até 10 minutos ou até que você os Desligue juntos como uma ação. Se você estender o tempo da nuvem de fogo, também estende o tempo dos outros espíritos.</p>
+  </descricao>
+  <traits>
+    <trait>air</trait>
+    <trait>earth</trait>
+    <trait>water</trait>
+  </traits>
+</item>

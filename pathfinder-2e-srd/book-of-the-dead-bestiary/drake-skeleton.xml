@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="drake-skeleton" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Esqueleto de Dragão</name>
+  <name-en>Drake Skeleton</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>mindless</trait>
+    <trait>skeleton</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

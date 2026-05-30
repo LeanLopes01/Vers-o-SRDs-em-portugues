@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="backpack" source="Livro do Jogador">
+  <name>Mochila</name>
+  <summary>Uma mochila de viagem para carregamentos pessoais.</summary>
+  
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>5</weight>
+    <cost>2 gp</cost>
+    <rarity>Comum</rarity>
+    <capacity>60</capacity>
+  </metadata>
+
+  <description>Uma mochila de lona e couro que permite carregar até 60 libras de carga.</description>
+</item>

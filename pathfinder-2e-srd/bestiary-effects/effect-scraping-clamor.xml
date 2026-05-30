@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-scraping-clamor" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Rastilho de Gritaria</name>
+  <name-en>Effect: Scraping Clamor</name-en>
+  <descricao>
+    <p>Você recebe um bônus circunstancial de +1 para qualquer salva contra feitiços ou habilidades auditivas.</p>
+  </descricao>
+</item>

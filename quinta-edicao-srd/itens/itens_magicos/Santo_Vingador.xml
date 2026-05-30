@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="holy-avenger" source="Livro do Jogador">
+  <name>Santo Vingador</name>
+  <summary>Arma (qualquer espada), lendária (requer sintonização com um paladino)</summary>
+  <metadata>
+    <category>Arma (Item Mágico)</category>
+    <rarity>Lendário</rarity>
+  </metadata>
+  <description>Arma (qualquer espada), lendária (requer sintonização com um paladino)
+Você ganha um bônus de +3 nas jogadas de ataque e dano feitos com esta arma mágica. Quando você atinge um demônio ou um morto-vivo com ela, aquela criatura sofre 2d10 de dano radiante extra.
+Enquanto você segura a espada desembainhada, ela cria uma aura em um raio de 3 metros ao seu redor. Você e todas as criaturas amigáveis ​​​​a você na aura têm vantagem em testes de resistência contra magias e outros efeitos mágicos. Se você tiver 17 ou mais níveis na classe paladino, o raio da aura aumenta para 9 metros.</description>
+</item>

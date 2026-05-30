@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="shadow-smith" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Ferramenta das Sombras</name>
+  <name-en>Shadow Smith</name-en>
+  <descricao>
+    <p>Aspecto sombra Ativa 1 Interagir Efeito Seu relicário puxa as sombras próximas, torcendo-as em forma de uma simples arma ou um simples ferramenta ou item, como uma corda ou uma barra de aço. Ele dura até ser usado para uma atividade única, até você usar shadow smith novamente, ou por 1 minuto, o que acontecer primeiro, após o qual ele se dissipa.</p>
+  </descricao>
+  <traits>
+    <trait>shadow</trait>
+  </traits>
+</item>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="alchemist" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Alquimista</name>
+  <name-en>Alchemist</name-en>
+  <summary>Nenhuma visão é mais linda para você do que uma mistura estranha fervilhando em um beaker, e você consome suas elixires engenhosos sem restrições. Você está fascinado em desvendar os segredos da ciência e do mundo natural, e está sempre experimentando em seu laboratório ou à medida que vai com misturas inventivas para todos os eventuais casos. Você é temerário ante o risco, jogando criaturas explosivas ou tóxicas nos inimigos. Sua trajetória única em direção ao grande sucesso está ladeada por fe</summary>
+  <metadata>
+    <hp-por-nivel>8</hp-por-nivel>
+    <key-abilities>
+      <ability>INT</ability>
+    </key-abilities>
+    <saving-throws>
+      <save name="Fortitude" proficiency="especialista"/>
+      <save name="Reflexo" proficiency="especialista"/>
+      <save name="Vontade" proficiency="treinado"/>
+    </saving-throws>
+    <perception proficiency="treinado"/>
+    <armor-proficiencies>
+      <armor name="Armadura Pesada" proficiency="sem-treinamento"/>
+      <armor name="Armadura Leve" proficiency="treinado"/>
+      <armor name="Armadura Média" proficiency="treinado"/>
+      <armor name="Sem Armadura" proficiency="treinado"/>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon name="Armas Avançadas" proficiency="sem-treinamento"/>
+      <weapon name="Armas Marciais" proficiency="sem-treinamento"/>
+      <weapon name="Armas Simples" proficiency="treinado"/>
+      <weapon name="Desarmado" proficiency="treinado"/>
+    </weapon-proficiencies>
+    <trained-skills additional="3"/>
+  </metadata>
+  <descricao>
+    <p>Nenhuma visão é mais linda para você do que uma mistura estranha fervilhando em um beaker, e você consome suas elixires engenhosos sem restrições. Você está fascinado em desvendar os segredos da ciência e do mundo natural, e está sempre experimentando em seu laboratório ou à medida que vai com misturas inventivas para todos os eventuais casos. Você é temerário ante o risco, jogando criaturas explosivas ou tóxicas nos inimigos. Sua trajetória única em direção ao grande sucesso está ladeada por fermentações alquímicas que empurram sua mente e seu corpo até seus limites. Alquimista</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Alchemy">
+      <name>Artefício</name>
+      <name-en>Alchemy</name-en>
+    </feature>
+    <feature level="1" uuid="Research Field">
+      <name>Campo de Pesquisa</name>
+      <name-en>Research Field</name-en>
+    </feature>
+    <feature level="5" uuid="Field Discovery">
+      <name>Descoberta no Campo</name>
+      <name-en>Field Discovery</name-en>
+    </feature>
+    <feature level="5" uuid="Powerful Alchemy">
+      <name>Aprendizagem de Pós-alquimia (Pós-alc)</name>
+      <name-en>Powerful Alchemy</name-en>
+    </feature>
+    <feature level="7" uuid="Will Expertise">
+      <name>Habilidade da especialização</name>
+      <name-en>Will Expertise</name-en>
+    </feature>
+    <feature level="7" uuid="Alchemical Weapon Expertise">
+      <name>Prestidigitação Arma Química</name>
+      <name-en>Alchemical Weapon Expertise</name-en>
+    </feature>
+    <feature level="9" uuid="Perception Expertise">
+      <name>Especialista em Percepção</name>
+      <name-en>Perception Expertise</name-en>
+    </feature>
+    <feature level="9" uuid="Double Brew">
+      <name>Dois Fermentos</name>
+      <name-en>Double Brew</name-en>
+    </feature>
+    <feature level="9" uuid="Alchemical Expertise">
+      <name>Especialização Alquímica</name>
+      <name-en>Alchemical Expertise</name-en>
+    </feature>
+    <feature level="11" uuid="Chemical Hardiness">
+      <name>Resistência Química</name>
+      <name-en>Chemical Hardiness</name-en>
+    </feature>
+    <feature level="11" uuid="Advanced Vials">
+      <name>Botes Avançados</name>
+      <name-en>Advanced Vials</name-en>
+    </feature>
+    <feature level="13" uuid="Medium Armor Expertise">
+      <name>Experto em Armadura Média</name>
+      <name-en>Medium Armor Expertise</name-en>
+    </feature>
+    <feature level="13" uuid="Weapon Specialization">
+      <name>Especialização de Arma</name>
+      <name-en>Weapon Specialization</name-en>
+    </feature>
+    <feature level="13" uuid="Greater Field Discovery">
+      <name>Descoberta de Campo Maior</name>
+      <name-en>(Choice) Greater Field Discovery</name-en>
+    </feature>
+    <feature level="15" uuid="Alchemical Weapon Mastery">
+      <name>Mestria das Armas Químicas</name>
+      <name-en>Alchemical Weapon Mastery</name-en>
+    </feature>
+    <feature level="15" uuid="Explosion Dodger">
+      <name>Evitador de Explosão</name>
+      <name-en>Explosion Dodger</name-en>
+    </feature>
+    <feature level="17" uuid="Abundant Vials">
+      <name>Frascos Abundantes</name>
+      <name-en>Abundant Vials</name-en>
+    </feature>
+    <feature level="17" uuid="Alchemical Mastery">
+      <name>Mestre da Química</name>
+      <name-en>Alchemical Mastery</name-en>
+    </feature>
+    <feature level="19" uuid="Medium Armor Mastery">
+      <name>Mestreira de Armadura Média</name>
+      <name-en>Medium Armor Mastery</name-en>
+    </feature>
+  </features>
+  <feat-levels>
+    <feat-type type="ancestry" levels="1,5,9,13,17"/>
+    <feat-type type="class" levels="1,2,4,6,8,10,12,14,16,18,20"/>
+    <feat-type type="general" levels="3,7,11,15,19"/>
+    <feat-type type="skill" levels="2,4,6,8,10,12,14,16,18,20"/>
+  </feat-levels>
+  <skill-increase-levels>3,5,7,9,11,13,15,17,19</skill-increase-levels>
+  <publication>Pathfinder Player Core 2</publication>
+</class>

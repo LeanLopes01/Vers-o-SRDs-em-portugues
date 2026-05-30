@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-warmth" source="Livro do Jogador">
+  <name>Anel de Calor</name>
+  <summary>Anel, incomum (requer sintonização)</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Anel, incomum (requer sintonização)
+Enquanto estiver usando este anel, você terá resistência a danos causados pelo frio. Além disso, você e tudo o que veste e carrega ficam ilesos com temperaturas tão baixas quanto -50 graus Fahrenheit.</description>
+</item>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="anadi" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Anadi</name>
+  <name-en>Anadi</name-en>
+  <summary>As pessoas anadi são águias e sábias aranhas que se originam das selvas do sul de Garund. Embora atuem da forma como muitos nascem para ser mutantes cambiantes, as suas formas gêmeas resultam na verdade de magia cuidadosamente desenvolvida.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pés">25</speed>
+    <size>Médio</size>
+    <reach unit="pés">5</reach>
+    <vision>normal</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost>SAB</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CON</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>anadi</language>
+      <language>mwangi</language>
+    </languages>
+    <additional-languages count="0">
+      <language>draconic</language>
+      <language>elven</language>
+      <language>fey</language>
+      <language>iruxi</language>
+      <language>kholo</language>
+      <language>orcish</language>
+    </additional-languages>
+    <traits>
+      <trait>anadi</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>As pessoas anadi são águias e sábias aranhas que se originam das selvas do sul de Garund. Embora atuem da forma como muitos nascem para ser mutantes cambiantes, as suas formas gêmeas resultam na verdade de magia cuidadosamente desenvolvida.</p>
+    <p>(Atenção: O termo "Cambiantes" no sistema Pathfinder não foi traduzido oficialmente, mas aqui foi mantido para fins de contexto)</p>
+  </descricao>
+  <features>
+    <feature level="0" uuid="Fangs">
+      <name>Dentes afiados</name>
+      <name-en>Fangs</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens The Mwangi Expanse</publication>
+</ancestry>

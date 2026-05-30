@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="unicorn">
+  <name>Unicórnio</name>
+  <meta>Celestial** Grande, ** lawful good</meta>
+  <categories>
+    <category>Celestial</category>
+    <category>Grande</category>
+    <category>** lawful good</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>67 (9d10 + 18)</hit-points>
+    <speed>15 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">11 (+0)</attribute>
+    <attribute name="WIS">17 (+3)</attribute>
+    <attribute name="CHA">16 (+3)</attribute>
+  </attributes>
+  <details>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>enfeitiçado, paralisado, envenenado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 13</senses>
+    <languages>Celestial, Élfico, Silvestre, telepatia 18 m</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="charge">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> Se o unicórnio se mover pelo menos 6 metros retos em direção a um alvo e então atingi-lo com um ataque de chifre na mesma rodada, o alvo leva um dano adicional de perfuração de 9 (2d8). Se o alvo for uma criatura, ela deve fazer um lance de salva de Força DC 15 ou ser jogada no chão. </description>
+    </trait>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> A habilidade mágica inata do unicórnio é a Sabedoria (DC de salvação mágica 14). O unicórnio pode lançar os seguintes feitiços de forma inata, sem necessidade de componentes: </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O unicórnio tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+    <trait id="magic-weapons">
+      <name>Armas Mágicas</name>
+      <description> As armas do unicórnio atacam mágicas. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O unicórnio faz dois ataques: um com suas patas e outro com sua corna. </description>
+    </action>
+    <action id="hooves">
+      <name>Cascos</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 11 (2d6 + 4) de dano de concussão. </description>
+    </action>
+    <action id="horn">
+      <name>Corno</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 8 (1d8 + 4) de dano perfurante. </description>
+    </action>
+    <action id="healing-touch-3day">
+      <name>Toque de Curandeiro (3/Dia) (Healing Touch (3/Day))</name>
+      <description> O unicórnio toca outro criatura com seu chifre. O alvo mágica resta 11 (2d8 + 2) pontos de dano. Além disso, o contato remove todos os doenças e neutraliza todas as toxinas que afetam o alvo. </description>
+    </action>
+    <action id="teleport-1day">
+      <name>Teleporte (1 vez por dia) (Teleport (1/Day))</name>
+      <description> O unicórnio teleporta magicamente a si mesmo e até três criaturas dispostas que ele possa ver dentro de 1,5 m dele, junto com qualquer equipamento que elas estejam usando ou carregando, para um local do qual o unicórnio é familiarizado, até 1 milha de distância. </description>
+    </action>
+  </actions>
+  <legendary-actions>
+    <action id="hooves">
+      <name>Cascos</name>
+      <description> O unicórnio faz um ataque com suas unhas. </description>
+    </action>
+    <action id="shimmering-shield-costs-2-actions">
+      <name>Escudo Brilhante (Custa 2 Ações) (Shimmering Shield (Costs 2 Actions))</name>
+      <description> O unicórnio cria um campo cintilante e mágico ao seu redor ou em outro criatura que ele possa ver dentro de 18 metros dele. O alvo ganha um bônus de +2 para AC até o fim da próxima vez do unicórnio. </description>
+    </action>
+    <action id="heal-self-costs-3-actions">
+      <name>Cure a Si (Custa 3 Ações) (Heal Self (Costs 3 Actions))</name>
+      <description> O unicórnio magicamente recupera 11 (2d8 + 2) pontos de vida. </description>
+    </action>
+  </legendary-actions>
+</monster>

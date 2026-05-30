@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-distracting-giggle" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Risada Intrusiva</name>
+  <name-en>Effect: Distracting Giggle</name-en>
+  <descricao>
+    <p>Criaturas levam uma penalidade de status -1 nos salvamentos à Volição.</p>
+  </descricao>
+</item>

@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="deva">
+  <name>Deva</name>
+  <meta>Celestial Médio, Leal e Bom</meta>
+  <categories>
+    <category>Celestial</category>
+    <category>Médio</category>
+    <category>Leal e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>136 (16d8 + 64)</hit-points>
+    <speed>9 m, voo 27 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">18 (+4)</attribute>
+    <attribute name="CON">18 (+4)</attribute>
+    <attribute name="INT">17 (+3)</attribute>
+    <attribute name="WIS">20 (+5)</attribute>
+    <attribute name="CHA">20 (+5)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Sab +9, Car +9</saving-throws>
+    <skills>Intuição +9, Percepção +9</skills>
+    <damage-resistances>radiante; concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <condition-immunities>enfeitiçado, exaustão, assustado</condition-immunities>
+    <senses>visão no escuro 36 m, Percepção Passiva 19</senses>
+    <languages>todos, telepatia 36 m</languages>
+    <challenge>10 (5.900 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="angelic-weapons">
+      <name>Armas Angélicas</name>
+      <description> Os ataques com armas do deva são mágicos. Quando o deva atinge com qualquer arma, a arma causa um dano adicional de 4d8 de radiação (incluído no ataque). </description>
+    </trait>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> A habilidade de magia do deva é Carisma (DC de salvação de feitiço 17). O deva pode lançar os seguintes feitiços de forma inata, exigindo apenas componentes verbais: </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O anjo tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O deus faz dois ataques corpo a corpo. </description>
+    </action>
+    <action id="mace">
+      <name>Maça</name>
+      <description> Ataque Corpo a Corpo com Arma: +8 para atingir, alcance 1,5 m, um alvo. *Acerto:* 7 (1d6 + 4) de dano de concussão mais 18 (4d8) de dano radiante. </description>
+    </action>
+    <action id="healing-touch-3day">
+      <name>Toque de Curandeiro (3/Dia) (Healing Touch (3/Day))</name>
+      <description> O anjo toca outro criatura. O alvo mágica resta 20 (4d8 + 2) pontos de dano e é libertado de qualquer maldição, doença, veneno, cegueira ou surdez. </description>
+    </action>
+    <action id="change-shape">
+      <name>Alterar Forma</name>
+      <description> O deva polimorfiza magicamente em uma forma humana ou animal que tem um desafio igual ou menor do que o seu próprio, ou volta para sua forma verdadeira. Ele reverterá para sua forma verdadeira se morrer. Qualquer equipamento que ele esteja usando ou carregando é absorvido ou levado pela nova forma (a escolha do deva). </description>
+    </action>
+  </actions>
+</monster>

@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="chain-devil">
+  <name>Diabo de Corrente</name>
+  <meta>Corruptor (Devil) Médio, Leal e Mau</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>16 (armadura natural)</armor-class>
+    <hit-points>85 (10d8 + 40)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">18 (+4)</attribute>
+    <attribute name="INT">11 (+0)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">14 (+2)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Con +7, Sab +4, Car +5</saving-throws>
+    <damage-resistances>frio; concussão, perfuração, e corte de ataques não-mágicos que aren’t de prata</damage-resistances>
+    <damage-immunities>fogo, veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão no escuro 36 m, Percepção Passiva 11</senses>
+    <languages>Infernal, telepatia 36 m</languages>
+    <challenge>8 (3.900 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="devils-sight">
+      <name>Visão do Diabo</name>
+      <description> Magia não interfere com a visão noturna do demônio. </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O diabo tem vantagem em lançamentos de dados para evitar feitiços e outros efeitos mágicos. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O diabo faz dois ataques com suas correntes. </description>
+    </action>
+    <action id="chain">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> Ataque Corpo a Corpo com Arma:* +8 para atingir, alcance 3 m, um alvo. *Acerto:* 11 (2d6 + 4) de dano cortante. O alvo é agarrado (DC de escape 14) se o demônio não estiver já agarrando uma criatura. Até que essa agarrada acabe, o alvo está restringido e leva 7 (2d6) de dano perfurante no início de cada um de suas turnos. </description>
+    </action>
+    <action id="animate-chains-recharges-after-a-short-or-long-rest">
+      <name>Animate Chains (Recarrega após uma Repouso Curto ou Longo) (Animate Chains (Recharges after a Short or Long Rest))</name>
+      <description> Até quatro correntes que o demônio possa ver dentro de 18 metros dele magicamente brotam espinhos afiados e animam-se sob o controle do demônio, desde que as correntes não estejam sendo usadas ou carregadas. </description>
+    </action>
+    <action id="unnerving-mask">
+      <name>Máscara Inquietante</name>
+      <description> Quando uma criatura que o demônio pode ver começa sua vez de agir dentro de 30 pés do demônio, o demônio pode criar a ilusão de que ele se parece com um dos entes queridos ou inimigos amargurados da criatura. Se a criatura puder ver o demônio, ela deve ter sucesso em uma jogada de salvação de Sabedoria DC 14 ou ficar assustada até o fim de sua vez de agir. </description>
+    </action>
+  </actions>
+</monster>

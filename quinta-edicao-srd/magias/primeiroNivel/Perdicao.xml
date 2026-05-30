@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="hex" source="Player's Handbook">
+  <name>Perdição</name>
+  <summary>Um feitiço de 1º nível que amaldiçoa uma criatura.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Enchantment</school>
+    <casting-time>1 bonus action</casting-time>
+    <range>90 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (the peeled skin of a newt)</component>
+    </components>
+    <duration>Concentration, up to 1 hour</duration>
+    <classes>
+      <class>Warlock</class>
+    </classes>
+  </metadata>
+
+  <description>Você amaldiçoa uma criatura que você consegue ver no alcance. Sempre que a criatura fazer um teste de habilidade que você escolher, ela terá desvantagem. Se ela falhar em um ataque antes do feitiço terminar, ela terá desvantagem.</description>
+
+  <notes>
+    <note>Requer concentração até 1 hora</note>
+  </notes>
+</spell>

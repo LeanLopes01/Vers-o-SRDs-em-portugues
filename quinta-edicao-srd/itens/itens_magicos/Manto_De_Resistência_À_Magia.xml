@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="mantle-of-spell-resistance" source="Livro do Jogador">
+  <name>Manto de Resistência à Magia</name>
+  <summary>Item maravilhoso, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro (requer sintonização)
+Você tem vantagem em testes de resistência contra magias enquanto usa esta capa.</description>
+</item>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="magic-weapon" source="Player's Handbook">
+  <name>Arma Mágica</name>
+  <summary>Um feitiço que encanta uma arma com poder mágico.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Transmutation</school>
+    <casting-time>1 bonus action</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Concentration, up to 1 hour</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Cleric</class>
+      <class>Paladin</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma arma não-mágica que você toca torna-se uma arma mágica. A arma ganha um bônus de +1 para testes de ataque e dano até o final da magia. Você pode encerrar a magia a qualquer momento como uma ação.</description>
+
+  <notes>
+    <note>Requer concentração</note>
+    <note>Melhora uma arma existente</note>
+    <note>Dura até 1 hora</note>
+  </notes>
+</spell>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="holy-aura" source="Player's Handbook">
+  <name>Aura Sagrada</name>
+  <summary>Um feitiço de 8º nível que envolve uma aura sagrada.</summary>
+  
+  <metadata>
+    <level>8</level>
+    <school>Abjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a holy reliquary worth at least 500 gp)</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Cleric</class>
+      <class>Paladin</class>
+    </classes>
+  </metadata>
+
+  <description>Você envolve a si e hasta 30 pés em um campo brilhante de luz sagrada. Criaturas no campo têm vantagem em testes de salvamento contra magia e contra ataques de criaturas demoníacas.</description>
+
+  <notes>
+    <note>Requer concentração até 1 minuto</note>
+  </notes>
+</spell>

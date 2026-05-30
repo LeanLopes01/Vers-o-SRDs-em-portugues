@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-lurkers-glow-critical-failure" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Luz do Furtivo (Falha Crítica)</name>
+  <name-en>Effect: Lurker's Glow (Critical Failure)</name-en>
+  <descricao>
+    <p>A criatura emite luz brilhante com uma emissão de 20 pés durante o período de efeito.</p>
+  </descricao>
+</item>

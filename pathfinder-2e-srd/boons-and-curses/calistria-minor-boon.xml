@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="calistria-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção Menor de Calistria</name>
+  <name-en>Calistria - Minor Boon</name-en>
+  <descricao>
+    <p>A Calistria sorri para as maiores fraudes. Uma vez, quando você rolar um fracasso em uma verificação de mentira, você obtém um sucesso crítico em vez disso. A Calistria geralmente concede esse favor por uma mentira extremamente consequencial.</p>
+  </descricao>
+</item>

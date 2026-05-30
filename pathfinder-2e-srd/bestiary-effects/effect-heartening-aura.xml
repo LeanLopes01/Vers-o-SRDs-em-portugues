@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-heartening-aura" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura de Encorajamento</name>
+  <name-en>Effect: Heartening Aura</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status nas rodadas de ataque e dano. Um companheiro ligado também ganha cura rápida.</p>
+  </descricao>
+</item>

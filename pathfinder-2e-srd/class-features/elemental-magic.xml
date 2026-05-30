@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="elemental-magic" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Elemental Magic</name>
+  <name-en>Elemental Magic</name-en>
+  <descricao>
+    <p>You're a spellcaster who specializes in harnessing the elements. Though you might feel a kinship for one element over the others, you're capable of shaping many of them. Due to your specialization in elemental magic, you have a smaller, more focused spell list than other spellcasters, though your magic is drawn from multiple traditions. If you choose this class archetype, you must select the  as your 2nd-level class feat.</p>
+    <p>Elementalist Adjustments: Replace your spell list with the elemental spell list. Your actual magical tradition is unchanged, but you choose your spells from the elemental list instead. You must choose an elemental philosophy (detailed below), which determines which spells and other elemental magic you can use.</p>
+    <p>Druid Elementalist Adjustments: If you're a druid of the storm order and air is in your elemental philosophy, you can choose to replace your starting order spell, , with .</p>
+    <p>Elemental Sorcerer Adjustments: If you're a sorcerer with the elemental bloodline, you can replace your initial bloodline spell with an initial elemental focus spell, and your advanced bloodline spell with an advanced elemental focus spell. The initial and advanced elemental focus spells you select must have the same trait as your elemental bloodline.</p>
+    <p>Wizard Elementalist Adjustments: If you're a wizard, you can either choose to be a  or to follow an arcane school dedicated to one element from your elemental philosophy. If you choose an elemental school, your curriculum spells can be any spells that you have access to and that have your chosen element's trait. Your school spells are the elemental focus spells of your chosen element, with the 1st-rank spell as your initial school spell and the 3rd- rank spell as the advanced school spell.Elemental Philosophy
+Choose an elemental philosophy, which determines which elements you can use. The options available are as follows.Elemental Cycle: Earth, fire, metal, water, woodInner Sea Elementalism: Air, earth, fire, water
+Every elementalist has the spells from the universal elemental spells list. Your choice of elemental philosophy affects your other spells. Your personal list also contains any spell that shares one or more traits with those in your elemental philosophy, and doesn't have any traits that aren't in your elemental philosophy. For example, an elemental cycle elementalist could choose a spell with both the earth and fire traits, but not one with the air and fire traits, while an inner sea elementalist could choose either of those, but not a spell with metal and fire traits.</p>
+    <p>You can't take elementalist feats or use elementalist abilities for an element you're unable to attune to. For example, an Inner Sea elementalist couldn't select the  feat, use  against a metal or wood spell, or choose a metal or wood ability for their .Elementalist Focus Spells
+Air initial: ; advanced:</p>
+    <p>Earth initial: ; advanced:</p>
+    <p>Fire initial: ; advanced:</p>
+    <p>Metal initial: ; advanced:</p>
+    <p>Water initial: ; advanced:</p>
+    <p>Wood initial: ; advanced:</p>
+  </descricao>
+</item>

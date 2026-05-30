@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="cartographers-tools" source="Livro do Jogador">
+  <name>Ferramentas de Cartógrafo</name>
+  <summary>Instrumentos para criar e copiar mapas.</summary>
+  
+  <metadata>
+    <category>Ferramenta</category>
+    <weight>4</weight>
+    <cost>15 gp</cost>
+    <rarity>Comum</rarity>
+    <proficiency>Cartographer's Tools</proficiency>
+  </metadata>
+
+  <description>Compassos, transferidos, penas e tinta para desenhar e copiar mapas.</description>
+</item>

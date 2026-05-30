@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-inspiring-display" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Exibição Inspiradora</name>
+  <name-en>Effect: Inspiring Display</name-en>
+  <descricao>
+    <p>O alvo ganha 4 pontos de vida temporários que duram até o início da próxima vez em que a maga das cavernas agir.</p>
+  </descricao>
+</item>

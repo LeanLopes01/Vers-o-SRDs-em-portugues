@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="resistir-elemento" source="Player's Handbook"><name>Resistir Elemento</name><summary>Você toca uma criatura. Escolha um tipo de dano (ácido, frio, fogo, eletrólito ou veneno). Pela dura...</summary><metadata><level>2</level><school>Abjuração</school><classes><class>Wizard</class></classes></metadata><description>Você toca uma criatura. Escolha um tipo de dano (ácido, frio, fogo, eletrólito ou veneno). Pela duração, a criatura tem resistência a esse tipo de dano.</description></spell>

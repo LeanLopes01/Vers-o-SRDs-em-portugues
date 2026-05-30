@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="amulet-of-the-planes" source="Livro do Jogador">
+  <name>Amuleto dos Aviões</name>
+  <summary>Item maravilhoso, muito raro (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro (solicite sintonização)
+Enquanto estiver usando este amuleto, você pode usar uma ação para nomear um local como o qual aprender em outro plano de existência. Então faça um teste de Inteligência CD 15. Em um teste bem-sucedido, você lança uma magia de mudança plana. Se falhar, você e cada criatura e objeto a até 4,5 metros de você viajam para um destino aleatório. Papel um d100. Com 1-60, você viaja para um local aleatório no avião que você nomeou. Com 61-100, você viaja para um plano de existência determinado aleatoriamente.</description>
+</item>

@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="treant">
+  <name>Treante</name>
+  <meta>Planta Enorme, Caótico e Bom</meta>
+  <categories>
+    <category>Planta</category>
+    <category>Enorme</category>
+    <category>Caótico e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>16 (armadura natural)</armor-class>
+    <hit-points>138 (12d12 + 60)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">23 (+6)</attribute>
+    <attribute name="DEX">8 (-1)</attribute>
+    <attribute name="CON">21 (+5)</attribute>
+    <attribute name="INT">12 (+1)</attribute>
+    <attribute name="WIS">16 (+3)</attribute>
+    <attribute name="CHA">12 (+1)</attribute>
+  </attributes>
+  <details>
+    <damage-vulnerabilities>fogo</damage-vulnerabilities>
+    <damage-resistances>concussão, perfuração</damage-resistances>
+    <senses>Percepção Passiva 13</senses>
+    <languages>Comum, Druidic, Élfico, Silvestre</languages>
+    <challenge>9 (5.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="false-appearance">
+      <name>Aparência Falsa</name>
+      <description> Enquanto o treant permanece imóvel, ele é indistinguível de uma árvore normal. </description>
+    </trait>
+    <trait id="siege-monster">
+      <name>Monstro de Sítio</name>
+      <description> O treant causa o dobro de dano a objetos e estruturas. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O texto fornecido é incompleto. Por favor forneça o restante do texto para que eu possa realizar a tradução correta. Estou pronto para traduzir quando você fornecer as informações completas. </description>
+    </action>
+    <action id="slam">
+      <name>Pancada</name>
+      <description> Ataque Corpo a Corpo com Arma: +10 para atingir, alcance 1,5 m, um alvo. Acerto: 16 (3d6 + 6) de dano de concussão. </description>
+    </action>
+    <action id="rock">
+      <name>Pedra</name>
+      <description> Ataque com Arma a Distância: *+10 para atingir, alcance 18 m / 55 m, um alvo.* Acerto: 28 (4d10 + 6) de dano de concussão. </description>
+    </action>
+    <action id="animate-trees-1day">
+      <name>Anima Árvores (1/Dia) (Animate Trees (1/Day))</name>
+      <description> O arvoredo mágica anima um ou dois árvores que ele pode ver dentro de 18 metros dele. Essas árvores têm as mesmas estatísticas de um arvoredo, exceto por terem Pontos de Inteligência e Carisma de 1, não poderem falar e terem apenas a opção de Ação Slam. Uma árvore animada age como aliada do arvoredo. A árvore permanece animada por 24 horas ou até morrer; até o arvoredo morrer ou estar mais de 36 metros da árvore; ou até o arvoredo tomar uma ação de bonus para voltar à forma inanimada da árvore. Em seguida, a árvore toma raiz se possível. </description>
+    </action>
+  </actions>
+</monster>

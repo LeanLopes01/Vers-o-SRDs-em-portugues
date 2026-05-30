@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="horseshoes-of-a-zephyr" source="Livro do Jogador">
+  <name>Ferraduras de um Zéfiro</name>
+  <summary>Item maravilhoso, muito raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro
+Estas ferraduras de ferro vêm em um conjunto de quatro. Embora todas as quatro ferraduras estejam fixadas nos cascos de um cavalo ou criatura semelhante, elas permitem que a criatura se mova normalmente enquanto flutua 10 centímetros acima do solo. Este efeito significa que a criatura pode cruzar ou ficar acima de superfícies não sólidas ou instáveis, como água ou lava. A criatura não deixa rastros e ignora terrenos difíceis. Além disso, a criatura pode se mover em velocidade normal por até 12 horas por dia sem sofrer exaustão por uma marcha forçada.</description>
+</item>

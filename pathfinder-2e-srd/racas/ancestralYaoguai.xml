@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="yaoguai" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Yaoguai</name>
+  <name-en>Yaoguai</name-en>
+  <summary>A origem dos Yaoguai costuma começar como animais simples, plantas ou objetos antes de encontrarem uma maneira de despertar à consciência, se transformando em criaturas estranhas capazes de mudar de forma no processo.  Costumam originar-se de uma infusão de energia ambiental em sua forma original, e alcançam seus poderes através da treinamento de magia inata. Evitando ao máximo expor a aparência v</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>normal</vision>
+    <attribute-boosts>
+      <boost>CAR</boost>
+      <boost>CON</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>INT</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+    </languages>
+    <additional-languages count="0">
+      <language>aklo</language>
+      <language>draconic</language>
+      <language>elven</language>
+      <language>fey</language>
+      <language>kitsune</language>
+      <language>nagaji</language>
+      <language>sakvroth</language>
+      <language>tengu</language>
+      <language>ysoki</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>yaoguai</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>A origem dos Yaoguai costuma começar como animais simples, plantas ou objetos antes de encontrarem uma maneira de despertar à consciência, se transformando em criaturas estranhas capazes de mudar de forma no processo.  Costumam originar-se de uma infusão de energia ambiental em sua forma original, e alcançam seus poderes através da treinamento de magia inata. Evitando ao máximo expor a aparência verdadeira e natureza dos Yaoguai, aqueles do mesmo gênero ou espécie ocasionalmente formam enclaves onde dedicam suas vidas a aprimorar os seus poderes ou se engajam em prazeres hedonistas—embora os dois não sejam mutuamente exclusivos.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Lost Omens Tian Xia Character Guide</publication>
+</ancestry>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="scamp-inferno" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Mestre das chamas de inferno.</name>
+  <name-en>Scamp Inferno</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>elemental</trait>
+    <trait>fire</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

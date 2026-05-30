@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="tanuki" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Tanuki</name>
+  <name-en>Tanuki</name-en>
+  <summary>A Tian Xia está repleta de ancestrias dotadas de poder mágico—como tengu, kitsune, yakshas e yaoguai—cujo poder lhes confere grande respeito e que por sua vez usam seus dons com responsabilidade.  Tanukis não são uma dessas ancestrais. Em vez disso, os seres humanóides que se transformam em chacais-rato fazem uso de suas habilidades de ilusão e metamorfose de maneira mais apropriada: para diversão</summary>
+  <metadata>
+    <hp>10</hp>
+    <speed unit="pés">25</speed>
+    <size>Pequeno</size>
+    <reach unit="pés">5</reach>
+    <vision>normal</vision>
+    <attribute-boosts>
+      <boost>CON</boost>
+      <boost>CAR</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>SAB</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>tanuki</language>
+    </languages>
+    <additional-languages count="0">
+      <language>elven</language>
+      <language>fey</language>
+      <language>gnomish</language>
+      <language>goblin</language>
+      <language>kitsune</language>
+      <language>tengu</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>tanuki</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>A Tian Xia está repleta de ancestrias dotadas de poder mágico—como tengu, kitsune, yakshas e yaoguai—cujo poder lhes confere grande respeito e que por sua vez usam seus dons com responsabilidade.  Tanukis não são uma dessas ancestrais. Em vez disso, os seres humanóides que se transformam em chacais-rato fazem uso de suas habilidades de ilusão e metamorfose de maneira mais apropriada: para diversão! Os tanukis se deliciam com brincadeiras e piadas práticas, especialmente aquelas que lhes permitem colocar o poderoso no seu lugar e mostrar-lhes o que é a vida do ponto de vista de todos os outros. Enquanto as outras pessoas tomam orgulho em suas histórias lendárias, nobres tradições ou cerimônias intrincadas, tanukis têm orgulho da simplicidade e desconsideração pelos muitos regulamentos deste mundo. Embora alguns possam alegar que essa postura reduz os tanukis a cidadãs provincianas sem refinamento, os tanukis sentem-se mais cultos; afinal, precisa conhecer uma regra para poder contorná-la e precisar entender um padrão para poder violá-lo.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Lost Omens Tian Xia Character Guide</publication>
+</ancestry>

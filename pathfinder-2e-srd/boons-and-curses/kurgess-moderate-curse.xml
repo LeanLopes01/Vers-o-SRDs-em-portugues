@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="kurgess-moderate-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Feitiço de Maldição Moderada - Kurgess</name>
+  <name-en>Kurgess - Moderate Curse</name-en>
+  <descricao>
+    <p>A insatisfação de Kurgess quebra sua habilidade competitiva, causando-o a falhar no momento em que consegue êxito. Se o resultado do seu teste for igual ao valor da dificuldade (DC), você falha em vez de obter sucesso.</p>
+  </descricao>
+</item>

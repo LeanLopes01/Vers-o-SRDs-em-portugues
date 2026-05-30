@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ancestry id="samsaran" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Samsaran</name>
+  <name-en>Samsaran</name-en>
+  <summary>Samsarans, segundo a lenda, surgiram de um grupo de estudiosos em Zi Ha que aventuraram-se nas montanhas à procura de uma cura para uma doença devastadora que assolava seu vilarejo. Depois de semanas de perigo, eles encontraram uma fonte d'água fresca cheia com essência mágica pura da vida. Essa água trouxe os estudiosos de volta do limiar da morte e curou os moradores. Dada uma nova chance na vid</summary>
+
+  <metadata>
+    <hp>8</hp>
+    <speed unit='pés'>25</speed>
+    <size>Médio</size>
+    <reach unit='pés'>5</reach>
+    <vision>Visão com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>CON</boost>
+      <boost>SAB</boost>
+      <boost type='livre' />
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CAR</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>samsaran</language>
+    </languages>
+    <additional-languages count='0'>
+      <language>chthonian</language>
+      <language>empyrean</language>
+      <language>jotun</language>
+      <language>petran</language>
+      <language>pyric</language>
+      <language>sussuran</language>
+      <language>thalassic</language>
+      <language>diabolic</language>
+      <language>draconic</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>samsaran</trait>
+    </traits>
+  </metadata>
+
+  <descricao>
+    <p>Samsarans, segundo a lenda, surgiram de um grupo de estudiosos em Zi Ha que aventuraram-se nas montanhas à procura de uma cura para uma doença devastadora que assolava seu vilarejo. Depois de semanas de perigo, eles encontraram uma fonte d'água fresca cheia com essência mágica pura da vida. Essa água trouxe os estudiosos de volta do limiar da morte e curou os moradores. Dada uma nova chance na vida, todos que beberram a água dedicaram o resto de suas vidas ao conhecimento e à experiência do mundo de forma plena. Ao morrer, essa dedicação, combinada com a essência mágica agora infundida em seus corpos, transformou essas pessoas nos primeiros samsarans.</p>
+  </descricao>
+
+  <features>
+    <feature level='1' uuid='Cryptomnesia'>
+      <name>Criptomnésia</name>
+      <name-en>Cryptomnesia</name-en>
+    </feature>
+    <feature level='1' uuid='Wanderer's Soul'>
+      <name>Alma Errante</name>
+      <name-en>Wanderer's Soul</name-en>
+    </feature>
+  </features>
+
+  <publication>Pathfinder Lost Omens Tian Xia Character Guide</publication>
+</ancestry>

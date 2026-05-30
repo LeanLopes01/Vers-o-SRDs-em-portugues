@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="candle-of-invocation" source="Livro do Jogador">
+  <name>Vela de Invocação</name>
+  <summary>Item maravilhoso, muito raro (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro (requer sintonização)
+Este cone fino é dedicado a uma divindade e compartilha o alinhamento dessa divindade. O alinhamento da vela pode ser detectado com o feitiço detectar o mal e o bem. O Mestre escolhe o deus e a tendência associada ou determina a tendência aleatoriamente.
+| d20 | Alinhamento |
+|---|---|
+| 1-2 | Mal caótico |
+| 3-4 | Neutro caótico |
+| 5-7 | Caótico bom |
+| 8-9 | Mal neutro |
+| 10-11 | Neutro |
+| 12-13 | Neutro bom |
+| 14-15 | Mal legal |
+| 16-17 | Legal neutro |
+| 18-20 | Legal, bom |
+A magia da vela é ativada quando a vela é acesa, o que requer uma ação. Após queimar por 4 horas, a vela é destruída. Você pode apagá-lo mais cedo para usar mais tarde. Subtraia o tempo que queimou em incrementos de 1 minuto do tempo total de queima da vela.
+Enquanto acesa, a vela emite luz fraca em um raio de 9 metros. Qualquer criatura dentro daquela luz cujo alinhamento corresponda ao da vela faz jogadas de ataque, testes de resistência e testes de habilidade com vantagem. Além disso, um clérigo ou druida na luz cujo alinhamento corresponda ao da vela pode lançar magias de 1º nível que ele ou ela preparou sem gastar espaços de magia, embora o efeito da magia seja como se fosse lançado com um espaço de 1º nível.
+Alternativamente, ao acender a vela pela primeira vez, você pode lançar o feitiço do portão com ela. Fazer isso destrói a vela.</description>
+</item>

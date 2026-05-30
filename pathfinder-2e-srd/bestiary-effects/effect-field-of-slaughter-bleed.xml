@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-field-of-slaughter-bleed" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Campo de Carnificina (Hemorragia)</name>
+  <name-en>Effect: Field of Slaughter (Bleed)</name-en>
+  <descricao>
+    <p>Acertos críticos dentro da aura causam dano de sangramento persistente de 3d6.</p>
+  </descricao>
+</item>

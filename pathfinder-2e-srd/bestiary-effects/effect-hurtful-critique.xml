@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-hurtful-critique" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Crítica Morteira</name>
+  <name-en>Effect: Hurtful Critique</name-en>
+  <descricao>
+    <p>A criatura sofre uma penalidade de circunstância de –1 aos lançamentos de ataque (–2 em fracasso crítico).</p>
+  </descricao>
+</item>

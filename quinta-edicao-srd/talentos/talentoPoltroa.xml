@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="second-wind" source="Player's Handbook">
+  <name>Mãe Recuperação Rápida</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você pode recuperar energia rapidamente durante o combate.</summary>
+  <metadata>
+    <category>Special</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>DEX</attribute>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Você pode usar uma ação para recuperar pontos de vida iguais a 1d6 + seu nível. Uma vez que você usa este traço, você não pode usá-lo novamente até terminar um descanso curto ou longo.
+  </description>
+  <benefits>
+    <benefit type="misc">Recuperar 1d6 + nível por turno</benefit>
+  </benefits>
+</feat>

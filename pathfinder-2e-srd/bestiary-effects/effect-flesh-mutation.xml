@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-flesh-mutation" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Mutação da Carne</name>
+  <name-en>Effect: Flesh Mutation</name-en>
+  <descricao>
+    <p>Você é afetado por uma mutação de acordo com o resultado.</p>
+    <p>1. Pele Esponjosa Você tem fraqueza 5 a danos físicos.
+2. Sangue Corrosivo Você leva 2d4 dano ácido persistente que não pode ser removido normalmente, mas termina quando a mutação faz isso.
+3. Olhos Aumentados Você está deslumbrado, mas também é imune ao flanqueamento.
+4. Mente Mutada Você está confundido. Você ainda pode se recuperar conforme mencionado na condição, mas se você fizer isso, permanece sem vigilância até que a mutação termine.</p>
+  </descricao>
+</item>

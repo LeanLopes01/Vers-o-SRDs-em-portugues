@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="alseta-major-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção Maior de Alseta</name>
+  <name-en>Alseta - Major Boon</name-en>
+  <descricao>
+    <p>Você se transita sem obstáculos pelo mundo. Pode abrir qualquer porta ou portal simplesmente colocando sua palma nela com uma única ação de Interagir, mesmo que esteja trancado ou selado mágicamente, e pode entrar em qualquer porta aberta ou limiar, mesmo que esteja protetido por magia para impedir o acesso. Isso não supera os fechamentos e a magia de artefatos, deidades e efeitos similares de grande poder.</p>
+  </descricao>
+</item>

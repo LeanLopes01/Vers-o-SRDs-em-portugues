@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="young-blue-dragon">
+  <name>Dragão Azul Jovem</name>
+  <meta>Dragão Grande, Leal e Mau</meta>
+  <categories>
+    <category>Dragão</category>
+    <category>Grande</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>18 (armadura natural)</armor-class>
+    <hit-points>152 (16d10 + 64)</hit-points>
+    <speed>12 m, escavação 6 m, voo 24 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">21 (+5)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">19 (+4)</attribute>
+    <attribute name="INT">14 (+2)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">17 (+3)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +4, Con +8, Sab +5, Car +7</saving-throws>
+    <skills>Percepção +9, Furtividade +4</skills>
+    <damage-immunities>eletricidade</damage-immunities>
+    <senses>percepção cega 9 m, visão no escuro 36 m, Percepção Passiva 19</senses>
+    <languages>Comum, Dracônico</languages>
+    <challenge>9 (5.000 XP)</challenge>
+  </details>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O dragão faz três ataques: um com a mordida e dois com as garras. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +9 para atingir, alcance 3 m, um alvo.* Acerto:* 16 (2d10 + 5) de dano perfurante mais 5 (1d10) de dano de raio. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +9 para atingir, alcance 1,5 m, um alvo. Acerto: 12 (2d6 + 5) de dano cortante. </description>
+    </action>
+    <action id="lightning-breath-recharge-56">
+      <name>Lightning Breath (Recarregue 5-6)
+
+Nota: A tradução foi feita apenas do texto fornecido, sem consideração adicional. (Lightning Breath (Recharge 5–6))</name>
+      <description> O dragão expele raios em uma linha de 18 metros que é 1,5 metro de largura. Cada criatura nessa linha deve fazer um teste de salvação de Destreza com DC 16, levando 275 (10d10) de dano de raio em caso de falha ou metade disso em caso de sucesso. </description>
+    </action>
+  </actions>
+</monster>

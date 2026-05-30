@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-fiery-form" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Forma Ardente</name>
+  <name-en>Effect: Fiery Form</name-en>
+  <descricao>
+    <p>A vidente de sangue adquire o traço de fogo e uma velocidade voar de 18 metros, se torna imune ao fogo, e emite luz como uma vela.</p>
+  </descricao>
+</item>

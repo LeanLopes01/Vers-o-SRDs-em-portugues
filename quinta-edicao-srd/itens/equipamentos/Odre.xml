@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="waterskin" source="Livro do Jogador">
+  <name>Odré de Água</name>
+  <summary>Um recipiente portátil para transporte de água.</summary>
+  
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>5</weight>
+    <cost>5 sp</cost>
+    <rarity>Comum</rarity>
+    <capacity>1 gallon</capacity>
+  </metadata>
+
+  <description>Um odre de couro que pode armazenar até 1 galão de água ou outro líquido.</description>
+</item>

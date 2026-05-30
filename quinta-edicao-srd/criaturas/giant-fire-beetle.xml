@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="giant-fire-beetle">
+  <name>Fire Beetle Gigante</name>
+  <meta>Fera Pequena, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Pequeno</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>13 (armadura natural)</armor-class>
+    <hit-points>4 (1d6 + 1)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">8 (-1)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">12 (+1)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">7 (-2)</attribute>
+    <attribute name="CHA">3 (-4)</attribute>
+  </attributes>
+  <details>
+    <senses>percepção cega 9 m, Percepção Passiva 8</senses>
+    <languages>—</languages>
+    <challenge>0 (10 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="illumination">
+      <name>Iluminação</name>
+      <description> O besouro emite luz brilhante em um raio de 3 metros e luz difusa para mais 3 metros. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +1 para atingir, alcance 1,5 m, um alvo. Acerto: 2 (1d6 - 1) de dano cortante. </description>
+    </action>
+  </actions>
+</creature>

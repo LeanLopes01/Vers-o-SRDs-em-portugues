@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-powder-burst" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fumace explosivo</name>
+  <name-en>Effect: Powder Burst</name-en>
+  <descricao>
+    <p>-2 penalidade de status em verificacoes de Percepção e salvamentos contra efeitos mentais.</p>
+  </descricao>
+</item>

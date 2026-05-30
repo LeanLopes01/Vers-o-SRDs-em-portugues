@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="defensive-duelist" source="Player's Handbook">
+  <name>Duelista Defensivo</name>
+  <prerequisite>Proficiência com armas de ataque melee</prerequisite>
+  <summary>Você é um combater defensivo elegante.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>CON</attribute>
+      <attribute>DEX</attribute>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Quando você está atacado por uma criatura dentro de 5 pés de você, você pode usar sua reação para adicionar seu modificador de Destreza (mínimo de +1) ao seu CA por esse ataque, contanto que você não esteja incapacitado.
+  </description>
+  <benefits>
+    <benefit type="misc">Reação para +DEX à CA contra ataques próximos</benefit>
+  </benefits>
+</feat>

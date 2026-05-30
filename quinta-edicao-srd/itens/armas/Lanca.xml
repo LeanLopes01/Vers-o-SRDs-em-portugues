@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="spear" source="Livro do Jogador">
+  <name>Lança</name>
+  <summary>Uma arma simples versátil de uma ou duas mãos.</summary>
+  
+  <metadata>
+    <category>arma</category>
+    <subcategory>Corpo a Corpo Simples</subcategory>
+    <weight>3</weight>
+    <cost>1 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <weapon>
+    <type>Melee/Ranged</type>
+    <damage>
+      <one-handed>1d6</one-handed>
+      <two-handed>1d8</two-handed>
+    </damage>
+    <damage-type>Piercing</damage-type>
+    <range>
+      <melee>5</melee>
+      <ranged>20/60</ranged>
+    </range>
+    <properties>
+      <property>Thrown</property>
+      <property>Versatile</property>
+    </properties>
+  </weapon>
+
+  <description>Uma arma com ponta de ferro em um cabo de madeira, versátil para combate próximo ou à distância.</description>
+</item>

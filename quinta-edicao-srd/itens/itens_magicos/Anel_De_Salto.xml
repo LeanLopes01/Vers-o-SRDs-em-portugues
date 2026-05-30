@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-jumping" source="Livro do Jogador">
+  <name>Anel de salto</name>
+  <summary>Anel, incomum (requer sintonização)</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Anel, incomum (requer sintonização)
+Enquanto estiver usando este anel, você pode lançar a magia saltar dele como uma ação bônus à vontade, mas só pode mirar em você mesmo quando fizer isso.</description>
+</item>

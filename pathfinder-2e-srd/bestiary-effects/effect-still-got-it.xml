@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-still-got-it" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Ainda Tem Isso!</name>
+  <name-en>Effect: Still Got It!</name-en>
+  <descricao>
+    <p>O criatura aposentada ganha pontos de dano temporários iguais ao seu nível, que duram até o final da batalha. A criatura também suprime os efeitos do ser riscado até o fim da batalha.</p>
+  </descricao>
+</item>

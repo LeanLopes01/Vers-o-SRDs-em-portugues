@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-electricity-absorption" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Ação de Adsorção de Eletricidade.</name>
+  <name-en>Effect: Electricity Absorption</name-en>
+  <descricao>
+    <p>Depois de sofrer dano elétrico, um zumbi choque perde sua condição habitual de lentidão 1, ganha a capacidade de usar reações e ganha um bônus de 10 pés à Status em sua Velocidade.</p>
+  </descricao>
+</item>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="light" source="Player's Handbook">
+  <name>Luz</name>
+  <summary>Um truque que cria luz mágica em um objeto.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="material">M (a glowing firefly or phosphorescent moss)</component>
+    </components>
+    <duration>1 hour</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Cleric</class>
+      <class>Artificer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você toca um objeto que poderia caber na sua mão. O objeto emite luz clara em um raio de 20 pés e luz fraca por 20 pés adicionais.</description>
+
+  <notes>
+    <note>O objeto deve ser grande o suficiente para caber na mão</note>
+    <note>Requer um componente material que se consome</note>
+    <note>Você pode encerrar a magia a qualquer momento</note>
+  </notes>
+</spell>

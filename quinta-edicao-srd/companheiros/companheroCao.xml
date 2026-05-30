@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<companion id="dog" source="Player's Handbook" type="animal">
+  <name>Cão</name>
+  <category>General Companion</category>
+  <summary>Um cão leal e treinado, oferecendo proteção e acompanhamento.</summary>
+
+  <description>
+    Um cão tamanho médio, treinado para ser um companheiro leal e protetor, oferecendo apoio tanto em combate como em exploração.
+  </description>
+
+  <attributes>
+    <size>Medium</size>
+    <type>Beast</type>
+    <armor-class>12</armor-class>
+    <hit-points>5</hit-points>
+    <speed unit="ft">40</speed>
+  </attributes>
+
+  <ability-scores>
+    <str>12</str>
+    <dex>14</dex>
+    <con>12</con>
+    <int>3</int>
+    <wis>12</wis>
+    <cha>6</cha>
+  </ability-scores>
+
+  <skills>
+    <skill name="Percepção">+3</skill>
+  </skills>
+
+  <special-traits>
+    <trait id="keen-hearing-smell">
+      <name>Audição e Olfato Aguçados</name>
+      <description>O cão tem vantagem em testes de Percepção que dependem de audição ou olfato.</description>
+    </trait>
+  </special-traits>
+
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <attack-bonus>+3</attack-bonus>
+      <damage>1d4+2</damage>
+      <damage-type>Perfurante</damage-type>
+    </action>
+  </actions>
+
+  <uses>
+    <use>Ranger - Companheiro</use>
+    <use>Paladino - Montura</use>
+    <use>Múltiplas classes - Companheiro</use>
+  </uses>
+
+  <notes>
+    Cães são companheiros leais e versáteis, oferecendo fidelidade inquestionável e capacidades de rastreamento. Ideais para começadores.
+  </notes>
+</companion>

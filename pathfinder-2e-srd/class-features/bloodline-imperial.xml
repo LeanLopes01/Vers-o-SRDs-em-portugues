@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bloodline-imperial" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bloodline: Imperial</name>
+  <name-en>Bloodline: Imperial</name-en>
+  <descricao>
+    <p>One of your ancestors was a mortal who mastered magic.</p>
+    <p>Tradition arcane</p>
+    <p>Bloodline Skills Arcana, Society</p>
+    <p>Sorcerous Gifts cantrip , 1st: , 2nd: , 3rd: , 4th: , 5th: , 6th: , 7th: , 8th: , 9th:</p>
+    <p>Bloodline Spells initial: , advanced: , greater:</p>
+    <p>Blood Magic—Imperious Defense Raw magic emanates from every cell in your body, protecting you. Until the start of your next turn, you gain your choice of either a +1 status bonus to AC or a +1 status bonus to saving throws.</p>
+  </descricao>
+  <traits>
+    <trait>sorcerer</trait>
+  </traits>
+</item>

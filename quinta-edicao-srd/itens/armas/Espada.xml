@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="shortsword" source="Livro do Jogador">
+  <name>Espada Curta</name>
+  <summary>Uma arma marcial leve e finamente equilibrada.</summary>
+  
+  <metadata>
+    <category>arma</category>
+    <subcategory>Corpo a Corpo Marcial</subcategory>
+    <weight>2</weight>
+    <cost>10 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <weapon>
+    <type>Melee</type>
+    <damage>1d6</damage>
+    <damage-type>Piercing</damage-type>
+    <properties>
+      <property>Finesse</property>
+      <property>Light</property>
+    </properties>
+  </weapon>
+
+  <description>Uma lâmina curta e ágil, perfeita para combate no corpo a corpo.</description>
+</item>

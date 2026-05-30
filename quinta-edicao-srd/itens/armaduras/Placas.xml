@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="plate-armor" source="Livro do Jogador">
+  <name>Armadura de Placas</name>
+  <summary>Armadura pesada feita de placas de metal intertravadas.</summary>
+  
+  <metadata>
+    <category>armadura</category>
+    <subcategory>Armadura Pesada</subcategory>
+    <weight>65</weight>
+    <cost>1500 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <armor>
+    <armor-class>18</armor-class>
+    <armor-class-formula>18</armor-class-formula>
+    <dex-bonus>false</dex-bonus>
+    <strength-requirement>15</strength-requirement>
+    <stealth-disadvantage>true</stealth-disadvantage>
+    <armor-type>Heavy</armor-type>
+  </armor>
+
+  <description>Placas de metal que oferecem a melhor proteção, mas são pesadas e exigem força para usar.</description>
+</item>

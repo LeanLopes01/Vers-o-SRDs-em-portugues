@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="bless" source="Player's Handbook">
+  <name>Bênção</name>
+  <summary>Um feitiço de 1º nível que abençoa até 3 criaturas.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a sprinkling of holy water)</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Cleric</class>
+      <class>Paladin</class>
+    </classes>
+  </metadata>
+
+  <description>Você abençoa até 3 criaturas de sua escolha no alcance. Sempre que um alvo faz um teste de ataque ou de habilidade antes do feitiço terminar, o alvo pode rolar um d4 e adicionar o número ao teste.</description>
+
+  <notes>
+    <note>Requer concentração até 1 minuto</note>
+  </notes>
+</spell>

@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="ape">
+  <name>Macaco</name>
+  <meta>Fera Média, Imparcial (Unaligned)</meta>
+  
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>19 (3d8 + 6)</hit-points>
+    <speed>30 ft., escalada 30 ft.</speed>
+  </stats>
+  
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">6 (-2)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+
+  <details>
+    <skills>Atletismo +5, Percepção +3</skills>
+    <senses>Percepção Passiva 13</senses>
+    <languages>—</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description><![CDATA[ O macaco faz <b>dois</b> ataques com os punhos. ]]></description>
+    </action>
+    
+    <action id="fist">
+      <name>Punho</name>
+      <description><![CDATA[ <i>Ataque Corpo a Corpo com Arma:</i> +5 para atingir, alcance 5 ft., um alvo. <i>Acerto:</i> <color=#890502>6 (1d6 + 3)</color> de dano de concussão. ]]></description>
+    </action>
+    
+    <action id="rock">
+      <name>Pedra</name>
+      <description><![CDATA[ <i>Ataque à Distância com Arma:</i> +5 para atingir, alcance 25/50 ft., um alvo. <i>Acerto:</i> <color=#890502>6 (1d6 + 3)</color> de dano de concussão. ]]></description>
+    </action>
+  </actions>
+</creature>

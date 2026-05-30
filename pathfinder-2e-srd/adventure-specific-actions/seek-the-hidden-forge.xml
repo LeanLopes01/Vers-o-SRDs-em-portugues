@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="seek-the-hidden-forge" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Procure o forno oculto</name>
+  <name-en>Seek the Hidden Forge</name-en>
+  <descricao>
+    <p>Requisitos
+Ao menos uma pista da Forja Escondida. Despendendo um dia examinando pistas de Forja Escondida, consultando locais, estudando mapas de Kovlar e investigando a mistério, o PC tenta determinar a localização do santuário secreto a Droskar na cidade dos anões. Um personagem pode tentar interpretar essas pistas com um verificação de Percepção, Sociedade ou Sobrevivência - independentemente da verificação usada para interpretar as pistas, o DC permanece em 36. Este DC é reduzido por 2 para cada pista da Forja Escondida possuída além do primeiro. Assim, se o personagem tiver acesso a duas pistas de Forja Escondida, o DC é reduzido para 34, até uma redução máxima no DC 22 se um personagem tiver 8 pistas de Forja Escondida.</p>
+    <p>Sucesso Crítico
+O PC aponta a entrada da Forja Escondida.</p>
+    <p>Sucesso
+O PC faz progresso significativo na determinação da localização da Forja Escondida e ganha um bônus circunstancial de +4 em sua próxima verificação para Buscar a Forja Escondida.</p>
+    <p>Falha
+O PC não consegue determinar coisa alguma informativa das pistas.</p>
+    <p>Falha Crítica
+Como falha, mas os cultistas de Droskar ficam sabendo da investigação e são capazes de preparar suas defesas.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>secret</trait>
+  </traits>
+</item>

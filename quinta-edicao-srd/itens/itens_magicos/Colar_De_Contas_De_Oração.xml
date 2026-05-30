@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="necklace-of-prayer-beads" source="Livro do Jogador">
+  <name>Colar de contas de oração</name>
+  <summary>Item maravilhoso, raro (requer sintonização com um clérigo, druida ou paladino)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro (requer sintonização com um clérigo, druida ou paladino)
+Este colar tem 1d4 + 2 contas mágicas feitas de água-marinha, pérola negra ou topázio. Ele também possui muitas contas não mágicas feitas de pedras como âmbar, pedra de sangue, citrino, coral, jade, pérola ou quartzo. Se uma conta mágica for removida do colar, essa conta perde sua magia.
+Existem seis tipos de contas mágicas. O Mestre decide o tipo de cada conta do colar ou determina-o aleatoriamente. Um colar pode ter mais de uma conta do mesmo tipo. Para usar um, você deve estar usando o colar. Cada conta contém uma magia que você pode lançar como uma ação bônus (usando sua CD para salvar magia se for necessário salvar). Uma vez que o feitiço de uma conta mágica é lançado, essa conta não pode ser usada novamente até o próximo amanhecer.
+| d20 | Conta de... | Feitiço |
+|---|---|---|
+| 1-6 | Bênção | Abençoe |
+| 7-12 | Cura | Curar feridas (2º nível) ou restauração menor |
+| 13-16 | Favor | Maior restauração |
+| 17-18 | Golpeando | Ferir a marca |
+| 19 | Convocação | Aliado planar |
+| 20 | Caminhada pelo vento | Caminhada no vento |</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-call-to-blood" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Chamada ao Sangue</name>
+  <name-en>Effect: Call to Blood</name-en>
+  <descricao>
+    <p>A criatura ganha um bônus de status de +2 nas rodadas de ataque contra criaturas.</p>
+  </descricao>
+</item>

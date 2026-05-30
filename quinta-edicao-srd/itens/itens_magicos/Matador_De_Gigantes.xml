@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="giant-slayer" source="Livro do Jogador">
+  <name>Matador de Gigantes</name>
+  <summary>Arma (qualquer machado ou espada), rara</summary>
+  <metadata>
+    <category>Weapon (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Arma (qualquer machado ou espada), rara
+Você ganha um bônus de +1 nas jogadas de ataque e dano feitas com esta arma mágica.
+Quando você atinge um gigante com ela, o gigante sofre 2d6 de dano extra do tipo da arma e deve ter sucesso em um teste de resistência de Força CD 15 ou cairá no chão. Para o propósito desta arma, "gigante" refere-se a qualquer criatura do tipo gigante, incluindo ettins e trolls.</description>
+</item>

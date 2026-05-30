@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="philter-of-love" source="Livro do Jogador">
+  <name>Filtro do Amor</name>
+  <summary>Poção, incomum</summary>
+  <metadata>
+    <category>Poção (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Poção, incomum
+Na próxima vez que você vir uma criatura dentro de 10 minutos após beber este filtro, você ficará encantado por aquela criatura por 1 hora. Se uma criatura de uma espécie e gênero pelo qual você normalmente se sente atraído, você a considera como seu verdadeiro amor enquanto estiver encantado. O líquido efervescente em tom rosa desta poção contém uma bolha fácil de perder em forma de coração.</description>
+</item>

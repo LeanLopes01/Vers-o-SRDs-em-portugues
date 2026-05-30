@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-monologue" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Discurso</name>
+  <name-en>Effect: Monologue</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status de +1 para economias de Vontade e um bônus de status de +2 em rolos de dano com seus feitiços. Cada vez que você tomar essa ação novamente, os bônus aumentam em 1 e 2, respectivamente.</p>
+  </descricao>
+</item>

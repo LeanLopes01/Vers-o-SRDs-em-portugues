@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="chaldira-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Mínimo de Chaldira</name>
+  <name-en>Chaldira - Minor Boon</name-en>
+  <descricao>
+    <p>Uma vez, você pode escolher o resultado da próxima moeda de cinquenta centavos que rolar ou do próximo dado que rolar. Se essa habilidade for usada em proveito pessoal ao custo de alguém inocente ou menos afortunado, Chaldira aplica sua maldição moderada contra você como punição.</p>
+  </descricao>
+</item>

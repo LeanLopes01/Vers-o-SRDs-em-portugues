@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="monk-cadre" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Guardião de Káiser</name>
+  <name-en>Monk Cadre</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>human</trait>
+    <trait>humanoid</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

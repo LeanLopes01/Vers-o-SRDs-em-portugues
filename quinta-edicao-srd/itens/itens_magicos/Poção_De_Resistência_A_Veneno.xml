@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-resistance-poison" source="Livro do Jogador">
+  <name>Poção de Resistência a Veneno</name>
+  <summary>Poção, incomum</summary>
+  <metadata>
+    <category>Potion (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Poção, incomum
+Ao beber esta poção, você ganha resistência a danos venenosos por 1 hora.</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-loathsome-bite" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Mordida Abominevel</name>
+  <name-en>Effect: Loathsome Bite</name-en>
+  <descricao>
+    <p>Você recebe uma penalidade de status em verificações baseadas na Carisma.</p>
+  </descricao>
+</item>

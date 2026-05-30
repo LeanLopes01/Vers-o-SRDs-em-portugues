@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="poison-basic-vial" source="Livro do Jogador">
+  <name>Veneno, básico (frasco)</name>
+  <summary>Você pode usar o veneno deste frasco para vestir uma arma cortante ou perfurante ou até três peças de munição. Aplicar o veneno requer uma ação. Uma criatura atingida pela arma ou munição envenenada deverá realizar um teste de resistência de Constituição CD 10 ou sofrerá 1d4 de dano de veneno. Uma vez aplicado, o veneno mantém a potência por 1 minuto antes de secar.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>0</weight>
+    <cost>100 gp</cost>
+  </metadata>
+  <description>Você pode usar o veneno deste frasco para vestir uma arma cortante ou perfurante ou até três peças de munição. Aplicar o veneno requer uma ação. Uma criatura atingida pela arma ou munição envenenada deverá realizar um teste de resistência de Constituição CD 10 ou sofrerá 1d4 de dano de veneno. Uma vez aplicado, o veneno mantém a potência por 1 minuto antes de secar.</description>
+</item>

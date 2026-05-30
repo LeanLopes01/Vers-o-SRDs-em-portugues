@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-void-shroud" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Manto do Vazio</name>
+  <name-en>Effect: Void Shroud</name-en>
+  <descricao>
+    <p>Criações vivas dentro da emanção incorrem em uma penalidade de estatuto de -2 nos lançamentos contra efeitos de medo e morte.</p>
+  </descricao>
+</item>

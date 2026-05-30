@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="alertness" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Atenção</name>
+  <name-en>Alertness</name-en>
+  <descricao>
+    <p>A experiência tornou-o cada vez mais consciente de ameaças ao seu redor, e você reage mais rapidamente à perigo. Sua habilidade em Percepção aumenta para especialista.</p>
+  </descricao>
+  <traits>
+    <trait>magus</trait>
+  </traits>
+</item>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="leukodaemon-plague" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Peste de Leucodaeomon</name>
+  <name-en>Leukodaemon Plague</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>daemon</trait>
+    <trait>fiend</trait>
+    <trait>troop</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

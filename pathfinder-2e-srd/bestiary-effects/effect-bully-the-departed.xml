@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bully-the-departed" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Intimidar os Mortos</name>
+  <name-en>Effect: Bully the Departed</name-en>
+  <descricao>
+    <p>O criatura ganha regeneração 15 (desativada por força ou boa), e causa um dano adicional de ] em seus Golpes.</p>
+  </descricao>
+</item>

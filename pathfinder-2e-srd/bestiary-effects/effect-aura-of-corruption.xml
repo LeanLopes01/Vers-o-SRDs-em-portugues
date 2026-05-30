@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-aura-of-corruption" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura da Corrupção</name>
+  <name-en>Effect: Aura of Corruption</name-en>
+  <descricao>
+    <p>A criatura é tratada como se fosse uma planta para os propósitos de qualquer efeito que particularmente cause danos ou inconvênias às criaturas vegetais mais do que outras criaturas, mas não ganha nenhum benefício por ser uma criatura vegetal.</p>
+  </descricao>
+</item>

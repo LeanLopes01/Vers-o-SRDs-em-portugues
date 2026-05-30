@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ioun-stone-of-reserve" source="Livro do Jogador">
+  <name>Pedra Ioun da Reserva</name>
+  <summary>Item maravilhoso, raro (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro (solicite sintonização)
+Uma pedra de Ioun tem o nome de Ioun, um deus do conhecimento e da profecia reverenciado em alguns mundos. Existem muitos tipos de pedra Ioun, cada tipo com uma combinação distinta de forma e cor.
+Quando você usa uma ação para lançar uma dessas pedras no ar, a pedra orbita sua cabeça a uma distância de 1d3 pés e confere um benefício a você. Depois disso, outra criatura deve usar uma ação para agarrar ou capturar a pedra para separá-la de você, seja fazendo uma jogada de ataque bem sucedida contra CA 24 ou um teste bem sucedido de Destreza (Acrobacia) CD 24. Você pode usar uma ação para capturar e salvar a pedra, encerrando seu efeito.
+Uma pedra tem CA 24, 10 pontos de vida e resistência a todos os danos. É considerado um objeto que está sendo usado enquanto orbita sua cabeça.
+***Reserva.*** Este prisma roxo vibrante contém feitiços lançados nele, mantendo-os até você usá-los. A pedra pode armazenar até 3 níveis de feitiços por vez. Quando encontrado, ele contém 1d4 – 1 níveis de magias armazenadas escolhidas pelo Mestre.
+Qualquer criatura pode lançar uma magia de 1º a 3º nível na pedra tocando-a enquanto a magia é lançada. O feitiço não tem efeito, a não ser armazenado na pedra. Se a pedra não conseguir segurar o feitiço, o feitiço será gasto sem efeito. O nível do espaço usado para lançar o feitiço determina quanto espaço ele ocupa.
+Enquanto esta pedra orbita sua cabeça, você pode lançar qualquer feitiço armazenado nela. A magia usa o nível do slot, o CD de resistência da magia, o bônus de ataque da magia e a habilidade de conjuração do conjurador original, mas é tratada como se você tivesse lançado a magia. O feitiço lançado da pedra não fica mais armazenado nela, liberando espaço.</description>
+</item>

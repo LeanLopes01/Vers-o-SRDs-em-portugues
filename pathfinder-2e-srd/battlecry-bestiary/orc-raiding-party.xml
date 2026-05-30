@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="orc-raiding-party" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Tropa de Raide Orcs</name>
+  <name-en>Orc Raiding Party</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>humanoid</trait>
+    <trait>orc</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

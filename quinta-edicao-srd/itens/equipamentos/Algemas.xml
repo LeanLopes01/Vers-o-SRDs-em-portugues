@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="manacles" source="Livro do Jogador">
+  <name>Algemas</name>
+  <summary>Essas restrições de metal podem prender uma criatura Pequena ou Média. Escapar das algemas requer um teste bem-sucedido de Destreza CD 20. Quebrá-los requer um teste bem-sucedido de Força CD 20.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>6</weight>
+    <cost>2 gp</cost>
+  </metadata>
+  <description>Essas restrições de metal podem prender uma criatura Pequena ou Média. Escapar das algemas requer um teste bem-sucedido de Destreza CD 20. Quebrá-los requer um teste bem-sucedido de Força CD 20.
+Cada conjunto de algemas vem com uma chave. Sem a chave, uma criatura proficiente com ferramentas de ladrão pode arrombar a fechadura das algemas com um teste bem-sucedido de Destreza CD 15. As algemas têm 15 pontos de vida.</description>
+</item>

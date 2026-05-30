@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="costar" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Cobrir</name>
+  <name-en>Costar</name-en>
+  <descricao>
+    <p>Ativador Outro desempenhador na mesma apresentação que você está prestes a realizar uma verificação de truque. Requisitos O desempenhador está disposto a aceitar sua ajuda. Você ajuda outro desempenhador da apresentação a tirar seu truque, possivelmente concedendo-lhes um bônus na verificação de truque que desencadeia. Tente o mesmo teste como se você estivesse tentando ajudar à verificação do truque. O DC para Costar é igual ao DC da verificação do truque. Os NPCs não podem Costar. Esta reação atua como ação.</p>
+  </descricao>
+  <traits>
+    <trait>circus</trait>
+  </traits>
+</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="petal-dance" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Dança de Pétala</name>
+  <name-en>Petal Dance</name-en>
+  <descricao>
+    <p>Aspecto Vegetal Ativar (2) (concentrar) Frequência uma vez por hora Efeito Você se descorporiza em uma nuvem de pétalas e folhas. Isso lhe concede o atributo nuvem, imunidade ao dano cair, resistência 5 a dano contundente e cortante, e fraqueza 5 a dano área e explosivo. Você pode se encaixar em espaços apenas uns poucos centímetros de largura, movendo suas pétalas constituintes por meio do intervalo. Não ganha o poder de mente da nuvem, então você ainda é afetado normalmente por efeitos mentais. Como uma nuvem, você não pode falar, lançar feitiços, usar ações manipulativas que exigem suas mãos, ativar seus itens mágicos ou fazer quaisquer de suas investidas com seu corpo normal. Você permanece nessa forma por 1 minuto ou até que desative o ativação. Ao alcançar o 13º nível, a reliquia ganha uma reação que gera quando você cair ou levar dano, aplicando os resistências e fraquezas deste domínio ao seu efeito gerador.</p>
+  </descricao>
+  <traits>
+    <trait>plant</trait>
+  </traits>
+</item>

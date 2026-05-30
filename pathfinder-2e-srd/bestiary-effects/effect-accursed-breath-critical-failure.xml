@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-accursed-breath-critical-failure" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Respiração Acusada (Fracasso Crítico)</name>
+  <name-en>Effect: Accursed Breath (Critical Failure)</name-en>
+  <descricao>
+    <p>Você leva uma penalidade de status de –2 em todas as verifiques.</p>
+  </descricao>
+</item>

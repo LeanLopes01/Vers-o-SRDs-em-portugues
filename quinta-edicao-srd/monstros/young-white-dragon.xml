@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="young-white-dragon">
+  <name>Young White Dragon</name>
+  <meta>Dragão Grande, Caótico e Mau</meta>
+  <categories>
+    <category>Dragão</category>
+    <category>Grande</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>133 (14d10 + 56)</hit-points>
+    <speed>12 m, escavação 6 m, voo 24 m, natação 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">18 (+4)</attribute>
+    <attribute name="INT">6 (-2)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">12 (+1)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +3, Con +7, Sab +3, Car +4</saving-throws>
+    <skills>Percepção +6, Furtividade +3</skills>
+    <damage-immunities>frio</damage-immunities>
+    <senses>percepção cega 9 m, visão no escuro 36 m, Percepção Passiva 16</senses>
+    <languages>Comum, Dracônico</languages>
+    <challenge>6 (2.300 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="ice-walk">
+      <name>Passeio de Gelo</name>
+      <description> O dragão pode se mover e escalar superfícies geladas sem precisar fazer um teste de habilidade. Além disso, terreno difícil composto por gelo ou neve não lhe custa momento adicional. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O dragão faz três ataques: um com a mordida e dois com as garras. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 3 m, um alvo. *Acerto:* 15 (2d10 + 4) de dano perfurante mais 4 (1d8) de dano frio. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 11 (2d6 + 4) de dano cortante. </description>
+    </action>
+    <action id="cold-breath-recharge-56">
+      <name>Respiração Gelada (Recarregar 5-6) (Cold Breath (Recharge 5–6))</name>
+      <description> O dragão expele um jato gelado em uma concha de 9 metros. Cada criatura nessa área deve fazer uma jogada de resistência de Constituição com DC 15, sofrendo 45 (10d8) de dano frio em caso de falha ou metade disso em caso de sucesso. </description>
+    </action>
+  </actions>
+</monster>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bodyguards-defense" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Defesa de Guardião</name>
+  <name-en>Effect: Bodyguard's Defense</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância de +2 ao CA.</p>
+  </descricao>
+</item>

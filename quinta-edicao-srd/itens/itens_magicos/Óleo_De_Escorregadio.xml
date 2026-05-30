@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="oil-of-slipperiness" source="Livro do Jogador">
+  <name>Óleo de escorregadio</name>
+  <summary>Poção, incomum</summary>
+  <metadata>
+    <category>Potion (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Poção, incomum
+Este unguento preto e pegajoso é grosso e pesado no recipiente, mas flui rapidamente quando derramado. O óleo pode cobrir uma criatura Média ou menor, junto com o equipamento que ela está vestindo e carregando (um frasco adicional é necessário para cada categoria de tamanho acima do Médio). A aplicação do óleo leva 10 minutos. A criatura afetada então ganha o efeito de um feitiço de liberdade de movimento por 8 horas.
+Alternativamente, o óleo pode ser derramado no chão como uma ação, onde cobre um quadrado de 3 metros, duplicando o efeito da magia graxa naquela área por 8 horas.</description>
+</item>

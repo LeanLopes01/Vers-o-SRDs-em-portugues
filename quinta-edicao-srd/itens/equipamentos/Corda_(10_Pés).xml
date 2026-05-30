@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="string-10-feet" source="Livro do Jogador">
+  <name>Corda (10 pés)</name>
+  <summary>Um barbante de 3 metros de comprimento, normalmente encontrado na mochila de um ladrão.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>0</weight>
+    <cost>0 cp</cost>
+  </metadata>
+  <description>Um barbante de 3 metros de comprimento, normalmente encontrado na mochila de um ladrão.</description>
+</item>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="major-image" source="Player's Handbook">
+  <name>Imagem Maior</name>
+  <summary>Um feitiço de 3º nível que cria uma ilusão maior e mais complexa.</summary>
+  
+  <metadata>
+    <level>3</level>
+    <school>Illusion</school>
+    <casting-time>1 action</casting-time>
+    <range>120 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a bit of fleece)</component>
+    </components>
+    <duration>Concentration, up to 10 minutes</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Druid</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você cria a ilusão de um objeto, criatura, ou fenômeno que não é maior que um cubo de 20 pés. A ilusão inclui som mas não é tangível.</description>
+
+  <notes>
+    <note>Requer concentração até 10 minutos</note>
+  </notes>
+</spell>

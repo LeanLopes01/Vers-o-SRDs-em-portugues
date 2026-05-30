@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<background id="sage" source="Player's Handbook">
+  <name>Sábio</name>
+  <summary>Você passou seus anos em estudo, em uma biblioteca, universidade ou monastério. Você é um erudito e conhecedor de história, magia e conhecimento arcano.</summary>
+
+  <metadata>
+    <skill-proficiencies>
+      <skill>Arcana</skill>
+      <skill>History</skill>
+    </skill-proficiencies>
+    <tool-proficiencies>
+    </tool-proficiencies>
+    <languages>
+      <language>Two of your choice</language>
+    </languages>
+    <starting-wealth>10 gp</starting-wealth>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <equipment>
+    <fixed>
+      <item>Roupas de erudito</item>
+      <item>Um livro de conhecimento especial</item>
+      <item>Uma tinta e pena</item>
+      <item>Rolos em branco</item>
+      <item id="Ouro">10</item>
+    </fixed>
+  </equipment>
+
+  <feature id="researcher">
+    <name>Pesquisador</name>
+    <description>
+      Você sabe como encontrar informações em bibliotecas e arquivos. Quando você tem tempo para pesquisar, você pode obter acesso a informações históricas, mágicas e eruditas que muitos desconhecem. Você tem contatos em círculos acadêmicos que podem ajudar em sua pesquisa.
+    </description>
+  </feature>
+
+  <personality>
+    <traits>
+      <option>Sou obcecado por adquirir novo conhecimeto.</option>
+      <option>Sou cuidadoso em meu trabalho e odeio imprecisão.</option>
+      <option>Tenho uma excelente memória para detalhes que leio.</option>
+      <option>Tenho um jeito pedante de falar e didático.</option>
+      <option>Sou de mente aberta e aceito novas ide</option>
+      <option>Sou tímido e prefiro os livros às pessoas.</option>
+    </traits>
+
+    <ideals>
+      <option>Sabedoria. Conhecimento é o poder maior. (Qualquer)</option>
+      <option>Verdade. A busca pela verdade está acima de tudo. (Leal)</option>
+      <option>Justiça. O conhecimento deve ser compartilhado livremente. (Bom)</option>
+      <option>Preservação. O conhecimento antigo deve ser preservado. (Leal)</option>
+      <option>Inovação. Novas ideias devem superar o conhecimento antigo. (Caótico)</option>
+      <option>Compreensão. Devo entender como tudo funciona. (Qualquer)</option>
+    </ideals>
+
+    <bonds>
+      <option>Meu mestrado acadêmico continua sendo meu mentor e confidente.</option>
+      <option>Sou membro de um círculo acadêmico que honro em tudo.</option>
+      <option>Estou buscando um conhecimento específico há anos.</option>
+      <option>Uma biblioteca importante foi destruída; devo reconstruí-la.</option>
+      <option>Um rival acadêmico continua me desafiando e criticando.</option>
+      <option>Possuo um manuscrito raro que é meu tesouro mais precioso.</option>
+    </bonds>
+
+    <flaws>
+      <option>Sou um arrogante intelectual e desprezo os ignorantes.</option>
+      <option>Sou tão imerso em meus estudos que ignoro a realidade prática.</option>
+      <option>Não consigo fazer amigos facilmente duae à minha pedância.</option>
+      <option>Sou viciado em conhecimento e às vezes esqueço de viver.</option>
+      <option>Uma descoberta equivocada me embaraçou profundamente.</option>
+      <option>Tenho fobia de danificar livros ou conhecimento precioso.</option>
+    </flaws>
+  </personality>
+
+  <notes>
+    O sábio é um especialista em conhecimento arcano e história. Sua aprendizagem pode resolver muitos mistérios, mas sua impraticidade pode criar problemas.
+  </notes>
+</background>

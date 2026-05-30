@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="polong" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Você precisa fornecer o texto em inglês para eu poder fazer a tradução. Se você quiser que eu faça uma pesquisa sobre o contexto do texto (nome do item ou NPC), por favor forneça mais informações ou digite algo como "O nome do item Polong do Pathfinder 2e". 
+Por enquanto, posso fornecer apenas a resposta:
+Polong</name>
+  <name-en>Polong</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>incorporeal</trait>
+    <trait>spirit</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

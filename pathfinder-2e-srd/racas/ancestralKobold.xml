@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="kobold" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Kobold</name>
+  <name-en>Kobold</name-en>
+  <summary>Cada kobold intuitivamente entende a importância do poder e muitos têm tendência a venerar quem o detém, seja por meio de dragões poderosos, feiticeiros cruéis, seres mágicos imperiosos ou até mesmo artefatos antigos. Os kobolds procuram estabelecer alianças com essas entidades em um sentido prático - afinal, quem ousaria intimidar um kobold que serve a um dragão antiguo? - mas também porque os ov</summary>
+  <metadata>
+    <hp>6</hp>
+    <speed unit="pes">25</speed>
+    <size>Pequeno</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao no Escuro</vision>
+    <attribute-boosts>
+      <boost>CAR</boost>
+      <boost>DES</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CON</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>sakvroth</language>
+    </languages>
+    <additional-languages count="0">
+      <language>aklo</language>
+      <language>diabolic</language>
+      <language>draconic</language>
+      <language>dwarven</language>
+      <language>empyrean</language>
+      <language>fey</language>
+      <language>gnomish</language>
+      <language>petran</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>kobold</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Cada kobold intuitivamente entende a importância do poder e muitos têm tendência a venerar quem o detém, seja por meio de dragões poderosos, feiticeiros cruéis, seres mágicos imperiosos ou até mesmo artefatos antigos. Os kobolds procuram estabelecer alianças com essas entidades em um sentido prático - afinal, quem ousaria intimidar um kobold que serve a um dragão antiguo? - mas também porque os ovos incubados próximos de tais loci de poder desenvolvem traços físicos (e às vezes habilidades) semelhantes aos do protetor da colmeia. Sozinhos, os kobolds são inventivos artesãos e fiéis aliados, mas para aqueles que trespassam seu território, eles se revelam guerreiros inspirados e atacadores astutos. No entanto, esses oportunistas répteis demonstram satisfação em cooperar com outros humanóides quando é conveniente, combinando cautela e astúcia para construir suas fortunas no mundo maior.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Player Core 2</publication>
+</ancestry>

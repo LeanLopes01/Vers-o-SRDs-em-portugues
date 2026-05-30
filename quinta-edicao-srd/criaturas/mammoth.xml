@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="mammoth">
+  <name>Mamute</name>
+  <meta>Fera Enorme, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Enorme</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>13 (armadura natural)</armor-class>
+    <hit-points>126 (11d12 + 55)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">24 (+7)</attribute>
+    <attribute name="DEX">9 (-1)</attribute>
+    <attribute name="CON">21 (+5)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <senses>Percepção Passiva 10</senses>
+    <languages>—</languages>
+    <challenge>6 (2.300 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="trampling-charge">
+      <name>Carga de Pisoteamento</name>
+      <description> Se o elefante movimenta-se pelo menos 6 metros retos em direção a uma criatura e, em seguida, atinge-a com um ataque de corneta na mesma rodada, esse alvo deve ter sucesso em uma jogada de resistência de Força DC 18 ou ficar agachado. Se o alvo estiver agachado, o elefante pode fazer um ataque de chifre contra ele como ação bônus. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="gore">
+      <name>Escornar</name>
+      <description> Ataque Corpo a Corpo com Arma: +10 para atingir, alcance 3 m, um alvo. Acerto: 25 (4d8 + 7) de dano perfurante. </description>
+    </action>
+    <action id="stomp">
+      <name>Pisotear</name>
+      <description> Ataque Corpo a Corpo com Arma: +10 para atingir, alcance 1,5 m, um criatura imóvel. *Acerto:* 29 (4d10 + 7) de dano de concussão. </description>
+    </action>
+  </actions>
+</creature>

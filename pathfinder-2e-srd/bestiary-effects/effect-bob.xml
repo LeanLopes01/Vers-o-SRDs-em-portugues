@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bob" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Ficção</name>
+  <name-en>Effect: Bob</name-en>
+  <descricao>
+    <p>O longlegas ganha um bônus de estatuto (+2) em sua Classe de Armadura.</p>
+  </descricao>
+</item>

@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="horned-devil">
+  <name>Diabo Cornudo</name>
+  <meta>Corruptor (Devil) Grande, Leal e Mau</meta>
+  <categories>
+    <category>Grande</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>18 (armadura natural)</armor-class>
+    <hit-points>148 (17d10 + 55)</hit-points>
+    <speed>6 m, voo 18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">22 (+6)</attribute>
+    <attribute name="DEX">17 (+3)</attribute>
+    <attribute name="CON">21 (+5)</attribute>
+    <attribute name="INT">12 (+1)</attribute>
+    <attribute name="WIS">16 (+3)</attribute>
+    <attribute name="CHA">17 (+3)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>For +10, Des +7, Sab +7, Car +7</saving-throws>
+    <damage-resistances>frio; concussão, perfuração, e corte de ataques não-mágicos not made com de prata weapons</damage-resistances>
+    <damage-immunities>fogo, veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão no escuro 36 m, Percepção Passiva 13</senses>
+    <languages>Infernal, telepatia 36 m</languages>
+    <challenge>11 (7.200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="devils-sight">
+      <name>Visão do Diabo</name>
+      <description> Magia não interfere com a visão noturna do demônio. </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O diabo tem vantagem em lançamentos de dados para evitar feitiços e outros efeitos mágicos. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O diabo faz três ataques corpo a corpo com arma: dois com seu garfo e um com sua cauda. Ele pode usar Lançar Chama em lugar de qualquer ataque corpo a corpo. </description>
+    </action>
+    <action id="fork">
+      <name>Furca</name>
+      <description> Ataque Corpo a Corpo com Arma: +10 para atingir, alcance 3 m, um alvo. Acerto: 15 (2d8 + 6) de dano perfurante. </description>
+    </action>
+    <action id="tail">
+      <name>Cauda</name>
+      <description> Ataque Corpo a Corpo com Arma:* +10 para atingir, alcance 3 m, um alvo. *Acerto:* 10 (1d8 + 6) de dano perfurante. Se o alvo for uma criatura diferente de um morto-vivo ou uma construção, ele deve ter sucesso em um teste de salvação de Constituição DC 17 para não perder 10 (3d6) pontos de vida no início de cada uma de suas voltas devido a uma ferida infernal. Cada vez que o demônio atinge o alvo ferido com esse ataque, o dano causado pela ferida aumenta em 10 (3d6). Qualquer criatura pode tomar uma ação para tratar a ferida com um teste de habilidade de Medicina (Sabedoria) DC 12. A ferida também fecha se o alvo receber cura mágica. </description>
+    </action>
+    <action id="hurl-flame">
+      <name>Lançar Fogo</name>
+      <description> Ataque de Magia à Distância com Feitiço:* +7 para atingir, alcance 45 m, um alvo. *Acerto:* 14 (4d6) de dano de fogo. Se o alvo for um objeto inflamável que não está sendo usado ou carregado, ele também pega fogo. </description>
+    </action>
+  </actions>
+</monster>

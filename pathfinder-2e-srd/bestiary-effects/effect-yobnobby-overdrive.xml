@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-yobnobby-overdrive" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Superativa de Yobnobby</name>
+  <name-en>Effect: Yobnobby Overdrive</name-en>
+  <descricao>
+    <p>Yobnobby inflige mais dano em suas investidas.</p>
+  </descricao>
+</item>

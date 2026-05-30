@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="chemical-hardiness" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Chemical Hardiness</name>
+  <name-en>Chemical Hardiness</name-en>
+  <descricao>
+    <p>Imbibing alchemical compounds has strengthened your organs. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

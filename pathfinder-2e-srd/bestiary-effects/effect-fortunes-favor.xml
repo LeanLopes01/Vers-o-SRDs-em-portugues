@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-fortunes-favor" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Favor da Fortuna</name>
+  <name-en>Effect: Fortune's Favor</name-en>
+  <descricao>
+    <p>Quando a criatura tentar uma determinada tipo de lançamento de rolagem de salvação, ela faz duas rodadas e leva o resultado mais alto. O tipo de lançamento de rolagem de salvação é determinado pela faixa que se destacou no leitura da Harrow: Fortitude (Machados ou Escudos), Reflex (Chaves ou Livros) ou Vontade (Estrelas ou Coroas).</p>
+  </descricao>
+</item>

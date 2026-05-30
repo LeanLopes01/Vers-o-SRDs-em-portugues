@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="feather-token-tree" source="Livro do Jogador">
+  <name>Ficha de Pena de Árvore</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Este pequeno objeto parece uma pena.
+Você deve estar ao ar livre para usar este token. Você pode usar uma ação para tocá-lo em um espaço desocupado no chão. A ficha desaparece e em seu lugar surge um carvalho não-mágico. A árvore tem 18 metros de altura e um tronco de 1,5 metro de diâmetro, e seus galhos no topo se espalham em um raio de 6 metros.</description>
+</item>

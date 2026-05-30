@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-exalted-retributive-strike" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Golpe Retributivo Elevado</name>
+  <name-en>Effect: Exalted Retributive Strike</name-en>
+  <descricao>
+    <p>Você ganha resistência 14 a todos os danos contra o dano que desencadeia.</p>
+  </descricao>
+</item>

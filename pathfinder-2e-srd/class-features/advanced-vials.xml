@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="advanced-vials" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Vials Avançados</name>
+  <name-en>Advanced Vials</name-en>
+  <descricao>
+    <p>A sua experiência ajuda a melhorar seus frascos de campo com um benefício peculiar à sua área de pesquisa.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

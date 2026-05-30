@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="scribe" source="Player's Handbook">
+  <name>Escriba Conhecedor</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você é um mestre em escrita, linguagem e conhecimento antigo.</summary>
+  <metadata>
+    <category>Skill</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>INT</attribute>
+      <attribute>WIS</attribute>
+    </affected-attributes>
+    <affected-skills>
+      <skill>Nature</skill>
+    </affected-skills>
+  </metadata>
+  <description>
+    Aumentar sua pontuação de Inteligência em 1, até um máximo de 20.
+    
+    Você ganha proficiência em duas perícias de sua escolha de: Arcanismo, História, Investigação, Natureza, Religião ou Sobrevivência.
+    
+    Você aprende uma linguagem adicional de sua escolha.
+  </description>
+  <benefits>
+    <benefit type="bonus">+1 INT</benefit>
+    <benefit type="misc">Proficiência em 2 perícias de conhecimento</benefit>
+    <benefit type="bonus">+1 língua</benefit>
+  </benefits>
+</feat>

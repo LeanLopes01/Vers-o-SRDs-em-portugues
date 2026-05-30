@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-sages-analysis" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Análise do Sábio</name>
+  <name-en>Effect: Sage's Analysis</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância de +2 em jogadas de ataque e AC contra o criatura marcada e causa um dano adicional de 2d6 à criatura com ataques de arma.</p>
+  </descricao>
+</item>

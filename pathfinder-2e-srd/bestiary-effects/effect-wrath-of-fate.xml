@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-wrath-of-fate" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fúria do Destino</name>
+  <name-en>Effect: Wrath of Fate</name-en>
+  <descricao>
+    <p>Um criatura afetada pode escolher rolar duas vezes quando tenta um ataque, um lançar de guarda ou uma verificação de habilidade e considerar o resultado mais baixo. Após isso, o efeito termina.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-dirty-bomb" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Bomba Suja</name>
+  <name-en>Effect: Dirty Bomb</name-en>
+  <descricao>
+    <p>A criatura leva uma penalidade de circunstância de -2 aos salvamentos de força contra as bombas cruas do químico.</p>
+  </descricao>
+</item>

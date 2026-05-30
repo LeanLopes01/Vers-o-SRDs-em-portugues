@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="wooden-staff" source="Livro do Jogador">
+  <name>Cajado de madeira</name>
+  <summary>Um foco druídico pode ser um ramo de visco ou azevinho, uma varinha ou cetro feito de teixo ou outra madeira especial, um cajado inteiro retirado de uma árvore viva ou um objeto totem incorporando penas, pêlos, ossos e dentes de animais sagrados. Um druida pode usar tal objeto como foco de conjuração.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>4</weight>
+    <cost>5 gp</cost>
+  </metadata>
+  <description>Um foco druídico pode ser um ramo de visco ou azevinho, uma varinha ou cetro feito de teixo ou outra madeira especial, um cajado inteiro retirado de uma árvore viva ou um objeto totem incorporando penas, pêlos, ossos e dentes de animais sagrados. Um druida pode usar tal objeto como foco de conjuração.</description>
+</item>

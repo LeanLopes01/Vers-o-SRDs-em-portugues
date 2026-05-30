@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="deathless-acolyte-of-urgathoa" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Acolhida Sem Morte Da Urgathoa</name>
+  <name-en>Deathless Acolyte Of Urgathoa</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

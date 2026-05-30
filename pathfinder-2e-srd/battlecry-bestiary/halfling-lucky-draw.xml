@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="halfling-lucky-draw" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Puxada da Sorte dos Povos-nos-Anéis</name>
+  <name-en>Halfling Lucky Draw</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>halfling</trait>
+    <trait>humanoid</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="cockatrice">
+  <name>Cocatrice</name>
+  <meta>Monstruosidade Pequena, imparcial</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Pequeno</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>11</armor-class>
+    <hit-points>27 (6d6 + 6)</hit-points>
+    <speed>6 m, voo 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">6 (-2)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">12 (+1)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">5 (-3)</attribute>
+  </attributes>
+  <details>
+    <senses>visão no escuro 18 m, Percepção Passiva 11</senses>
+    <languages>—</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +3 para atingir, alcance 1,5 m, um criatura. *Acerto:* 3 (1d4 + 1) de dano perfurante, e o alvo deve ter sucesso em uma jogada de salvação de Constituição DC 11 contra ser petrificado magicamente. Em um salvação falha, a criatura começa a se transformar em pedra e está presa. Ela deve repetir a jogada de salvação no final do seu próximo turno. Em um sucesso, o efeito termina. Em uma falha, a criatura fica petrificada por 24 horas. </description>
+    </action>
+  </actions>
+</monster>

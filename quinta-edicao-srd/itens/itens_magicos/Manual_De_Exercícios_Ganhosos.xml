@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="manual-of-gainful-exercise" source="Livro do Jogador">
+  <name>Manual de Exercícios Ganhosos</name>
+  <summary>Item maravilhoso, muito raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro
+Este livro descreve exercícios físicos e suas palavras são carregadas de magia. Se você passar 48 horas durante um período de 6 dias ou menos estudando o conteúdo do livro e praticando suas diretrizes, seu valor de Força aumentará em 2, assim como o máximo para esse valor. O manual perde então a sua magia, mas recupera-a num século.</description>
+</item>

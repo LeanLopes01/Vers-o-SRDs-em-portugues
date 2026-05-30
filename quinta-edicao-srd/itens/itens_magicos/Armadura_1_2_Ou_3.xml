@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="armor" source="Livro do Jogador">
+  <name>Armadura, +1, +2 ou +3</name>
+  <summary>Armadura (leve, média ou pesada), rara (+1), muito rara (+2) ou lendária (+3)</summary>
+  <metadata>
+    <category>Armadura (Item Mágico)</category>
+    <rarity>Varia</rarity>
+  </metadata>
+  <description>Armadura (leve, média ou pesada), rara (+1), muito rara (+2) ou lendária (+3)
+Você tem um bônus na CA enquanto usa esta armadura. O bônus é determinado pela sua raridade.</description>
+</item>

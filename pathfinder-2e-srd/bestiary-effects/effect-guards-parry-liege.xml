@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-guards-parry-liege" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Parar Guardião (Ligeiro)</name>
+  <name-en>Effect: Guard's Parry (Liege)</name-en>
+  <descricao>
+    <p>O senhor faz um parabellum de +2 ao AC contra o ataque que desencadeou esse efeito.</p>
+  </descricao>
+</item>

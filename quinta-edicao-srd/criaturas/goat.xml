@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="goat">
+  <name>Bode</name>
+  <meta>Fera Média, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>10</armor-class>
+    <hit-points>4 (1d8)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">12 (+1)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">5 (-3)</attribute>
+  </attributes>
+  <details>
+    <senses>Percepção Passiva 10</senses>
+    <languages>—</languages>
+    <challenge>0 (10 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="charge">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> Se o bode se mover pelo menos 6 metros retos em direção a um alvo e então atingi-lo com um ataque de chifre na mesma rodada, o alvo leva mais 2 (1d4) de dano de concussão. Se o alvo for uma criatura, ela deve fazer um salto de Força com DC 10 ou ser jogada no chão. </description>
+    </trait>
+    <trait id="sure-footed">
+      <name>Pé Firme</name>
+      <description> O cabrito tem vantagem em lançamentos de Força e Destreza contra efeitos que o deixariam caído. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="ram">
+      <name>Ram</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 3 (1d4 + 1) de dano de concussão. </description>
+    </action>
+  </actions>
+</creature>

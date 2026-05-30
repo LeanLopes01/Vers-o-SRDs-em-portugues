@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language id="undercommon" source="Player's Handbook">
+  <name>Subcomum</name>
+  <summary>A língua dos povos subterrâneos, prática e comercial.</summary>
+  
+  <metadata>
+    <type>Exotic</type>
+    <speakers>Drow, Svirfneblin</speakers>
+    <script>Elvish</script>
+    <origin>Underdark</origin>
+  </metadata>
+
+  <description>Subcomum é a língua de comércio entre os povos do Underdark. É utilizada por drow, svirfneblin e outras criaturas subterrâneas.</description>
+
+  <cultural-notes>
+    <note>Linguagem de comércio subterrâneo</note>
+    <note>Prática e comercial</note>
+    <note>Conhecimento do Underdark</note>
+  </cultural-notes>
+
+  <sample-words>
+    <word translation="Subterrâneo">Underground</word>
+    <word translation="Mercadoria">Merchandise</word>
+    <word translation="Túnel">Tunnel</word>
+    <word translation="Escuro">Dark</word>
+  </sample-words>
+</language>

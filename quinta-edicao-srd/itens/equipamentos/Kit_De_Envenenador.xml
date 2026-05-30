@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="poisoners-kit" source="Livro do Jogador">
+  <name>Kit de Envenenador</name>
+  <summary>O kit de um envenenador inclui frascos, produtos químicos e outros equipamentos necessários para a criação de venenos. A proficiência com este kit permite que você adicione seus bônus de proficiência a quaisquer testes de habilidade que você fizer para criar ou usar venenos.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>2</weight>
+    <cost>50 gp</cost>
+  </metadata>
+  <description>O kit de um envenenador inclui frascos, produtos químicos e outros equipamentos necessários para a criação de venenos. A proficiência com este kit permite que você adicione seus bônus de proficiência a quaisquer testes de habilidade que você fizer para criar ou usar venenos.</description>
+</item>

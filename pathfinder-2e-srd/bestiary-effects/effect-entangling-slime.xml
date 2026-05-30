@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-entangling-slime" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Lama Enredante</name>
+  <name-en>Effect: Entangling Slime</name-en>
+  <descricao>
+    <p>Você é desajeitado 1 e sofre uma penalidade de -5 pés em Velocidade.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="nethys-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Minor Bônus de Nethys</name>
+  <name-en>Nethys - Minor Boon</name-en>
+  <descricao>
+    <p>Netheus lança um feitiço poderoso para ajudá-lo em uma situação de emergência. Uma vez, Netheus lança um feitiço com o grau que é um nível superior ao mais alto grau de feiticeiros que você pode lançar. Se você não consegue lançar feitiços, Netheus lança um feitiço do 1º grau para ajudá-lo.</p>
+  </descricao>
+</item>

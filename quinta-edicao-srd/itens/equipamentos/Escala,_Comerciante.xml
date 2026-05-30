@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="scale-merchants" source="Livro do Jogador">
+  <name>Escala, comerciante</name>
+  <summary>Uma balança inclui uma pequena balança, pratos e uma variedade adequada de pesos de até 2 libras. Com ele, você pode medir o peso exato de pequenos objetos, como metais preciosos brutos ou produtos comerciais, para ajudar a determinar seu valor.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>3</weight>
+    <cost>5 gp</cost>
+  </metadata>
+  <description>Uma balança inclui uma pequena balança, pratos e uma variedade adequada de pesos de até 2 libras. Com ele, você pode medir o peso exato de pequenos objetos, como metais preciosos brutos ou produtos comerciais, para ajudar a determinar seu valor.</description>
+</item>

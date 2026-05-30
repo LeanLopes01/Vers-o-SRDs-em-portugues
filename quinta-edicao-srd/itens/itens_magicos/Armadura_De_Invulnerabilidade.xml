@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="armor-of-invulnerability" source="Livro do Jogador">
+  <name>Armadura de Invulnerabilidade</name>
+  <summary>Armadura (placa), lendária (solicitação de sintonização)</summary>
+  <metadata>
+    <category>Armadura (Item Mágico)</category>
+    <rarity>Lendário</rarity>
+  </metadata>
+  <description>Armadura (placa), lendária (solicitação de sintonização)
+Você tem resistência a danos não mágicos enquanto usa esta armadura. Além disso, você pode usar uma ação para se tornar imune a danos não mágicos por 10 minutos ou até não usar mais a armadura. Depois que esta ação especial for usada, ela não poderá ser usada novamente até o próximo amanhecer.</description>
+</item>

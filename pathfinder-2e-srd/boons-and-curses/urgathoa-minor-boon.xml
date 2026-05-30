@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="urgathoa-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Boa de Urgathoa (minor feat)</name>
+  <name-en>Urgathoa - Minor Boon</name-en>
+  <descricao>
+    <p>Comes você se alimenta das recompensas da vida e da morte. Você ganha os benefícios do patrimônio, independentemente de sua ancestralidade. Se já tiver esse patrimônio, o bônus de circunstância aumenta para +4.</p>
+  </descricao>
+</item>

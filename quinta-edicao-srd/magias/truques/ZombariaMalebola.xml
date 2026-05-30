@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="vicious-mockery" source="Player's Handbook">
+  <name>Zombaria Malébola</name>
+  <summary>Um truque que ridiculariza um inimigo causando dano psíquico.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Bard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma criatura que você consegue ver no alcance deve fazer um teste de Sabedoria. Se falhar, ela recebe 1d4 de dano psíquico e tem desvantagem no próximo ataque contra você antes do final do seu próximo turno.</description>
+
+  <notes>
+    <note>O dano aumenta para 2d4 no 5º nível, 3d4 no 11º e 4d4 no 17º</note>
+  </notes>
+</spell>

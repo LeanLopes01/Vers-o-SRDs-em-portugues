@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="swarm-of-poisonous-snakes">
+  <name>Enxame de Poisonous Snakeses</name>
+  <meta>Swarm Of Tiny Beasts Médio, imparcial</meta>
+  <categories>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>14</armor-class>
+    <hit-points>36 (8d8)</hit-points>
+    <speed>9 m, natação 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">8 (-1)</attribute>
+    <attribute name="DEX">18 (+4)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">3 (-4)</attribute>
+  </attributes>
+  <details>
+    <damage-resistances>concussão, perfuração, corte</damage-resistances>
+    <condition-immunities>enfeitiçado, assustado, agarrado, paralisado, petrificado, caído, impedido, atordoado</condition-immunities>
+    <senses>percepção cega 3 m, Percepção Passiva 10</senses>
+    <languages>—</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="swarm">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O enxame pode ocupar o espaço de outro criatura e vice-versa, e o enxame pode se mover através de qualquer abertura grande o suficiente para uma cobra Pequena. O enxame não pode recuperar pontos de dano ou ganhar pontos de dano temporários. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bites">
+      <name>Mordidas</name>
+      <description> Ataque Corpo a Corpo com Arma:* +6 para atingir, alcance 0 m, um criatura no espaço da nuvem. *Acerto:* 7 (2d6) de dano perfurante, ou 3 (1d6) de dano perfurante se a nuvem tiver metade dos pontos de vida ou menos. A alvo deve fazer uma jogada de resistência de Constituição DC 10, tomando 14 (4d6) de dano venenoso em um salto falho, ou metade do dano em um salto bem-sucedido. </description>
+    </action>
+  </actions>
+</creature>

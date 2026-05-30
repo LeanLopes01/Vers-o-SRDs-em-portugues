@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="mimic">
+  <name>Mímico</name>
+  <meta>Monstruosidade (Shapechanger) Média, Neutro</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Médio</category>
+    <category>Neutro</category>
+  </categories>
+  <stats>
+    <armor-class>12 (armadura natural)</armor-class>
+    <hit-points>58 (9d8 + 18)</hit-points>
+    <speed>4,5 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">17 (+3)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">5 (-3)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">8 (-1)</attribute>
+  </attributes>
+  <details>
+    <skills>Furtividade +5</skills>
+    <damage-immunities>ácido</damage-immunities>
+    <condition-immunities>caído</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 11</senses>
+    <languages>—</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="shapechanger">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O mimetismo pode usar sua ação para polimorfizar em um objeto ou voltar à sua forma verdadeira, amálgama. Suas estatísticas são as mesmas em cada forma. Qualquer equipamento que ele esteja usando ou carregando não é transformado. Ele reverterá à sua forma verdadeira se morrer. </description>
+    </trait>
+    <trait id="adhesive-object-form-only">
+      <name>Adesivo</name>
+      <description> O mimetismo adere a qualquer coisa que o toque. Um criatura Gigante ou menor aderida ao mimetismo também é agarrada por ele (DC de escape 13). As verificações de habilidade feitas para escapar dessa agarrade têm desvantagem. </description>
+    </trait>
+    <trait id="false-appearance-object-form-only">
+      <name>Aparência Falsa</name>
+      <description> Enquanto o imitador permanece imóvel, ele é indistinguível de um objeto ordinário. </description>
+    </trait>
+    <trait id="grappler">
+      <name>Lutador de Gravidade</name>
+      <description> O polimorfo tem vantagem em jogos de ataque contra qualquer criatura agarrada por ele. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="pseudopod">
+      <name>Pseudópode</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. *Acerto:* 7 (1d8 + 3) de dano de concussão. Se o mimetismo estiver na forma de objeto, o alvo é submetido a sua característica Adesivo. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. *Acerto:* 7 (1d8 + 3) de dano perfurante mais 4 (1d8) de dano ácido. </description>
+    </action>
+  </actions>
+</monster>

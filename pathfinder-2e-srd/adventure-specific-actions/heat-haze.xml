@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="heat-haze" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Nevoeiro de Calor</name>
+  <name-en>Heat Haze</name-en>
+  <descricao>
+    <p>Aspecto fogo Sua reliquia mantém o ar ao seu redor agradavelmente quente. Enquanto estiver segurando ou usando a reliquia, ela o protege de severas condições climáticas frias. A 9ª nível, também protege-o das condições climáticas extremas, e a 17ª nível, das incrivelmente frias. À 4ª nível, a reliquia também ganha a seguinte ativação. Ativar 2 (concentrar) Frequência uma vez por dia Efeito Sua reliquia erraticamente eleva a temperatura do ar ao seu redor, criando shimmers de calor que distorcem sua aparência e concedem-lhe o estado para 1 minuto. Como a natureza deste efeito ainda deixar sua localização óbvia, você não pode usar esse esconderijo contra ou .</p>
+  </descricao>
+  <traits>
+    <trait>fire</trait>
+  </traits>
+</item>

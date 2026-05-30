@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="long-strider" source="Player's Handbook">
+  <name>Passos Longos</name>
+  <summary>Um feitiço de 1º nível que aumenta a velocidade de movimento.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a pinch of dirt)</component>
+    </components>
+    <duration>1 hour</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Druid</class>
+      <class>Ranger</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você toca uma criatura. A velocidade de movimento dela aumenta em 10 pés até que o feitiço termine. A criatura ganha velocidade extra iguais a altura dela, multiplicada por 10 pés.</description>
+
+  <notes>
+    <note>Duração: 1 hora</note>
+  </notes>
+</spell>

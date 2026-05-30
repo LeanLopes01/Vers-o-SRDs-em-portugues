@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="sprite" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Sprite</name>
+  <name-en>Sprite</name-en>
+  <summary>Os espíritos são criaturas diminutas, caprichosas e exuberantes do reino da feitiçaria conhecido como o Primeiro Mundo. Elas amam brincar de trapaças, explorar novidades e adotar tudo relacionado à magia. Esprito</summary>
+  <metadata>
+    <hp>6</hp>
+    <speed unit="pés">20</speed>
+    <size>tiny</size>
+    <reach unit="pés">0</reach>
+    <vision>Visão com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost>INT</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>FOR</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>fey</language>
+    </languages>
+    <additional-languages count="0">
+      <language>draconic</language>
+      <language>elven</language>
+      <language>empyrean</language>
+      <language>gnomish</language>
+      <language>goblin</language>
+      <language>jotun</language>
+    </additional-languages>
+    <traits>
+      <trait>fey</trait>
+      <trait>sprite</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os espíritos são criaturas diminutas, caprichosas e exuberantes do reino da feitiçaria conhecido como o Primeiro Mundo. Elas amam brincar de trapaças, explorar novidades e adotar tudo relacionado à magia. Esprito</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Magical Strikes">
+      <name>Ataques Mágicos</name>
+      <name-en>Magical Strikes</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens Ancestry Guide</publication>
+</ancestry>

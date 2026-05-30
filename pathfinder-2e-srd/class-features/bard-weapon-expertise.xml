@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bard-weapon-expertise" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bard Weapon Expertise</name>
+  <name-en>Bard Weapon Expertise</name-en>
+  <descricao>
+    <p>You have become thoroughly adept with bardic weapons. Your proficiency rank for martial weapons, simple weapons, and unarmed attacks increases to expert. When you critically succeed at an attack roll using one of these weapons or an unarmed attack while one of your compositions is active, you apply the critical specialization effect for that weapon or unarmed attack.</p>
+  </descricao>
+  <traits>
+    <trait>bard</trait>
+  </traits>
+</item>

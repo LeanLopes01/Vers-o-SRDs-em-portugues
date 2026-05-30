@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-invigorating-passion" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Paixão Invigorante</name>
+  <name-en>Effect: Invigorating Passion</name-en>
+  <descricao>
+    <p>A criatura ganha um bônus de status de +1 em lançamentos de ataque e 10 pontos de vida temporários.</p>
+  </descricao>
+</item>

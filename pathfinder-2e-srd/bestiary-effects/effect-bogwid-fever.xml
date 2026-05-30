@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bogwid-fever" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Febre de Bolgwi</name>
+  <name-en>Effect: Bogwid Fever</name-en>
+  <descricao>
+    <p>Você está enfraquecido e o DC para se recuperar de dano de sangramento persistente aumenta com base na fase da doença.</p>
+  </descricao>
+</item>

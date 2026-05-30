@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="divine-favor" source="Player's Handbook">
+  <name>Auxílio Divino</name>
+  <summary>Um feitiço de 1º nível que aumenta seu próximo ataque.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Evocation</school>
+    <casting-time>1 bonus action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Cleric</class>
+      <class>Paladin</class>
+    </classes>
+  </metadata>
+
+  <description>Você chama seu deus para conceder auxílio. Seu próximo ataque de arma neste turno terá 1d4 de dano radiante adicionado. Se você não atacar antes do final do turno, o feitiço termina.</description>
+
+  <notes>
+    <note>Requer concetrança até 1 minuto</note>
+  </notes>
+</spell>

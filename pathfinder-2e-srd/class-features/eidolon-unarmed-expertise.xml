@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="eidolon-unarmed-expertise" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Eidolon Unarmed Expertise</name>
+  <name-en>Eidolon Unarmed Expertise</name-en>
+  <descricao>
+    <p>Your eidolon becomes more capable of using its unarmed attacks. Its proficiency rank for unarmed attacks increases to expert.</p>
+  </descricao>
+  <traits>
+    <trait>summoner</trait>
+  </traits>
+</item>

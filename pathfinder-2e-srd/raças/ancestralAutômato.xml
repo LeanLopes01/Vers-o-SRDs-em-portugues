@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ancestry id="automaton" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Autômato</name>
+  <name-en>Automaton</name-en>
+  <summary>Esses construtos inteligentes abrigam almas reais e representam o que resta de um império moribundo, na sua última tentativa de grandeza. Os automatons combinam a ingenuidade tecnológica com o poder mágico, criando uma entidade mista única para Golarion.</summary>
+
+  <metadata>
+    <hp>8</hp>
+    <speed unit='pés'>25</speed>
+    <size>Médio</size>
+    <reach unit='pés'>5</reach>
+    <vision>Visão com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>FOR</boost>
+      <boost type='livre' />
+    </attribute-boosts>
+    <attribute-flaws>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>utopian</language>
+    </languages>
+    <additional-languages count='0'>
+      <language>chthonian</language>
+      <language>diabolic</language>
+      <language>dwarven</language>
+      <language>elven</language>
+      <language>empyrean</language>
+      <language>jistkan</language>
+      <language>petran</language>
+      <language>pyric</language>
+      <language>sussuran</language>
+      <language>thalassic</language>
+    </additional-languages>
+    <traits>
+      <trait>automaton</trait>
+      <trait>construct</trait>
+    </traits>
+  </metadata>
+
+  <descricao>
+    <p>Esses construtos inteligentes abrigam almas reais e representam o que resta de um império moribundo, na sua última tentativa de grandeza. Os automatons combinam a ingenuidade tecnológica com o poder mágico, criando uma entidade mista única para Golarion.</p>
+  </descricao>
+
+  <features>
+    <feature level='1' uuid='Automaton Core'>
+      <name>Eixo do Autômato</name>
+      <name-en>Automaton Core</name-en>
+    </feature>
+    <feature level='1' uuid='Constructed Body'>
+      <name>Câmera Construída</name>
+      <name-en>Constructed Body</name-en>
+    </feature>
+  </features>
+
+  <publication>Pathfinder Guns & Gears</publication>
+</ancestry>

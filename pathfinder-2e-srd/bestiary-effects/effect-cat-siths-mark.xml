@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-cat-siths-mark" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Marca de Cat Sith</name>
+  <name-en>Effect: Cat Sith's Mark</name-en>
+  <descricao>
+    <p>Sempre que o criado maldito atingir um sucesso crítico em uma verificação de habilidade ou lançamento de salvação, ele obtém um sucesso. Cada dia, um criado maldito pode tentar fazer uma verificação para romper a maldição.</p>
+  </descricao>
+</item>

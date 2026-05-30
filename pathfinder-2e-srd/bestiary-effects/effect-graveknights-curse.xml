@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-graveknights-curse" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Maldição da Cavalaria dos Mortos-Vivos</name>
+  <name-en>Effect: Graveknight's Curse</name-en>
+  <descricao>
+    <p>A velocidade do criatura é reduzida em 10.</p>
+  </descricao>
+</item>

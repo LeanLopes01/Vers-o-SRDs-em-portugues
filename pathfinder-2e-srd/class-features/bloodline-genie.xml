@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bloodline-genie" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bloodline: Genie</name>
+  <name-en>Bloodline: Genie</name-en>
+  <descricao>
+    <p>Through lineage, magic, or wishes made real, the blood of a noble genie flows through your veins.</p>
+    <p>Spell List arcane</p>
+    <p>Bloodline Skills Arcana, Deception</p>
+    <p>Granted Spells cantrip: ; 1st: ; 2nd: variable (see Genie Type below); 3rd: ; 4th: ; 5th: variable (see Genie Type below); 6th: ; 7th: ; 8th: variable (see Genie Type below); 9th:</p>
+    <p>Bloodline Spells initial: ; advanced: ; greater:</p>
+    <p>Blood Magic Your spellcasting warps reality and distracts your foes. Either you gain a +1 status bonus to Deception checks for 1 round, or a target takes a -1 status penalty to Perception for 1 round.</p>
+    <p>Genie Type</p>
+    <p>At 1st level, choose the type of genie that influenced your bloodline: faydhaan, ifrit, jaathoom, jabali or janni. You can't change your genie type later. This determines what granted spells you receive at 2nd, 5th, and 8th level.</p>
+    <p>Janni 2nd: ; 5th: ; 8th: 
+Jaathoom 2nd: ; 5th: ; 8th: 
+Ifrit 2nd: ; 5th:  (fire only); 8th: 
+Faydhaan 2nd: ; 5th: ; 8th: 
+Jabali 2nd: ; 5th: ; 8th:</p>
+  </descricao>
+  <traits>
+    <trait>sorcerer</trait>
+  </traits>
+</item>

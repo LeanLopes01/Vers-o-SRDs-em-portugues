@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-ironblood-stance" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Postura de Sânio de Ferro</name>
+  <name-en>Effect: Ironblood Stance</name-en>
+  <descricao>
+    <p>Nakasha entra em uma postura de ferro impenetrável. Enquanto estiver nessa postura, Nakasha pode realizar Strike com Sweep de ferro usando suas mãos e ganha Resistência 2 a todos os danos.</p>
+  </descricao>
+</item>

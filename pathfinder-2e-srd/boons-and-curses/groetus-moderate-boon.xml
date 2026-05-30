@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="groetus-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Moderado de Groetus</name>
+  <name-en>Groetus - Moderate Boon</name-en>
+  <descricao>
+    <p>Groetus lhe concede conhecimento para aprofundar os fins dos tempos. Cada semana, ele lhe envia um mensagem criptográfica e incoerente sobre algo importante para os finais dos tempos que ocorrerá na próxima semana.</p>
+  </descricao>
+</item>

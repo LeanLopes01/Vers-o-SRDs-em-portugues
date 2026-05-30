@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="belt-of-giant-strength" source="Livro do Jogador">
+  <name>Cinto da Força Gigante</name>
+  <summary>Item maravilhoso, a raridade varia (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Varia</rarity>
+  </metadata>
+  <description>Item maravilhoso, a raridade varia (solicite sintonização)
+Enquanto estiver usando este cinto, seu valor de Força muda para um valor concedido pelo cinto. Se sua Força já for igual ou maior que a classificação do cinto, o item não terá efeito sobre você.
+Existem seis variedades deste cinto, correspondendo e tendo raridade de acordo com Os Seis tipos de Gigantes Verdadeiros. O cinto de Força do Gigante de Pedra e o cinto de Força do Gigante de Gelo parecem diferentes, mas têm o mesmo efeito.
+| Tipo | Força | Raridade |
+|---|---|---|
+| Gigante da Colina | 21 | Raro |
+| Gigante de Pedra / Gigante de Gelo | 23 | Muito Raro |
+| Gigante de Fogo | 25 | Muito Raro |
+| Gigante das Nuvens | 27 | Lendário |
+| Gigante da Tempestade | 29 | Lendário |</description>
+</item>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="healing-wave" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Onda de Cura</name>
+  <name-en>Healing Wave</name-en>
+  <descricao>
+    <p>Efeito de vida Activar Aspecto 2 (concentrar) Frequência uma vez por hora Efeito Você lança uma onda de energia vitalidade em um . Você e cada alvo vivo na área recuperam ] PV por nível do relicário.</p>
+  </descricao>
+  <traits>
+    <trait>healing</trait>
+    <trait>vitality</trait>
+  </traits>
+</item>

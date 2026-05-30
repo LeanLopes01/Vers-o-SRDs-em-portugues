@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-calming-bioluminescence" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Bioluminiscência Calmante</name>
+  <name-en>Effect: Calming Bioluminescence</name-en>
+  <descricao>
+    <p>A criatura ganha um bônus circunstancial de +2 aos lançamentos de salvação contra efeitos emocionais.</p>
+  </descricao>
+</item>

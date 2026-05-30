@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="mule">
+  <name>Mula</name>
+  <meta>Fera Média, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>10</armor-class>
+    <hit-points>11 (2d8 + 2)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">14 (+2)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">5 (-3)</attribute>
+  </attributes>
+  <details>
+    <senses>Percepção Passiva 10</senses>
+    <languages>—</languages>
+    <challenge>1/8 (25 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="beast-of-burden">
+      <name>Fardo do Monstro</name>
+      <description> O jumento é considerado ser um animal Grande para o propósito da determinação de sua capacidade de carga. </description>
+    </trait>
+    <trait id="sure-footed">
+      <name>Pé Firme</name>
+      <description> O jumento tem vantagem em jogos de resistência de Força e Destreza contra efeitos que o deixariam caído. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="hooves">
+      <name>Cascos</name>
+      <description> Ataque Corpo a Corpo com Arma: +2 para atingir, alcance 1,5 m, um alvo. Acerto: 4 (1d4 + 2) de dano de concussão. </description>
+    </action>
+  </actions>
+</creature>

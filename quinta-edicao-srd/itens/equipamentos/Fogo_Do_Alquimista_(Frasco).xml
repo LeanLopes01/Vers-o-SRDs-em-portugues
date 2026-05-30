@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="alchemists-fire-flask" source="Livro do Jogador">
+  <name>Fogo do Alquimista (frasco)</name>
+  <summary>Este fluido pegajoso e adesivo inflama quando exposto ao ar.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>1</weight>
+    <cost>50 gp</cost>
+  </metadata>
+  <description>Este fluido pegajoso e adesivo inflama quando exposto ao ar.
+Com uma ação, você pode lançar este frasco até 6 metros, quebrando-o com o impacto. Faça um ataque à distância contra uma criatura ou objeto, tratando o fogo do alquimista como uma arma improvisada.
+Se acertar, o alvo sofre 1d4 de dano de fogo no início de cada um de seus turnos. Uma criatura pode encerrar esse dano usando sua ação para fazer um teste de Destreza CD 10 para extinguir as chamas.</description>
+</item>

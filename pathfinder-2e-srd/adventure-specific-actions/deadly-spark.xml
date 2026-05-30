@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="deadly-spark" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Gancho Mortal</name>
+  <name-en>Deadly Spark</name-en>
+  <descricao>
+    <p>O item tem as seguintes caracteristicas:</p>
+    <p>- Ativação de: Aspecto ar
+- Ação da ativação: 2 comandos, Interagir
+- Efeito: Um faísca brilha do relicário em direcão a criatura em 20 pés. Esta faísca causa dano ], (salvar). O dano aumenta em d12 +1 a cada nível de 6 e em outro d12 todos os 4 níveis subsequentes.</p>
+  </descricao>
+  <traits>
+    <trait>air</trait>
+    <trait>electricity</trait>
+  </traits>
+</item>

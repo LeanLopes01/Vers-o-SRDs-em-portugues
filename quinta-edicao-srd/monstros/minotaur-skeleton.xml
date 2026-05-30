@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="minotaur-skeleton">
+  <name>Minotauro Esqueleto</name>
+  <meta>Morto-Vivo Grande, Leal e Mau</meta>
+  <categories>
+    <category>Morto-vivo</category>
+    <category>Grande</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>12 (armadura natural)</armor-class>
+    <hit-points>67 (9d10 + 18)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">11 (+0)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">6 (-2)</attribute>
+    <attribute name="WIS">8 (-1)</attribute>
+    <attribute name="CHA">5 (-3)</attribute>
+  </attributes>
+  <details>
+    <damage-vulnerabilities>concussão</damage-vulnerabilities>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>exaustão, envenenado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 9</senses>
+    <languages>understands Abissal but can’t speak</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="charge">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> Se o esqueleto se mover pelo menos 3 metros em linha reta em direção a um alvo e atingi-lo com um ataque de gore na mesma rodada, o alvo leva um dano adicional de perfuração de 9 (2d8). Se o alvo for uma criatura, ela deve fazer um teste de resistência de Força com DC 14 ou ser empurrada até 3 metros e ficar caída. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="greataxe">
+      <name>Hacha Grande</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 17 (2d12 + 4) de dano cortante. </description>
+    </action>
+    <action id="gore">
+      <name>Escornar</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (2d8 + 4) de dano perfurante. </description>
+    </action>
+  </actions>
+</monster>

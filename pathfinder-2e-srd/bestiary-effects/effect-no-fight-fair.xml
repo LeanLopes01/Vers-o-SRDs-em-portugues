@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-no-fight-fair" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Não Combater Justo</name>
+  <name-en>Effect: No Fight Fair</name-en>
+  <descricao>
+    <p>Você sofre uma penalidade de status em sua velocidade.</p>
+  </descricao>
+</item>

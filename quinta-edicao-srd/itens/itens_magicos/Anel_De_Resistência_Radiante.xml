@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-resistance-radiant" source="Livro do Jogador">
+  <name>Anel de Resistência Radiante</name>
+  <summary>Anel, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Anel (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Anel, raro (requer sintonização)
+Você tem resistência a danos radiantes enquanto usa este anel de topázio.</description>
+</item>

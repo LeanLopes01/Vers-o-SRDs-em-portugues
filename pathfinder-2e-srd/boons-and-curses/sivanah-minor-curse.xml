@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="sivanah-minor-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Curação Mínima de Sivanah</name>
+  <name-en>Sivanah - Minor Curse</name-en>
+  <descricao>
+    <p>Seu cabelo torna-se uma variedade selvagem de cores, que não podem ser alteradas com meios mágicos ou mundanos, e cresce de alguma forma por baixo de qualquer chapéu, escarlate ou outra peça de vestimenta destinada a disfarçá-lo. Você sofre um desconto em status de -2 nos testes da habilidade Deception para quem não for você.</p>
+  </descricao>
+</item>

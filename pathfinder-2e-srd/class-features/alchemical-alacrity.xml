@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="alchemical-alacrity" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Agilidade Alquímica</name>
+  <name-en>Alchemical Alacrity</name-en>
+  <descricao>
+    <p>Sua comodidade em criar itens é tal que você pode criar três de uma vez. Quando usando a ação, você pode gastar até três batches de reagentes infusos para fazer até três itens alquímicos como descrito nessa ação. Esses itens não precisam ser os mesmos.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

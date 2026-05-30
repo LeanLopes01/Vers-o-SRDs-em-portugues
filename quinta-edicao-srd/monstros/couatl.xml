@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="couatl">
+  <name>Couatl</name>
+  <meta>Celestial Médio, Leal e Bom</meta>
+  <categories>
+    <category>Celestial</category>
+    <category>Médio</category>
+    <category>Leal e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>19 (armadura natural)</armor-class>
+    <hit-points>97 (13d8 + 39)</hit-points>
+    <speed>9 m, voo 27 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">20 (+5)</attribute>
+    <attribute name="CON">17 (+3)</attribute>
+    <attribute name="INT">18 (+4)</attribute>
+    <attribute name="WIS">20 (+5)</attribute>
+    <attribute name="CHA">18 (+4)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Con +5, Sab +7, Car +6</saving-throws>
+    <damage-resistances>radiante</damage-resistances>
+    <damage-immunities>psíquico; concussão, perfuração, e corte de ataques não-mágicos</damage-immunities>
+    <senses>visão verdadeira 36 m, Percepção Passiva 15</senses>
+    <languages>todos, telepatia 36 m</languages>
+    <challenge>4 (1.100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> A habilidade de magia do couatl é Carisma (DC de salvação de feitiço 14). Ele pode lançar os seguintes feitiços de forma inata, exigindo apenas componentes verbais:
+
+* *Bane* (1/short rest)
+* *Charm Person* (1/short rest)
+* *Detect Magic* (at will)
+* *Invisibility* (1/short rest) </description>
+    </trait>
+    <trait id="magic-weapons">
+      <name>Armas Mágicas</name>
+      <description> As ataques de armas do couatl são mágicos. </description>
+    </trait>
+    <trait id="shielded-mind">
+      <name>Mente Protegida</name>
+      <description> O cóatul é imune a divinação e a qualquer efeito que sinta suas emoções, leia seus pensamentos ou detecte sua localização. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +8 para atingir, alcance 1,5 m, um criatura.* Acerto:* 8 (1d6 + 5) de dano perfurante, e o alvo deve ter sucesso em uma jogada de salvação de Constituição DC 13 ou ficar envenenado por 24 horas. Até que este veneno acabe, o alvo está inconsciente. Outra criatura pode usar uma ação para sacudir o alvo despertando-o. </description>
+    </action>
+    <action id="constrict">
+      <name>Constrição</name>
+      <description> Ataque Corpo a Corpo com Arma:* +6 para atingir, alcance 3 m, um criatura Média ou menor. *Acerto:* 10 (2d6 + 3) de dano de concussão, e o alvo é agarrado (DC de escape 15). Até que essa agarrada acabe, o alvo está restringido, e o couatl não pode constrictar outro alvo. </description>
+    </action>
+    <action id="change-shape">
+      <name>Alterar Forma</name>
+      <description> O couatl se transforma magicamente em uma forma humana ou animal que tem um desafio igual ou menor do que o seu próprio, ou volta para sua forma verdadeira. Ele reverterá para sua forma verdadeira se morrer. Qualquer equipamento que esteja usando ou carregando é absorvido ou levado pela nova forma (a escolha do couatl). </description>
+    </action>
+  </actions>
+</monster>

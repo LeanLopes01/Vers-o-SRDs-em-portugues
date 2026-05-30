@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="conrasu" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Conrasu</name>
+  <name-en>Conrasu</name-en>
+  <summary>Conrasus são fragmentos de força cósmica que foram dotados de consciência e que constróem exoesqueletos intrincados para se comunicar com o mundo mortal. Ambas uma parte integral dos processos fundamentais do universo e, estranhamente, separadas dele, os conrasus olham a eternidade para entender sua existência.</summary>
+  <metadata>
+    <hp>10</hp>
+    <speed unit="pés">25</speed>
+    <size>Médio</size>
+    <reach unit="pés">5</reach>
+    <vision>normal</vision>
+    <attribute-boosts>
+      <boost>CON</boost>
+      <boost>SAB</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CAR</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>mwangi</language>
+      <language>rasu</language>
+    </languages>
+    <additional-languages count="0">
+      <language>elven</language>
+      <language>empyrean</language>
+      <language>fey</language>
+      <language>iruxi</language>
+      <language>petran</language>
+      <language>utopian</language>
+    </additional-languages>
+    <traits>
+      <trait>aeon</trait>
+      <trait>conrasu</trait>
+      <trait>plant</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Conrasus são fragmentos de força cósmica que foram dotados de consciência e que constróem exoesqueletos intrincados para se comunicar com o mundo mortal. Ambas uma parte integral dos processos fundamentais do universo e, estranhamente, separadas dele, os conrasus olham a eternidade para entender sua existência.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Sunlight Healing">
+      <name>Cura com Luz do Sol</name>
+      <name-en>Sunlight Healing</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens The Mwangi Expanse</publication>
+</ancestry>

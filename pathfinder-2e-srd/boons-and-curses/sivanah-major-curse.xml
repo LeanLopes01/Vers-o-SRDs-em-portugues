@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="sivanah-major-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Sivanah - Maldição Maior</name>
+  <name-en>Sivanah - Major Curse</name-en>
+  <descricao>
+    <p>Espelhos quebram sempre que você cruza seu caminho. Você não pode ser escondido por magia de ilusão de qualquer tipo (o feitiço falha automaticamente), e todas as criaturas que o veem sabem sua identidade verdadeira.</p>
+  </descricao>
+</item>

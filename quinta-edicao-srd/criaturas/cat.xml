@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="cat">
+  <name>Gato</name>
+  <meta>Fera Miúda, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Miúdo</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>2 (1d4)</hit-points>
+    <speed>12 m, escalada 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">3 (-4)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">10 (+0)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +3, Furtividade +4</skills>
+    <senses>Percepção Passiva 13</senses>
+    <languages>—</languages>
+    <challenge>0 (10 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-smell">
+      <name>Olfato Aguçada</name>
+      <description> O gato tem vantagem em verificação de Percepção (Sabedoria) que dependem do cheiro. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +0 para atingir, alcance 1,5 m, um alvo. Acerto: 1 de dano cortante. </description>
+    </action>
+  </actions>
+</creature>

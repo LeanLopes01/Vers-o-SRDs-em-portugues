@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="resist-death" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Resistir à Morte</name>
+  <name-en>Resist Death</name-en>
+  <descricao>
+    <p>Sua essência é tão focada em seu propósito que nem mesmo a destruição do corpo transmigrado consegue impedi-las. A próxima vez você for reduzido a 0 Pontos de Vitalidade nos próximos 24 horas, em vez disso você é reduzido a 10 Pontos de Vitalidade e fica sujeito à degradação da alma.</p>
+  </descricao>
+  <traits>
+    <trait>occult</trait>
+  </traits>
+</item>

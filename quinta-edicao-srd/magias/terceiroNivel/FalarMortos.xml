@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="speak-to-dead" source="Player's Handbook">
+  <name>Falar com Mortos</name>
+  <summary>Um feitiço de 3º nível que permite comunicação com mortos.</summary>
+  
+  <metadata>
+    <level>3</level>
+    <school>Necromancy</school>
+    <casting-time>10 minutes</casting-time>
+    <range>10 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (burning incense)</component>
+    </components>
+    <duration>10 minutes</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Cleric</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você consegue comunicar-se com um corpo morto no alcance. O espírito é obrigado a responder suas pergunt</description>
+
+  <notes>
+    <note>O espírito fala apenas que sabe quando vivo</note>
+  </notes>
+</spell>

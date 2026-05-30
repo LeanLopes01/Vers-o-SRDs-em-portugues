@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="ghoul">
+  <name>Carniçal</name>
+  <meta>Morto-Vivo Médio, Caótico e Mau</meta>
+  <categories>
+    <category>Morto-vivo</category>
+    <category>Médio</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>22 (5d8)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">13 (+1)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">10 (+0)</attribute>
+    <attribute name="INT">7 (-2)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>enfeitiçado, exaustão, envenenado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 10</senses>
+    <languages>Comum</languages>
+    <challenge>1 (200 XP)</challenge>
+  </details>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +2 para atingir, alcance 1,5 m, um criatura.* Acerto:* 9 (2d6 + 2) de dano perfurante. </description>
+    </action>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma:* +4 para atingir, alcance 1,5 m, um alvo. *Acerto:* 7 (2d4 + 2) de dano cortante. Se o alvo for uma criatura diferente de um elfo ou morto-vivo, ele deve ter sucesso em uma jogada de salvação de Constituição com DC 10 ou ficar paralisado por 1 minuto. O alvo pode repetir a jogada de salvação no final de cada uma de suas rodadas, encerrando o efeito sobre si mesmo em um sucesso. </description>
+    </action>
+  </actions>
+</monster>

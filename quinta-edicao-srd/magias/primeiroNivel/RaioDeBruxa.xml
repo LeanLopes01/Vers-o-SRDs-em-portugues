@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="witch-bolt" source="Player's Handbook">
+  <name>Raio de Bruxa</name>
+  <summary>Um feitiço de 1º nível que ataca uma criatura com raio.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a twig from a tree struck by lightning)</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Um raio de energia surge de sua mão em um alvo que você consegue ver no alcance. O alvo deve fazer um teste de Destreza. Se falhar, sofre 1d12 de dano trovejante. Você pode usar sua ação em cada turno até o feitiço terminar para ferir o alvo novamente.</description>
+
+  <notes>
+    <note>Requer concentração até 1 minuto</note>
+  </notes>
+</spell>

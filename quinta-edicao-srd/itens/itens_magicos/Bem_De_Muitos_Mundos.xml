@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="well-of-many-worlds" source="Livro do Jogador">
+  <name>Bem de muitos mundos</name>
+  <summary>Item maravilhoso, lendário</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Lendário</rarity>
+  </metadata>
+  <description>Item maravilhoso, lendário
+Este pano preto fino, macio como seda, é dobrado nas dimensões de um lenço. Ele se desdobra em uma folha circular de 6 pés de diâmetro.
+Você pode usar uma ação para desdobrar e colocar o poço de muitos mundos em uma superfície sólida, criando um portal de mão dupla para outro mundo ou plano de existência. Cada vez que o item abre um portal, o Mestre decide para onde ele leva. Você pode usar uma ação para fechar um portal aberto as bordas do pano e dobrando-o. Uma vez que um bem de muitos mundos tenha aberto um portal, ele não poderá fazê-lo novamente por 1d8 horas.</description>
+</item>

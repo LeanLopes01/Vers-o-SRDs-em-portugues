@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<background id="hermit" source="Player's Handbook">
+  <name>Eremita</name>
+  <summary>Você passou anos longe de civilização, buscando paz personal ou fugindo de algo. Durante seu isolamento, você ganhou sabedoria e perspectiva que poucos possuem.</summary>
+
+  <metadata>
+    <skill-proficiencies>
+      <skill>Medicine</skill>
+      <skill>Religion</skill>
+    </skill-proficiencies>
+    <tool-proficiencies>
+      <tool>Herbalism kit</tool>
+    </tool-proficiencies>
+    <languages>
+      <language>One of your choice</language>
+    </languages>
+    <starting-wealth>5 gp</starting-wealth>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <equipment>
+    <choice text="Um escudo ou símbolo de sua fé/propósito">
+      <option id="Escudo">Um escudo</option>
+      <option id="Símbolo de Sua Fé/propósito">Símbolo de sua fé/propósito</option>
+    </choice>
+    <fixed>
+      <item>Um kit de herbalismo</item>
+      <item>Um mantimento para meses de isolamento</item>
+      <item>Roupas simples de eremita</item>
+      <item id="Ouro">5</item>
+    </fixed>
+  </equipment>
+
+  <feature id="discovery">
+    <name>Descoberta</name>
+    <description>
+      Durante seu isolamento, você fez uma descoberta pessoal significativa. Você pode escolher qual descoberta: uma verdade sobre o mundo, a natureza, a divindade, ou a si mesmo. Esta descoberta o transformou e agora guia suas ações. Você ainda busca compartilhar ou entender esta verdade.
+    </description>
+  </feature>
+
+  <personality>
+    <traits>
+      <option>Sou confortável em silêncio e prefiro ouvir a falar.</option>
+      <option>Busco paz interor acima de qualquer coisa.</option>
+      <option>Tenho uma conexão profunda com a natureza e os animais.</option>
+      <option>Sou paciente e compreensivo com os sofrimentos alheios.</option>
+      <option>Tenho uma perspectiva única sobre os problemas do mundo.</option>
+      <option>Sou excêntrico e meus maneirismos confundem as pessoas da cidade.</option>
+    </traits>
+
+    <ideals>
+      <option>Iluminação. Busco a verdade e a sabedoria acima de tudo. (Qualquer)</option>
+      <option>Pacifismo. A violência nunca é a resposta. (Bom)</option>
+      <option>Isolamento. O mundo é perigoso; a segurança está na solidão. (Neutro)</option>
+      <option>Ação. Devo agir para melhorar o mundo que vejo. (Bom)</option>
+      <option>Silêncio. Ninguém precisa saber sobre minhas descobertas. (Caótico)</option>
+      <option>Proteção. Devo proteger a natureza de quem a explora. (Neutro)</option>
+    </ideals>
+
+    <bonds>
+      <option>Nnothing é mais importante para mim que minha descoberta pessoal.</option>
+      <option>Um animal durante meu isolamento tornou-se meu companheiro e aliado.</option>
+      <option>Sou perseguido por aqueles que querem saber meu segredo.</option>
+      <option>Deixei para trás alguém importante que agora busco entender.</option>
+      <option>Possuo um relicário sagrado que representa minha descoberta.</option>
+      <option>Sou protetor natural de um lugar ou criatura que me salvou.</option>
+    </bonds>
+
+    <flaws>
+      <option>Tenho dificuldade em confiar em pessoas civilizadas.</option>
+      <option>Sou obsessivo com minha descoberta e alienho as pessoas.</option>
+      <option>Tenho fobia de multidões e lugares fechados.</option>
+      <option>Sou incapaz de tomar decisões rápidas; preciso refletir.</option>
+      <option>Tenho uma fobia irracional de certos animais ou elementos.</option>
+      <option>Sou tão desconectado que não entendo as normas sociais simples.</option>
+    </flaws>
+  </personality>
+
+  <notes>
+    O eremita trouxe sabedoria mas também escuridão de seu isolamento. Suas motivações e objetivos podem perturolar o grupo.
+  </notes>
+</background>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="curse-of-the-skys-call" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Curse of the Sky's Call</name>
+  <name-en>Curse of the Sky's Call</name-en>
+  <descricao>
+    <p>Your body is drawn toward the heavens, making you lighter and less substantial than you should be. Your eyes glow with starry light, and your hair and clothing float and drift around you. When you have the  condition, you are  with a value equal to your cursebound value, and you take a status penalty to saves and DCs against all forms of forced movement equal to your cursebound value</p>
+  </descricao>
+  <traits>
+    <trait>curse</trait>
+    <trait>divine</trait>
+    <trait>oracle</trait>
+  </traits>
+</item>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="minister-of-tumult" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Ministro do Turbulência</name>
+  <name-en>Minister Of Tumult</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>lawful</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+    <trait>vampire</trait>
+  </traits>
+</item>

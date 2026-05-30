@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-resistance" source="Livro do Jogador">
+  <name>Poção de Resistência</name>
+  <summary>Poção, incomum</summary>
+  <metadata>
+    <category>Poção (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Poção, incomum
+Ao beber esta poção, você ganha resistência a um tipo de dano por 1 hora. O Mestre escolhe o tipo ou determina aleatoriamente a partir das opções abaixo.
+| d10 | Tipo de dano |
+|---|---|
+| 1 | Ácido |
+| 2 | Frío |
+| 3 | Fogo |
+| 4 | Força |
+| 5 | Relâmpago |
+| 6 | Necrótico |
+| 7 | Veneno |
+| 8 | Psíquico |
+| 9 | Radiante |
+| 10 | Trovão |</description>
+</item>

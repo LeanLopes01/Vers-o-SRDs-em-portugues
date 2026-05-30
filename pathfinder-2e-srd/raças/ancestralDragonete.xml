@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="dragonet" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Dragonete</name>
+  <name-en>Dragonet</name-en>
+  <summary>Dragonzetes são dragões miniatura, completos com asas, dentes aguçados como facas e respiração mágica. Eles podem ser independente e orgulhoso, protegendo ou ganancios em alguns casos, e deliciam-se nas coisas finas da vida.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pés">20</speed>
+    <size>tiny</size>
+    <reach unit="pés">0</reach>
+    <vision>Visão no Escuro</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost>CAR</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CON</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>draconic</language>
+    </languages>
+    <traits>
+      <trait>dragon</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Dragonzetes são dragões miniatura, completos com asas, dentes aguçados como facas e respiração mágica. Eles podem ser independente e orgulhoso, protegendo ou ganancios em alguns casos, e deliciam-se nas coisas finas da vida.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Big Sharp Teeth">
+      <name>Dentes Agudos Grandes</name>
+      <name-en>Big Sharp Teeth</name-en>
+    </feature>
+    <feature level="1" uuid="Wings (Dragonet)">
+      <name>Asas (Dragãozinho)</name>
+      <name-en>Wings (Dragonet)</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens Draconic Codex</publication>
+</ancestry>

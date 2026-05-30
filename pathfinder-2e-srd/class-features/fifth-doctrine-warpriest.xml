@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="fifth-doctrine-warpriest" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Fifth Doctrine (Warpriest)</name>
+  <name-en>Fifth Doctrine (Warpriest)</name-en>
+  <descricao>
+    <p>Your proficiency rank for Fortitude saves increases to master. When you roll a success at a Fortitude save, you get a critical success instead.</p>
+  </descricao>
+  <traits>
+    <trait>cleric</trait>
+  </traits>
+</item>

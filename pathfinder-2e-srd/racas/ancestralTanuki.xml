@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="tanuki" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Tanuki</name>
+  <name-en>Tanuki</name-en>
+  <summary>A Tian Xia está repleta de linhagens mágicas - como tengu, kitsune, yakshas e yaoguai - cujas habilidades lhes granjam alta consideração e que por sua vez usam seus dons para fins responsáveis. Os tanukis não fazem parte dessas linhagens. Em vez disso, os seres humanóides parecidos com o raccoon dog usam suas habilidades de ilusão e transformação de maneira mais popular: para diversão! Os tanukis </summary>
+  <metadata>
+    <hp>10</hp>
+    <speed unit="pes">25</speed>
+    <size>Pequeno</size>
+    <reach unit="pes">5</reach>
+    <vision>normal</vision>
+    <attribute-boosts>
+      <boost>CON</boost>
+      <boost>CAR</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>SAB</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>tanuki</language>
+    </languages>
+    <additional-languages count="0">
+      <language>elven</language>
+      <language>fey</language>
+      <language>gnomish</language>
+      <language>goblin</language>
+      <language>kitsune</language>
+      <language>tengu</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>tanuki</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>A Tian Xia está repleta de linhagens mágicas - como tengu, kitsune, yakshas e yaoguai - cujas habilidades lhes granjam alta consideração e que por sua vez usam seus dons para fins responsáveis. Os tanukis não fazem parte dessas linhagens. Em vez disso, os seres humanóides parecidos com o raccoon dog usam suas habilidades de ilusão e transformação de maneira mais popular: para diversão! Os tanukis se deliciam em brincadeiras de mal-entendido e piadas práticas, especialmente aquelas que permitem que eles possam derrubar a pretensão dos poderosos e mostrem-lhes como é a vida de todos os outros. Enquanto as outras raças tomam orgulho de suas histórias nobres, tradições nobilitantes ou cerimônias complicadas, os tanukis se orgulham da sua simplicidade e desconsideração pelas muitas regras do mundo. Embora alguns possam afirmar que esse modo de pensar reduz os tanukis a pessoas sem educação, eles acreditam que isso os torna mais cultos; afinal, é preciso conhecer uma regra para contorná-la e entender um padrão para rompê-lo.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Lost Omens Tian Xia Character Guide</publication>
+</ancestry>

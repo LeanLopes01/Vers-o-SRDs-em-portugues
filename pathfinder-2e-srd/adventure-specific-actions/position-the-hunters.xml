@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="position-the-hunters" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Posicionar os Caçadores</name>
+  <name-en>Position the Hunters</name-en>
+  <descricao>
+    <p>Com os animais de caça localizados, você deve se movimentar para uma posição vantajosa sem alarmar a presa. Tente um teste de Furtividade.</p>
+    <p>Contra uma impressão e perigosa captura: 
+ Contra caça padrão:
+ Contra tartarugas de rio, morcegos e menor caça:</p>
+    <p>Sucesso Crítico As animais não têm indicação de que estão em perigo e você ganha um bônus de circunstância +2 a rodadas feitas durante a fase de caça.</p>
+    <p>Sucesso Você se posiciona bem e não leva penalidade quando Caçar.</p>
+    <p>Falha Seus movimentos ruidosos e desajeitados alertam os animais à sua presença, e você leva um -2 bônus circunstancial as rodadas feitas durante a fase de caça.</p>
+    <p>Sucesso Crítico Você tropeça ruidosamente e assusta a maioria dos animais, que escapam e deixam o grupo com poucos animais para serem capturados. O grupo perde 2 IP.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+  </traits>
+</item>

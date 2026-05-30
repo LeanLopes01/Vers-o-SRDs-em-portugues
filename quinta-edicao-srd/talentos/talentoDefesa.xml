@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="defense" source="Player's Handbook">
+  <name>Defesa</name>
+  <prerequisite>Característica Estilo de Luta</prerequisite>
+  <summary>Você foca em utilizar sua armadura para proteger-se eficientemente.</summary>
+  <metadata>
+    <category>Fighting Style</category>
+    <level-requirement>1</level-requirement>
+    <affected-attributes />
+    <affected-skills />
+    <modifiers>
+      <modifier type="bonus" target="armor_class" condition="wearing_armor" value="1"/>
+    </modifiers>
+  </metadata>
+  <description>
+    Enquanto estiver vestindo armadura Leve, Média ou Pesada, você ganha um bônus de +1 na Classe de Armadura.
+  </description>
+  <benefits>
+    <benefit type="combat">+1 de CA ao vestir armadura</benefit>
+  </benefits>
+</feat>

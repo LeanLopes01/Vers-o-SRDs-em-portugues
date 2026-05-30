@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-swarming-bites" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Mordidas de Enxame</name>
+  <name-en>Effect: Swarming Bites</name-en>
+  <descricao>
+    <p>Você se torna desajeitado.
+Se você tentar realizar uma ação de concentrar-se ou manipular enquanto afetado, você deve ter sucesso na rolagem do d20 ou a ação é perdida; faça o rolamento do d20 após gastar a ação, mas antes que quaisquer efeitos sejam aplicados.</p>
+  </descricao>
+</item>

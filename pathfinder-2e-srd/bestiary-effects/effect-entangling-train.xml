@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-entangling-train" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Treinamento de Presas</name>
+  <name-en>Effect: Entangling Train</name-en>
+  <descricao>
+    <p>A criatura sofre uma penalidade de circunstância em sua Velocidade igual a -15 pés.</p>
+  </descricao>
+</item>

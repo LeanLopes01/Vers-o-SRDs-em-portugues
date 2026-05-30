@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="tidal-crash" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Ato de Desastre das Marés</name>
+  <name-en>Tidal Crash</name-en>
+  <descricao>
+    <p>Aspecto água Ativar 2 (concentrar-se) Efeito Seu relicário emite um espelho denso de água. Faça um lance de ataque mágico contra uma alvo dentro de 30 pés. Em um sucesso, você inflige [dano] de dano mais [[/r (2[splash])[daniflu]]]{1 daniflu splash } . A partir do nível 3 e a cada dois níveis subsequentes, aumente o dano inicial em 1d10 e o dano splash em 1.</p>
+  </descricao>
+  <traits>
+    <trait>water</trait>
+  </traits>
+</item>

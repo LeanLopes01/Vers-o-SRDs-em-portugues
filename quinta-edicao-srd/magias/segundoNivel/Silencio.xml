@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="silêncio" source="Player's Handbook"><name>Silêncio</name><summary>Por um raio de 20 pés em torno de um ponto que você escolhe, nenhum som consegue se propagar. Criatu...</summary><metadata><level>2</level><school>Ilusão</school><classes><class>Wizard</class></classes></metadata><description>Por um raio de 20 pés em torno de um ponto que você escolhe, nenhum som consegue se propagar. Criaturas que se movem dentro da área estão em silêncio.</description></spell>

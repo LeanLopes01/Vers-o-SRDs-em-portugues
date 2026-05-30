@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="locate-animals-plants" source="Player's Handbook">
+  <name>Localizar Animais ou Plantas</name>
+  <summary>Um feitiço de 2º nível que localiza animais ou plantas.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Divination</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+      <class>Ranger</class>
+</classes>
+  </metadata>
+
+  <description>Você descreve um tipo de besta ou planta. Você aprende a direção e distância desse tipo de criatura ou planta no raio de até 5 milhas.</description>
+
+  <notes>
+    <note>Instantâneo</note>
+  </notes>
+</spell>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-hobgoblin-phalanx" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fila de Goblins Hobojovas</name>
+  <name-en>Effect: Hobgoblin Phalanx</name-en>
+  <descricao>
+    <p>O regimento ganha um bônus circunstancial de +2 para AC.</p>
+  </descricao>
+</item>

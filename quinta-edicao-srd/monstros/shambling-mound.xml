@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="shambling-mound">
+  <name>Monte Cambaleante</name>
+  <meta>Planta Grande, imparcial</meta>
+  <categories>
+    <category>Planta</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura natural)</armor-class>
+    <hit-points>136 (16d10 + 48)</hit-points>
+    <speed>6 m, natação 6 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">8 (-1)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">5 (-3)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">5 (-3)</attribute>
+  </attributes>
+  <details>
+    <skills>Furtividade +2</skills>
+    <damage-resistances>frio, fogo</damage-resistances>
+    <damage-immunities>eletricidade</damage-immunities>
+    <condition-immunities>cego, surdo, exaustão</condition-immunities>
+    <senses>percepção cega 18 m (blind beyond this radius), Percepção Passiva 10</senses>
+    <languages>—</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="lightning-absorption">
+      <name>Absorção de Raio</name>
+      <description> Quando o monte cambaleante é submetido a dano de raio, ele não sofre dano e recupera um número de pontos de vida igual ao dano de raio causado. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O monte cambaleante faz dois ataques de pancada. Se ambos os ataques atingirem um alvo médio ou menor, o alvo é agarrado (DC de escape 14) e o monte cambaleante usa seu Engolfar nele. </description>
+    </action>
+    <action id="slam">
+      <name>Pancada</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (2d8 + 4) de dano de concussão. </description>
+    </action>
+    <action id="engulf">
+      <name>Engolfar</name>
+      <description> O monte cambaleante engole um criatura média ou menor grudada por ele. O alvo engolido fica cego, restringido e incapaz de respirar, e deve ter sucesso em uma jogada de salvação de Constituição com DC 14 no início de cada turno do monte para não sofrer 13 (2d8 + 4) de dano de concussão. Se o monte se mover, o alvo engolido move-se com ele. O monte pode ter apenas uma criatura engolida por vez. </description>
+    </action>
+  </actions>
+</monster>

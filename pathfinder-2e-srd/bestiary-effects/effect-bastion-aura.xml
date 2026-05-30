@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bastion-aura" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura da Fortaleza</name>
+  <name-en>Effect: Bastion Aura</name-en>
+  <descricao>
+    <p>Todas as criaturas alinhadas ao bem dentro da aura têm cura rápida 30 por quanto tempo permanecerem em alcance e ganham um bônus de status +2 nas jogadas de ataque e danos.</p>
+  </descricao>
+</item>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="administer" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Ministrar</name>
+  <name-en>Administer</name-en>
+  <descricao>
+    <p>Você gasta o dia atendendo às necessidades administrativas relacionadas à gestão da Fortaleza Altaerein. A ação de Administrar pode ser usada para desfazer maus relacionamentos públicos provenientes do uso de Enganar ou Intimidar em Organizar Trabalho, mas também é utilizada para manter relações com grupos que você se encontra ao longo da campanha Idade das Chamas. Só uma pessoa pode tentar Administrar por dia (embora outros possam Ajudar, conforme descrito no Livro de Regras Básicas), e uma vez que a fortaleza foi Administrada, ninguém mais pode tentar Administar até o intervalo especificado no resultado. No entanto, o GM poderá permitir exceções se o grupo estiver prestes a partir em uma aventura e quiser garantir que a fortaleza esteja bem organizada enquanto eles estão fora. Se você realizar atividades de tempo morto envolvendo a Fortaleza Altaerein quando ela não foi Administrada com sucesso, você sofrerá uma penalidade circunstancial de -4 em suas checagens. Administrar requer uma verificação bem-sucedida (embora o DC para ações especiais mais tarde na Campanha do Percurso possa mudar). Você pode pagar um senescal para atender às necessidades administrativas da Fortaleza Altaerein. Enquanto o senescal for pago, o requisito semanal de Administrar é automaticamente bem-sucedido (mas nunca um sucesso crítico).</p>
+    <p>Sucesso Crítico: Facilita a prosperidade da fortaleza. A fortaleza funciona corretamente por 1 mês. Além disso, durante esse tempo você ganha uma bonus circunstancial de +2 em todas as checagens para Organizar Trabalho.</p>
+    <p>Sucesso: Fortaleza Altaerein funciona corretamente por 1 semana.</p>
+    <p>Falha: A Fortaleza Altaerein não foi Administrada, mas você pode tentar novamente no dia seguinte.</p>
+    <p>Sucesso Crítico: A fortaleza não foi administrada e as relações ruins e temperamentos exaltados entre certos cidadãos em Breachill impedem que você tente Administrar novamente por 1 semana.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>downtime</trait>
+    <trait>linguistic</trait>
+    <trait>mental</trait>
+  </traits>
+</item>

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="camel">
+  <name>Camelo</name>
+  <meta>Fera Grande, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>9</armor-class>
+    <hit-points>15 (2d10 + 4)</hit-points>
+    <speed>15 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">8 (-1)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">8 (-1)</attribute>
+    <attribute name="CHA">5 (-3)</attribute>
+  </attributes>
+  <details>
+    <senses>Percepção Passiva 9</senses>
+    <languages>—</languages>
+    <challenge>1/8 (25 XP)</challenge>
+  </details>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 2 (1d4) de dano de concussão. </description>
+    </action>
+  </actions>
+</creature>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-eye-pluck" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Arrancar O Olho</name>
+  <name-en>Effect: Eye Pluck</name-en>
+  <descricao>
+    <p>Você sofre uma penalidade de circunstância de –4 em todos os testes de Percepção baseados na visão.</p>
+  </descricao>
+</item>

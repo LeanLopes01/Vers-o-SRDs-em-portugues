@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="giant-poisonous-snake">
+  <name>Serpente Venenosa Gigante</name>
+  <meta>Fera Média, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>14</armor-class>
+    <hit-points>11 (2d8 + 2)</hit-points>
+    <speed>9 m, natação 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">10 (+0)</attribute>
+    <attribute name="DEX">18 (+4)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">3 (-4)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +2</skills>
+    <senses>percepção cega 3 m, Percepção Passiva 12</senses>
+    <languages>—</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +6 para atingir, alcance 3 m, um alvo. *Acerto:* 6 (1d4 + 4) de dano perfurante, e o alvo deve fazer uma jogada de salva de Constituição DC 11, tomando 10 (3d6) de dano de veneno em caso de falha na salva ou metade desse dano em caso de sucesso. </description>
+    </action>
+  </actions>
+</creature>

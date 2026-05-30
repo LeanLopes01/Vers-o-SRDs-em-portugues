@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-impersonated-ability" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Habilidade Simulada</name>
+  <name-en>Effect: Impersonated Ability</name-en>
+  <descricao>
+    <p>O Noppera-Bo Impostor seleciona habilidades de sua impressão.</p>
+  </descricao>
+</item>

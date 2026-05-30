@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="field-discovery" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Field Discovery</name>
+  <name-en>Field Discovery</name-en>
+  <descricao>
+    <p>You learn a discovery listed in your research field.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-blood-siphon-critical-failure" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desaparação de Sangue (Fracasso Crítico)</name>
+  <name-en>Effect: Blood Siphon (Critical Failure)</name-en>
+  <descricao>
+    <p>A criatura ganha um bônus de estado (+2) no CA e nos salvamentos e é acelerada. Ela pode usar sua ação adicional apenas para atacar.</p>
+  </descricao>
+</item>

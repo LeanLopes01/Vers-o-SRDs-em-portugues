@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="toque-eletrizante" source="Player's Handbook"><name>Toque Eletrizante</name><summary>Um raio salta de sua mão. Uma criatura que você toque deve fazer um teste de resistência de Destreza...</summary><metadata><level>0</level><school>Evocação</school><classes><class>Wizard</class></classes></metadata><description>Um raio salta de sua mão. Uma criatura que você toque deve fazer um teste de resistência de Destreza. Se falhar, ela recebe 1d8 de dano elétrico e não pode reagir até o final do seu próximo turno.</description></spell>

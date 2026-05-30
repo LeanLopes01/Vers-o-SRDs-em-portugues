@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="hammer-of-thunderbolts" source="Livro do Jogador">
+  <name>Martelo dos Raios</name>
+  <summary>Arma (maul), lendária</summary>
+  <metadata>
+    <category>Weapon (Item Mágico)</category>
+    <rarity>Legendary</rarity>
+  </metadata>
+  <description>Arma (maul), lendária
+Você ganha um bônus de +1 nas jogadas de ataque e dano feitas com esta arma mágica.
+Maldição do Gigante (Requer Sintonização). Você deve estar usando um cinto de força gigante (qualquer variedade) e manoplas de poder de ogro para sintonizar esta arma. A sintonização termina se você tirar qualquer um desses itens. Enquanto você estiver sintonizado com esta arma e segurando-a, seu valor de Força aumenta em 4 e pode exceder 20, mas não 30. Quando você rola um 20 em uma jogada de ataque feita com esta arma contra um gigante, o gigante deve ter sucesso em um teste de resistência de Constituição CD 17 ou morrerá.
+O martelo também possui 5 cargas. Enquanto estiver sintonizado com ele, você pode gastar 1 carga e fazer um ataque de longo alcance com o martelo, arremessando-o como se tivesse a propriedade de arremesso com um alcance normal de 6 metros e um alcance longo de 18 metros. Se o ataque acertar, o martelo libera um trovão audível a até 90 metros de distância. O alvo e todas as criaturas a até 9 metros dele devem ser bem sucedidos em um teste de resistência de Constituição CD 17 ou ficarão atordoados até o final do seu próximo turno. O martelo recupera 1d4 + 1 carga gasta diariamente ao amanhecer.</description>
+</item>

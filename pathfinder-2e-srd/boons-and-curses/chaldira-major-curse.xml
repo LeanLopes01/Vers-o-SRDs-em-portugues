@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="chaldira-major-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Curse Maior de Chaldira</name>
+  <name-en>Chaldira - Major Curse</name-en>
+  <descricao>
+    <p>A má sorte faz até mesmo ajuda certa falhar com frequência frustrante. Você não pode aproveitar bônus de circunstância ou status, nem efeitos da fortuna.</p>
+  </descricao>
+</item>

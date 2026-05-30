@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-fetid-screech-critical-failure" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Escarabéu Podre (Falha Crítica)</name>
+  <name-en>Effect: Fetid Screech (Critical Failure)</name-en>
+  <descricao>
+    <p>A criatura sofre uma penalidade de -5 pés em sua Velocidade.</p>
+  </descricao>
+</item>

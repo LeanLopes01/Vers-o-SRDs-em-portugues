@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-archons-aegis" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Escudo do Arconte</name>
+  <name-en>Effect: Archon's Aegis</name-en>
+  <descricao>
+    <p>Você ganha resistência 20 a todos os danos contra o dano que desencadeou esse efeito.</p>
+  </descricao>
+</item>

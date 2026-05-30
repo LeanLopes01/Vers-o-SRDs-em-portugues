@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="adamantine-strikes" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Ataques de Adamantina</name>
+  <name-en>Adamantine Strikes</name-en>
+  <descricao>
+    <p>Quando você se concentra sua determinação em seus membros, seus golpes são tão inflexíveis quanto a mais dura de metais. Seus ataques sem armas são tratados como adamantino.</p>
+  </descricao>
+  <traits>
+    <trait>monk</trait>
+  </traits>
+</item>

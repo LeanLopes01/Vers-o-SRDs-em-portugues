@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-beseech-the-spirits" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Suplique aos Espíritos</name>
+  <name-en>Effect: Beseech the Spirits</name-en>
+  <descricao>
+    <p>Você ganha vida-sentimento por 60 pés e visão em todos os lados.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-unsettled-aura" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura de Desassossego</name>
+  <name-en>Effect: Unsettled Aura</name-en>
+  <descricao>
+    <p>Os Gosregs projetam um campo de energia discordante que perturba os pensamentos dos criaturas pensantes. Qualquer criatura não semelhante a uma "marmota" dentro de 30 pés de um gosreg incorre em penalidade de status -1 para os salvos da Vontade.</p>
+  </descricao>
+</item>

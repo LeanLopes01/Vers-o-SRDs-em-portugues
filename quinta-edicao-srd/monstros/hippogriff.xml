@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="hippogriff">
+  <name>Hipogrifo</name>
+  <meta>Monstruosidade Grande, imparcial</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>11</armor-class>
+    <hit-points>19 (3d10 + 3)</hit-points>
+    <speed>12 m, voo 18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">17 (+3)</attribute>
+    <attribute name="DEX">13 (+1)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">8 (-1)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +5</skills>
+    <senses>Percepção Passiva 15</senses>
+    <languages>—</languages>
+    <challenge>1 (200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-sight">
+      <name>Visão Aguçada</name>
+      <description> O hipogrifo tem vantagem em verificação de Percepção (Sabedoria) que dependem da visão. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O hipogrifo faz dois ataques: um com seu bico e outro com suas garras. </description>
+    </action>
+    <action id="beak">
+      <name>Bico</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 8 (1d10 + 3) de dano perfurante. </description>
+    </action>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 10 (2d6 + 3) de dano cortante. </description>
+    </action>
+  </actions>
+</monster>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="rapier" source="Livro do Jogador">
+  <name>Florete</name>
+  <summary>Item importado do SRD.</summary>
+  <metadata>
+    <category>arma</category>
+    <weight>2</weight>
+    <cost>25 gp</cost>
+  </metadata>
+  <description>Sem descrição.</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-incessant-yammering" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Despertar de Máscaras Perpétuo</name>
+  <name-en>Effect: Incessant Yammering</name-en>
+  <descricao>
+    <p>Você recebe uma penalidade de status -1 em verificações de Percepção e salvas de Vontade.</p>
+  </descricao>
+</item>

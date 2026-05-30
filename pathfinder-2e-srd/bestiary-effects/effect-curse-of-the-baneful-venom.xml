@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-curse-of-the-baneful-venom" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Maldição da Veneno Perigoso</name>
+  <name-en>Effect: Curse of the Baneful Venom</name-en>
+  <descricao>
+    <p>O criado tenta imediatamente seu próximo lanço de salvação contra um veneno com uma penalidade de estágio de -2.</p>
+  </descricao>
+</item>

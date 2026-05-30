@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="herbalism-kit" source="Livro do Jogador">
+  <name>Kit de Herbalismo</name>
+  <summary>Este kit contém uma variedade de instrumentos, como tesouras, almofariz e pilão, além de bolsas e frascos usados ​​por fitoterapeutas para criar remédios e poções. A proficiência com este kit permite que você adicione seu bônus de proficiência a qualquer teste de habilidade que você faça para identificar ou aplicar ervas. Além disso, é necessário proficiência com este kit para criar antitoxinas e poções de cura.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>3</weight>
+    <cost>5 gp</cost>
+  </metadata>
+  <description>Este kit contém uma variedade de instrumentos, como tesouras, almofariz e pilão, além de bolsas e frascos usados ​​por fitoterapeutas para criar remédios e poções. A proficiência com este kit permite que você adicione seu bônus de proficiência a qualquer teste de habilidade que você faça para identificar ou aplicar ervas. Além disso, é necessário proficiência com este kit para criar antitoxinas e poções de cura.</description>
+</item>

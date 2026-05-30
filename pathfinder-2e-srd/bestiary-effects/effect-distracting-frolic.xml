@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-distracting-frolic" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Folga Deslumbrante</name>
+  <name-en>Effect: Distracting Frolic</name-en>
+  <descricao>
+    <p>O aliado-alvo pode jogar um teste de habilidade duas vezes e tomar o resultado melhor.</p>
+  </descricao>
+</item>

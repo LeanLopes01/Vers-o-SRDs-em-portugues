@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="thaumaturgy" source="Player's Handbook">
+  <name>Taumaturgia</name>
+  <summary>Um truque que permite manifestações divinas menores.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>1 minute</duration>
+    <classes>
+      <class>Cleric</class>
+    </classes>
+  </metadata>
+
+  <description>Você manifesta uma manifestação divina menor dentro de 30 pés. Dependendo da sua escolha, você pode:
+- Fazer sua voz ecoar até 3x mais alto
+- Fazer uma chama piscar ou brilhar
+- Deixar a temperatura variar em uma área de 5 pés
+- Criar um som sobrenatural leve
+- Instantaneamente fazer plantas flores no espaço  
+- Fazer seus olhos brilharem</description>
+
+  <notes>
+    <note>Nenhum dano ou efeito prejudicial</note>
+  </notes>
+</spell>

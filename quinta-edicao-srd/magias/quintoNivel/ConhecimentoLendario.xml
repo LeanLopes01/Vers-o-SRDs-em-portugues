@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="legend-lore" source="Player's Handbook">
+  <name>Conhecimento Lendário</name>
+  <summary>Um feitiço de 5º nível que revela lendas sobre um objeto.</summary>
+  
+  <metadata>
+    <level>5</level>
+    <school>Divination</school>
+    <casting-time>10 minutes</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (incense worth at least 250 gp during the casting)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Cleric</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Nome uma pessoa, lugar, ou coisa específica. Você ganha informação sobre seu significado e importância histórica.</description>
+
+  <notes>
+    <note>Informação lendária importante</note>
+  </notes>
+</spell>

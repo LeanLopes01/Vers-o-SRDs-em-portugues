@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="make-general-repairs" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Faça Reparos Gerais</name>
+  <name-en>Make General Repairs</name-en>
+  <descricao>
+    <p>Requisitos Aprendizado de Artesanato (Treinado), Especialização em Artesanato (Carpintaria) ou carpinteiro contratado; trabalhadores organizados Você faz reparos gerais nos móveis da cidadela, substituindo ou consertando móveis, substituindo tábua de piso estragada e rehangedo portas em toda a estrutura. Esta tarefa leva 14 dias de trabalho e um teste.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

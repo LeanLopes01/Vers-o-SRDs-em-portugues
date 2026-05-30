@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="flood-of-spirits" type="hazard" source="Pathfinder 2e" lang="pt-br">
+  <name>Inundação de Espíritos</name>
+  <name-en>Flood of Spirits</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>haunt</trait>
+  </traits>
+</item>

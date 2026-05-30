@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-void-tendrils" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Ganchos do Vazio</name>
+  <name-en>Effect: Void Tendrils</name-en>
+  <descricao>
+    <p>Quando você seria curado por um efeito de vitalidade, o cura é reduzido em 15.</p>
+  </descricao>
+</item>

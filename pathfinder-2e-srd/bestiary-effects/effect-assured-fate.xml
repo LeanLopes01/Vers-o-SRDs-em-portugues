@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-assured-fate" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Destino Assegurado</name>
+  <name-en>Effect: Assured Fate</name-en>
+  <descricao>
+    <p>Quando você rolar iniciativa, pode escolher ter um resultado igual a 13 + seu modificador de iniciativa.</p>
+  </descricao>
+</item>

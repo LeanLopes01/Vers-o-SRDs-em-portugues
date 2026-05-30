@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="elemental-eidolon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Elemental Eidolon</name>
+  <name-en>Elemental Eidolon</name-en>
+  <descricao>
+    <p>Your eidolon is a primal chunk of elemental matter infused with sapience, power, and identity, but unable to manifest a true form of their own without the life force you provide via your connection. Most elementals in their natural environment already have different sorts of forms, from vaguely humanoid, to animalistic, to simple masses of their component element. As your life force provides your eidolon the instincts necessary to adopt a physical form, their appearance varies based on the strength of their own self image and your prior exposure to elementals.</p>
+    <p>Elemental eidolons tend to reach their unusual state—powerful but formless—as the result of large scale events or cataclysms, such as the war to seal the benevolent Elemental Lords or their recent unsealing. Whether elemental eidolons possess any memories of a previous life or are a new sapience formed from left-over essence of a mighty servant of the Elemental Lords brought low varies from eidolon to eidolon. Together, you might undertake a journey to understand your eidolon's mysterious past or leave the past behind and forge a new destiny of your own.</p>
+    <p>Tradition primal</p>
+    <p>Traits eidolon, elemental, and one more (see Elemental Core, below)</p>
+    <p>Home Plane: elemental plane matching their Elemental Core
+Size Medium</p>
+    <p>Suggested Attacks branch (bludgeoning), fist (bludgeoning), spike (piercing), tendril (bludgeoning), wave (bludgeoning)</p>
+    <p>Adaptable Elemental Str +1, Dex +4, Con +3, Int +0, Wis +1, Cha +0; +1 AC (+4 Dex cap)</p>
+    <p>Primordial Elemental Str +4, Dex +2, Con +3, Int –1, Wis +1, Cha +0; +2 AC (+3 Dex cap)</p>
+    <p>Skills Nature, Survival</p>
+    <p>Senses darkvision</p>
+    <p>Language s Sussuran (air elemental), Petran (earth elemental), Pyric (fire elemental), Talican (metal elemental), Thalassic (water elemental), or Muan (wood elemental),</p>
+    <p>Speed 25 feet
+Eidolon Abilities Initial elemental core; Symbiosis elemental burst; Transcendence elemental maelstromElemental Core
+Your elemental eidolon is an amalgam of elemental matter and mortal life force, which helps protect them from certain effects that are more harmful to mortals than elementals. They gain a +2 circumstance bonus to saving throws against poison and sleep effects, as well as effects causing the  condition. Additionally, their elemental essence bleeds less easily than flesh, so the DC of any flat check they make to remove persistent bleed damage is 10 (or 5 after receiving particularly effective aid). Choose for your eidolon to be an air, earth, fire, metal, wood, or water elemental. Your eidolon and all their unarmed attacks gain the trait of the chosen element, and the eidolon gains additional effects based on your choice.</p>
+    <p>Air: Your eidolon is formed from elemental air and is light as a breeze. Your eidolon can , , and  twice as far, and doesn't take falling damage.</p>
+    <p>Earth: Your eidolon is formed from elemental earth, and is incredibly hard to move by force. Your eidolon gains a +2 circumstance bonus to their Fortitude or Reflex DCs against attempts to  or  them. This bonus also applies to saving throws against spells or effects that attempt to knock them . In addition, if any effect would force them to move 10 feet or more, they're moved only half the distance.</p>
+    <p>Fire: Your eidolon is formed from elemental fire and burns with embers of flame. Your eidolon gains resistance equal to half your level (minimum 1) to fire and an equal amount of weakness to cold and water. Their unarmed attacks deal 1 additional fire damage.</p>
+    <p>Metal: Your eidolon is formed from elemental metal and can adapt their metallic form to battle. One of your eidolon's starting melee unarmed attacks gains the versatile bludgeoning, piercing, or slashing trait, as your eidolon learns how to shift the metal into various weaponlike forms.</p>
+    <p>Water: Your eidolon is formed from elemental water and swims with ease. Your eidolon gains the amphibious trait, allowing them to breathe in water and air and to avoid the normal –2 penalty for making bludgeoning and slashing unarmed Strikes underwater. Your eidolon's land Speed is reduced to 15 feet, and they gain a swim Speed of 25 feet. You can take the Amphibious Form feat to increase their land Speed back up to 25 feet, as described in the feat.</p>
+    <p>Wood: Your eidolon is formed from elemental wood, and its living wooden form twists and regrows as you focus your elemental energies. You can choose to have your eidolon gain the plant trait. Whenever you Refocus, your eidolon regains a number of Hit Points equal to double your level.Elemental Burst7th
+Your eidolon can form projectile attacks from their own body. Your eidolon gains the  activity.Elemental Maelstrom17th
+Your eidolon can form a swirling vortex of elemental matter and move across the battlefield, damaging everything in their path. Your eidolon gains the  activity.</p>
+  </descricao>
+  <traits>
+    <trait>summoner</trait>
+  </traits>
+</item>

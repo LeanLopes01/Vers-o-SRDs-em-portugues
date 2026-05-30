@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-blood-soak" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Sangrar em Cena</name>
+  <name-en>Effect: Blood Soak</name-en>
+  <descricao>
+    <p>A Brigada da Redcap ganha um bônus de Status em lançamentos de dano por 1 minuto. O bônus é +2 se eles gastam uma ação no Reapar com Sânge, +6 se gastam duas ações ou +8 se gastam três ações. Eles ganham um bônus de Status +4 em lançamentos de dano com Passa o Copo e Pisoteie.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-spray-toxic-oil" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aspersão de Óleo Tóxico</name>
+  <name-en>Effect: Spray Toxic Oil</name-en>
+  <descricao>
+    <p>A criatura ganha fraqueza ao fogo de 5 e sempre que falhar criticamente em um lance de ataque com uma arma manuseada, ela larga a arma.</p>
+  </descricao>
+</item>

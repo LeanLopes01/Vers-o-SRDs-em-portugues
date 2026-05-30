@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-aura-of-smoke" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura de Fumaça</name>
+  <name-en>Effect: Aura of Smoke</name-en>
+  <descricao>
+    <p>Todas as criaturas dentro da auréola estão ocultas.</p>
+  </descricao>
+</item>

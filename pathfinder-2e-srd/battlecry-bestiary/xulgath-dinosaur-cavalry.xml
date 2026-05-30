@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="xulgath-dinosaur-cavalry" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Cavalaria de Dinossauro Xulgath</name>
+  <name-en>Xulgath Dinosaur Cavalry</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>animal</trait>
+    <trait>dinosaur</trait>
+    <trait>humanoid</trait>
+    <trait>troop</trait>
+    <trait>xulgath</trait>
+  </traits>
+</item>

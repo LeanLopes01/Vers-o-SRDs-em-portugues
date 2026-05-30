@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="anathema-druid" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Anátema (Druída)</name>
+  <name-en>Anathema (Druid)</name-en>
+  <descricao>
+    <p>Os guardiões da ordem natural, os druidas consideram ultrajes à natureza como anátema. Se você repetidamente realizar esses atos, você perderá suas habilidades mágicas do clássico druid, incluindo sua magia de encantamento e as vantagens da sua ordem. Essas habilidades podem ser recuperadas apenas se você demonstrar sua penitência com um ritual. As seguintes ações são anátema para todos os druidas: despojar lugares naturais, consumir mais recursos naturais do que o necessário para viver confortavelmente, ensinar a Canção Selvagem a não druidas. A escolha da ordem druidica acrescenta outros anátemas, conforme detalhado na entrada da ordem.</p>
+  </descricao>
+  <traits>
+    <trait>druid</trait>
+  </traits>
+</item>

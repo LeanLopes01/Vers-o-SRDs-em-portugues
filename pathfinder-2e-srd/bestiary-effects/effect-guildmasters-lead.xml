@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-guildmasters-lead" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fio do Mestre da Guilde</name>
+  <name-en>Effect: Guildmaster's Lead</name-en>
+  <descricao>
+    <p>O membro da Mão de Bronze causa um dano preciso adicional de 1d6 a primeira vez que causar danos.</p>
+  </descricao>
+</item>

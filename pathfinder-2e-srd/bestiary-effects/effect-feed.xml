@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-feed" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Alimentar</name>
+  <name-en>Effect: Feed</name-en>
+  <descricao>
+    <p>O criado recebe uma vantagem de status em suas verificações e nos DCs, dependendo de quantas vezes ele usou o poder Alimentar.</p>
+  </descricao>
+</item>

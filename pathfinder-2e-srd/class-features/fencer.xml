@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="fencer" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Fencer</name>
+  <name-en>Fencer</name-en>
+  <descricao>
+    <p>You move carefully, feinting and creating false openings to lead your foes into inopportune attacks. You are trained in Deception. When you  or , the action gains the bravado trait.</p>
+  </descricao>
+  <traits>
+    <trait>swashbuckler</trait>
+  </traits>
+</item>

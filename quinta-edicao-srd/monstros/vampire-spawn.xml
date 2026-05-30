@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="vampire-spawn">
+  <name>Cria de Vampiro</name>
+  <meta>Morto-Vivo Médio, Neutro e Mau</meta>
+  <categories>
+    <category>Morto-vivo</category>
+    <category>Médio</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura natural)</armor-class>
+    <hit-points>82 (11d8 + 33)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">16 (+3)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">11 (+0)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">12 (+1)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +6, Sab +3</saving-throws>
+    <skills>Percepção +3, Furtividade +6</skills>
+    <damage-resistances>necrótico; concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <senses>visão no escuro 18 m, Percepção Passiva 13</senses>
+    <languages>the idiomas it knew in life</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="regeneration">
+      <name>Regeneração</name>
+      <description> O vampiro recupera 10 pontos de dano ao iniciar sua vez se tiver pelo menos 1 ponto de dano e não estiver em luz solar ou água corrente. Se o vampiro sofrer dano radiante ou dano causado por água benta, esse traço não funciona no início da próxima vez do vampiro. </description>
+    </trait>
+    <trait id="spider-climb">
+      <name>Escalada de Aranha</name>
+      <description> O vampiro pode escalar superfícies difíceis, incluindo para cima em teto, sem precisar fazer um teste de habilidade. </description>
+    </trait>
+    <trait id="vampire-weaknesses">
+      <name>Fraquezas do Vampiro</name>
+      <description> O vampiro tem as seguintes falhas:
+
+* O vampiro é vulnerável ao fogo.
+* O vampiro não pode se recuperar por meio de magia ou feitiçaria. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O vampiro faz dois ataques, apenas um dos quais pode ser um ataque de mordida. </description>
+    </action>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma:* +6 para atingir, alcance 1,5 m, um criatura.* Acerto:* 8 (2d4 + 3) de dano cortante. Em vez de causar dano, o vampiro pode agarrar o alvo (DC de escape 13). </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +6 para atingir, alcance 1,5 m, um criatura disposta ou uma criatura que está agarrada pelo vampiro, incapacitada ou restringida. *Acerto:* 6 (1d6 + 3) de dano perfurante mais 7 (2d6) de dano necrótico. O máximo de pontos de vida do alvo é reduzido em um valor igual ao dano necrótico sofrido, e o vampiro recupera pontos de vida iguais a esse valor. A redução persiste até que o alvo finalize uma longa descanso. O alvo morre se essa efeito reduzir seu máximo de pontos de vida a 0. </description>
+    </action>
+  </actions>
+</monster>

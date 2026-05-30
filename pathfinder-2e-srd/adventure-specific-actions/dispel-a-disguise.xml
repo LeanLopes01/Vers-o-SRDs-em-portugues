@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="dispel-a-disguise" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Remover o Disfarce</name>
+  <name-en>Dispel a Disguise</name-en>
+  <descricao>
+    <p>Requisito Quando o Desaparecimento ou usar uma Disfarce Arrogante, um PJ percebe que há algo errado com a convidada. Superar , , O PJ tem certeza de que há mais sobre a Baronessa Epminia Fahlspar do que se encontra à vista. Eles estão certos - ela é Reloon, uma rakshasa em disfarce! Sucesso Crítico O PJ vê através do disfarce e identifica uma maneira de revelar a rakshasa sem magia. Rakshasas não são desagradáveis aqui, mas o súbito revel da forma natural de Reloon e seu grito consternado chama a atenção de muitos convidados. Reduzir Conscientização por 2 (mínimo 0). Sucesso O PJ sente que há um disfarce mágico. Para superar essa Ação, um PJ deve Either , , magicamente contarrecaracterizar o disfarce ou atingir uma marca de Sustentação para causar a concentração do baronessa a vacilar brevemente e interromper seu disfarce. Isso revela-a, conforme descrito no sucesso crítico. Falha O PJ não vê evidências de um disfarce. Falha Crítica O PJ não vê evidências de um disfarce, e sua atenção atrai uma reprimenda pública da baronessa.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+    <trait>secret</trait>
+  </traits>
+</item>

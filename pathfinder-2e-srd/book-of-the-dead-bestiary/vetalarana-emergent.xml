@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="vetalarana-emergent" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Nenhuma alteração necessária. O nome do NPC já está em português no contexto de tradução para pt-br.</name>
+  <name-en>Vetalarana Emergent</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>chaotic</trait>
+    <trait>evil</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+    <trait>vampire</trait>
+  </traits>
+</item>

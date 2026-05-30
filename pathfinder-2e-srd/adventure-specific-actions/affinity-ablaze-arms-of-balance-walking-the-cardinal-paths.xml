@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="affinity-ablaze-arms-of-balance-walking-the-cardinal-paths" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Armas da Equilíbrio: Percorrendo as Quatro Vias Cardinais (ação)</name>
+  <name-en>(Affinity Ablaze) Arms of Balance: Walking the Cardinal Paths</name-en>
+  <descricao>
+    <p>Frequência: uma vez por dia Há poucas amizades como as que surgem entre lutadores que compartilham golpes em um ringue e, ao fazê-lo, vêm a compreender-se mutuamente. Você se concentra na sua conexão emocional com uma das outras equipes de torneio, e seu poder brota através dela para você como fios acendidos. Você usa o seguinte talento, que deve ter sido acessado originalmente pela equipe. A ki dentro de você estala em ondas, revestindo suas ataque em energia. Por 1 minuto, um dos seus armas ou suas pancadas sem armas infligem 2d6 de dano adicional de fogo, frio, ácido ou eletricidade. As Pancadas também ganham o traço de energia apropriado.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>emotion</trait>
+    <trait>magical</trait>
+  </traits>
+</item>

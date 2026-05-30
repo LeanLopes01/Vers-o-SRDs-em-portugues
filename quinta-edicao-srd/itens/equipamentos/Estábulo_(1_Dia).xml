@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="stabling-1-day" source="Livro do Jogador">
+  <name>Estábulo (1 dia)</name>
+  <summary>Item importado do SRD.</summary>
+  <metadata>
+    <category>Montaria ou Veículo</category>
+    <weight>0</weight>
+    <cost>5 sp</cost>
+  </metadata>
+  <description>Sem descrição.</description>
+</item>

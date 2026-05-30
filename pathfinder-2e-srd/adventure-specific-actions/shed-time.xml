@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="shed-time" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Tempo de Esconder</name>
+  <name-en>Shed Time</name-en>
+  <descricao>
+    <p>Ação: Shed Time</p>
+    <p>Descrição:
+Gatilho Você falha ou fracassa críticamente em um lance de sobrevivência, é atingido por uma Investida ou aumentaria a sua condição moribunda.</p>
+    <p>Requisitos Estar no House at the Edge of Time (incluindo qualquer uma das fábulas de Nyrissa) e estiver atualmente sob a proteção da Teoria Helix.</p>
+    <p>Efeitos
+Você perde o momento temporal que ocupa, então retorna a ele assim que o evento gatilho passa. Os efeitos exatos dependem da natureza do efeito gatilho, como descrito abaixo.
+Você não está mais sob a proteção da Teoria Helix; uma vez perdida, ela nunca pode ser recuperada.</p>
+    <p>Falha em um Lance de Sobrevivência
+Aumente o grau de sucesso para Falta, ou transforme um Fracasso Crítico em Falha no lance de sobrevivência que desencadeou a ação.</p>
+    <p>Investida
+Se a investida que desencadeou a ação foi um Sucesso Crítico, mude-a para Um Sucesso. Se a investida que desencadeou a ação foi Um Sucesso, mude-a em Uma Falha.</p>
+    <p>Condição Moribunda Aumentar
+Em vez de aumentar sua condição moribunda, ela é eliminada.</p>
+  </descricao>
+</item>

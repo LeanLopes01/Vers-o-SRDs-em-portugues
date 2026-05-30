@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="sivanah-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção de Sivanah</name>
+  <name-en>Sivanah - Minor Boon</name-en>
+  <descricao>
+    <p>Sivanah impede que os seus inimigos removam sua máscara. Uma vez, quando um adversário rolar um sucesso em uma verificação de Percepção para duvidar da sua ilusão, ele obtém um fracasso crítico em vez disso. Sivanah normalmente concede este benefício para proteger uma elaborada ou consequente ilusão de engano e ela nunca usa isso para melhorar o efeito de uma ilusão prejudicial.</p>
+  </descricao>
+</item>

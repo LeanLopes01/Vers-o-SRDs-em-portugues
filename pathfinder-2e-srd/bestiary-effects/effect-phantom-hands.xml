@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-phantom-hands" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Mão Fantasma</name>
+  <name-en>Effect: Phantom Hands</name-en>
+  <descricao>
+    <p>Você sofre uma penalidade de status de -2 em sua iniciativa</p>
+  </descricao>
+</item>

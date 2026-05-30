@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="pseudodragon">
+  <name>Pseudodragão</name>
+  <meta>Dragão Miúdo, Neutro e Bom</meta>
+  <categories>
+    <category>Dragão</category>
+    <category>Miúdo</category>
+    <category>Neutro e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>13 (armadura natural)</armor-class>
+    <hit-points>7 (2d4 + 2)</hit-points>
+    <speed>4,5 m, voo 18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">6 (-2)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">10 (+0)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +3, Furtividade +4</skills>
+    <senses>percepção cega 3 m, visão no escuro 18 m, Percepção Passiva 13</senses>
+    <languages>understands Comum and Dracônico but can’t speak</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-senses">
+      <name>Sentidos Aguçados</name>
+      <description> O dragão pseudo tem vantagem em verificação de Percepção (Sabedoria) que dependem da visão, audição ou olfato. </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O dragão pseudo tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+    <trait id="limited-telepathy">
+      <name>Telepatia Limitada</name>
+      <description> O dragão pseudo pode comunicar-se magicamente ideias simples, emoções e imagens telepaticamente com qualquer criatura dentro de 30 metros dele que possa entender uma língua. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 4 (1d4 + 2) de dano perfurante. </description>
+    </action>
+    <action id="sting">
+      <name>Agulha</name>
+      <description> Ataque Corpo a Corpo com Arma:* +4 para atingir, alcance 1,5 m, um criatura. *Acerto:* 4 (1d4 + 2) de dano perfurante, e o alvo deve ter sucesso em uma jogada de salvação de Constituição DC 11 ou ficar envenenado por 1 hora. Se a jogada de salvação falhar em 5 ou mais, o alvo fica inconsciente pelo mesmo período, ou até que ele tome dano ou outra criatura use uma ação para acordá-lo. </description>
+    </action>
+  </actions>
+</monster>

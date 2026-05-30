@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<background id="sailor" source="Player's Handbook">
+  <name>Marinheiro</name>
+  <summary>Você passou anos no mar, navegando pelos rios e oceanos. Você sabe como operar um navio, conheça os perigos do mar e tem uma rede de contatos portuárias.</summary>
+
+  <metadata>
+    <skill-proficiencies>
+      <skill>Athletics</skill>
+      <skill>Perception</skill>
+    </skill-proficiencies>
+    <tool-proficiencies>
+      <tool>Navigator's tools</tool>
+      <tool>One type of gaming set</tool>
+    </tool-proficiencies>
+    <languages>
+    </languages>
+    <starting-wealth>10 gp</starting-wealth>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <equipment>
+    <choice text="Um baralho de cartas ou jogo de mesa">
+      <option id="Baralho de Cartas">Um baralho de cartas</option>
+      <option id="Jogo de Mesa">Jogo de mesa</option>
+    </choice>
+    <fixed>
+      <item>Ferramentas de navegação</item>
+      <item>Uma corda de 50 pés</item>
+      <item>Roupas marinhas resistentes</item>
+      <item id="Ouro">10</item>
+    </fixed>
+  </equipment>
+
+  <feature id="ship-s-passage">
+    <name>Passagem de Navio</name>
+    <description>
+      Você tem uma rede de contatos em portos e cidades costeiras. Você pode obter passagem gratuita em navios para ajudar com a tripulação. Você conhece tipos de navio, suas capacidades e limitações. Você pode encontrar ajuda ou refúgio em portos onde já trabalhou.
+    </description>
+  </feature>
+
+  <personality>
+    <traits>
+      <option>Tenho um talento para contar histórias sobre minhas aventuras no mar.</option>
+      <option>Sou jovial, mesmo em situações sombrias.</option>
+      <option>Tenho uma superstição sobre animais ou práticas marinhas.</option>
+      <option>Sou leal aos membros da minha tripulação como irmãos.</option>
+      <option>Tenho know-how prático sobre navegação e meteorologia.</option>
+      <option>Sou indisciplinado e odeio seguir ordens rigorosas.</option>
+    </traits>
+
+    <ideals>
+      <option>Liberdade. O mar é liberdade; cidades me aprisionam. (Caótico)</option>
+      <option>Amizade. A lealdade entre marinheiros é sagrada. (Leal)</option>
+      <option>Honestidade. Digo sempre a verdade, não importa as consequências. (Leal)</option>
+      <option>Exploração. Devo descobrir todas as costas do mundo. (Caótico)</option>
+      <option>Riqueza. O tesouro é meu objetivo principal. (Qualquer)</option>
+      <option>Proteção. Devo proteger aqueles que não podem se proteger. (Bom)</option>
+    </ideals>
+
+    <bonds>
+      <option>Sou profundamente leal ao meu capitão e navio.</option>
+      <option>Uma tripulação antiga perdeu tudo em uma tempestade; sinto-me responsável.</option>
+      <option>Um monstro marinho matou membros de minha tripulação; procuro vingança.</option>
+      <option>Deixei alguém importante em um porto e prometei retornar.</option>
+      <option>Tenho um tesouro escondido em uma ilha secreta.</option>
+      <option>Um porto específico é meu verdadeiro lar e para lá retornarei.</option>
+    </bonds>
+
+    <flaws>
+      <option>Sou um jogador incorrigível e debo dinheiro a muitos.</option>
+      <option>Sou incapaz de permanecer em terra por muito tempo; sinto pânico.</option>
+      <option>Dou crédito demais às minhas habilidades marinhas e subestimo perigos.</option>
+      <option>Tenho um medo irracional de uma criatura marinha específica.</option>
+      <option>Sou incapaz de guardar um segredo; falo demais quando bebo.</option>
+      <option>Sou desconfiado de todos em terra e sou fácil de ofender.</option>
+    </flaws>
+  </personality>
+
+  <notes>
+    O marinheiro é um viajante experiente com contatos portuárias e habilidades práticas. Suas histórias do mar podem ser inspiração ou aviso.
+  </notes>
+</background>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="summon-beast" source="Player's Handbook">
+  <name>Invocar Criatura</name>
+  <summary>Um feitiço que invoca uma criatura mágica para ajudar o conjurador.</summary>
+  
+  <metadata>
+    <level>3</level>
+    <school>Conjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>90 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a beast hair brushed in the same direction for 1 foot)</component>
+    </components>
+    <duration>Concentration, up to 1 hour</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Druid</class>
+      <class>Ranger</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você invoca uma criatura amigável não-hostil com um CR apropriado para sua escolha. A criatura age em seu turno. Você pode usar seu bônus de ação em turnos posteriores para controlar e usar a criatura.</description>
+
+  <notes>
+    <note>Requer concentração</note>
+    <note>Aliado em combate</note>
+    <note>Dura até 1 hora</note>
+  </notes>
+</spell>

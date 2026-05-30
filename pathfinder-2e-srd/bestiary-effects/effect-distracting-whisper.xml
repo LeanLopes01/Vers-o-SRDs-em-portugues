@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-distracting-whisper" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Sussurro Distraente</name>
+  <name-en>Effect: Distracting Whisper</name-en>
+  <descricao>
+    <p>Você sofre uma penalidade de circunstância de -2 em seus ataques.</p>
+  </descricao>
+</item>

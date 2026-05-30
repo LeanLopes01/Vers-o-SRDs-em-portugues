@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="weapon-1" source="Livro do Jogador">
+  <name>Arma, +1</name>
+  <summary>Arma (qualquer), incomum</summary>
+  <metadata>
+    <category>Arma (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Arma (qualquer), incomum
+Você recebe um bônus de +1 nas jogadas de ataque e dano feitas com esta arma mágica.</description>
+</item>

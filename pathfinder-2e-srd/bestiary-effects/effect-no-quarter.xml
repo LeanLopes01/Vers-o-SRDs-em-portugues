@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-no-quarter" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Não Querem Quartel!</name>
+  <name-en>Effect: No Quarter!</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status +1 em jogadas de ataque e dano.</p>
+  </descricao>
+</item>

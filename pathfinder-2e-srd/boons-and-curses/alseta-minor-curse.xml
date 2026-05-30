@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="alseta-minor-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Feitiço da Maldição de Alseta</name>
+  <name-en>Alseta - Minor Curse</name-en>
+  <descricao>
+    <p>As portas travam e os fechaduras sobem quando você tenta abri-las. Leva 3 ações para abrir até mesmo uma porta sem trava, e cada tentativa leva 2 rodadas em vez de 2 ações.</p>
+  </descricao>
+</item>

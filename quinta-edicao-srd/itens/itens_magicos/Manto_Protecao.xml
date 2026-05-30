@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="cloak-protection" source="Livro do Jogador">
+  <name>Manto de Proteção</name>
+  <summary>Uma capa mágica que oferece proteção adicional.</summary>
+  
+  <metadata>
+    <category>Item Maravilhoso (Item Mágico)</category>
+    <type>Item maravilhoso</type>
+    <weight>0.5</weight>
+    <cost>500 gp</cost>
+    <rarity>Incomum</rarity>
+    <requires-attunement>false</requires-attunement>
+  </metadata>
+
+  <properties>
+    <effect>+1 AC e testes de resistência</effect>
+    <type>Defesa</type>
+  </properties>
+
+  <description>Um manto elegante que oferece +1 à CA de quem o veste e +1 em testes de segurança.</description>
+</item>

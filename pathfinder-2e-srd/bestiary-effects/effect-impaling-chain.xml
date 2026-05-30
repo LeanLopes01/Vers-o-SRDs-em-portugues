@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-impaling-chain" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Corrente de Punhalada</name>
+  <name-en>Effect: Impaling Chain</name-en>
+  <descricao>
+    <p>O alvo está empalado e fixo no lugar, tornando-se agarrado pela corrente. O criatura não consegue recuperar do dano de sangramento persistente até se libertar.</p>
+  </descricao>
+</item>

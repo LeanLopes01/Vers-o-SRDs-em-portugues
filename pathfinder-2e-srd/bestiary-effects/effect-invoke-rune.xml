@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-invoke-rune" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Invocar Runa</name>
+  <name-en>Effect: Invoke Rune</name-en>
+  <descricao>
+    <p>Uma cópia iluminada da runa invocada aparece em uma única arma que o gigante está segurando, concedendo à arma um efeito de escolha do gigante.</p>
+  </descricao>
+</item>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="foresight" source="Player's Handbook">
+  <name>Previsão</name>
+  <summary>Um feitiço de 9º nível que permite visão do futuro.</summary>
+  
+  <metadata>
+    <level>9</level>
+    <school>Divination</school>
+    <casting-time>1 minute</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>8 hours</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Druid</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você consegue prever o futuro imediato. Durante 8 horas, tem advantage em attack rolls, ability checks e saving throws. Você também sabe ataques que você será alvo.</description>
+
+  <notes>
+    <note>Um dos feitiços de adivinhação mais poderosos</note>
+  </notes>
+</spell>

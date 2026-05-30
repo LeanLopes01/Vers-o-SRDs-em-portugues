@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="magma-mephit">
+  <name>Magma Mefite</name>
+  <meta>Elemental Pequeno, Neutro e Mau</meta>
+  <categories>
+    <category>Pequeno</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>11</armor-class>
+    <hit-points>22 (5d6 + 5)</hit-points>
+    <speed>9 m, voo 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">8 (-1)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">12 (+1)</attribute>
+    <attribute name="INT">7 (-2)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">10 (+0)</attribute>
+  </attributes>
+  <details>
+    <skills>Furtividade +3</skills>
+    <damage-vulnerabilities>frio</damage-vulnerabilities>
+    <damage-immunities>fogo, veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 10</senses>
+    <languages>Ígneo, Terrano</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="death-burst">
+      <name>Explosão da Morte</name>
+      <description> Quando o mephite morre, ele explode em uma explosão de lava. Cada criatura dentro de 1,5 metros dele deve fazer um teste de salvação de Destreza com DC 11, levando 7 (2d6) de dano de fogo em caso de falha, ou metade do dano em caso de sucesso. </description>
+    </trait>
+    <trait id="false-appearance">
+      <name>Aparência Falsa</name>
+      <description> Enquanto o mephita permanece imóvel, ela é indistinguível de uma monteira de magma comum. </description>
+    </trait>
+    <trait id="innate-spellcasting-1day">
+      <name>Innato Casting de Feitiços (1/Vez)
+
+Nota: A tradução "Innato" foi escolhida para manter a equivalência com o termo em inglês, pois não há uma palavra exata no português que capture a ideia de "inherentemente capaz de lançar feitiços".</name>
+      <description> O mephite pode lançar magicamente *metal quente* (salva de feitiço DC 10) sem componentes materiais. Sua habilidade de magia inata é Carisma. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um criatura.*Acerto:* 3 (1d4 + 1) de dano cortante mais 2 (1d4) de dano de fogo. </description>
+    </action>
+    <action id="fire-breath-recharge-6">
+      <name>Respiração de Fogo (Recarregar 6) (Fire Breath (Recharge 6))</name>
+      <description> O mephite exala um cone de fogo de 4,5 metros. Cada criatura nessa área deve fazer uma jogada de salvação de Destreza com DC 11, sofrendo 7 (2d6) de dano de fogo em caso de falha ou metade disso em caso de sucesso. </description>
+    </action>
+  </actions>
+</monster>

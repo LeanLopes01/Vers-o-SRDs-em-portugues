@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="dwarven-plate" source="Livro do Jogador">
+  <name>Placa Anão</name>
+  <summary>Armadura (placa), muito rara</summary>
+  <metadata>
+    <category>Armadura (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Armadura (placa), muito rara
+Enquanto estiver usando esta armadura, você ganha +2 de bônus na CA. Além disso, se um efeito move você contra sua vontade pelo chão, você pode usar sua ocorrência para reduzir a distância em que você é movido em até 3 metros.</description>
+</item>

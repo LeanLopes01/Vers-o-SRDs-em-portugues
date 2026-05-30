@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="cayden-cailean-moderate-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Feitiço de Maldição Moderada de Cayden Cailean</name>
+  <name-en>Cayden Cailean - Moderate Curse</name-en>
+  <descricao>
+    <p>Caiado o feitiço em você com covardia. Sempre que rolar um sucesso crítico no lance de salvamento contra um efeito de medo, você obteve um sucesso, e cada vez que você rolla uma falha no lance de salvamento contra um efeito de medo, você obtém um fracasso crítico em vez.</p>
+  </descricao>
+</item>

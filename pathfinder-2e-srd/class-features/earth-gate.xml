@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="earth-gate" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Earth Gate</name>
+  <name-en>Earth Gate</name-en>
+  <descricao>
+    <p>Earth Gate JunctionCritical Blast If the target is on the ground, it's knocked ; if it isn't on the ground, it descends up to 20 feet (you choose the distance).Elemental Resistance earth, poisonImpulse Junction Fragments of stone float around you, granting you a +1 circumstance bonus to AC until the start of your next turn.Aura Junction Squares in the aura are difficult terrain fo your enemies, but only if moving into the square would make the enemy farther away from you.Skill Junction Athletics,</p>
+  </descricao>
+</item>

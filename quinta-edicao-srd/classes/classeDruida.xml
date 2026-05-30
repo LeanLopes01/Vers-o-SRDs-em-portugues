@@ -1,0 +1,1856 @@
+<?xml version='1.0' encoding='utf-8'?>
+<class id="druid" source="Player's Handbook">
+  <name>Druida</name>
+  <summary>Um mestre da magia primal que canaliza a força selvagem da natureza através de rituais ancestrais e transformações.</summary>
+  <metadata>
+    <hit-die>d8</hit-die>
+    <hp>
+      <description>Cálculo de PV da classe: no 1º nível use o valor máximo do dado de vida + modificador de Constituição; do 2º nível em diante use 1 dado de vida da classe (ou valor médio da mesa) + modificador de Constituição por nível.</description>
+      <formula id="1" when="level==1">hitDieMax+CON</formula>
+      <formula id="2" when="level!=1">hitDieRollOrAverage+CON</formula>
+    </hp>
+    <primary-abilities>
+      <ability>WIS</ability>
+    </primary-abilities>
+    <saving-throws>
+      <save>INT</save>
+      <save>WIS</save>
+    </saving-throws>
+    <armor-proficiencies>
+      <armor>Light</armor>
+      <armor>Medium</armor>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon>Club</weapon>
+      <weapon>Dagger</weapon>
+      <weapon>Dart</weapon>
+      <weapon>Javelin</weapon>
+      <weapon>Mace</weapon>
+      <weapon>Quarterstaff</weapon>
+      <weapon>Scimitar</weapon>
+      <weapon>Sickle</weapon>
+      <weapon>Sling</weapon>
+      <weapon>Spear</weapon>
+    </weapon-proficiencies>
+    <tool-proficiencies>
+      <tool>Herbalism Kit</tool>
+    </tool-proficiencies>
+    <skill-choices count="2">
+      <option>Arcana</option>
+      <option>Animal Handling</option>
+      <option>Insight</option>
+      <option>Medicine</option>
+      <option>Nature</option>
+      <option>Perception</option>
+      <option>Religion</option>
+      <option>Survival</option>
+    </skill-choices>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+  <equipment>
+    <choice text="(a) Uma clava ou (b) Uma arma simples de corpo-a-corpo">
+      <option id="club">Uma clava</option>
+      <option id="simple-melee-weapon">Uma arma simples de corpo-a-corpo</option>
+    </choice>
+    <choice text="(a) Armadura de couro ou (b) Armadura natural de combate (AC 11 + modificador de DEX)">
+      <option id="leather-armor">Armadura de couro</option>
+      <option id="natural-armor">Armadura natural de combate (AC 11 + modificador de DEX)</option>
+    </choice>
+    <choice text="(a) Uma bolsa de explorador ou (b) Uma bolsa de sacerdote">
+      <option id="explorer-pack">Uma bolsa de explorador</option>
+      <option id="priests-pack">Uma bolsa de sacerdote</option>
+    </choice>
+    <fixed>
+      <item>Um símbolo sagrado de foco druida</item>
+    </fixed>
+  </equipment>
+  <features>
+    <feature id="spellcasting">
+      <name>Conjuração (Spellcasting)</name>
+      <level>1</level>
+      <description>Você conjura magias druídicas, utilizando Sabedoria como seu atributo de conjuração. Você conhece dois truques de sua escolha da lista de magias de druida. Você pode aprender novos truques ao subir de nível.</description>
+    </feature>
+    <feature id="wild-shape">
+      <name>Forma Selvagem</name>
+      <level>2</level>
+      <description>A partir do 2º nível, você pode usar a sua ação para se transformar magicamente em um animal que você tenha visto antes. Você pode permanecer nesta forma por 1 hora, ou até sofrer dano ou usar uma ação para voltar à sua forma normal. O seu nível máximo de desafio é 1/4 no 2º nível.</description>
+      <usage>
+        <type>ShortRest</type>
+        <limit>1</limit>
+      </usage>
+    </feature>
+    <feature id="druid-circle">
+      <name>Círculo Druida</name>
+      <level>2</level>
+      <description>No 2º nível, você escolhe um círculo que expressa sua visão da natureza. Essa escolha concede a você características especiais no 2º nível, e novamente no 6º, 10º e 14º níveis.</description>
+    </feature>
+    <feature id="wild-shape-improvement-4">
+      <name>Melhoria de Forma Selvagem</name>
+      <level>4</level>
+      <description>No 4º nível, seu máximo de desafio para Forma Selvagem aumenta para 1/2. Você também pode usar uma ação adicional para conjurar um truque enquanto estiver em forma de animal.</description>
+    </feature>
+    <feature id="wild-shape-improvement-8">
+      <name>Melhoria de Forma Selvagem</name>
+      <level>8</level>
+      <description>No 8º nível, seu máximo de desafio para Forma Selvagem aumenta para 1. Você pode usar sua ação para conjurar um truque, ou seu movemento para obter ataques adicionais por turno.</description>
+    </feature>
+    <feature id="timeless-body">
+      <name>Corpo Intemporal</name>
+      <level>18</level>
+      <description>No 18º nível, sua magia primal vincila-se à sua vida. Você não sofre com fragilidade por idade, e você não pode ser envelhecido magicamente dentro dela.</description>
+    </feature>
+    <feature id="beast-spells">
+      <name>Magias de Besta</name>
+      <level>18</level>
+      <description>No 18º nível, você pode conjurar magias de druida, mesmo estando na forma de animal.</description>
+    </feature>
+
+    <feature id="ability-improvement">
+      <name>Melhoria de Atributo</name>
+      <level>4</level>
+      <description>Você pode aumentar um atributo em 2 pontos ou dois atributos em 1 ponto cada, ou escolha um talento. Não pode exceder 20 em nenhum atributo.</description>
+    </feature>
+  </features>
+  <spellcasting>
+    <spell-slots>
+      <level-1>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>2</spell-level-1>
+      </level-1>
+      <level-2>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>3</spell-level-1>
+      </level-2>
+      <level-3>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>3</spell-level-1>
+        <spell-level-2>2</spell-level-2>
+      </level-3>
+      <level-4>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+      </level-4>
+      <level-5>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>2</spell-level-3>
+      </level-5>
+      <level-6>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+      </level-6>
+      <level-7>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>1</spell-level-4>
+      </level-7>
+      <level-8>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>2</spell-level-4>
+      </level-8>
+      <level-9>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>1</spell-level-5>
+      </level-9>
+      <level-10>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+      </level-10>
+      <level-11>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+      </level-11>
+      <level-12>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+      </level-12>
+      <level-13>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+      </level-13>
+      <level-14>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+      </level-14>
+      <level-15>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+      </level-15>
+      <level-16>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+      </level-16>
+      <level-17>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+        <spell-level-9>1</spell-level-9>
+      </level-17>
+      <level-18>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>3</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+        <spell-level-9>1</spell-level-9>
+      </level-18>
+      <level-19>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>3</spell-level-5>
+        <spell-level-6>2</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+        <spell-level-9>1</spell-level-9>
+      </level-19>
+      <level-20>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>3</spell-level-5>
+        <spell-level-6>2</spell-level-6>
+        <spell-level-7>2</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+        <spell-level-9>1</spell-level-9>
+      </level-20>
+    </spell-slots>
+    <spells-per-level>
+      <class-level-1>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-1>
+      <class-level-2>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-2>
+      <class-level-3>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-3>
+      <class-level-4>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-4>
+      <class-level-5>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-5>
+      <class-level-6>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-6>
+      <class-level-7>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-7>
+      <class-level-8>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-8>
+      <class-level-9>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-9>
+      <class-level-10>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-10>
+      <class-level-11>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-11>
+      <class-level-12>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-12>
+      <class-level-13>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-13>
+      <class-level-14>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-14>
+      <class-level-15>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-15>
+      <class-level-16>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-16>
+      <class-level-17>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-17>
+      <class-level-18>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-18>
+      <class-level-19>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-19>
+      <class-level-20>
+        <spell-level-1>
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Falar com Animais" />
+          <spell name="Fogo das Fadas" />
+          <spell name="Bom Fruto" />
+          <spell name="Palavra Curativa" />
+          <spell name="Passos Longos" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Amizade Animal" />
+          <spell name="Constrição" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Visão no Escuro" />
+          <spell name="Mensageiro Animal" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Imagem Maior" />
+          <spell name="Dissipar Magia" />
+          <spell name="Círculo Mágico" />
+          <spell name="Andar na Água" />
+          <spell name="Invocar Criatura" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Polimorfismo" />
+          <spell name="Adivinhação" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Ressurreição" />
+          <spell name="Previsão" />
+        </spell-level-9>
+      </class-level-20>
+    </spells-per-level>
+    <all-available-spells>
+      <level-0>
+        <spell name="Chicote de Espinhos" />
+        <spell name="Criar Chamas" />
+        <spell name="Druidismo" />
+        <spell name="Orientação" />
+        <spell name="Rajada de Veneno" />
+        <spell name="Resistência" />
+      </level-0>
+      <level-1>
+        <spell name="Amizade Animal" />
+        <spell name="Bom Fruto" />
+        <spell name="Constrição" />
+        <spell name="Curar Ferimentos" />
+        <spell name="Detectar Veneno e Doença" />
+        <spell name="Falar com Animais" />
+        <spell name="Fogo das Fadas" />
+        <spell name="Palavra Curativa" />
+        <spell name="Passos Longos" />
+        <spell name="Purificar Alimentos e Bebidas" />
+      </level-1>
+      <level-2>
+        <spell name="Localizar Animais ou Plantas" />
+        <spell name="Localizar Objeto" />
+        <spell name="Mensageiro Animal" />
+        <spell name="Prender Pessoa" />
+        <spell name="Visão no Escuro" />
+      </level-2>
+      <level-3>
+        <spell name="Andar na Água" />
+        <spell name="Círculo Mágico" />
+        <spell name="Dissipar Magia" />
+        <spell name="Imagem Maior" />
+        <spell name="Invocar Criatura" />
+      </level-3>
+      <level-4>
+        <spell name="Adivinhação" />
+        <spell name="Muralha de Fogo" />
+        <spell name="Polimorfismo" />
+        <spell name="Porta Dimensional" />
+      </level-4>
+      <level-5>
+        <spell name="Conjurar Elemental" />
+        <spell name="Despertar" />
+        <spell name="Muralha de Pedra" />
+        <spell name="Restauração Maior" />
+      </level-5>
+      <level-7>
+        <spell name="Ressurreição" />
+        <spell name="Teleportação" />
+      </level-7>
+      <level-8>
+        <spell name="Controlar o Clima" />
+        <spell name="Raio Solar" />
+        <spell name="Terremoto" />
+      </level-8>
+      <level-9>
+        <spell name="Polimorfismo Verdadeiro" />
+        <spell name="Previsão" />
+        <spell name="Ressurreição" />
+        <spell name="Ressurreição Verdadeira" />
+      </level-9>
+    </all-available-spells>
+  </spellcasting>
+  <level-progression>
+    <level number="1">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="spellcasting" />
+      </features>
+      <spell-slots>
+        <slot level="1">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>2</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="2">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="wild-shape" />
+        <feature-ref id="druid-circle" />
+      </features>
+      <spell-slots>
+        <slot level="1">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>2</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="3">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>2</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="4">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+        <feature-ref id="wild-shape-improvement-4" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="5">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="6">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="druid-circle" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="7">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="8">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+        <feature-ref id="wild-shape-improvement-8" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="9">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="10">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="druid-circle" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="11">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="12">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="13">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="14">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="druid-circle" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="15">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="16">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="17">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+        <slot level="9">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="18">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="timeless-body" />
+        <feature-ref id="beast-spells" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">3</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+        <slot level="9">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="19">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">3</slot>
+        <slot level="6">2</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+        <slot level="9">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+    <level number="20">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">3</slot>
+        <slot level="6">2</slot>
+        <slot level="7">2</slot>
+        <slot level="8">1</slot>
+        <slot level="9">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <prepared>SAB + Nível de Druida</prepared>
+      </known-spells>
+    </level>
+  </level-progression>
+  <subclasses>
+    <subclass id="circle-of-the-land">
+      <name>Círculo da Terra (Circle of the Land)</name>
+      <summary>O Círculo da Terra agrupa druidas que empreenderam peregrinações mística através do reinos selvagens, mediando entre a civilização e a primeira natureza.</summary>
+      <level-gain>2</level-gain>
+      <features>
+        <feature id="bonus-cantrips-land">
+          <name>Truques Adicionais</name>
+          <level>2</level>
+          <description>Você aprende um truque adicional de sua escolha da lista de magias de druida.</description>
+        </feature>
+        <feature id="circle-spells">
+          <name>Magias do Círculo</name>
+          <level>2</level>
+          <description>Sua conexão com a terra concede-lhe acesso a certas magias. No 2º nível, você escolhe um tipo de terreno e ganha acesso a um conjunto de magias associadas àquele terreno. Você prepara essas magias como parte de sua preparação diária.</description>
+        </feature>
+        <feature id="wild-shape-improvement-2">
+          <name>Uma com a Natureza</name>
+          <level>6</level>
+          <description>A partir do 6º nível, você pode gastar 5 minutos meditando e recuperar um uso de Forma Selvagem.</description>
+        </feature>
+        <feature id="land-wrath">
+          <name>Fúria da Terra</name>
+          <level>10</level>
+          <description>Quando você sofrer dano de uma criatura a até 5 metros de você, você pode usar sua reação para fazer com que aquela criatura sofra dano de acido igual a sua modificador de Sabedoria (no mínimo 1 dano). O dano é do tipo definido pela seu ambiente atual.</description>
+        </feature>
+        <feature id="beast-guardian">
+          <name>Guardião de Besta</name>
+          <level>14</level>
+          <description>Você pode conjurar a magia Conjurar Aliado Animal sem usar um espaço de magia e sem componentes materiais. Você pode usar esta característica uma vez por descanso longo.</description>
+        </feature>
+      </features>
+    </subclass>
+    <subclass id="circle-of-the-moon">
+      <name>Círculo da Lua (Circle of the Moon)</name>
+      <summary>Druidas do Círculo da Lua procuram acompanhar a natureza selvagem em todas as suas formas e guardar seus segredos.</summary>
+      <level-gain>2</level-gain>
+      <features>
+        <feature id="wild-shape-monk">
+          <name>Combate de Forma Selvagem</name>
+          <level>2</level>
+          <description>A partir do 2º nível, você pode usar uma ação em seu turno para gastar um ponto de Ki e desferir um ataque extras como parte da mesma ação. Isso funciona como a característica de Ataque Extra do Monge.</description>
+        </feature>
+        <feature id="primal-strike">
+          <name>Ataque Primal</name>
+          <level>2</level>
+          <description>Sua Forma Selvagem agora pode usar seus ataques em seu alcance de arma com seu modificador de Sabedoria, ao invés de sua força.</description>
+        </feature>
+        <feature id="wild-shape-many-forms">
+          <name>Muitas Formas</name>
+          <level>6</level>
+          <description>A partir do 6º nível, quando você usar Forma Selvagem, você pode fazer isso como um bônus em seu turno, ao invés de usar uma ação.</description>
+        </feature>
+        <feature id="wild-shape-improved-ac">
+          <name>Comportamento Instintivo</name>
+          <level>10</level>
+          <description>No 10º nível, sua CA na forma de animal é 13 + seus modificadores de Destreza.</description>
+        </feature>
+        <feature id="thousand-forms">
+          <name>Mil Formas</name>
+          <level>20</level>
+          <description>No 20º nível, você pode permanecer na forma de animal indefinidamente, e você tem uma reserva de 5 usos de Forma Selvagem da qual você desenha cada vez que usa a característica.</description>
+        </feature>
+      </features>
+    </subclass>
+  </subclasses>
+  <notes>
+    O Druida é um conjurador de magia primal versátil que pode preencher várias funções em um grupo. Enquanto alguns druidas preferem ser mestres da natureza que atacam de longe, outros abraçam a Forma Selvagem para lutar na linha da frente. A escolha de seu Círculo Druida no 2º nível é crucial em determinar seu papel no grupo.
+  </notes>
+</class>

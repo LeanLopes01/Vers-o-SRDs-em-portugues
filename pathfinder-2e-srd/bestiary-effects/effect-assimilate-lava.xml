@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-assimilate-lava" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Absorver Fogo de lava</name>
+  <name-en>Effect: Assimilate Lava</name-en>
+  <descricao>
+    <p>Um golem de obsidiana que se mergulha em lava ou magma não sofre dano dela e, por enquanto permanecer submerso, fica lento (slowed 2) e ganha cura rápida (fast healing 15).</p>
+  </descricao>
+</item>

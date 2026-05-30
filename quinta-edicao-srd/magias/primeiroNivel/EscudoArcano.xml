@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="shield" source="Player's Handbook">
+  <name>Escudo Arcano</name>
+  <summary>Um feitiço que cria uma barreira mágica ao redor do conjurador.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Abjuration</school>
+    <casting-time>1 reaction (when you are hit by an attack)</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>1 round</duration>
+    <classes>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+      <class>Artificer</class>
+    </classes>
+  </metadata>
+
+  <description>Uma barreira invisível de força mágica aparece ao seu redor e você não sofre dano do ataque, causando que o projétil ou arma seja defletida. Sua CA é aumentada em 5 até o fim do turno, incluindo contra o ataque que desencadeou a magia.</description>
+
+  <notes>
+    <note>Deve ser lançado como reação</note>
+    <note>Aumenta AC por uma rodada completa</note>
+    <note>Defende contra um ataque específico</note>
+  </notes>
+</spell>

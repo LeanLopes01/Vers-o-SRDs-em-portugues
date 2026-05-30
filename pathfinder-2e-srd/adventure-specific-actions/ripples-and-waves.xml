@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="ripples-and-waves" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Ondas e Círculos</name>
+  <name-en>Ripples and Waves</name-en>
+  <descricao>
+    <p>Aspecto da Água Você se torna atônimo ao fluxo e refluxo de todas as coisas, como se estivesse incorporando água em si mesmo. Você ganha ondasesentido a 60 pés como um sentido preciso e pode lançar magia em 5º rango ao acaso como uma magia instintiva. Ativar (concentrar) 2 vezes por dia Frequência Uma vez por dia Efeito Água até os tornozelos esguicha para fora de você, enchendo um espaço centrado nele por um minuto. Inimigos dentro da área sem velocidade nadar consideram a área como terreno difícil para se mover na terra. Enquanto o efeito persiste, pode fazer que quaisquer efeitos de água gerados por você partam de qualquer ponto dentro da emanção, além do seu alcance normal e área.</p>
+  </descricao>
+  <traits>
+    <trait>water</trait>
+  </traits>
+</item>

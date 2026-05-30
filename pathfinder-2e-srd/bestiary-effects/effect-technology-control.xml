@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-technology-control" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Controle de Tecnologia</name>
+  <name-en>Effect: Technology Control</name-en>
+  <descricao>
+    <p>O alvo sofre uma penalidade de circunstância de -2 em suas rodadas de ataque e DCs contra um criatura que ele não atacaria normalmente.</p>
+    <p>Nota: Este efeito aplica uma penalidade a todas as rodadas e DCs enquanto estiver ativado.</p>
+  </descricao>
+</item>

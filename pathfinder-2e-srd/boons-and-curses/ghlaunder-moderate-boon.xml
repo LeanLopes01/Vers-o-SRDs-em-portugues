@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="ghlaunder-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Boa de Ghlaunder - Bônus Moderado</name>
+  <name-en>Ghlaunder - Moderate Boon</name-en>
+  <descricao>
+    <p>O Ghlaunder ensina a você a esperar o momento certo, corrompendo e infectando até que seja o momento certo. Quando você expõe um criatura a uma doença e ela passa no seu Salto de Fortitude, mesmo assim está infectada, a menos que ela consiga superar em crítico. No entanto, tal criatura não apresenta efeitos e a doença não avança durante os primeiros 24 horas, mesmo se a doença normalmente atua rápido ou alguém usar outra habilidade para avançar a doença. É muito difícil detectar a infecção no primeiro dia; o DC para cheque de Medicina para tanto é 5 maior.</p>
+  </descricao>
+</item>

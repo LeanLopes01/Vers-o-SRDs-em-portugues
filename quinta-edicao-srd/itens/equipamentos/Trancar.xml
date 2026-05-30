@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="lock" source="Livro do Jogador">
+  <name>Trancar</name>
+  <summary>Uma chave é fornecida com a fechadura. Sem a chave, uma criatura proficiente com ferramentas de ladrão pode arrombar esta fechadura com um teste bem-sucedido de Destreza CD 15. Seu GM pode decidir que fechaduras melhores estão disponíveis por preços mais altos.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>1</weight>
+    <cost>10 gp</cost>
+  </metadata>
+  <description>Uma chave é fornecida com a fechadura. Sem a chave, uma criatura proficiente com ferramentas de ladrão pode arrombar esta fechadura com um teste bem-sucedido de Destreza CD 15. Seu GM pode decidir que fechaduras melhores estão disponíveis por preços mais altos.</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-fog-of-chance" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Névoa da Sorte</name>
+  <name-en>Effect: Fog of Chance</name-en>
+  <descricao>
+    <p>Sorte Ao tentar um ataque ou checagem de habilidade pela primeira vez, você rola duas vezes e usa o resultado melhor. Desgraça Ao tentar um ataque ou checagem de habilidade pela primeira vez, você deve rolar duas vezes e usar o resultado pior.</p>
+  </descricao>
+</item>

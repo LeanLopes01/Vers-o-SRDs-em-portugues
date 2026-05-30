@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="tide-of-death" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Mar de Morte</name>
+  <name-en>Tide of Death</name-en>
+  <descricao>
+    <p>Aspeto da Morte Pré-requisito Gaze de Morte Presente Você pode Ativar com 3 ações em vez de 2. Se você fizer isso, atinge todas as criaturas vivas dentro de 9 metros de distância, exceto por você. Se você tiver a habilidade de cura do vazio, pode incluir a si mesmo para ser curado.</p>
+  </descricao>
+  <traits>
+    <trait>void</trait>
+  </traits>
+</item>

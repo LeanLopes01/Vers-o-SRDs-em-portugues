@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="topple-crates" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Derrubar Cestas</name>
+  <name-en>Topple Crates</name-en>
+  <descricao>
+    <p>Requisitos Você está adjacente a uma coluna de caixotes. Você tenta derrubar uma pilha de caixotes pesados sobre um inimigo. Faça um teste de habilidade. Sucesso Você derruba os caixotes em direção a um alvo dentro de um {15-pé de linha} da coluna. Os caixotes caindo causam [dano] com salva. Uma criatura que falha crítico também é empurrada para trás. Qualquer quadrado onde os caixotes caíram se torna terreno difícil. Falha Você não consegue derrubar os caixotes. Falha Crítica Os caixotes cairam em você ao invés, com as mesmas efeitos de um sucesso, mas afetando apenas você e sua posição.</p>
+  </descricao>
+  <traits>
+    <trait>manipulate</trait>
+  </traits>
+</item>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="study" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Estudo</name>
+  <name-en>Study</name-en>
+  <descricao>
+    <p>Requisitos Você é um iniciante, assistente ou conversador. Você dá tudo o que tem aos seus estudos, de acordo com sua ramificação. Escolha either a ramificação primária ou secundária e tente uma habilidade contra um DC padrão do nível da ramificação escolhida.</p>
+    <p>Sucesso crítico Resultados incríveis! Você acerta em todas as provas e causa um alvoroço que todos os instrutores percebem. Aumente o nível da ramificação escolhida por 2.</p>
+    <p>Sucesso Você se sai admiravelmente bem nos seus estudos. Aumente o nível da ramificação escolhida por 1.</p>
+    <p>Falha Você precisa trabalhar mais e tentar novamente. O nível da sua ramificação permanece o mesmo.</p>
+    <p>Falha crítica Você comete um erro grave que exige que você faça os estudos de reforço. Na próxima vez em que teria a oportunidade de tentar essa atividade, você deve pular essa oportunidade para se recuperar.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+  </traits>
+</item>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="build-connections" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Construa Conexões (ação)</name>
+  <name-en>Build Connections</name-en>
+  <descricao>
+    <p>Dedicar um dia a fazer amigos em lugares de destaque, geralmente convidando-se a si mesmo para festas, realizando pequenos favores para serem reembolsados posteriormente e projetando uma aura de confiança e capacidade. Tente um verifique habilidade (habilidade) ou (habilidade do líder). O resultado determina o impacto dos seus esforços. Se você tiver a feitiço da habilidade (Skill Feat) e rolar sucesso, você obtém um sucesso crítico em vez disso.</p>
+    <p>Sucesso Crítico Por 1 mês, você ganha um bônus de circunstância (+1) para as verificação habilidade nos atividades de folga listadas aqui. Você também ganha uma única favor que pode ser acionado quando você ou alguém com quem está trabalhando tenta uma verificação habilidade em uma das ações de folga mencionadas.</p>
+    <p>Sucesso Por 1 semana, você ganha um bônus de circunstância (+1) para as verificação habilidade nos atividades de folga listadas aqui.</p>
+    <p>Falha Crítica Um erro de gosto o embrulha e os boatos recontam a história amplamente. Por 3 dias, você perde -1 em bônus de circunstância nas verificação habilidade para as atividades de folga mencionadas.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+  </traits>
+</item>

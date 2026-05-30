@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="blue-dragon-wyrmling">
+  <name>Dragão Azul Filhote</name>
+  <meta>Dragão Médio, Leal e Mau</meta>
+  <categories>
+    <category>Dragão</category>
+    <category>Médio</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>52 (8d8 + 16)</hit-points>
+    <speed>9 m, escavação 4,5 m, voo 18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">17 (+3)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">12 (+1)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">15 (+2)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +2, Con +4, Sab +2, Car +4</saving-throws>
+    <skills>Percepção +4, Furtividade +2</skills>
+    <damage-immunities>eletricidade</damage-immunities>
+    <senses>percepção cega 3 m, visão no escuro 18 m, Percepção Passiva 14</senses>
+    <languages>Dracônico</languages>
+    <challenge>3 (700 XP)</challenge>
+  </details>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. *Acerto:* 8 (1d10 + 3) de dano perfurante mais 3 (1d6) de dano de raio. </description>
+    </action>
+    <action id="lightning-breath-recharge-56">
+      <name>Lightning Breath (Recarregue 5-6)
+
+Nota: A tradução foi feita apenas do texto fornecido, sem consideração adicional. (Lightning Breath (Recharge 5–6))</name>
+      <description> O dragão expele raios em uma linha de 9 metros que é 1,5 metro de largura. Cada criatura nessa linha deve fazer um teste de salvação de Destreza com DC 12, tomando 44 (8d10) de dano de raio em caso de falha ou metade disso em caso de sucesso. </description>
+    </action>
+  </actions>
+</monster>

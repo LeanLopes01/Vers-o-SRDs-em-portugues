@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="sword-of-life-stealing" source="Livro do Jogador">
+  <name>Roubo da Espada da Vida</name>
+  <summary>Arma (qualquer espada), rara (requer sintonização)</summary>
+  <metadata>
+    <category>Weapon (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Arma (qualquer espada), rara (requer sintonização)
+Quando você ataca uma criatura com esta arma mágica e rola um 20 na jogada de ataque, aquele alvo sofre 3d6 de dano necrótico extra, desde que o alvo não seja um constructo ou um morto-vivo. Você ganha pontos de vida temporários iguais ao dano extra causado.</description>
+</item>

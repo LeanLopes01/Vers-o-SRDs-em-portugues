@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="word-of-power-kill" source="Player's Handbook">
+  <name>Palavra de Poder Matar</name>
+  <summary>Um feitiço de 9º nível que mata com uma palavra de poder.</summary>
+  
+  <metadata>
+    <level>9</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>250 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você grita uma palavra de morte. Uma criatura que você consegua ver é morta se tiver 100 pontos de vida ou menos, caso contrário ela sofre 4d6 + 40 de dano psíquico.</description>
+
+  <notes>
+    <note>Morte instantânea possível</note>
+  </notes>
+</spell>

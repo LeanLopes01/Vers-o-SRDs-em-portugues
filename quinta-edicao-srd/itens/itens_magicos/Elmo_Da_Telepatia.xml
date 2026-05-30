@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="helm-of-telepathy" source="Livro do Jogador">
+  <name>Elmo da Telepatia</name>
+  <summary>Item maravilhoso, incomum (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (requer sintonização)
+Enquanto estiver usando este elmo, você pode usar uma ação para lançar a magia detectar pensamentos (CD de resistência 13) a partir dele. Contanto que você mantenha a concentração na magia, você pode usar uma ação bônus para enviar uma mensagem telepática para uma criatura na qual você está focado. Ele pode responder – usando uma ação bônus para fazer isso – enquanto seu foco nele continua.
+Enquanto estiver focando em uma criatura com detectar pensamentos, você pode usar uma ação para lançar a magia sugestão (CD de resistência 13) do elmo daquela criatura. Uma vez usada, a propriedade sugestão não poderá ser usada novamente até o próximo amanhecer.</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-pinpoint-weakness" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fraca Ponto de Ataque Exato</name>
+  <name-en>Effect: Pinpoint Weakness</name-en>
+  <descricao>
+    <p>A Tsimaan destaca uma fraqueza de um criatura dentro de 30 pés. A Tsimaan e todos os aliados que podem vê-la e ouvi-la ganham um +1 bônus de status nas suas rodadas de ataque e dano contra essa criatura até o início do próximo turno dela.</p>
+  </descricao>
+</item>

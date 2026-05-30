@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-alchemical-embalming" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Emprego de Alquimia para Reposição Posterior</name>
+  <name-en>Effect: Alchemical Embalming</name-en>
+  <descricao>
+    <p>Você recebe uma penalidade de -10 de pés em todas suas Velocidades.</p>
+  </descricao>
+</item>

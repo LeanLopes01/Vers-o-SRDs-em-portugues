@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="bag-of-devouring" source="Livro do Jogador">
+  <name>Saco de Devorar</name>
+  <summary>Item maravilhoso, muito raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro
+Esta bolsa se parece superficialmente com uma bolsa de carregamento, mas é uma fonte de alimentação para uma criatura extradimensional gigante. Virar o saco do avesso fecha o feriado.
+Uma criatura extradimensional presa à bolsa pode sentir tudo o que está colocado dentro da bolsa. A matéria animal ou vegetal colocada dentro do saco é devorada e perdida para sempre. Quando parte de uma criatura viva é colocada no saco, como acontece quando alguém enfia a mão dentro dele, há 50% de chance de uma criatura ser puxada para dentro do saco. Uma criatura dentro do saco pode usar sua ação para tentar escapar com um teste bem sucedido de Força CD 15. Outra criatura pode usar sua ação para alcançar o saco e puxar uma criatura para fora, fazendo isso com um teste bem sucedido de Força CD 20 (desde que não seja puxado para dentro do saco primeiro). Qualquer criatura que entrar no saco é devorada e seu corpo é destruído.
+Objetos inanimados podem ser armazenados em bolsa, que pode conter trinta centímetros cúbicos desse material. Porém, uma vez por dia, a bolsa engole todos os objetos dentro dela e os cospe em outro plano de existência. O GM determina a hora e o avião.
+Se uma bolsa for perfurada ou rasgada, ela será destruída e tudo o que estiver contido nela será transportado para um local aleatório no Plano Astral.</description>
+</item>

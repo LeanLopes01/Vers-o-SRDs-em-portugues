@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language id="sylvan" source="Player's Handbook">
+  <name>Silvático</name>
+  <summary>A língua dos fadas e seres da natureza, etérea e musical.</summary>
+  
+  <metadata>
+    <type>Exotic</type>
+    <speakers>Fadas, Dríades</speakers>
+    <script>Elvish</script>
+    <origin>Floresta Selvática</origin>
+  </metadata>
+
+  <description>Silvático é a língua das fadas, dríades e outros seres mágicos da natureza. É caracterizada por sua natureza etérea e musical.</description>
+
+  <cultural-notes>
+    <note>Linguagem de fadas e magia natural</note>
+    <note>Sons etéreos e musicais</note>
+    <note>Conhecimento de magia druídica</note>
+  </cultural-notes>
+
+  <sample-words>
+    <word translation="Floresta">Forest</word>
+    <word translation="Fada">Fairy</word>
+    <word translation="Magia">Magic</word>
+    <word translation="Natureza">Nature</word>
+  </sample-words>
+</language>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="crossbow-light" source="Livro do Jogador">
+  <name>Besta Leve</name>
+  <summary>Uma arma simples de ataque à distância que dispara virotes.</summary>
+  
+  <metadata>
+    <category>arma</category>
+    <subcategory>Alcance Simples</subcategory>
+    <weight>5</weight>
+    <cost>25 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <weapon>
+    <type>Ranged</type>
+    <damage>1d8</damage>
+    <damage-type>Piercing</damage-type>
+    <range>
+      <normal>80</normal>
+      <long>320</long>
+    </range>
+    <properties>
+      <property>Ammunition</property>
+      <property>Light</property>
+      <property>Loading</property>
+    </properties>
+  </weapon>
+
+  <description>Uma melhor mecanizada que dispara virotes com precisão.</description>
+</item>

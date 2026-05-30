@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="spite" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Rancor</name>
+  <name-en>Spite</name-en>
+  <descricao>
+    <p>Mesmo alguém que foi bondoso na vida, os mortos têm muitas razões para odiar a vida e as fúrias violentas dos desaparecidos são por que fantasmas são tão temidos. Este foco não é alimentado apenas pelo ódio; mesmo a fúria justa pode empoderar essas habilidades, embora até os sentimentos mais virtuosos possam se tornar distorcidos ao longo do tempo. Spite assume a forma de maldições, punindo o alvo com várias maladies corporais.</p>
+    <p>Ponto um alvo que você possa ver em 30 pés. O alvo deve então tentar uma jogada de salvação, após a qual eles são imunes a esta habilidade.</p>
+    <p>Sucesso Crítico O alvo não é afetado.</p>
+    <p>Sucesso O pele do alvo começa a coçar incontrolavelmente. Se o alvo não gastar um turno para riscar no coceira, ele fica assim até o início de sua próxima vez de ataque. Efeito dura 1 minuto.</p>
+    <p>Falha A pele do alvo apresenta lesões dolorosas e úlceras desagradáveis. O alvo fica Enfraquecido 2, Desajeitado 2 e Estafado 2 por 24 horas.</p>
+    <p>Sucesso Crítico Como falha, mas o alvo também está Lentamente 1 para a duração.</p>
+  </descricao>
+  <traits>
+    <trait>curse</trait>
+    <trait>occult</trait>
+  </traits>
+</item>

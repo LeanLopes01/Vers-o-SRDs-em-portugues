@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="see-invisibility" source="Player's Handbook">
+  <name>Ver o Invisível</name>
+  <summary>Um feitiço de 2º nível que permite ver criaturas invisíveis.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Divination</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a pinch of talc and a small sprinkling of powdered silver)</component>
+    </components>
+    <duration>1 hour</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Por 1 hora, você consegue v criaturas e objetos invisíveis como se fossem visíveis, contanto que estejam no alcance de sua visão. Mágica de invisibilidade não consegue enganá-lo enquanto o feitiço durar.</description>
+
+  <notes>
+    <note>Duração: 1 hora</note>
+  </notes>
+</spell>

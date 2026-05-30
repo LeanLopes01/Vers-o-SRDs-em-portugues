@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="blood-tears" type="hazard" source="Pathfinder 2e" lang="pt-br">
+  <name>Lágrimas de Sangue</name>
+  <name-en>Blood Tears</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>haunt</trait>
+  </traits>
+</item>

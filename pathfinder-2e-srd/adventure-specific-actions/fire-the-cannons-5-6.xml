@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="fire-the-cannons-5-6" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Disparem os canhões! (5-6)</name>
+  <name-en>Fire the Cannons! (5-6)</name-en>
+  <descricao>
+    <p>Você ajuda a tripulação do Inabalável a disparar os canhões da embarcação contra manifestação de Qxal. Os canhões podem disparar balas ou arpões em uma distância de 30 metros. Tente um [[/r {1d20+17} #Ataque]]{ataque com um +17 bônus}. Sucesso Crítico: Como sucesso, mas a manifestação leva danos duplos. Se atingida por um arpão, a manifestação é puxada 9 metros em direção ao Inabalável. Sucesso: A manifestação leva ] de danos se atingida por uma bala ou leva ] de danos e é puxada 4,5 metros em direção ao Inabalável se atingida por um arpão. Falha: O ataque não causa danos. Falha Crítica: O ataque não causa danos e os canhões não podem ser disparados novamente no próximo turno.</p>
+  </descricao>
+  <traits>
+    <trait>attack</trait>
+    <trait>linguistic</trait>
+  </traits>
+</item>

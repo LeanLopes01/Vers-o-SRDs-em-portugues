@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-vitriolic-miasma" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Miasma Vitriólico</name>
+  <name-en>Effect: Vitriolic Miasma</name-en>
+  <descricao>
+    <p>Você levanta uma penalidade de circunstância em -2 nos salvamentos contra efeitos tóxicos e adquire fraqueza 10 para danos por veneno.</p>
+  </descricao>
+</item>

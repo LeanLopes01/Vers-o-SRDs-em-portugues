@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="imp">
+  <name>Diabrete</name>
+  <meta>Corruptor (Devil Miúdo, shapechanger)</meta>
+  <categories>
+    <category>Miúdo</category>
+    <category>shapechanger)</category>
+  </categories>
+  <stats>
+    <armor-class>13</armor-class>
+    <hit-points>10 (3d4 + 3)</hit-points>
+    <speed>6 m, voo 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">6 (-2)</attribute>
+    <attribute name="DEX">17 (+3)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">11 (+0)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">14 (+2)</attribute>
+  </attributes>
+  <details>
+    <skills>Enganação +4, Intuição +3, Persuasão +4, Furtividade +5</skills>
+    <damage-resistances>frio; concussão, perfuração, e corte de ataques não-mágicos que aren’t de prata</damage-resistances>
+    <damage-immunities>fogo, veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão no escuro 36 m, Percepção Passiva 11</senses>
+    <languages>Infernal, Comum</languages>
+    <challenge>1 (200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="shapechanger">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O imp pode usar sua ação para polimorfizar em uma forma de bicho que se assemelha a um rato (velocidade 6 m), um corvo (6 m, voar 18 m) ou uma aranha (6 m, escalar 6 m), ou voltar à sua verdadeira forma. Suas estatísticas são as mesmas em cada forma, exceto pelas alterações de velocidade mencionadas. Qualquer equipamento que esteja usando ou carregando não é transformado. Ele reverterá à sua forma verdadeira se morrer. </description>
+    </trait>
+    <trait id="devils-sight">
+      <name>Visão do Diabo</name>
+      <description> Magia escura não prejudica a visão noturna do demônio. </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O demônio tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O diabo faz três ataques: um com sua mordida, um com suas garras e outro com sua cauda. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +10 para atingir, alcance 1,5 m, um alvo.* Acerto:* 12 (2d6 + 5) de dano perfurante mais 10 (3d6) de dano frio. </description>
+    </action>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +10 para atingir, alcance 1,5 m, um alvo. *Acerto:* 10 (2d4 + 5) de dano cortante mais 10 (3d6) de dano frio. </description>
+    </action>
+    <action id="tail">
+      <name>Cauda</name>
+      <description> Ataque Corpo a Corpo com Arma: +10 para atingir, alcance 3 m, um alvo.* Acerto:* 12 (2d6 + 5) de dano de concussão mais 10 (3d6) de dano frio. </description>
+    </action>
+    <action id="wall-of-ice-recharge-6">
+      <name>Wall of Ice (Recarregar 6) (Wall of Ice (Recharge 6))</name>
+      <description> O demônio forma mágica uma parede de gelo opaca em uma superfície sólida que ele possa ver dentro de 18 metros dele. A parede é 0,3 metros de espessura e pode ter até 9 metros de comprimento e 3 metros de altura, ou é um domo hemisférico com até 6 metros de diâmetro. </description>
+    </action>
+    <action id="sting-bite-in-beast-form">
+      <name>Sting (Mordida na Forma de Fera) (Sting (Bite in Beast Form))</name>
+      <description> Ataque Corpo a Corpo com Arma:* +5 para atingir, alcance 1,5 m, um alvo. *Acerto:* 5 (1d4 + 3) de dano perfurante, e o alvo deve fazer uma jogada de salva de Constituição com DC 11, tomando 10 (3d6) de dano tóxico em caso de falha ou metade disso em caso de sucesso. </description>
+    </action>
+    <action id="invisibility">
+      <name>Invisibilidade</name>
+      <description> O imp mágica se torna invisível até que ataque ou até que sua concentração termine (como se estivesse concentrando em um feitiço). Qualquer equipamento que o imp use ou carregue fica invisível com ele. </description>
+    </action>
+  </actions>
+</monster>

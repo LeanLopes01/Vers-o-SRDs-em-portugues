@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-cataclysm-brand" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Marca da Catástrofe</name>
+  <name-en>Effect: Cataclysm Brand</name-en>
+  <descricao>
+    <p>Seus golpes causam dano adicional de fogo igual a 1d10.</p>
+  </descricao>
+</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="advanced-alchemy" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Alquimia Avançada</name>
+  <name-en>Advanced Alchemy</name-en>
+  <descricao>
+    <p>Durante suas preparativos diários, você gasta um pouco de tempo a criar itens alquímicos que podem ser usados ao longo do dia. Você não precisa tentar um verificação de Confecção para fazer isso, pode usar uma caixa de ferramentas do alquimista em vez de um laboratório de alquimia e ignora tanto o número de dias normalmente requeridos para criar os itens quanto qualquer requisito de materiais alquímicos. Você pode Confeccionar um número de itens alquímicos até 4 + sua modificador de Inteligência. Cada item deve estar em seu livro de fórmulas, ter um nível igual ou inferior ao seu, e ter a característica consumível. Esses itens têm a característica infundida e permanecem potentes por 24 horas ou até seus próximos preparativos diários, o que vier primeiro.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

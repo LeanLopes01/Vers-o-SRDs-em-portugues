@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="magic-shield" source="Livro do Jogador">
+  <name>Escudo de Torre</name>
+  <summary>Um grande escudo defensivo que oferece cobertura.</summary>
+  
+  <metadata>
+    <category>Escudo</category>
+    <weight>22</weight>
+    <cost>20 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <armor>
+    <armor-class-bonus>2</armor-class-bonus>
+    <ac-text>+2 AC</ac-text>
+    <special>Oferece cobertura ao se exercitarem atrás dele</special>
+  </armor>
+
+  <description>Um grande e escudo que oferece proteção contra ataques múltiplos pesados.</description>
+</item>

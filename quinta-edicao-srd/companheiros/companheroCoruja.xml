@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<companion id="owl" source="Player's Handbook" type="animal">
+  <name>Coruja</name>
+  <category>Familiar/Scout Companion</category>
+  <summary>Uma coruja inteligente, ideal para reconhecimento noturno e busca de informações.</summary>
+
+  <description>
+    Uma coruja cinzenta grande, conhecida por sua inteligência e capacidade de visão noturna, frequentemente escolhida como familiar por magos e bruxos.
+  </description>
+
+  <attributes>
+    <size>Small</size>
+    <type>Beast</type>
+    <armor-class>11</armor-class>
+    <hit-points>1</hit-points>
+    <speed unit="ft">5</speed>
+    <fly-speed unit="ft">60</fly-speed>
+  </attributes>
+
+  <ability-scores>
+    <str>3</str>
+    <dex>12</dex>
+    <con>8</con>
+    <int>3</int>
+    <wis>12</wis>
+    <cha>7</cha>
+  </ability-scores>
+
+  <skills>
+    <skill name="Percepção">+4</skill>
+  </skills>
+
+  <special-traits>
+    <trait id="keen-sight-hearing">
+      <name>Visão e Audição Aguçadas</name>
+      <description>A coruja tem vantagem em testes de Percepção que dependem de visão ou audição.</description>
+    </trait>
+    <trait id="darkvision">
+      <name>Visão Noturna</name>
+      <description>A coruja pode enxergar na escuridão total até 120 pés.</description>
+    </trait>
+    <trait id="silent-flight">
+      <name>Voo Silencioso</name>
+      <description>A coruja pode se mover silenciosamente, ganhando vantagem em testes de Furtividade.</description>
+    </trait>
+  </special-traits>
+
+  <actions>
+    <action id="talons">
+      <name>Garras</name>
+      <attack-bonus>+4</attack-bonus>
+      <damage>1d4+2</damage>
+      <damage-type>Perfurante</damage-type>
+    </action>
+  </actions>
+
+  <uses>
+    <use>Mago - Familiar</use>
+    <use>Bruxo - Familiar</use>
+    <use>Feiticeiro - Companheiro</use>
+  </uses>
+
+  <notes>
+    Corujas são companheiros reconhecidos por sua inteligência relativa, capacidade de voo silencioso e visão excepcional no escuro. Ideais para espionagem.
+  </notes>
+</companion>

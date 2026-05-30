@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bloodline-aberrant" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bloodline: Aberrant</name>
+  <name-en>Bloodline: Aberrant</name-en>
+  <descricao>
+    <p>Something ancient and unknowable speaks to you from beyond the stars or below the earth.</p>
+    <p>Tradition occult</p>
+    <p>Bloodline Skills Intimidation, Occultism</p>
+    <p>Sorcerous Gifts cantrip: ; 1st: ; 2nd: ; 3rd: ; 4th: ; 5th: ; 6th: ; 7th: ; 8th: ; 9th:</p>
+    <p>Bloodline Spells initial: ; advanced: ; greater:</p>
+    <p>Blood Magic—Eerie Veil An ominous pall spills from your mind. Either one target takes a –1 status penalty to Will saving throws for 1 round or you gain a +2 status bonus to Will saving throws for 1 round.</p>
+  </descricao>
+  <traits>
+    <trait>sorcerer</trait>
+  </traits>
+</item>

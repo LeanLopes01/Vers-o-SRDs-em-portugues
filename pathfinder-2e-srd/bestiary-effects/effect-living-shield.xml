@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-living-shield" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Escudo Vivo</name>
+  <name-en>Effect: Living Shield</name-en>
+  <descricao>
+    <p>O rekep concede a um aliado adjacente um bônus de circunstância de +2 em CA até que eles não estejam mais adjacentes ou até o início da próxima vez que a arcanha entrará no turno, o que vier primeiro.</p>
+  </descricao>
+</item>

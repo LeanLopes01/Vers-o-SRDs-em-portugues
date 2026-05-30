@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="ácido-salpicado" source="Player's Handbook"><name>Ácido Salpicado</name><summary>Você projeta ácido. Escolha uma criatura que você possa ver a até 60 pés de você. A criatura deve fa...</summary><metadata><level>0</level><school>Evocação</school><classes><class>Wizard</class></classes></metadata><description>Você projeta ácido. Escolha uma criatura que você possa ver a até 60 pés de você. A criatura deve fazer um teste de resistência de Destreza. Se falhar, ela recebe 1d6 de dano ácido.</description></spell>

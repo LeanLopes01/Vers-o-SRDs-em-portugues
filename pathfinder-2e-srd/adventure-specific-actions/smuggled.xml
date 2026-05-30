@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="smuggled" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Incluído no navio de contrabando em segredo. A carga pode ser qualquer tipo de equipamento, mercadorias ou outros itens. 
+**Efeito:** Você ganha um item que está listado na sua lista de bagagem, mas você não pode mostrar para outras pessoas sem perder o benefício deste efeito.</name>
+  <name-en>Smuggled</name-en>
+  <descricao>
+    <p>Superar Os PCs escondem-se dentro de carrinhos, barris de vinho ou outros grandes recipientas que vão para a propriedade. Isso deposita-os dentro das paredes mas a uma distância da mansão. Especial Este processo deixa os PCs participantes desarrumados, impondo uma penalidade de circunstância -1 em checagens relacionadas a parecer bem vestido ou profissional.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+  </traits>
+</item>

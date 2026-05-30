@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="burning-hands" source="Player's Handbook">
+  <name>Mãos em Chamas</name>
+  <summary>Um feitiço que dispara chamas contra criaturas próximas.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>Self (15 foot cone)</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma chama espirra de suas mãos em direto a um cone de 15 pés. Cada criatura nessa área com dano deve fazer uma salvaguarda de Destreza. Um alvo sofre 3d6 de dano de fogo se falhar na salvaguarda, ou metade se tiver sucesso.</description>
+
+  <notes>
+    <note>Feitiço de dano de área</note>
+    <note>Dano aumenta com slot de magia usado</note>
+    <note>Atua dentro de um cone de 15 pés</note>
+  </notes>
+</spell>

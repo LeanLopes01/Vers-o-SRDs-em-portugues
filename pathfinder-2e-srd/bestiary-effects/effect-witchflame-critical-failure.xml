@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-witchflame-critical-failure" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fogo da Bruxa (Fracasso Crítico)</name>
+  <name-en>Effect: Witchflame (Critical Failure)</name-en>
+  <descricao>
+    <p>A criatura ganha fraqueza 10 contra fogo.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-xulgath-stench" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fedor de Xulgath</name>
+  <name-en>Effect: Xulgath Stench</name-en>
+  <descricao>
+    <p>A criatura recebe uma penalidade de -5 pés para suas Velocidades.</p>
+  </descricao>
+</item>

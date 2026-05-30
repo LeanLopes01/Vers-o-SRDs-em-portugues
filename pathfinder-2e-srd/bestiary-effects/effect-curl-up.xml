@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-curl-up" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Arregaçar-se</name>
+  <name-en>Effect: Curl Up</name-en>
+  <descricao>
+    <p>O criatura ganha um bônus de circunstância de +2 à AC.</p>
+  </descricao>
+</item>

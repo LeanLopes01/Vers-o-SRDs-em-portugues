@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="locate-object" source="Player's Handbook">
+  <name>Localizar Objeto</name>
+  <summary>Um feitiço de 2º nível que localiza um objeto específico.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Divination</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a forked twig)</component>
+    </components>
+    <duration>Concentration, up to 10 minutes</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+      <class>Ranger</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Descreva ou nomeie um objeto específico que você pretende localizar. Você coloca uma sensação mágica na direção do objeto se estiver dentro de 1.000 pés de você.</description>
+
+  <notes>
+    <note>Requer concentração até 10 minutos</note>
+  </notes>
+</spell>

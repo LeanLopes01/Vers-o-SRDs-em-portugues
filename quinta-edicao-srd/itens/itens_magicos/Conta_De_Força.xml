@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="bead-of-force" source="Livro do Jogador">
+  <name>Conta de Força</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Esta pequena esfera preta mede 3/4 de polegada de diâmetro e pesa 30 gramas. Normalmente, 1d4 + 4 esferas de força são encontradas juntas.
+Você pode usar uma ação para lançar a conta até 18 metros. A conta explode com o impacto e é destruída. Cada criatura dentro de um raio de 3 metros de onde a conta caiu deve ser bem sucedida em um teste de resistência de Destreza CD 15 ou sofrerá 5d4 de dano elétrico. Uma esfera de força transparente envolve uma área por 1 minuto. Qualquer criatura que caia no salvamento e fique completamente dentro da área fica presa nesta Esfera. As criaturas que obtiveram sucesso no salvamento, ou que ficaram parcialmente dentro da área, serão empurradas para longe do centro da Esfera até que não estejam mais dentro dela. Somente o ar divertido pode passar pela parede da esfera. Nenhum ataque ou outro efeito pode.
+Uma criatura enclausurada pode usar sua ação para empurrar a parede da esfera, movendo a Esfera até metade do deslocamento de caminhada da criatura. A Esfera pode ser recolhida e sua magia faz com que ela pese apenas meio quilo, independentemente do peso das criaturas dentro dela.</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-frill-defense" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Defesa de Pluma</name>
+  <name-en>Effect: Frill Defense</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância de +2 para CA.</p>
+  </descricao>
+</item>

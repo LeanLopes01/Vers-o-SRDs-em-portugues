@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="drilled-reactions" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Drilled Reactions</name>
+  <name-en>Drilled Reactions</name-en>
+  <descricao>
+    <p>Your time spent training your allies allows them to respond quickly and instinctively to your commands. Once per round when you use a tactic, you can grant one ally of your choice benefiting from that tactic an extra reaction. This reaction has to be used for that tactic and is lost if not used.</p>
+  </descricao>
+  <traits>
+    <trait>commander</trait>
+  </traits>
+</item>

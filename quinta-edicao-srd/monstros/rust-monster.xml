@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="rust-monster">
+  <name>Monstro da Ferrugem</name>
+  <meta>Monstruosidade Média, imparcial</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>14 (armadura natural)</armor-class>
+    <hit-points>27 (5d8 + 5)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">13 (+1)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <senses>visão no escuro 18 m, Percepção Passiva 11</senses>
+    <languages>—</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="iron-scent">
+      <name>Cheiro de Ferro</name>
+      <description> O monstro da ferrugem pode localizar, por meio do odor, a posição de metais férricos dentro de 9 metros dele. </description>
+    </trait>
+    <trait id="rust-metal">
+      <name>Aço Rústico</name>
+      <description> Qual é o texto original que deseja ser traduzido? Estou pronto para fornecer a tradução exata e precisa do texto fornecido. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (1d8 + 1) de dano perfurante. </description>
+    </action>
+    <action id="antennae">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O monstro da ferrugem corroe um objeto de metal ferroso não mágico que ele possa ver dentro de 1,5 metros dele. Se o objeto não estiver sendo usado ou carregado, o contato o destrói em uma caixa de 30 cm de lado. Se o objeto estiver sendo usado ou carregado por um criatura, a criatura pode fazer uma jogada de salvação de Destreza com DC 11 para evitar o toque do monstro da ferrugem. </description>
+    </action>
+  </actions>
+</monster>

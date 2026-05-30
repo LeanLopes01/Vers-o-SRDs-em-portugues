@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="fishing-tackle" source="Livro do Jogador">
+  <name>Equipamento de pesca</name>
+  <summary>Este kit inclui uma pressa de madeira, linha de seda, bobbers de cortiça, anzóis de aço, chumbadas, iscas de veludo e rede estreita.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>4</weight>
+    <cost>1 gp</cost>
+  </metadata>
+  <description>Este kit inclui uma pressa de madeira, linha de seda, bobbers de cortiça, anzóis de aço, chumbadas, iscas de veludo e rede estreita.</description>
+</item>

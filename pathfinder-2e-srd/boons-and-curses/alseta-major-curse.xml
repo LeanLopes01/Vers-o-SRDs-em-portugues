@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="alseta-major-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Maldição Maior (Feito)</name>
+  <name-en>Alseta - Major Curse</name-en>
+  <descricao>
+    <p>A magia de transporte não funciona mais para você. Você não pode ser transportado por meios mágicos e não pode transportar, conjurar ou chamar outros. Mesmo espaços extradimensionais como bolsas de armazenamento são inacessíveis e desabilitados para você, pois utilizá-los requer transporte mágico ao espaço extradimensional.</p>
+  </descricao>
+</item>

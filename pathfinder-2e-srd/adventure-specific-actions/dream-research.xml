@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="dream-research" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Pesquisa dos Sonhos</name>
+  <name-en>Dream Research</name-en>
+  <descricao>
+    <p>Você cai no sono dentro de 5 milhas do Manoir Xarwin. Frequência uma vez por 12 horas, enquanto você dorme, você tem sonhos que beiram o pesadelo. Nesses sonhos, sua mente se desloca da alma e tudo o que sabe parece estar sendo puxado para as regiões escuras entre as estrelas para ser devorado. Durante o sono, pode concentrar em uma tema de pesquisa que você não investigou completamente. Se escolher um tópico para o qual a parte já descobriu todos os limiares de pesquisa, você pode mudar imediatamente para outro tópico. A habilidade usada e o DC do teste dependem do tópico, conforme detalhado no local dos sonhos daquele tópico. Se não estiver dormindo dentro das áreas do manoir, a ligação espiritual com a malevolência é reduzida e você sofre uma penalidade de status de -2 para o teste. Sucesso crítico Ganha 2 RP. Sucesso Ganha 1 RP. Falha crítica Você olhou demasiado fundo na malevolência, que nota sua tentativa. Você consegue romper a ligação mental antes de perder algumas memórias ao seu apetite voraz. Aumente o valor da condição malevolência em 1.</p>
+  </descricao>
+</item>

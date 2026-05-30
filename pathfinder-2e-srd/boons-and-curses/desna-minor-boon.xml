@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="desna-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Boa Sorte de Desna</name>
+  <name-en>Desna - Minor Boon</name-en>
+  <descricao>
+    <p>Para aqueles que estão no fim de um caminho, Desna presenteia com um sono profundo. Uma vez, após descansar, você recupera completamente todos os Pontos de Vida, remove todas as condições negativas e fica livre de qualquer maldição ou doença.</p>
+  </descricao>
+</item>

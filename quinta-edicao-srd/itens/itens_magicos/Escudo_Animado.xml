@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="animated-shield" source="Livro do Jogador">
+  <name>Escudo Animado</name>
+  <summary>Armadura (escudo), muito rara (requer sintonização)</summary>
+  <metadata>
+    <category>Armor (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Armadura (escudo), muito rara (requer sintonização)
+Enquanto segura este escudo, você pode falar sua palavra de comando como uma ação bônus para fazer com que ele se anime. O escudo salta no ar e paira no seu espaço para protegê-lo como se você o estivesse empunhando, deixando suas mãos livres. O escudo permanece animado por 1 minuto, até você usar uma ação bônus para encerrar este efeito, ou até você ficar incapacitado ou morrer, momento em que o escudo cai no chão ou em sua mão, se você tiver um livre.</description>
+</item>

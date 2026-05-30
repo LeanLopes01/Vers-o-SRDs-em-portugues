@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="arcane-bond" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Ligação Arcana</name>
+  <name-en>Arcane Bond</name-en>
+  <descricao>
+    <p>Coloca uma parte de sua energia mágica em um item ligado. Cada dia ao preparar seus feitiços, você pode designar um único item que possui como seu item ligado. Isso é tipicamente um item associado à magia, como um bastão, anel ou bastão, mas está livre para designar uma arma ou outro item. Você ganha a ação gratuita de ligação.</p>
+  </descricao>
+  <traits>
+    <trait>wizard</trait>
+  </traits>
+</item>

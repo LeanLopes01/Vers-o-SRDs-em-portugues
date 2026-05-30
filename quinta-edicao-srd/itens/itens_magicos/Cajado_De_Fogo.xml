@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="staff-of-fire" source="Livro do Jogador">
+  <name>Cajado de Fogo</name>
+  <summary>Cajado, muito raro (requer iniciação de um druida, feiticeiro, feiticeiro ou mago)</summary>
+  <metadata>
+    <category>Cajado (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Cajado, muito raro (requer iniciação de um druida, feiticeiro, feiticeiro ou mago)
+Você tem resistência a danos de fogo enquanto estiver seguro.
+A equipe tem 10 cobranças. Enquanto você segura o, você pode usar uma ação para gastar 1 ou mais de suas cargas para conjurar uma das seguintes magias, usando seu CD para salvar magias: mãos ardentes (1 carga), bola de fogo (3 cargas) ou parede de fogo (4 cargas).
+O cajado recupera 1d6 + 4 cargas gastas diariamente ao amanhecer. Se você gastar a última carga, jogue um d20. Com 1, o cajado escurece, se transforma em cinzas e é destruído.</description>
+</item>

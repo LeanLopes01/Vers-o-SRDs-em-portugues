@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="young-green-dragon">
+  <name>Young Green Dragon</name>
+  <meta>Dragão Grande, Leal e Mau</meta>
+  <categories>
+    <category>Dragão</category>
+    <category>Grande</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>18 (armadura natural)</armor-class>
+    <hit-points>136 (16d10 + 48)</hit-points>
+    <speed>12 m, voo 24 m, natação 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">19 (+4)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">17 (+3)</attribute>
+    <attribute name="INT">16 (+3)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">15 (+2)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +4, Con +6, Sab +4, Car +5</saving-throws>
+    <skills>Enganação +5, Percepção +7, Furtividade +4</skills>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>percepção cega 9 m, visão no escuro 36 m, Percepção Passiva 17</senses>
+    <languages>Comum, Dracônico</languages>
+    <challenge>8 (3.900 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="amphibious">
+      <name>Anfíbio</name>
+      <description> O dragão pode respirar ar e água. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O dragão faz três ataques: um com a mordida e dois com as garras. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 3 m, um alvo.* Acerto:* 15 (2d10 + 4) de dano perfurante mais 7 (2d6) de dano de veneno. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 11 (2d6 + 4) de dano cortante. </description>
+    </action>
+    <action id="poison-breath-recharge-56">
+      <name>Respiração Venenosa (Recarregar 5-6) (Poison Breath (Recharge 5–6))</name>
+      <description> O dragão expele gás venenoso em uma concha de 9 metros. Cada criatura nessa área deve fazer um teste de resistência de Constituição com DC 14, sofrendo 84 (12d6) de dano por envenenamento em caso de falha ou a metade disso em caso de sucesso. </description>
+    </action>
+  </actions>
+</monster>

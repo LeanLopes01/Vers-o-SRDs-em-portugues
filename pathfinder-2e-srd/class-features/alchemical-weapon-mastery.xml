@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="alchemical-weapon-mastery" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Mestria de Armas Químicas</name>
+  <name-en>Alchemical Weapon Mastery</name-en>
+  <descricao>
+    <p>Você dominou plenamente a capacidade com seus armas. As suas notas de habilidade para armas simples, bombas alquímicas e ataques desarmados aumentam para mestre.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

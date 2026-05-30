@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="trident-of-fish-command" source="Livro do Jogador">
+  <name>Comando Tridente de Peixe</name>
+  <summary>Arma (tridente), incomum (solicitação de sintonização)</summary>
+  <metadata>
+    <category>Arma (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Arma (tridente), incomum (solicitação de sintonização)
+Este tridente é uma arma mágica. Tem 3 cargas. Enquanto você carrega, você pode usar uma ação e gastar 1 carga para lançar a fera (CD de resistência 15) em uma fera que tenha uma natação de natação inato. O tridente recupera 1d3 cargas gastas diariamente ao amanhecer.</description>
+</item>

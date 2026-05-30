@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-dragonhide" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Escudo de Dragão</name>
+  <name-en>Effect: Dragonhide</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância de +1 para CA.</p>
+  </descricao>
+</item>

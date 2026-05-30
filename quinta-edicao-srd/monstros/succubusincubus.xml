@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="succubusincubus">
+  <name>Demônio/Súcubo (Note: In Brazil, "Súcubo" is more commonly used for both male and female demons)</name>
+  <meta>Corruptor (Shapechanger) Médio, Neutro e Mau</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura natural)</armor-class>
+    <hit-points>66 (12d8 + 12)</hit-points>
+    <speed>9 m, voo 18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">8 (-1)</attribute>
+    <attribute name="DEX">17 (+3)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">15 (+2)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">20 (+5)</attribute>
+  </attributes>
+  <details>
+    <skills>Enganação +9, Intuição +5, Percepção +5, Persuasão +9, Furtividade +7</skills>
+    <damage-resistances>frio, fogo, eletricidade, veneno; concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <senses>visão no escuro 18 m, Percepção Passiva 15</senses>
+    <languages>Abissal, Comum, Infernal, telepatia 18 m</languages>
+    <challenge>4 (1.100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="telepathic-bond">
+      <name>Liga Psíquica</name>
+      <description> O demônio ignora a restrição de alcance da sua telepatia quando se comunica com um criatura que ele encantou. Os dois nem precisam estar no mesmo plano de existência. </description>
+    </trait>
+    <trait id="shapechanger">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O demônio pode usar sua ação para polimorfizar em um humanoide Pequeno ou Médio, ou voltar à sua forma verdadeira. Sem asas, o demônio perde sua velocidade de voo. Além de seu tamanho e velocidade, suas estatísticas são as mesmas em cada forma. Qualquer equipamento que esteja usando ou carregando não é transformado. Ele reverterá à sua forma verdadeira se morrer. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="claw-fiend-form-only">
+      <name>Claro, estou aqui para ajudar! Aqui está a tradução do texto fornecido:
+
+Texto original: <span class="monster">Claw</span> (<span class="monster">Fiend Form Only</span>)
+Tradução: <span class="monstro">Garras</span> (Somente na forma de Fera) (Claw (Fiend Form Only))</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 6 (1d6 + 3) de dano cortante. </description>
+    </action>
+    <action id="charm">
+      <name>Encantamento</name>
+      <description> Um humanoide que o demônio possa ver dentro de 30 pés dele deve ter sucesso em um lançamento de salvação de Sabedoria com DC 15 ou ficar encantado magicamente por 1 dia. O alvo encantado obedece às ordens verbais ou telepáticas do demônio. Se o alvo sofrer qualquer dano ou receber uma ordem suicida, ele pode repetir o lançamento de salvação, encerrando o efeito em um sucesso. Se o alvo salvar com sucesso contra o efeito ou se o efeito nele terminar, o alvo é imune a esse demônio Charme por mais 24 horas. </description>
+    </action>
+    <action id="draining-kiss">
+      <name>Beijo de Esgotamento</name>
+      <description> O demônio beija uma criatura encantada por ele ou uma criatura disposta. O alvo deve fazer um TC 15 de Resistência à Magia. </description>
+    </action>
+    <action id="etherealness">
+      <name>Eteralidade</name>
+      <description> O demônio entra magicamente no Plano Eteral do Plano Materiais, ou vice-versa. </description>
+    </action>
+  </actions>
+</monster>

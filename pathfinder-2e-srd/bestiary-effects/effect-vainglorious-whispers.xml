@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-vainglorious-whispers" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Sussurros Vãos</name>
+  <name-en>Effect: Vainglorious Whispers</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status de +2 em tentativas de salvar contra efeitos de medo e uma penalidade de -2 em lançamentos de ataque e verificações de habilidades.</p>
+  </descricao>
+</item>

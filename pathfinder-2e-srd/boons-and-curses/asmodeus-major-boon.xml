@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="asmodeus-major-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Favor Maior de Asmodeus</name>
+  <name-en>Asmodeus - Major Boon</name-en>
+  <descricao>
+    <p>Asmodeus ajuda a garantir que você cumpra suas barganas e contratos. Quando um criatura entra em uma bargana ou contrato com você, sem ser coagida e de sua própria vontade, ela não pode violar voluntariamente sua parte do pacto enquanto você mantiver sua parte. Você sempre pode escolher violar a bargana a si mesmo, mas se fazê-lo, a criatura já não está mais obrigada a cumprir sua parte.</p>
+  </descricao>
+</item>

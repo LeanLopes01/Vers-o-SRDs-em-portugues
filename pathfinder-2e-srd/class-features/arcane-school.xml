@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="arcane-school" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Escola Arcana</name>
+  <name-en>Arcane School</name-en>
+  <descricao>
+    <p>Muitos magos obtêm seu conhecimento de feitiços de uma instituição educacional formal, como o Arcanamirium ou a Magaambya. Em 1º nível, você escolhe sua escola arcana, que lhe confere habilidades mágicas. Você ganha feitiços adicionais e vagas de feitiço do currículo ensinado na escola em que estudou. Alguns magos seguem a escola da teoria unificada mágica, que tenta forjar uma nova escola estudando independente e reunindo informações de uma multiplicidade de textos e tutores. Embora um mago com esse abordagem careça do foco da formação formal, eles têm maior flexibilidade.</p>
+  </descricao>
+  <traits>
+    <trait>wizard</trait>
+  </traits>
+</item>

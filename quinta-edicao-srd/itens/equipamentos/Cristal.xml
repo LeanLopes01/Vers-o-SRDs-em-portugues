@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="crystal" source="Livro do Jogador">
+  <name>Cristal</name>
+  <summary>Um foco arcano é um item especial – um orbe, um cristal, um bastão, um cajado especialmente construído, um pedaço de madeira semelhante a uma varinha ou algum item similar – projetado para canalizar o poder de magias arcanas. Um feiticeiro, bruxo ou mago pode usar tal item como foco de conjuração.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>1</weight>
+    <cost>10 gp</cost>
+  </metadata>
+  <description>Um foco arcano é um item especial – um orbe, um cristal, um bastão, um cajado especialmente construído, um pedaço de madeira semelhante a uma varinha ou algum item similar – projetado para canalizar o poder de magias arcanas. Um feiticeiro, bruxo ou mago pode usar tal item como foco de conjuração.</description>
+</item>

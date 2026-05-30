@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-super-qi-blast" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Explosão de Qí Superior</name>
+  <name-en>Effect: Super Qi Blast</name-en>
+  <descricao>
+    <p>Para sua próxima invocação da versão de dois ações do blast de Qi, o tamanho da concha aumenta para 120 pés e os danos aumentam para 16d6. Além disso, você se torna uma categoria de tamanho maior, causando um dano adicional de +9 com suas Strike melee.</p>
+  </descricao>
+</item>

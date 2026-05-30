@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="merfolk" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Sereia/Tritão</name>
+  <name-en>Merfolk</name-en>
+  <summary>Merfólfos vivem em todos os oceanos de Golarion, infinitos em sua variedade e inspiradores em sua majestade. Eles se consideram, não sem mérito, os governantes do mar. Entre as recifes tropicais do Mar da Febre, merfólfos construem templos e palacetes de corais coloridos. Sob as flores de gelo do Mar Brilhante, merfólfos caçam focas e baleias para se alimentar em pequenas, distantes tribos. No Oce</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pés">5</speed>
+    <size>Médio</size>
+    <reach unit="pés">5</reach>
+    <vision>Visão com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost>CAR</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CON</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>thalassic</language>
+    </languages>
+    <additional-languages count="0">
+      <language>aklo</language>
+      <language>azlanti</language>
+      <language>draconic</language>
+      <language>elven</language>
+      <language>fey</language>
+    </additional-languages>
+    <traits>
+      <trait>amphibious</trait>
+      <trait>humanoid</trait>
+      <trait>merfolk</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Merfólfos vivem em todos os oceanos de Golarion, infinitos em sua variedade e inspiradores em sua majestade. Eles se consideram, não sem mérito, os governantes do mar. Entre as recifes tropicais do Mar da Febre, merfólfos construem templos e palacetes de corais coloridos. Sob as flores de gelo do Mar Brilhante, merfólfos caçam focas e baleias para se alimentar em pequenas, distantes tribos. No Oceano Embaral, merfólfos habitam a grande cidade de comércio de Alohmab, construída na concha de uma caramujo titânico que percorre o fundo do oceano.</p>
+  </descricao>
+  <features>
+    <feature level="0" uuid="Hydration (Merfolk)">
+      <name>Hidratação (Ancestral de Melefante)</name>
+      <name-en>Hydration (Merfolk)</name-en>
+    </feature>
+    <feature level="0" uuid="Aquatic Grace">
+      <name>Alegria Aquática</name>
+      <name-en>Aquatic Grace</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Howl of the Wild</publication>
+</ancestry>

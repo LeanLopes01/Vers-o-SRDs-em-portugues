@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="cone-of-cold" source="Player's Handbook">
+  <name>Cone de Frio</name>
+  <summary>Um feitiço que cria um cone de energia congelante.</summary>
+  
+  <metadata>
+    <level>5</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>Self (60 foot cone)</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a small crystal or glass cone)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma explosão de frio irradia de suas mãos em um cone de 60 pés. Cada criatura nessa área deve fazer uma salvaguarda de Constituição. Uma criatura sofre 8d8 de dano de frio se falhar na salvaguarda, ou metade se tiver sucesso.</description>
+
+  <notes>
+    <note>Grande feitiço de dano de área</note>
+    <note>60 pés de cone</note>
+    <note>Dano de frio</note>
+  </notes>
+</spell>

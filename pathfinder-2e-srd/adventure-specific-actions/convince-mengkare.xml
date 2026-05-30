@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="convince-mengkare" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Convencer Mengkare</name>
+  <name-en>Convince Mengkare</name-en>
+  <descricao>
+    <p>Você passa vários minutos debatendo com o dragão dourado Mengkare e apresentou um pedaço de informação que potencialmente possa aumentar seu Dúvida (Doubt) score e fazê-lo reconsiderar seus planos de sacrificar os cidadãos da Promessa. Escolha uma das habilidades-chave associadas à argumentação que fez, e tente um teste com essa habilidade: o DC necessário depende da habilidade usada, conforme indicado na seção Argumentos contra a Glória.</p>
+    <p>Sucesso Crítico Você aumenta a Dúvida de Mengkare em 2. Sucesso Você aumenta a Dúvida de Mengkare em 1. Falha Você não aumentou a Dúvida de Mengkare. Falha Crítica Você enfraque sua argumentação. Diminua a Dúvida de Mengkare em 1.</p>
+  </descricao>
+  <traits>
+    <trait>auditory</trait>
+    <trait>concentrate</trait>
+    <trait>linguistic</trait>
+    <trait>mental</trait>
+  </traits>
+</item>

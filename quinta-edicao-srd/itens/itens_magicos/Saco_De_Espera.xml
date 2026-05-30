@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="bag-of-holding" source="Livro do Jogador">
+  <name>Saco de espera</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Esta bolsa tem um espaço interno consideravelmente maior do que suas dimensões externas, com aproximadamente 60 centímetros de diâmetro na boca e 1,2 metros de profundidade. Uma bolsa pode conter até 500 libras, não excedendo o volume de 64 pés cúbicos. A bolsa pesa 15 quilos, independentemente do seu conteúdo. Recuperar um item da sacola requer uma ação.
+Se a bolsa estiver sobrecarregada, furada ou rasgada, ela se rompe e é destruída, e seu conteúdo é espalhado no Plano Astral. Se o saco for virado do avesso, seu conteúdo será derramado ileso, mas o saco deve ser colocado corretamente antes de poder ser usado novamente. As criaturas que respiram dentro do saco podem sobreviver até um número de minutos igual a 10 dividido pelo número de criaturas (mínimo 1 minuto), após o que começa a sufocar.
+Coloque um saco de carregamento dentro de um espaço extradimensional criado por uma Handy Haversack, Portable Hole ou item semelhante, destruição instantânea de ambos os itens e abra um portão para o Plano Astral. O portão é originado onde um item foi colocado dentro do outro. Qualquer criatura a até 3 metros do portão é sugada através dele para um local aleatório no Plano Astral. O portão então fecha. O portão é de mão única e não pode ser aberto.</description>
+</item>

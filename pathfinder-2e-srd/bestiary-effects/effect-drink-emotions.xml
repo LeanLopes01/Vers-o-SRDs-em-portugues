@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-drink-emotions" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Beber Emoções</name>
+  <name-en>Effect: Drink Emotions</name-en>
+  <descricao>
+    <p>Enquanto está excitado, o sem emoção empatia leva uma penalidade de –1 para seu AC, ganha um bônus de status de +1 nos lançamentos de ataque e inflige mais 1d4 de dano mental com seus golpes corpo a corpo.</p>
+  </descricao>
+</item>

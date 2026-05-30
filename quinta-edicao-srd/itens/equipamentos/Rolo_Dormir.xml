@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="bedroll" source="Livro do Jogador">
+  <name>Rolo de Dormir</name>
+  <summary>Uma cama portátil para viagens.</summary>
+  
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>10</weight>
+    <cost>1 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <description>Um rolo de pano e enchimento para dormir em acampamentos.</description>
+</item>

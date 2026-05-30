@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="skeleton" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Esqueleto</name>
+  <name-en>Skeleton</name-en>
+  <summary>Os Esqueletos são considerados entre os tipos mais baixos de mortos-vivos. Eles são, normalmente, criaturas sem mente, faltando-lhes muitas das habilidades que tornam outros mortos-vivos uma ameaça séria. No entanto, as ossadas animadas de dragões, gigantes e outras grandes bestas formam inimigos perigosos. Criaturas vivas poderosas podem manter algum da sua força e inteligência ao retornarem como</summary>
+  <metadata>
+    <hp>6</hp>
+    <speed unit="pés">25</speed>
+    <size>Médio</size>
+    <reach unit="pés">5</reach>
+    <vision>normal</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost>CAR</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>INT</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>necril</language>
+    </languages>
+    <traits>
+      <trait>skeleton</trait>
+      <trait>undead</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os Esqueletos são considerados entre os tipos mais baixos de mortos-vivos. Eles são, normalmente, criaturas sem mente, faltando-lhes muitas das habilidades que tornam outros mortos-vivos uma ameaça séria. No entanto, as ossadas animadas de dragões, gigantes e outras grandes bestas formam inimigos perigosos. Criaturas vivas poderosas podem manter algum da sua força e inteligência ao retornarem como esqueletos. Alguns necromantes transformam seus mais temidos inimigos em servos mortos-vivos de ossos, desde que possam mantê-los sob controle.</p>
+  </descricao>
+  <features>
+    <feature level="0" uuid="Basic Undead Benefits">
+      <name>Benefícios Básicos de Criaturas Sem Vida</name>
+      <name-en>Basic Undead Benefits</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Book of the Dead</publication>
+</ancestry>

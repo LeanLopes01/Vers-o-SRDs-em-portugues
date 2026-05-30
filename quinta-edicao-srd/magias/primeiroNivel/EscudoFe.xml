@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="shield-of-faith" source="Player's Handbook">
+  <name>Escudo da Fé</name>
+  <summary>Um feitiço de 1º nível que aumenta a CA de uma criatura.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Abjuration</school>
+    <casting-time>1 bonus action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Concentration, up to 10 minutes</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Cleric</class>
+      <class>Paladin</class>
+    </classes>
+  </metadata>
+
+  <description>Uma criatura invisível de fé em escudo aparece ao redor de uma criatura que você consegue ver no alcance. A CA da criatura aumenta em 2 enquanto o feitiço durar.</description>
+
+  <notes>
+    <note>Requer concentração até 10 minutos</note>
+  </notes>
+</spell>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<race id="gnome" source="Player's Handbook">
+  <name>Gnomo</name>
+  <summary>Pequenos e inteligentes, os gnomos são inventores brilhantes e amigos misturados.</summary>
+
+  <metadata>
+    <size>Small</size>
+    <speed unit="ft">25</speed>
+    <alignment>Tende a ser neutro bom</alignment>
+    <age>Adulto aos 40, lifespan ~500 anos</age>
+    <average-height>3'0"-3'6"</average-height>
+    <average-weight>40-45 lbs</average-weight>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <appearance>
+    <description>Gnomos são humanoides pequenos com grandes orelhas, nariz proeminente e olhos grandes. Frequentemente usam cores vibrantes.</description>
+    <notable-features>
+      <feature>Tamanho muito pequeno</feature>
+      <feature>Grandes orelhas</feature>
+      <feature>Cores vibrantes e excêntricas</feature>
+    </notable-features>
+  </appearance>
+
+  <languages>
+    <language>Comum</language>
+    <language>Gnômico</language>
+  </languages>
+
+  <ability_scores>
+    <ability name="INT" mod="2"/>
+  </ability_scores>
+
+  <traits>
+    <trait id="darkvision">
+      <name>Visão Noturna</name>
+      <description>Você consegue enxergar na penumbra até 60 pés como se fosse luz fraca, e na escuridão como se fosse penumbra.</description>
+      <mechanics>
+        <range unit="ft">60</range>
+      </mechanics>
+    </trait>
+
+    <trait id="gnome-cunning">
+      <name>Astúcia Gnômica</name>
+      <description>Você tem vantagem em testes de Inteligência, Sabedoria e Carisma contra magia.</description>
+    </trait>
+
+    <trait id="speak-with-small-beasts">
+      <name>Falar com Pequenas Bestas</name>
+      <description>Através de sons e gestos, você pode comunicar ideias simples com Pequenas bestas ou menores.</description>
+    </trait>
+  </traits>
+
+  <subraces>
+    <subrace id="gnome-forest">
+      <name>Gnomo da Floresta</name>
+      <summary>Gnomos da floresta são rápidos e naturalmente furtivos.</summary>
+      <ability_scores>
+        <ability name="DEX" mod="1"/>
+      </ability_scores>
+    </subrace>
+
+    <subrace id="gnome-rock">
+      <name>Gnomo da Rocha</name>
+      <summary>Gnomos da rocha são engenheiros, inventores e artesãos.</summary>
+      <ability_scores>
+        <ability name="CON" mod="1"/>
+      </ability_scores>
+      <features>
+        <feature id="artificers-lore">
+          <name>Conhecimento do Artesão</name>
+          <description>Você tem se o dobro de proficiências com ferramentas de artesão de sua escolha.</description>
+        </feature>
+      </features>
+    </subrace>
+  </subraces>
+
+  <notes>
+    Gnomos são conhecidos por sua curiosidade insaciável e natureza brincalhona. São frequentemente inventores e engenheiros brilhantes, apesar de suas invenções serem frequentemente impredizíveis. Valorizam a criatividade e a inovação.
+  </notes>
+</race>

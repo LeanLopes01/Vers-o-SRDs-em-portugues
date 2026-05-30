@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="nivi-rhombodazzle-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bônus Moderado de Nivi Rhombodazzle</name>
+  <name-en>Nivi Rhombodazzle - Moderate Boon</name-en>
+  <descricao>
+    <p>Nivi concede uma fração de sua habilidade em empurrar consequências para frente. Uma vez por dia, após tentar um verificação, você pode rolar novamente. Você deve usar o resultado do segundo rolamento, mesmo que seja pior. Este é um efeito de fortuna. Em qualquer ponto após usar essa benção, o GM pode substituir uma das suas resultados de verificação pelo primeiro resultado da verificação que tentou quando usou essa benção; esse resultado atrasado não pode ser adiado, previnido ou afetado de outra forma, mesmo por outras intercessões divinas.</p>
+  </descricao>
+</item>

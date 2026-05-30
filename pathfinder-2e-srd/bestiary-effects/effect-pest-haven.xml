@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-pest-haven" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Abrigo de Pests</name>
+  <name-en>Effect: Pest Haven</name-en>
+  <descricao>
+    <p>Qualquer swarming de animais compartilhando um espaço com um skinstitch ganha cura rápida 3.</p>
+  </descricao>
+</item>

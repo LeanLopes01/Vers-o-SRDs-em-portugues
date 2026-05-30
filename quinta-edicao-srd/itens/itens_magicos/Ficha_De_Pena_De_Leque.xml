@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="feather-token-fan" source="Livro do Jogador">
+  <name>Ficha de Pena de Leque</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Este pequeno objeto parece uma pena.
+Se você estiver em um barco ou navio, você pode usar uma ação para lançar a ficha até 3 metros no ar. A ficha desaparece e um leque gigante toma seu lugar. O ventilador flutua e cria um vento forte o suficiente para encher as velas de um navio, aumentando sua velocidade em 8 quilômetros por hora durante 8 horas. Você pode dispensar o leque como uma ação.</description>
+</item>

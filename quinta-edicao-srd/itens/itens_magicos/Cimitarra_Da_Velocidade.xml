@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="scimitar-of-speed" source="Livro do Jogador">
+  <name>Cimitarra da Velocidade</name>
+  <summary>Arma (cimitarra), muito rara (requer sintonização)</summary>
+  <metadata>
+    <category>Weapon (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Arma (cimitarra), muito rara (requer sintonização)
+Você ganha um bônus de +2 nas jogadas de ataque e dano feitas com esta arma mágica. Além disso, você pode fazer um ataque com ela como uma ação bônus em cada um dos seus turnos.</description>
+</item>

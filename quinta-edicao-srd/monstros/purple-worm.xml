@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="purple-worm">
+  <name>Verme Púrpura</name>
+  <meta>Monstruosidade Imensa, imparcial</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>18 (armadura natural)</armor-class>
+    <hit-points>247 (15d20 + 90)</hit-points>
+    <speed>15 m, escavação 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">28 (+9)</attribute>
+    <attribute name="DEX">7 (-2)</attribute>
+    <attribute name="CON">22 (+6)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">8 (-1)</attribute>
+    <attribute name="CHA">4 (-3)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Con +11, Sab +4</saving-throws>
+    <senses>percepção cega 9 m, sentido sísmico 18 m, Percepção Passiva 9</senses>
+    <languages>—</languages>
+    <challenge>15 (13.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="tunneler">
+      <name>Escavador</name>
+      <description> O verme pode cavar através de rocha sólida à metade da velocidade de cavar e deixa um túnel com diâmetro de 3 metros em seu rastro. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O verme faz dois ataques: um com sua mordida e outro com seu ferrão. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +9 para atingir, alcance 3 m, um alvo. *Acerto:* 22 (3d8 + 9) de dano perfurante. Se o alvo for uma criatura maior ou menor, ele deve realizar um lance de salvação de Destreza com DC 19 para não ser engolido pelo verme. Uma criatura engolida está cega e restringida, ela tem total cobertura contra ataques e outros efeitos fora do verme, e ela sofre 21 (6d6) de dano ácido no início de cada turno do verme. </description>
+    </action>
+    <action id="tail-stinger">
+      <name>Cauda de Aguilhão</name>
+      <description> Ataque Corpo a Corpo com Arma:* +9 para atingir, alcance 3 m, um criatura. *Acerto:* 19 (3d6 + 9) de dano perfurante, e o alvo deve fazer uma jogada de salva de Constituição DC 19, tomando 42 (12d6) de dano de veneno em caso de falha na salva, ou metade do dano em caso de sucesso. </description>
+    </action>
+  </actions>
+</monster>

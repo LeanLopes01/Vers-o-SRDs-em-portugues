@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="field-medic" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Medicamento de Campo</name>
+  <name-en>Field Medic</name-en>
+  <descricao>
+    <p>Em meio à confusão de uma batalha acirrada, você aprendeu a se adaptar às mudanças rápidas do cenário ao administrar feridos em combate. Você atendeu soldados, guardas ou outros combatentes e aprendeu um pouco sobre a logística da guerra. Escolha dois aumentos de atributo. Um deve ser para Constituição ou Sabedoria, e o outro é um aumento livre de atributo. Você está treinado nas habilidades Medicina e Conhecimento de Guerra. Você ganha o feito de habilidade.</p>
+  </descricao>
+</item>

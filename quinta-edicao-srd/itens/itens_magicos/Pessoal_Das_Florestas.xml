@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="staff-of-the-woodlands" source="Livro do Jogador">
+  <name>Pessoal das Florestas</name>
+  <summary>Cajado, raro (requer iniciação de um druida)</summary>
+  <metadata>
+    <category>Staff (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Cajado, raro (requer iniciação de um druida)
+Este cajado pode ser empunhado como um cajado mágico que concede um bônus de +2 nas jogadas de ataque e dano feitas com ele. Enquanto o segura, você recebe um bônus de +2 nas jogadas de ataque mágico.
+A equipe tem 10 cobranças para as seguintes propriedades. Ele recupera 1d6 + 4 cargas gastas diariamente ao amanhecer. Se você gastar a última carga, jogue um d20. Com 1, o cajado perde suas propriedades e se torna um cajado não mágico.
+***Feitiços.*** Você pode usar uma ação para gastar 1 ou mais das cargas do cajado para lançar um dos seguintes feitiços dele, usando sua CD para salvar feitiços: amizade animal (1 carga), despertar (5 cargas), pele de casca de árvore (2 cargas), localizar animais ou plantas (2 cargas), falar com animais (1 carga), falar com plantas (3 cargas) ou parede de espinhos (6 cargas).
+Você também pode usar uma ação para lançar a magia passe sem deixar rastros do cajado sem usar nenhuma carga. Forma de árvore. Você pode usar uma ação para plantar uma ponta do cajado em terra fértil e gastar 1 carga para transformar o cajado em uma árvore saudável. A árvore tem 18 metros de altura e um tronco de 1,5 metro de diâmetro, e seus galhos no topo se espalham em um raio de 6 metros.
+A árvore parece comum, mas irradia uma leve aura de magia de transmutação se for alvo de detecção de magia. Ao tocar a árvore e usar outra ação para falar sua palavra de comando, você retorna o cajado à sua forma normal. Qualquer criatura na árvore cai quando volta a ser um cajado.</description>
+</item>

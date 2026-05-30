@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="erastil-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Moderado de Erastil</name>
+  <name-en>Erastil - Moderate Boon</name-en>
+  <descricao>
+    <p>Você compartilha da visão aguçada de Erastil, permitindo que você use um arco longo em qualquer situação. Quando atacar com um arco longo, você pode ignorar o atributo rajada do arco e os arcos têm o aumento de alcance normal duplicado para você.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-shackling-cold" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Geladeira de Presos</name>
+  <name-en>Effect: Shackling Cold</name-en>
+  <descricao>
+    <p>Você leva uma penalidade de circunstância de -10 para sua Velocidade.</p>
+  </descricao>
+</item>

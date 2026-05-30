@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-steward-of-the-faithful" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fiel ao Serviço dos Virtuosos</name>
+  <name-en>Effect: Steward of the Faithful</name-en>
+  <descricao>
+    <p>Cada aliado na aura que adora Pharasma ganha resistência 5 ao vazio e um bônus de status (+) 1 em economias de Vontade (Will), verificação de diplomas de negócios e verificações médicas.</p>
+  </descricao>
+</item>

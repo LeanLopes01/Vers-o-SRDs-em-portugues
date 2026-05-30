@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="burnished-armor-mastery" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Burnished Armor Mastery</name>
+  <name-en>Burnished Armor Mastery</name-en>
+  <descricao>
+    <p>Your armor shines with divine light, flawless and unyielding. Your proficiency ranks for light armor, medium armor, and unarmored defense increase to master.</p>
+  </descricao>
+  <traits>
+    <trait>exemplar</trait>
+  </traits>
+</item>

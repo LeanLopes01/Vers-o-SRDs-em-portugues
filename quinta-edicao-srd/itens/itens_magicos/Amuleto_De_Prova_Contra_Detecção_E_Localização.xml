@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="amulet-of-proof-against-detection-and-location" source="Livro do Jogador">
+  <name>Amuleto de Prova contra Detecção e Localização</name>
+  <summary>Item maravilhoso, incomum (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (requer sintonização)
+Enquanto estiver usando este amuleto, você estará protegido da magia de adivinhação. Você não pode ser alvo de tal magia ou percebido através de sensores mágicos de vidência.</description>
+</item>

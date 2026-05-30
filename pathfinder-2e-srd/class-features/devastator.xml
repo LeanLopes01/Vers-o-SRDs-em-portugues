@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="devastator" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Devastator</name>
+  <name-en>Devastator</name-en>
+  <descricao>
+    <p>Your Strikes are so devastating that you hardly care about resistance, and your barbarian abilities are unparalleled. Your proficiency rank for your barbarian class DC increases to master. Your melee Strikes ignore up to 10 resistance to the physical damage they deal.</p>
+  </descricao>
+  <traits>
+    <trait>barbarian</trait>
+  </traits>
+</item>

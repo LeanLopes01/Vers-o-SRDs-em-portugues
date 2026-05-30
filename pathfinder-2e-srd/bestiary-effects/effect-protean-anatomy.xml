@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-protean-anatomy" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Anatomia Protetiforme</name>
+  <name-en>Effect: Protean Anatomy</name-en>
+  <descricao>
+    <p>A criatura ganha resistência a ácido, eletricidade ou som, conforme sua Anatomia Protética.</p>
+  </descricao>
+</item>

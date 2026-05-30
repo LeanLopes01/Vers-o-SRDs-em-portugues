@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="mummy">
+  <name>Múmia</name>
+  <meta>Morto-Vivo** Médio, ** lawful evil</meta>
+  <categories>
+    <category>Morto-vivo</category>
+    <category>Médio</category>
+    <category>** lawful evil</category>
+  </categories>
+  <stats>
+    <armor-class>11 (armadura natural)</armor-class>
+    <hit-points>58 (9d8 + 18)</hit-points>
+    <speed>6 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">8 (-1)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">6 (-2)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">12 (+1)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Sab +2</saving-throws>
+    <damage-vulnerabilities>fogo</damage-vulnerabilities>
+    <damage-resistances>concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <damage-immunities>necrótico, veneno</damage-immunities>
+    <condition-immunities>enfeitiçado, exaustão, assustado, paralisado, envenenado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 10</senses>
+    <languages>the idiomas it knew in life</languages>
+    <challenge>3 (700 XP)</challenge>
+  </details>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O mumificado pode usar sua Olhar Terrível e fazer um ataque com seu punho apodrecido. </description>
+    </action>
+    <action id="rotting-fist">
+      <name>Punho Podre</name>
+      <description> Ataque Corpo a Corpo com Arma:* +5 para atingir, alcance 1,5 m, um alvo.*Acerto:* 10 (2d6 + 3) de dano de concussão mais 10 (3d6) de dano necrótico. Se o alvo for uma criatura, ela deve ter sucesso em um jogar um lance de Constituição com DC 12 ou ficar maldita com a podridão de mumia. O alvo maldita não pode recuperar pontos de vida e seu máximo de pontos de vida diminui em 10 (3d6) para cada 24 horas que passam. Se o mal-estar reduzir o máximo de pontos de vida do alvo a 0, o alvo morre e seu corpo se transforma em pó. O mal-estar dura até ser removido pelo *feitiço remove maldição* ou outra magia.* </description>
+    </action>
+    <action id="dreadful-glare">
+      <name>Olhar Terrível</name>
+      <description> O mumificado alvo um criatura que ele pode ver dentro de 18 metros dele. Se o alvo puder ver o mumificado, ele deve ter sucesso em uma jogada de salvação de Sabedoria com DC 11 contra essa magia ou ficar assustado até o fim do próximo turno do mumificado. Se o alvo falhar na jogada de salvação por 5 ou mais, também fica paralisado pelo mesmo período. Um alvo que tiver sucesso na jogada de salvação é imune ao Olhar Terrível de todos os mumificados (mas não dos senhores mumificados) durante as próximas 24 horas. </description>
+    </action>
+  </actions>
+</monster>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="advanced-rangefinder" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Rastreador Avançado de Distâncias</name>
+  <name-en>Advanced Rangefinder</name-en>
+  <descricao>
+    <p>Apenas para Alcance Ranged Only Um escopo ou dispositivo de alvo cuidadosamente afinado torna seu arma especialmente boa em acertar pontos fracos. Suas inovações ganham a característica Backstabber e aumentam sua incremento de alcance em 20 pés.</p>
+  </descricao>
+  <traits>
+    <trait>inventor</trait>
+  </traits>
+</item>

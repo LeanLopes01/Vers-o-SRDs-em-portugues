@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-hydra-heads" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Cabeças de Hidra</name>
+  <name-en>Effect: Hydra Heads</name-en>
+  <descricao>
+    <p>O número de cabeças que o hidra tem atualmente.</p>
+  </descricao>
+</item>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="instant-fortress" source="Livro do Jogador">
+  <name>Fortaleza Instantânea</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Você pode usar uma ação para colocar este cubo de metal de 1 polegada no chão e falar sua palavra de comando. O cubo rapidamente se transforma em uma fortaleza que permanece até que você use uma ação para falar a palavra de comando que o descarta, o que funciona apenas se a fortaleza estiver vazia.
+A fortaleza é uma torre quadrada, com 6 metros de lado e 9 metros de altura, com seteiras em todos os lados e uma ameia no topo. O seu interior está dividido em dois pisos, com uma escada que corre ao longo de uma parede para os ligar. A escada termina em um alçapão que leva ao telhado. Quando ativada, a torre possui uma pequena porta na lateral voltada para você. A porta abre apenas ao seu comando, que você pode usar como uma ação bônus. É imune ao feitiço de bater e magias semelhantes, como o toque de abertura.
+Cada criatura na área onde a fortaleza aparece deve realizar um teste de resistência de Destreza CD 15, sofrendo 10d10 de dano de concussão se falhar na resistência, ou metade desse dano se obtiver sucesso. Em ambos os casos, a criatura é empurrada para um espaço desocupado do lado de fora, mas próximo à fortaleza. Objetos na área que não estão sendo usados ​​ou carregados sofrem esse dano e são empurrados automaticamente.
+A torre é feita de adamantino e sua magia evita que ela tombe. O telhado, a porta e as paredes têm, cada um, 100 pontos de vida,
+imunidade a danos de armas não-mágicas, excluindo armas de cerco, e resistência a todos os outros danos. Somente uma magia desejo pode reparar a fortaleza (este uso da magia conta como replicação de uma magia de 8º nível ou inferior). Cada lançamento de desejo faz com que o telhado, a porta ou uma parede recupere 50 pontos de vida.</description>
+</item>

@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="wight">
+  <name>Túmulo</name>
+  <meta>Morto-Vivo Médio, Neutro e Mau</meta>
+  <categories>
+    <category>Morto-vivo</category>
+    <category>Médio</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>14 (studded leather)</armor-class>
+    <hit-points>45 (6d8 + 18)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">15 (+2)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">15 (+2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +3, Furtividade +4</skills>
+    <damage-resistances>necrótico; concussão, perfuração, e corte de ataques não-mágicos que aren’t de prata</damage-resistances>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>exaustão, envenenado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 13</senses>
+    <languages>the idiomas it knew in life</languages>
+    <challenge>3 (700 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="sunlight-sensitivity">
+      <name>Sensibilidade à Luz do Sol</name>
+      <description> Enquanto estiver em luz solar, o espectro tem desvantagem nas rodadas de ataque, bem como nos testes de Sabedoria (Percepção) que dependem da visão. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O espectro faz dois ataques com espada longa ou dois ataques com arco longo. Em vez de um ataque com espada longa, pode usar sua Vida em Esvaziamento. </description>
+    </action>
+    <action id="life-drain">
+      <name>Drain de Vida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +4 para atingir, alcance 1,5 m, um criatura. *Acerto:* 5 (1d6 + 2) de dano necrótico. O alvo deve ter sucesso em uma jogada de salvação de Constituição DC 13 ou sua capacidade máxima de pontos de vida é reduzida por um valor igual ao dano recebido. Essa redução persiste até o alvo terminar um descanso longo. O alvo morre se esse efeito reduzir sua capacidade máxima de pontos de vida a 0. </description>
+    </action>
+    <action id="longsword">
+      <name>Espada Longa</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. *Acerto:* 6 (1d8 + 2) de dano cortante, ou 7 (1d10 + 2) de dano cortante se usado com duas mãos. </description>
+    </action>
+    <action id="longbow">
+      <name>Arco Longo</name>
+      <description> Ataque com Arma a Distância: +4 para atingir, alcance 45/180 m, um alvo. Acerto: 6 (1d8 + 2) de dano perfurante. </description>
+    </action>
+  </actions>
+</monster>

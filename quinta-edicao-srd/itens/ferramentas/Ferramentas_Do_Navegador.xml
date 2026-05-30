@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="navigators-tools" source="Livro do Jogador">
+  <name>Ferramentas do navegador</name>
+  <summary>Este conjunto de instrumentos é utilizado para navegação marítima. A proficiência com as ferramentas do navegador permite traçar o curso de um navio e seguir as cartas de navegação. Além disso, essas ferramentas permitem que você adicione seus bônus de proficiência a qualquer teste de habilidade que você faça para evitar se perder no mar.</summary>
+  <metadata>
+    <category>Ferramenta</category>
+    <weight>2</weight>
+    <cost>25 gp</cost>
+  </metadata>
+  <description>Este conjunto de instrumentos é utilizado para navegação marítima. A proficiência com as ferramentas do navegador permite traçar o curso de um navio e seguir as cartas de navegação. Além disso, essas ferramentas permitem que você adicione seus bônus de proficiência a qualquer teste de habilidade que você faça para evitar se perder no mar.</description>
+</item>

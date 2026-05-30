@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="magic-missile" source="Player's Handbook">
+  <name>Projétil Mágico</name>
+  <summary>Um feitiço que projeta mísseis de força mágica.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>120 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+      <class>Artificer</class>
+    </classes>
+  </metadata>
+
+  <description>Você cria três mísseis de força mágica brilhante. Cada míssil atinge uma criatura de sua escolha que você possa ver. Cada míssil inflige 1d4+1 de dano de força. Mísseis acertam simultaneamente e você pode direcionar vários mísseis para o mesmo alvo.</description>
+
+  <notes>
+    <note>Nunca erra com um teste de ataque</note>
+    <note>Mágica é sempre bem-sucedida</note>
+    <note>Número de mísseis aumenta em níveis mais altos</note>
+  </notes>
+</spell>

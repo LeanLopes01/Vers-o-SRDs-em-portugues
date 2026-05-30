@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<companion id="rat" source="Player's Handbook" type="animal">
+  <name>Rato</name>
+  <category>Familiar Companion</category>
+  <summary>Um rato ágil e perspicaz, ideal para exploração de espaços pequenos.</summary>
+
+  <description>
+    Um rato inteligente e treinado, frequentemente escolhido como familiar por magos que precisam de acesso a lugares pequenos e estreitos.
+  </description>
+
+  <attributes>
+    <size>Tiny</size>
+    <type>Beast</type>
+    <armor-class>10</armor-class>
+    <hit-points>1</hit-points>
+    <speed unit="ft">20</speed>
+  </attributes>
+
+  <ability-scores>
+    <str>2</str>
+    <dex>11</dex>
+    <con>9</con>
+    <int>2</int>
+    <wis>10</wis>
+    <cha>4</cha>
+  </ability-scores>
+
+  <special-traits>
+    <trait id="keen-smell">
+      <name>Olfato Aguçado</name>
+      <description>O rato tem vantagem em testes de Percepção que dependem de olfato.</description>
+    </trait>
+  </special-traits>
+
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <attack-bonus>+0</attack-bonus>
+      <damage>1d4</damage>
+      <damage-type>Perfurante</damage-type>
+    </action>
+  </actions>
+
+  <uses>
+    <use>Mago - Familiar</use>
+    <use>Bruxo - Familiar</use>
+    <use>Exploração - Acesso a Espaços Pequenos</use>
+  </uses>
+
+  <notes>
+    Ratos são companheiros pequenos e perspicazes, ideais para exploração de espaços confinados. Sua pequenez os torna vulneráveis em combate direto.
+  </notes>
+</companion>

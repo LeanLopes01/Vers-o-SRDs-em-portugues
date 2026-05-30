@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="pole-10-foot" source="Livro do Jogador">
+  <name>Pólo (10 pés)</name>
+  <summary>Item importado do SRD.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>7</weight>
+    <cost>5 cp</cost>
+  </metadata>
+  <description>Sem descrição.</description>
+</item>

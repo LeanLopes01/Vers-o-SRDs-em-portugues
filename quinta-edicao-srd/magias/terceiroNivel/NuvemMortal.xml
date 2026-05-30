@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="nuvem-mortal" source="Player's Handbook"><name>Nuvem Mortal</name><summary>Uma nuvem de gás venenoso de 20 pés de raio preenche a área. As criaturas que começam seu turno na n...</summary><metadata><level>3</level><school>Conjuração</school><classes><class>Wizard</class></classes></metadata><description>Uma nuvem de gás venenoso de 20 pés de raio preenche a área. As criaturas que começam seu turno na nuvem devem fazer um teste de resistência de Constituição ou recebem 6d6 de dano de veneno.</description></spell>

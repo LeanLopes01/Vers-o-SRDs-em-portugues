@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-hypnotic-stare" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Olhar Hipnótico</name>
+  <name-en>Effect: Hypnotic Stare</name-en>
+  <descricao>
+    <p>O alvo recebe uma penalidade de -2 para os lançamentos de sobrevivência à força da vontade.</p>
+  </descricao>
+</item>

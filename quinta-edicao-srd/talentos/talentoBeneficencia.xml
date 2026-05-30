@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="healer" source="Player's Handbook">
+  <name>Beneficência</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você é um mestre na cura de ferimentos.</summary>
+  <metadata>
+    <category>Special</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>WIS</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Quando você usa um kit de primeiros socorros para estabilizar uma criatura moribunda, essa criatura então recupera 1 ponto de vida. Além disso, quando você faz um teste de medicina, você pode gastar recursos para melhorar o resultado. Você pode fazer um teste de Medicina para determinar se uma criatura está envenenada ou doente.
+    
+    Aumentar sua pontuação de Sabedoria em 1, até um máximo de 20.
+  </description>
+  <benefits>
+    <benefit type="misc">Estabilizar cura 1 HP</benefit>
+    <benefit type="bonus">+1 WIS</benefit>
+    <benefit type="misc">Testes de Medicina melhorados</benefit>
+  </benefits>
+</feat>

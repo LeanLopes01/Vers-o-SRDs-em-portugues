@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-aura-of-sophistry-weakness" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura de Sofisticação (Fraqueza)</name>
+  <name-en>Effect: Aura of Sophistry (Weakness)</name-en>
+  <descricao>
+    <p>Você se torna Ensonado 1 e ganha fraqueza 4 a danos mentais.</p>
+  </descricao>
+</item>

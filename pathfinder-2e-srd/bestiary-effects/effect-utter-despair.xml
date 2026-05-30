@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-utter-despair" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Abismo do Desespero</name>
+  <name-en>Effect: Utter Despair</name-en>
+  <descricao>
+    <p>Criaturas vivas estão assustadas enquanto estiverem em uma aura de desespero total. Elas não podem recuperar naturalmente dessa medo enquanto estiverem na área, mas perdem a condição assustada imediatamente ao deixarem a área.</p>
+  </descricao>
+</item>

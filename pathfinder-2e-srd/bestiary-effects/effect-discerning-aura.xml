@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-discerning-aura" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura Percebida Discriminada</name>
+  <name-en>Effect: Discerning Aura</name-en>
+  <descricao>
+    <p>Todos os mortos-vivos dentro da aura emitem uma luz azulada, iluminando um raio de 1,5 metros com pouca claridade.</p>
+  </descricao>
+</item>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="telekinesis" source="Player's Handbook">
+  <name>Telecinesia</name>
+  <summary>Um feitiço de 5º nível que controla objetos à distância.</summary>
+  
+  <metadata>
+    <level>5</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Concentration, up to 10 minutes</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você consegue movimento telecinético em um objeto que você consegue ver no alcance. O objeto se move conforme você dirige.</description>
+
+  <notes>
+    <note>Requer concentração até 10 minutos</note>
+  </notes>
+</spell>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="nagaji" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Nagaji</name>
+  <name-en>Nagaji</name-en>
+  <summary>Com figuras humanóides e cabeças serpentes, os nagaji são heraldos, companheiros e servidores de poderosas naga. Eles nutrem uma profunda reverência por áreas sagradas e verdades espirituais, um aspecto que muitos outros encontram intimidante quanto à aparência de um nagaji.</summary>
+  <metadata>
+    <hp>10</hp>
+    <speed unit="pés">25</speed>
+    <size>Médio</size>
+    <reach unit="pés">5</reach>
+    <vision>Visão com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>FOR</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>nagaji</language>
+    </languages>
+    <additional-languages count="0">
+      <language>aklo</language>
+      <language>amurrun</language>
+      <language>draconic</language>
+      <language>empyrean</language>
+      <language>shadowtongue</language>
+      <language>tengu</language>
+      <language>thalassic</language>
+      <language>sakvroth</language>
+      <language>vanara</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>nagaji</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Com figuras humanóides e cabeças serpentes, os nagaji são heraldos, companheiros e servidores de poderosas naga. Eles nutrem uma profunda reverência por áreas sagradas e verdades espirituais, um aspecto que muitos outros encontram intimidante quanto à aparência de um nagaji.</p>
+  </descricao>
+  <features>
+    <feature level="0" uuid="Fangs (Nagaji)">
+      <name>Dentes (Ancestral Nagaji)</name>
+      <name-en>Fangs (Nagaji)</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens Impossible Lands</publication>
+</ancestry>

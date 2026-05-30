@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="boon-of-fate" source="Player's Handbook">
+  <name>Dádiva do Destino</name>
+  <prerequisite>Nível 19+</prerequisite>
+  <summary>Manipula a probabilidade de falhas e sucessos ao seu redor.</summary>
+  <metadata>
+    <category>Epic Boon</category>
+    <level-requirement>19</level-requirement>
+    <affected-attributes />
+    <affected-skills />
+    <modifiers>
+      <modifier type="stat_increase" target="any" value="1"/>
+      <modifier type="special" target="d20_roll" condition="ally_or_enemy_within_60ft" value="2d4"/>
+    </modifiers>
+  </metadata>
+  <description>
+    Você ganha os seguintes benefícios:
+    - Aumento de Valor de Habilidade: Aumente um valor de habilidade à sua escolha em 1, até um máximo de 30.
+    - Melhorar o Destino: Quando você ou outra criatura a até 18 metros (60 pés) de você obtém um sucesso ou uma falha em um Teste de D20, você pode rolar 2d4 e aplicar o total rolado como um bônus ou penalidade na rolagem do d20. Uma vez que use esse benefício, você não pode usá-lo novamente até rolar Iniciativa ou terminar um Descanso Curto ou Longo.
+  </description>
+  <benefits>
+    <benefit type="stat_increase">+1 em um Atributo (máx 30)</benefit>
+    <benefit type="misc">Adicionar ou subtrair 2d4 de um Teste D20 (aliado ou inimigo)</benefit>
+  </benefits>
+</feat>

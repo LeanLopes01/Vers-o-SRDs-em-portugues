@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-slithering-vine" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Videira Enroscante</name>
+  <name-en>Effect: Slithering Vine</name-en>
+  <descricao>
+    <p>O stelamora aumenta o alcance de seu ataque com a videira em 10 pés até o fim da sua vez de jogar.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bolster-torags-chosen" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fortaleça os Elegidos de Torag</name>
+  <name-en>Effect: Bolster Torag's Chosen</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status +1 para CA e salvos de Vontade.</p>
+  </descricao>
+</item>

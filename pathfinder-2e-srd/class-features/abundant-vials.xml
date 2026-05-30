@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="abundant-vials" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Vasilhames Abundantes</name>
+  <name-en>Abundant Vials</name-en>
+  <descricao>
+    <p>Você está permanentemente habilitado, e pode usar a ação adicional apenas para criar uma vasilha rápida. Você pode criar somente uma vasilha com essa ação, mesmo que tenha ou uma habilidade semelhante.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

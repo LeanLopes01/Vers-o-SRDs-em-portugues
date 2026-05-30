@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="rod-of-absorption" source="Livro do Jogador">
+  <name>Bastão de Absorção</name>
+  <summary>Rod, muito raro (requer sintonização)</summary>
+  <metadata>
+    <category>Rod (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Rod, muito raro (requer sintonização)
+Enquanto segura esta vara, você pode usar sua reação para absorver um feitiço que tem como alvo apenas você e não uma área de efeito. O efeito do feitiço absorvido é cancelado e a energia do feitiço – e não o feitiço em si – é armazenada no bastão. A energia tem o mesmo nível do feitiço quando foi lançado. A haste pode absorver e armazenar até 50 níveis de energia ao longo de sua existência. Depois que a haste absorve 50 níveis de energia, ela não consegue absorver mais. Se você for alvo de uma magia que a vara não pode armazenar, a vara não terá efeito sobre aquela magia.
+Quando você se sintoniza com o bastão, você sabe quantos níveis de energia o bastão absorveu ao longo de sua existência e quantos níveis de energia mágica ele armazenou atualmente.
+Se você for um conjurador segurando o bastão, poderá converter a energia armazenada nele em espaços de feitiço para lançar feitiços que você preparou ou conhece. Você pode criar espaços de magia apenas de nível igual ou inferior aos seus próprios espaços de magia, até um máximo de 5º nível. Você usa os níveis armazenados no lugar de seus slots, mas por outro lado lança a magia normalmente. Por exemplo, você pode usar 3 níveis armazenados no bastão como um espaço de magia de 3º nível.
+Um bastão recém-encontrado já possui 1d10 níveis de energia mágica armazenados. Um bastão que não consegue mais absorver energia mágica e não tem energia restante torna-se não-mágico.</description>
+</item>

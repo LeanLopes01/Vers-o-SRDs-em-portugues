@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="darkvision" source="Player's Handbook">
+  <name>Visão no Escuro</name>
+  <summary>Um feitiço de 2º nível que concede visão no escuro.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (either a pinch of dried carrot or an agate)</component>
+    </components>
+    <duration>8 hours</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Druid</class>
+      <class>Ranger</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma criatura que você toca ganha a capacidade de ver bem na escuridão até 60 pés até que o feitiço termine.</description>
+
+  <notes>
+    <note>Duração: 8 horas</note>
+  </notes>
+</spell>

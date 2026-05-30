@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="cayden-cailean-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção Moderada de Cayden Cailean</name>
+  <name-en>Cayden Cailean - Moderate Boon</name-en>
+  <descricao>
+    <p>Compartilhe alguns dos corajosos atos de Cayden durante sua ascensão. Quando você rolar um sucesso em uma jogada de resistência contra efeito de medo, você obtém um sucesso crítico em vez disso. Se você tiver o feito da classe guerreiro, quando você rolar um fracasso crítico em uma jogada de resistência contra efeito de medo, você obtém um fracasso em vez disso.</p>
+  </descricao>
+</item>

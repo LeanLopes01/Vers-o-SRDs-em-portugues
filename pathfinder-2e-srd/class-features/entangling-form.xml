@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="entangling-form" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Entangling Form</name>
+  <name-en>Entangling Form</name-en>
+  <descricao>
+    <p>You've altered your weapon to including tangling wires or straps, or to have a flexible construction. Your innovation gains the disarm, grapple, and trip traits.</p>
+  </descricao>
+  <traits>
+    <trait>inventor</trait>
+  </traits>
+</item>

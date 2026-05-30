@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="foolish-courage" source="Player's Handbook">
+  <name>Coragem Insensata</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você é corajoso, talvez até insensatamente.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>DEX</attribute>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Quando você usa a ação Atacar em seu turno, você pode fazer um ataque adicional de arma como parte da mesma ação. Se você o fizer, você recebe uma penalidade de -2 em todos os ataques de combate corpo-a-corpo que você faz durante este turno.
+  </description>
+  <benefits>
+    <benefit type="misc">Ataque adicional com penalidade de -2</benefit>
+  </benefits>
+</feat>

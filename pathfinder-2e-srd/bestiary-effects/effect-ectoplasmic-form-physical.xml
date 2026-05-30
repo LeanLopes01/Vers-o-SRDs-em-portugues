@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-ectoplasmic-form-physical" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Forma Ectoplásica (Física)</name>
+  <name-en>Effect: Ectoplasmic Form (Physical)</name-en>
+  <descricao>
+    <p>A criatura perde a característica incorpóreo, imunidade ao dano preciso e todas as resistentes. Ganha pontos de vida temporários e aumenta sua classe de armadura conforme específico para a criatura, os golpes dos seus maxilares causam dano perfurante e os golpes das suas garras causam dano cortante em vez de negativo.</p>
+  </descricao>
+</item>

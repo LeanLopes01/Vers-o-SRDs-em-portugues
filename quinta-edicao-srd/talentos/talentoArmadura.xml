@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feat id="heavy-armor-master" source="Player's Handbook">
+  <name>Mestre de Armadura Pesada</name>
+  <prerequisite>Proficiência com armaduras pesadas</prerequisite>
+  <summary>Você é um especialista em armaduras pesadas.</summary>
+
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills>
+      <skill>Athletics</skill>
+    </affected-skills>
+  </metadata>
+
+  <description>
+    Aumentar sua Força em 1, até um máximo de 20.
+    
+    Enquanto você está usando armadura pesada, os bônus de força e destreza são aumentados em 1.
+    
+    Quando você é alvo de um ataque enquanto está usando armadura pesada, você pode usar sua reação para reduzir o dano que você sofre em um montante igual ao seu modificador de Força (mínimo de 1). Você deve terminar um descanso curto antes de poder usar esta capacidade novamente. Você não pode usar esta capacidade se você for incapacitado.
+  </description>
+
+  <benefits>
+    <benefit type="attribute">+1 STR</benefit>
+    <benefit type="bonus">Bônus STR/DEX aumentados com armadura pesada</benefit>
+    <benefit type="reaction">Reduz dano em +STR (mínimo 1)</benefit>
+  </benefits>
+</feat>

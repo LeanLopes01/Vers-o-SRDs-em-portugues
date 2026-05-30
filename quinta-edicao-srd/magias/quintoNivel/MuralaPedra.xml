@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="wall-of-stone" source="Player's Handbook">
+  <name>Muralha de Pedra</name>
+  <summary>Um feitiço de 5º nível que cria uma muralha de pedra sólida.</summary>
+  
+  <metadata>
+    <level>5</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>120 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a small block of granite)</component>
+    </components>
+    <duration>Concentration, up to 10 minutes</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Druid</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma muralha de pedra sólida surge em um lugar que você consegue ver no alcance. A muralha tem 60 pés de comprimento, 20 pés de altura e 3 pés de espessura.</description>
+
+  <notes>
+    <note>Requer concentração até 10 minutos</note>
+  </notes>
+</spell>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-devour-soul-victim-level-15-or-higher" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Devorar Alma (Vítima com Nível 15 ou Mais Alto)</name>
+  <name-en>Effect: Devour Soul (Victim Level 15 or Higher)</name-en>
+  <descricao>
+    <p>A criatura ganha 10 Pontos de Vida Temporários e um bônus de estatuto de +2 às rodadas de ataque e dano.</p>
+  </descricao>
+</item>

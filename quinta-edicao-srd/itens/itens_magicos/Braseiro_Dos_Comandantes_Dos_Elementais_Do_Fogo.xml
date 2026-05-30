@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="brazier-of-commanding-fire-elementals" source="Livro do Jogador">
+  <name>Braseiro dos Comandantes dos Elementais do Fogo</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Enquanto o fogo queima neste braseiro de latão, você pode usar uma ação para falar a palavra de comando do braseiro e invocar um elemental do fogo, como se você tivesse lançado a magia conjurar elemental. O braseiro não poderá ser usado desta forma novamente até a próxima madrugada.
+O braseiro pesa 5 quilos.</description>
+</item>

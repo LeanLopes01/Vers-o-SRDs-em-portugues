@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="demon-eidolon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Demon Eidolon</name>
+  <name-en>Demon Eidolon</name-en>
+  <descricao>
+    <p>Your eidolon is a demon, born of mortal sin congealed amid the chaos and evil of the Abyss, using its link to you to spread chaos at your side. Choose an associated sin for your demon. Demon eidolons have appearances as varied as the infinite Abyss. While demons are inherently untrustworthy, your demon eidolon has reached an accord with you and generally keeps it, though that doesn't mean your eidolon isn't actively working to bring your life deeper into its associated sin. Though a true demon, your demon eidolon's link to you as a mortal prevents them from casting the abyssal pact ritual, even if they somehow learn it.</p>
+    <p>Tradition divine</p>
+    <p>Traits demon, eidolon, fiend</p>
+    <p>Alignment must be chaotic evil</p>
+    <p>Home Plane The Abyss
+Size Medium or Small</p>
+    <p>Suggested Attacks claw (slashing), jaws (piercing), horn (piercing), tail (bludgeoning), tentacle (bludgeoning), wing (bludgeoning)</p>
+    <p>Wrecker Demon Str 18, Dex 14, Con 16, Int 10, Wis 8, Cha 12; +2 AC (+3 Dex cap)</p>
+    <p>Tempter Demon Str 12, Dex 18, Con 12, Int 10, Wis 10, Cha 16; +1 AC (+4 Dex cap)</p>
+    <p>Skills Intimidation, Religion</p>
+    <p>Senses darkvision</p>
+    <p>Language Abyssal</p>
+    <p>Speed 25 feet
+Eidolon Abilities Initial demonic strikes; Symbiosis visions of sin; Transcendence blasphemous decreeDemonic Strikes
+Your eidolon's attacks are corrupted by the Abyss and imbued with pure evil and shifting chaos. All your eidolon's unarmed Strikes deal an extra 1 evil damage; as usual, this extra damage harms only good creatures or those with a weakness to evil damage. Additionally, choose one of your eidolon's unarmed attacks that deals physical damage; it gains the versatile trait for a different type of physical damage you choose.Visions of Sin7th
+Your demon is born of sin and can project the sin it is formed from into the minds of others. It gains the  activity.Blasphemous Decree17th
+Your demon utters indescribable words writhing with its associated sin. It can cast an evil  once per day as a 9th-level spell. You are unaffected by this decree, even if you aren't evil. At 19th level, this becomes a 10th-level divine decree instead.</p>
+  </descricao>
+  <traits>
+    <trait>summoner</trait>
+  </traits>
+</item>

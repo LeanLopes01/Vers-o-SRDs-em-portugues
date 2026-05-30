@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-close-ranks" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fechar Linha</name>
+  <name-en>Effect: Close Ranks</name-en>
+  <descricao>
+    <p>Obtém um bônus de circunstância de +2 para Armadura de Classe e Salvos de Reflexo.</p>
+  </descricao>
+</item>

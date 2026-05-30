@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="queen-sluagh" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Rainha Sluagh</name>
+  <name-en>Queen Sluagh</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>fey</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

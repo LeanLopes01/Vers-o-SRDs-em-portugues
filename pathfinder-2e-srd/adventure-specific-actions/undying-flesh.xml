@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="undying-flesh" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Pele Incorruptível</name>
+  <name-en>Undying Flesh</name-en>
+  <descricao>
+    <p>Você é um espírito temível e vingativo, e certos tipos de armas físicas parecem ter pouco efeito sobre você. Escolha dano de atordoamento, perfuração ou cortante; você ganha resistência 10 a esse tipo de dano. Independentemente da forma como manifesta sua resistência a esse dano - seja por uma arma aparentar passar sem causar danos pelo seu corpo, ou por parecer deixar ferimentos graves que ignora - você decide. Uma vez tomada essa decisão, não pode mais mudá-la.</p>
+  </descricao>
+  <traits>
+    <trait>occult</trait>
+  </traits>
+</item>

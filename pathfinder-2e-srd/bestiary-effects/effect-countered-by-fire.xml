@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-countered-by-fire" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Contrariado pelo Fogo</name>
+  <name-en>Effect: Countered by Fire</name-en>
+  <descricao>
+    <p>A criatura leva uma penalidade de circunstância de -1 em rolos de ataque e AC, e seu golpe com os dentes não causa dano elétrico.</p>
+  </descricao>
+</item>

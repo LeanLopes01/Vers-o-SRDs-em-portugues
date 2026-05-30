@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="dream" source="Player's Handbook">
+  <name>Sonho</name>
+  <summary>Um feitiço de 5º nível que envia um envio mágico em um sonho.</summary>
+  
+  <metadata>
+    <level>5</level>
+    <school>Illusion</school>
+    <casting-time>1 minute</casting-time>
+    <range>Special</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a handful of sand, a dab of ink, and a writing quill plucked from a sleeping bird)</component>
+    </components>
+    <duration>8 hours</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>You compose a message and implant it in the mind of a sleeping creature you are familiar with. The creature has the message appear as a dream in its sleep.</description>
+
+  <notes>
+    <note>Envio de mensagens telepatica</note>
+  </notes>
+</spell>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="swarm-of-quippers">
+  <name>Enxame de Quipperses</name>
+  <meta>Swarm Of Tiny Beasts Médio, imparcial</meta>
+  <categories>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>13</armor-class>
+    <hit-points>28 (8d8 − 8)</hit-points>
+    <speed>0 m, natação 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">13 (+1)</attribute>
+    <attribute name="DEX">16 (+3)</attribute>
+    <attribute name="CON">9 (-1)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">7 (-2)</attribute>
+    <attribute name="CHA">2 (-4)</attribute>
+  </attributes>
+  <details>
+    <damage-resistances>concussão, perfuração, corte</damage-resistances>
+    <condition-immunities>enfeitiçado, assustado, agarrado, paralisado, petrificado, caído, impedido, atordoado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 8</senses>
+    <languages>—</languages>
+    <challenge>1 (200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="blood-frenzy">
+      <name>Fúria Sanguinária</name>
+      <description> O enxame tem vantagem em ataques corpo a corpo contra qualquer criatura que não tenha todos seus pontos de vida. </description>
+    </trait>
+    <trait id="swarm">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O enxame pode ocupar o espaço de outro criatura e vice-versa, e o enxame pode se mover por qualquer abertura grande o suficiente para um Quipperzinho. O enxame não pode recuperar pontos de dano ou ganhar pontos de dano temporários. </description>
+    </trait>
+    <trait id="water-breathing">
+      <name>Respiração Aquática</name>
+      <description> A enxame pode respirar apenas sob água. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bites">
+      <name>Mordidas</name>
+      <description> Ataque Corpo a Corpo com Arma:* +5 para atingir, alcance 0 m, um criatura no espaço da nuvem. *Acerto:* 14 (4d6) de dano perfurante, ou 7 (2d6) de dano perfurante se a nuvem tiver metade dos pontos de vida ou menos. </description>
+    </action>
+  </actions>
+</creature>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="fighter-expertise" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Fighter Expertise</name>
+  <name-en>Fighter Expertise</name-en>
+  <descricao>
+    <p>Your practiced techniques have made you even more formidable. Your proficiency rank for your fighter class DC increases to expert.</p>
+  </descricao>
+  <traits>
+    <trait>fighter</trait>
+  </traits>
+</item>

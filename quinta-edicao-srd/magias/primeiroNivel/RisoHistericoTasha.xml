@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="tasha-hideous-laughter" source="Player's Handbook">
+  <name>Riso Histérico de Tasha</name>
+  <summary>Um feitiço de 1º nível que causa riso incontrolável.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (tiny tarts and a feather that is waved in the air)</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma criatura que você consegue ver no alcance deve fazer um teste de Sabedoria. Se falhar, ela fica incapacitada de riso. Se ela sofrer dano ou uma criatura usar uma ação para ela, ela pode fazer um novo teste.</description>
+
+  <notes>
+    <note>Requer concentração até 1 minuto</note>
+  </notes>
+</spell>

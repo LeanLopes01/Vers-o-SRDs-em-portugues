@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="diviner-on-duty" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Divinador em Serviço</name>
+  <name-en>Diviner on Duty</name-en>
+  <descricao>
+    <p>Acionar: Quando um PC usa magia para ajudar a superar uma Obstáculo durante uma Infiltração. Superar 3 sucessos: 
+A divina da Triada Escarlate é bastante competente! Com feitiços como , , , e , ela pode ver por trás de muitos esquemas mágicos que os PCs possam usar. A divina está vigiando ameaças mágicas, não venenos. Com um sucesso em uma Checagem de Conhecimento relacionada a comida ou bebida, é possível enganar-a para consumir algo contaminado com um ingrediente tóxico. Sua bonificação no Salvamento Fortitude é [[/r (1d20+23) #Salvamento de Fortitude]], e ela se retira se for bem surpreendida pelo veneno. Se não for, aumente os Pontos de Percepção dos PCs em 2.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+  </traits>
+</item>

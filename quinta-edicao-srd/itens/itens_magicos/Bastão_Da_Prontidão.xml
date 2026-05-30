@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="rod-of-alertness" source="Livro do Jogador">
+  <name>Bastão da Prontidão</name>
+  <summary>Rod, muito raro (solicita sintonização)</summary>
+  <metadata>
+    <category>Vara (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Rod, muito raro (solicita sintonização)
+Esta pressa possui uma cabeça flangeada e as seguintes propriedades.
+***Prontidão.*** Enquanto segura a vara, você tem vantagem em testes de Sabedoria (Percepção) e em testes de iniciativa.
+***Feitiços.*** Enquanto estiver seguro, você pode usar uma ação para lançar uma das seguintes magias: detectar o bem e o mal, detectar magia, detectar veneno e doença ou ver a invisibilidade.
+***Aura Protetora.*** Como uma ação, você pode plantar a extremidade do cabo do bastão no chão, após o que a cabeça do bastão emite luz brilhante em um raio de 18 metros e luz fraca por mais 18 metros adicionais. Enquanto estiver na luz brilhante, você e qualquer criatura que seja ambiental a você ganham um bônus de +1 na CA e nos testes de resistência e podem sentir a localização de qualquer criatura hostil invisível que também esteja na luz brilhante.
+A cabeça do bastão para de brilhar e o efeito termina após 10 minutos, ou quando uma criatura usa uma ação para puxar o bastão do chão. Esta propriedade não pode ser usada novamente até o próximo amanhecer.</description>
+</item>

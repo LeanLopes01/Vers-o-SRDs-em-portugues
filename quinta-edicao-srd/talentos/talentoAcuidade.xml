@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="keen-mind" source="Player's Handbook">
+  <name>Acuidade Mental</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você tem memória perfeita e percepção aguçada.</summary>
+  <metadata>
+    <category>Defense</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>CON</attribute>
+      <attribute>WIS</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Você tem aprendido técnicas especiais de meditação e estudo que aperfeiçoam sua memória e percepção de detalhes. Você não pode ser surpreendido enquanto estiver consciente.
+    
+    Você tem um sentido perfeito de direção nível do solo dentro de uma milha de um local que você já visitou. Além disso, você pode guardar mentalmente informações verbais detalhadas e recuperá-las perfeitamente. É improvável que você esqueça qualquer coisa que tenha escutado durante o último mês.
+  </description>
+  <benefits>
+    <benefit type="misc">Não pode ser surpreendido</benefit>
+    <benefit type="misc">Sentido perfeito de direção dentro de 1 milha</benefit>
+    <benefit type="misc">Memória perfeita</benefit>
+  </benefits>
+</feat>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="sovereign-glue" source="Livro do Jogador">
+  <name>Cola Soberana</name>
+  <summary>Item maravilhoso, lendário</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Legendary</rarity>
+  </metadata>
+  <description>Item maravilhoso, lendário
+Esta substância viscosa e branca leitosa pode formar uma ligação adesiva permanente entre dois objetos quaisquer. Deve ser armazenado em uma jarra ou frasco revestido por dentro com óleo escorregadio. Quando encontrado, um recipiente contém 1d6 + 1 onça.
+Uma onça de cola pode cobrir uma superfície quadrada de 30 centímetros. A cola leva 1 minuto para endurecer. Uma vez feito isso, o vínculo que ele cria só pode ser quebrado pela aplicação de solvente universal ou óleo etéreo, ou com um feitiço de desejo.</description>
+</item>

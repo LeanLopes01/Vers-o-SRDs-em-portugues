@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-ensnare" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Enroscar</name>
+  <name-en>Effect: Ensnare</name-en>
+  <descricao>
+    <p>A criatura sofre uma penalidade de 3 metros de sua Velocidade.</p>
+  </descricao>
+</item>

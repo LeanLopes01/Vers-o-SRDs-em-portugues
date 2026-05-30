@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="worg">
+  <name>Worg</name>
+  <meta>Monstruosidade Grande, Neutro e Mau</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Grande</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>13 (armadura natural)</armor-class>
+    <hit-points>26 (4d10 + 4)</hit-points>
+    <speed>15 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">13 (+1)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">7 (-2)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">8 (-1)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +4</skills>
+    <senses>visão no escuro 18 m, Percepção Passiva 14</senses>
+    <languages>Goblin, Worg</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-hearing-and-smell">
+      <name>Audição e Olfato Aguçados</name>
+      <description> O worg tem vantagem em verificação de Percepção (Sabedoria) que dependem da audição ou do olfato. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +5 para atingir, alcance 1,5 m, um alvo. *Acerto:* 10 (2d6 + 3) de dano perfurante. Se o alvo for uma criatura, ela deve fazer um salto de Força DC 13 ou ser derrubada. </description>
+    </action>
+  </actions>
+</creature>

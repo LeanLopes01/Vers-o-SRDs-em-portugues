@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-lost-red-cap" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Boné Vermelho Perdido</name>
+  <name-en>Effect: Lost Red Cap</name-en>
+  <descricao>
+    <p>O criatura sofre uma penalidade de status de -4 em suas jogadas de dano.</p>
+  </descricao>
+</item>

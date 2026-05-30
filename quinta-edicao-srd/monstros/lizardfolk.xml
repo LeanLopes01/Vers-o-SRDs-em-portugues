@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="lizardfolk">
+  <name>Saurófago</name>
+  <meta>Humanoide (Lizardfolk) Médio, Neutro</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Neutro</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura natural, escudo)</armor-class>
+    <hit-points>22 (4d8 + 4)</hit-points>
+    <speed>9 m, natação 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">15 (+2)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">7 (-2)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +3, Furtividade +4, Sobrevivência +5</skills>
+    <senses>Percepção Passiva 13</senses>
+    <languages>Dracônico</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="hold-breath">
+      <name>Agarre a Respiração</name>
+      <description> O texto fornecido não está completo. Por favor, forneça o restante do texto para que eu possa realizar a tradução correta. Estou pronto para ajudar! </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O texto original é incompleto. Por favor forneça o restante do texto para que eu possa realizar a tradução correta. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (1d6 + 2) de dano perfurante. </description>
+    </action>
+    <action id="heavy-club">
+      <name>Clube Pesado</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (1d6 + 2) de dano de concussão. </description>
+    </action>
+    <action id="javelin">
+      <name>Azagaia</name>
+      <description> Ataque Corpo a Corpo ou Ataque de Arma de Fogo com Arma: +4 para atingir, alcance 1,5 m ou alcance 9/36 m, um alvo. *Acerto:* 5 (1d6 + 2) dano perfurante. </description>
+    </action>
+    <action id="spiked-shield">
+      <name>Escudo de Espinho</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (1d6 + 2) de dano perfurante. </description>
+    </action>
+  </actions>
+</monster>

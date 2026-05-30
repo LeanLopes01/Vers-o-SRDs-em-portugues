@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="fire-the-cannons-3-4" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Lançar os Cãones!</name>
+  <name-en>Fire the Cannons! (3-4)</name-en>
+  <descricao>
+    <p>Ajuda o time da "Inabalável" para disparar as armas de fogo do navio contra manifestação de Qxal. As armas podem disparar balas de canhão ou arpões a uma distância de 100 pés. Tente um [[/r {1d20+17} #Ataque]{rolagem de ataque com bônus de +17}] contra a manifestação. Sucesso Crítico Como sucesso, mas a manifestação recebe o dobro da dano. Se for atingido por um arpão, a manifestação é puxada 30 pés em direção à Inabalável. Sucesso A manifestação leva ] de dano se for atingida por uma bala de canhão ou leva ] de dano e é puxada 15 pés em direção à Inabalável se for atingido por um arpão. Falha O ataque não causa dano. Falha Crítica O ataque não causa dano e a arma não pode ser disparada novamente no próximo turno.</p>
+  </descricao>
+  <traits>
+    <trait>attack</trait>
+    <trait>linguistic</trait>
+  </traits>
+</item>

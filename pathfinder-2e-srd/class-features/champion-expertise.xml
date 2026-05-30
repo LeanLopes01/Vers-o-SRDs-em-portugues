@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="champion-expertise" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Champion Expertise</name>
+  <name-en>Champion Expertise</name-en>
+  <descricao>
+    <p>Prayers strengthen your divine power. Your proficiency ranks for your champion class DC and divine spell attack rolls and DCs increase to expert.</p>
+  </descricao>
+  <traits>
+    <trait>champion</trait>
+  </traits>
+</item>

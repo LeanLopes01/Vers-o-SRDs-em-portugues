@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="sadistic-conductor" type="hazard" source="Pathfinder 2e" lang="pt-br">
+  <name>Condutoor sádico</name>
+  <name-en>Sadistic Conductor</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>haunt</trait>
+  </traits>
+</item>

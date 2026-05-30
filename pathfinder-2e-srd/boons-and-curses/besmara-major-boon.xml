@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="besmara-major-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção de Besmara - Grande Bônus</name>
+  <name-en>Besmara - Major Boon</name-en>
+  <descricao>
+    <p>Parece que você está isento das tempestades. Você ignora todos os efeitos e penalidades causadas por chuva e vento, e pode ver normalmente através de névoa, chuva e outras condições climáticas.</p>
+  </descricao>
+</item>

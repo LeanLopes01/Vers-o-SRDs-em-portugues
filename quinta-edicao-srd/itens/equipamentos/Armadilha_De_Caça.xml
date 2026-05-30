@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="hunting-trap" source="Livro do Jogador">
+  <name>Armadilha de caça</name>
+  <summary>Quando você usa sua ação para armar, essa armadilha forma um anel de aço com dentes de serra que se fecha quando uma criatura pisa em uma placa de pressão no centro. A armadilha é construída por uma corrente pesada a um objeto imóvel, como uma árvore ou uma estaca cravada no solo.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>25</weight>
+    <cost>5 gp</cost>
+  </metadata>
+  <description>Quando você usa sua ação para armar, essa armadilha forma um anel de aço com dentes de serra que se fecha quando uma criatura pisa em uma placa de pressão no centro. A armadilha é construída por uma corrente pesada a um objeto imóvel, como uma árvore ou uma estaca cravada no solo.
+Uma criatura que pisar na placa deve ser bem sucedida em um teste de resistência de Destreza CD 13 ou sofrerá 1d4 de dano perfurante e parará de se mover. Depois disso, até que uma criatura se liberte da armadilha, seu movimento é limitado pelo comprimento da corrente (normalmente 3 pés).
+Uma criatura pode usar sua ação para fazer um teste de Força CD 13, libertando a si mesma ou outra criatura ao seu alcance em caso de sucesso. Cada falha no teste causa 1 dano perfurante à criatura presa.</description>
+</item>

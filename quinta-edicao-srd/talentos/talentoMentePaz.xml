@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="resilient-mind" source="Player's Handbook">
+  <name>Mente Resiliente</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você tem uma mente forte e resistente.</summary>
+  <metadata>
+    <category>Skill</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>INT</attribute>
+      <attribute>WIS</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Aumentar sua pontuação de Sabedoria em 1, até um máximo de 20.
+    
+    Você ganha proficiência em testes de salvaguarda de Sabedoria e Inteligência.
+  </description>
+  <benefits>
+    <benefit type="bonus">+1 WIS</benefit>
+    <benefit type="misc">Proficiência em salvaguardas WIS e INT</benefit>
+  </benefits>
+</feat>

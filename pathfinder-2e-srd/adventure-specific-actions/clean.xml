@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="clean" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Limpar</name>
+  <name-en>Clean</name-en>
+  <descricao>
+    <p>Você passa o dia limpando - retirando móveis quebrados, descartando detritos e tornando as salas claras suficientemente para começar os reparos. A Fortaleza Altaerein requer 8 dias de limpeza antes que qualquer outra atividade básica de reparo possa começar. Limpçação não requer um teste de Confecção, nem custa ouro.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

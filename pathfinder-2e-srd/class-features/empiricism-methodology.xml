@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="empiricism-methodology" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Empiricism Methodology</name>
+  <name-en>Empiricism Methodology</name-en>
+  <descricao>
+    <p>Everything comes down to data. Calculating statistics, running numbers, and using inductive reasoning allows you to determine the most likely outcome of any scenario, and anything out of place draws your keen attention.</p>
+    <p>You are trained in one Intelligence-based skill of your choice. You gain the  investigator feat, and you gain the  free action.</p>
+  </descricao>
+  <traits>
+    <trait>investigator</trait>
+  </traits>
+</item>

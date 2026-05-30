@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-crush-chitin" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Rupção de Cúrsica</name>
+  <name-en>Effect: Crush Chitin</name-en>
+  <descricao>
+    <p>A criatura recebe uma penalidade de circunstância de -2 para o AC.</p>
+  </descricao>
+</item>

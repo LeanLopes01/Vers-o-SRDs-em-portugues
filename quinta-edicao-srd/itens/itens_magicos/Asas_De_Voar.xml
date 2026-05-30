@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="wings-of-flying" source="Livro do Jogador">
+  <name>Asas de Voar</name>
+  <summary>Item maravilhoso, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro (requer sintonização)
+Enquanto estiver usando esta capa, você pode usar uma ação para falar sua palavra de comando. Isso transforma a capa em um par de asas de morcego ou de pássaro nas suas costas por 1 hora ou até você repetir a palavra de comando como uma ação. As asas proporcionam uma velocidade de vôo de 18 metros. Quando eles desaparecerem, você não poderá usá-los novamente por 1d12 horas.</description>
+</item>

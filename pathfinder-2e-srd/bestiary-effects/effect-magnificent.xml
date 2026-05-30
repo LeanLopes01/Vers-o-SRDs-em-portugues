@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-magnificent" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Magnífico…!</name>
+  <name-en>Effect: Magnificent…!</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status de +1 em rodadas de ataque e dano contra a criatura marcada. O originário causa um dano preciso extra de 3d6 com seu arma ou ataques ao corpo à queixa naquela criatura.</p>
+  </descricao>
+</item>

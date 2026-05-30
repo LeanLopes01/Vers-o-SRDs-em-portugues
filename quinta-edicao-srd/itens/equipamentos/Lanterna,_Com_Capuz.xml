@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="lantern-hooded" source="Livro do Jogador">
+  <name>Lanterna com capuz</name>
+  <summary>Uma lanterna encapuzada emite luz brilhante em um raio de 9 metros e luz fraca por mais 9 metros adicionais. Uma vez aceso, queima por 6 horas em um frasco (1 litro) de óleo. Como uma ação, você pode abaixar o capô, diminuindo a luz para penumbra em um raio de 1,5 metro.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>2</weight>
+    <cost>5 gp</cost>
+  </metadata>
+  <description>Uma lanterna encapuzada emite luz brilhante em um raio de 9 metros e luz fraca por mais 9 metros adicionais. Uma vez aceso, queima por 6 horas em um frasco (1 litro) de óleo. Como uma ação, você pode abaixar o capô, diminuindo a luz para penumbra em um raio de 1,5 metro.</description>
+</item>

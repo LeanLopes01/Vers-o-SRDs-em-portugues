@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-darivans-bloodline-magic" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Magia da Linha Sanguínea de Darivan</name>
+  <name-en>Effect: Darivan's Bloodline Magic</name-en>
+  <descricao>
+    <p>Quando ativado o magia de linhagem sanguinea de Darivan, seus movimentos se tornam supernaturais e deslumbrantes, concedendo-lhe um bônus de status +1 para provas de Diplomacia por 1 rodada ou impondo uma penalidade de status -1 em uma prova de Vontade de alvo por 1 rodada.</p>
+  </descricao>
+</item>

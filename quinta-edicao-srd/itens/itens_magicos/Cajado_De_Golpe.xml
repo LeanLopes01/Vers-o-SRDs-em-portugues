@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="staff-of-striking" source="Livro do Jogador">
+  <name>Cajado de Golpe</name>
+  <summary>Cajado, muito raro (requer sintonização)</summary>
+  <metadata>
+    <category>Staff (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Cajado, muito raro (requer sintonização)
+Este cajado pode ser empunhado como um cajado mágico que concede um bônus de +3 nas jogadas de ataque e dano feitas com ele.
+A equipe tem 10 cobranças. Quando você acerta um ataque corpo a corpo com ele, você pode gastar até 3 de suas cargas. Para cada carga que você gasta, o alvo sofre 1d6 de dano de força extra. O cajado recupera 1d6 + 4 cargas gastas diariamente ao amanhecer. Se você gastar a última carga, jogue um d20. Com 1, o cajado se torna um bordão não mágico.</description>
+</item>

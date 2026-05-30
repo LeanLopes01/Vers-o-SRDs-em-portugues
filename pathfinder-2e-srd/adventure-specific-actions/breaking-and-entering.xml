@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="breaking-and-entering" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Intrusão e Roubalheira</name>
+  <name-en>Breaking and Entering</name-en>
+  <descricao>
+    <p>Superar , O PCs escalam as paredes, acalmam os cães de guarda, se escondem dos guardas e desbloqueiam portões. Efeito especial Se um PC conseguir quebrar e entrar com sucesso, eles podem tentar Noticiar a presença de uma chave levada por um guarda ou deixada em um local relativamente difícil de alcançar, permitindo que aquele PC tome a Ação Roubar Chaves (Steal Keys Opportunity).</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+  </traits>
+</item>

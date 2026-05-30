@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="arrow-catching-shield" source="Livro do Jogador">
+  <name>Escudo anti-flecha</name>
+  <summary>Armadura (escudo), rara (solicitação de sintonização)</summary>
+  <metadata>
+    <category>Armadura (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Armadura (escudo), rara (solicitação de sintonização)
+Você ganha um bônus de +2 na CA contra ataques à distância enquanto empunha este escudo. Este bónus é um acréscimo aos bónus normais do escudo na CA. Além disso, sempre que um atacante sofrer um ataque à distância contra um alvo a até 1,5 metro de você, você pode usar sua ocorrência para se tornar o alvo do ataque.</description>
+</item>

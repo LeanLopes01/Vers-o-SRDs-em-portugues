@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="sentinel" source="Player's Handbook">
+  <name>Sentinela</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você é um guarda vigilante.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>CON</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Quando uma criatura dentro de seu alcance faz um ataque contra um alvo que não seja você (e o alvo não solicita o ataque), você pode usar sua reação para fazer um ataque corpo-a-corpo contra o atacante.
+    
+    Quando você acerta uma criatura com um ataque de oportunidade, a velocidade de movimento da criatura é reduzida em 0 até o fim do turno atual.
+    
+    Criaturas dentro de 5 pés de você não podem se mover para fora de seu alcance sem provocar um ataque de oportunidade de você.
+  </description>
+  <benefits>
+    <benefit type="misc">Reação contra ataques em aliados</benefit>
+    <benefit type="misc">Críticos reduzem velocidade para 0</benefit>
+    <benefit type="misc">Inimigos dentro de 5 pés não podem sair</benefit>
+  </benefits>
+</feat>

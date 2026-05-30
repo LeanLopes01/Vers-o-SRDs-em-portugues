@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="zombie-snake" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Serpente Zumbi</name>
+  <name-en>Zombie Snake</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>mindless</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+    <trait>zombie</trait>
+  </traits>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-susceptible-to-mockery-critical-failure" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Vulnerável a Burla (Falha Crítica)</name>
+  <name-en>Effect: Susceptible to Mockery (Critical Failure)</name-en>
+  <descricao>
+    <p>O criado ganha um bônus de status (+1) em Strike e em jogadas de dano contra inimigos.</p>
+  </descricao>
+</item>

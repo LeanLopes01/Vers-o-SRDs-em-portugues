@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-instinctual-tinker-critical-success" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Instrutivo Artesão (Sucesso Crítico)</name>
+  <name-en>Effect: Instinctual Tinker (Critical Success)</name-en>
+  <descricao>
+    <p>A criatura ganha um bônus circunstancial de +1 em rolos de ataque.</p>
+  </descricao>
+</item>

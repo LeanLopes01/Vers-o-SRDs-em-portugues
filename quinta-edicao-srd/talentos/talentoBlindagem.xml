@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="moderately-armored" source="Player's Handbook">
+  <name>Levemente Blindado</name>
+  <prerequisite>Proficiência em armas simples</prerequisite>
+  <summary>Você ganhou proficiência com armaduras e escudos.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>DEX</attribute>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Aumentar sua Força ou Destreza em 1, até um máximo de 20.
+    
+    Você ganha proficiência com armaduras médias e com escudos.
+  </description>
+  <benefits>
+    <benefit type="attribute">+1 STR ou DEX</benefit>
+    <benefit type="misc">Proficiência com armaduras médias e escudos</benefit>
+  </benefits>
+</feat>

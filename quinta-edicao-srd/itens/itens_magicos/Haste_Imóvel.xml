@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="immovable-rod" source="Livro do Jogador">
+  <name>Pressa Imóvel</name>
+  <summary>Pressa, incomum</summary>
+  <metadata>
+    <category>Vara (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Pressa, incomum
+Esta barra plana de ferro tem um botão em uma das extremidades. Você pode usar uma ação para iniciar o botão, o que faz com que a pressa fique magicamente informado no lugar. Até que você ou outra criatura use uma ação para apertar o botão novamente, a pressa não se moverá, mesmo que esteja desafiando a gravidade. A pressa pode suportar até 8.000 libras de peso. Mais peso faz com que a pressa se desative e caia. Uma criatura pode usar uma ação para fazer um teste de Força CD 30, movendo-se a pressa fixa até 3 metros e obtendo sucesso.</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-biggest-fan" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: O Maior Fã!</name>
+  <name-en>Effect: Biggest Fan!</name-en>
+  <descricao>
+    <p>Você ganha pontos de vida temporários 1d6.</p>
+  </descricao>
+</item>

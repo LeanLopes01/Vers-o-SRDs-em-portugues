@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-clairvoyance" source="Livro do Jogador">
+  <name>Poção da Clarividência</name>
+  <summary>Poção, rara</summary>
+  <metadata>
+    <category>Potion (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Poção, rara
+Ao beber esta poção, você ganha o efeito do feitiço de clarividência. Um globo ocular balança neste líquido amarelado, mas desaparece quando a poção é aberta.</description>
+</item>

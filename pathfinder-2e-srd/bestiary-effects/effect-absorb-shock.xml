@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-absorb-shock" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Absorver Choque</name>
+  <name-en>Effect: Absorb Shock</name-en>
+  <descricao>
+    <p>O bebedor da tempestade ganha 10 HP temporários, é acelerado e aumenta a alcance de seus golpes com videira em 1,5 metros.</p>
+  </descricao>
+</item>

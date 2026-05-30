@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="organize-labor" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Orquestrar Trabalho</name>
+  <name-en>Organize Labor</name-en>
+  <descricao>
+    <p>Você passa um dia em Breachill recrutando trabalhadores para ajudar a reparar ou melhorar o Citadel Altaerein. Faça uma , , ou verificação de habilidade para Organizar Trabalho e organizar os trabalhadores, ou uma , , ou verificação para especialistas. Se usar Enganação ou Intimidação nesse teste, você ganha um bônus de circunstância +2, mas o fracasso vem com riscos adicionais, conforme detalhado abaixo. Usar Diplomacia não concede nenhum bônus ao teste, mas não vêm sem risco adicional. Quando você Organizar Trabalho, você deve especificar uma atividade de reparo ou melhoria a ser feita; após você ter sucesso em Organizar Trabalho, você deve iniciar essa atividade dentro de uma semana. Uma força de trabalhadores organizados custa 1 gp por dia, enquanto uma força de especialistas organizados custa 5 gp por dia.</p>
+    <p>Sucesso Crítico Você organiza o trabalho para a duração completa da atividade de reparo ou melhoria e o custo para pagar os trabalhadores é reduzido pela metade durante a duração.</p>
+    <p>Sucesso Você organiza o trabalho para a duração completa de uma atividade de reparo ou melhoria.</p>
+    <p>Falha Você organiza o trabalho por um dia de uma atividade de reparo ou melhorias. A menos que você usasse Diplomacia, as notícias sobre sua natureza enganadora ou intimidante se espalham e você leva uma penalidade de circunstância -1 em todos os futuros testes para Organizar Trabalho. Esse bônus aumenta com cada falha subsequente, até um máximo de -4.</p>
+    <p>Falha Crítica Você completamente fracassa em organizar o trabalho. Se você usou Enganação ou Intimidação, as notícias sobre sua inconfiabilidade ou crueldade se espalham e você não pode mais usar essa habilidade para Organizar Trabalho.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>downtime</trait>
+    <trait>linguistic</trait>
+    <trait>mental</trait>
+  </traits>
+</item>

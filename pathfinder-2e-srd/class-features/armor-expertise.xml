@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="armor-expertise" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Especialidade de Armas Brancas</name>
+  <name-en>Armor Expertise</name-en>
+  <descricao>
+    <p>Você passou tanto tempo em armaduras que sabe como fazer o melhor uso da sua proteção. Suas habilidades para armadura leve, média e pesada, bem como defesa não armada, aumentam para especialista. Você ganha os efeitos de especialização de armadura da armadura média e pesada.</p>
+  </descricao>
+  <traits>
+    <trait>champion</trait>
+    <trait>commander</trait>
+    <trait>fighter</trait>
+  </traits>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-rovagugs-destruction" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Destruição de Rovagug</name>
+  <name-en>Effect: Rovagug's Destruction</name-en>
+  <descricao>
+    <p>Concedido por Seu ataque com armas ou desarmado ganha a característica letal d12.</p>
+  </descricao>
+</item>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="dissonant-whispers" source="Player's Handbook">
+  <name>Sussurros Dissonantes</name>
+  <summary>Um feitiço de 1º nível que confunde uma criatura com sussurros.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Bard</class>
+    </classes>
+  </metadata>
+
+  <description>Sussurros mágicos confusos emanam de você para uma criatura que você consegue ver no alcance. A criatura deve fazer um teste de Sabedoria. Se falhar, sofre 3d6 de dano psíquico e usa sua reação para se afastar de você.</description>
+
+  <notes>
+    <note>Uma criatura surda fica automática imune</note>
+  </notes>
+</spell>

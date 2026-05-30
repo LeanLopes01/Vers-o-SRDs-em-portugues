@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="sarenrae-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção de Sarenrae</name>
+  <name-en>Sarenrae - Minor Boon</name-en>
+  <descricao>
+    <p>As suas mãos curativas são abençoadas com um fogo quente. Uma vez, quando você cura outra criatura, em lugar de curá-la para a quantidade normal, você cura a criatura até os pontos de vida máximos, independentemente do dano que ela tenha sofrido. Sarenrae concede essa graça geralmente em circunstâncias extremamente consequentes.</p>
+  </descricao>
+</item>

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="stirge">
+  <name>Mosca Vampírica</name>
+  <meta>Fera Miúda, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Miúdo</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>14 (armadura natural)</armor-class>
+    <hit-points>2 (1d4)</hit-points>
+    <speed>3 m, voo 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">4 (-3)</attribute>
+    <attribute name="DEX">16 (+3)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">8 (-1)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <senses>visão no escuro 18 m, Percepção Passiva 9</senses>
+    <languages>—</languages>
+    <challenge>1/8 (25 XP)</challenge>
+  </details>
+  <actions>
+    <action id="blood-drain">
+      <name>Drainagem de Sangue</name>
+      <description> Ataque Corpo a Corpo com Arma:* +5 para atingir, alcance 1,5 m, um criatura. *Acerto:* 5 (1d4 + 3) de dano perfurante, e o esterco se liga ao alvo. Enquanto ligado, o esterco não ataca. Em vez disso, no início de cada uma das suas rodadas, o alvo perde 5 (1d4 + 3) pontos de dano por causa da perda de sangue. </description>
+    </action>
+  </actions>
+</monster>

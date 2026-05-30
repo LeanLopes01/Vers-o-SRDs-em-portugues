@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-hunt-will" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Caça à Vontade</name>
+  <name-en>Effect: Hunt Will</name-en>
+  <descricao>
+    <p>O corcel ganha um bônus de circunstância de +2 em Verificação de Percepção para Buscar a presa e nas Verificações de Sobrevivência para Rastrear a presa. A primeira vez que o corcel atinge sua presa designada em uma rodada, ele causa dano de precisão adicional 1d8.</p>
+  </descricao>
+</item>

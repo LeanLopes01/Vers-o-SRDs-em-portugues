@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="hobgoblin" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Hobgoblin</name>
+  <name-en>Hobgoblin</name-en>
+  <summary>Mais altos e fortes que seus parentes gobelins, os hobogobelins são iguais em estatura e força a humanos, com ombros largos e braços longos e poderosos.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao no Escuro</vision>
+    <attribute-boosts>
+      <boost>CON</boost>
+      <boost>INT</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>SAB</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>goblin</language>
+    </languages>
+    <additional-languages count="0">
+      <language>draconic</language>
+      <language>dwarven</language>
+      <language>halfling</language>
+      <language>jotun</language>
+      <language>kholo</language>
+      <language>orcish</language>
+    </additional-languages>
+    <traits>
+      <trait>hobgoblin</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Mais altos e fortes que seus parentes gobelins, os hobogobelins são iguais em estatura e força a humanos, com ombros largos e braços longos e poderosos.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Player Core 2</publication>
+</ancestry>

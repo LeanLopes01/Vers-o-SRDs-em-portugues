@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-siphon-will" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Escoamento de Vontade</name>
+  <name-en>Effect: Siphon Will</name-en>
+  <descricao>
+    <p>A montaria ganha 20 pontos de vida temporários.</p>
+  </descricao>
+</item>

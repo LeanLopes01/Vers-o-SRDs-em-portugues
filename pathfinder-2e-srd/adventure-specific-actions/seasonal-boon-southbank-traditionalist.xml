@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="seasonal-boon-southbank-traditionalist" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício sazonal (Tradicionista da Southbank)</name>
+  <name-en>Seasonal Boon (Southbank Traditionalist)</name-en>
+  <descricao>
+    <p>Frequência: uma vez por temporada Desencadeador A reputação da parreia com o Southbank aumenta Efeito Aumentar a reputação da parreia com o Southbank em mais 2 pontos (o seu GM tem informações sobre a reputação do Willowshore).</p>
+  </descricao>
+</item>

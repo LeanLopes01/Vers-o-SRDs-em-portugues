@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bad-deal" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Acordo Ruim</name>
+  <name-en>Effect: Bad Deal</name-en>
+  <descricao>
+    <p>Você deve fazer um lance de ataque, uma jogada de salvaguarda ou verificar habilidade duas vezes e usar o resultado pior.</p>
+  </descricao>
+</item>

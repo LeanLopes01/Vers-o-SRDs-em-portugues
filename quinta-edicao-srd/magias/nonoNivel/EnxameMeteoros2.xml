@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="meteor-swarms" source="Player's Handbook">
+  <name>Enxame de Meteoros</name>
+  <summary>Um feitiço de 9º nível que cria chuva de meteoritos.</summary>
+  
+  <metadata>
+    <level>9</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>1 mile</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Meteoros explodem em uma área de 40 pés de raio. Cada criatura na área deve fazer um teste de Destreza, sofrendo 20d6 de dano ígneo ou metade se passar.</description>
+
+  <notes>
+    <note>O feitiço de dano mais alto em um alvo</note>
+  </notes>
+</spell>

@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="queda-leve" source="Player's Handbook"><name>Queda Leve</name><summary>Você toca uma criatura. Se a criatura cair durante o feitiço, ela não sofre dano da queda.</summary><metadata><level>1</level><school>Transmutação</school><classes><class>Artificer</class><class>Bard</class><class>Sorcerer</class><class>Wizard</class></classes></metadata><description>Você toca uma criatura. Se a criatura cair durante o feitiço, ela não sofre dano da queda.</description></spell>

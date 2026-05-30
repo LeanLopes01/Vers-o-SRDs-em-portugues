@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="psychic" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Psíquico</name>
+  <name-en>Psychic</name-en>
+  <summary>A mente pode perceber verdades ocultas para instrumentos afinados, abrigar mais segredos do que qualquer tratado e mover objetos e corações com maior habilidade do que qualquer alavanca. Ao explorar tanto as facetas consciente quanto inconsciente de seu próprio ser, você acordou à potência da magia psíquica, permitindo-lhe lançar feitiços não mediante incantos ou gestos, mas apenas pela força de sua vontade. Enquanto a tênue linha entre sua mente e a realidade significa que um único pensamento d</summary>
+  <metadata>
+    <hp-por-nivel>6</hp-por-nivel>
+    <key-abilities>
+    </key-abilities>
+    <saving-throws>
+      <save name="Fortitude" proficiency="treinado"/>
+      <save name="Reflexo" proficiency="treinado"/>
+      <save name="Vontade" proficiency="especialista"/>
+    </saving-throws>
+    <perception proficiency="treinado"/>
+    <armor-proficiencies>
+      <armor name="Armadura Pesada" proficiency="sem-treinamento"/>
+      <armor name="Armadura Leve" proficiency="sem-treinamento"/>
+      <armor name="Armadura Média" proficiency="sem-treinamento"/>
+      <armor name="Sem Armadura" proficiency="treinado"/>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon name="Armas Avançadas" proficiency="sem-treinamento"/>
+      <weapon name="Armas Marciais" proficiency="sem-treinamento"/>
+      <weapon name="Armas Simples" proficiency="treinado"/>
+      <weapon name="Desarmado" proficiency="treinado"/>
+    </weapon-proficiencies>
+    <trained-skills additional="3"/>
+    <spellcasting proficiency="treinado"/>
+  </metadata>
+  <descricao>
+    <p>A mente pode perceber verdades ocultas para instrumentos afinados, abrigar mais segredos do que qualquer tratado e mover objetos e corações com maior habilidade do que qualquer alavanca. Ao explorar tanto as facetas consciente quanto inconsciente de seu próprio ser, você acordou à potência da magia psíquica, permitindo-lhe lançar feitiços não mediante incantos ou gestos, mas apenas pela força de sua vontade. Enquanto a tênue linha entre sua mente e a realidade significa que um único pensamento desviado poderia ter consequências inesperadas tanto para si quanto para seus companheiros, você sabe que tudo é possível, se conseguir imaginar.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Psychic Spellcasting">
+      <name>Encantamento Psíquico</name>
+      <name-en>Psychic Spellcasting</name-en>
+    </feature>
+    <feature level="1" uuid="Psi Cantrips and Amps">
+      <name>Pós-Canhos Psíquicos e Aceleradores</name>
+      <name-en>Psi Cantrips and Amps</name-en>
+    </feature>
+    <feature level="1" uuid="Unleash Psyche">
+      <name>Desencadear Psíque</name>
+      <name-en>Unleash Psyche</name-en>
+    </feature>
+    <feature level="1" uuid="Subconscious Mind">
+      <name>Mente Subconsciente</name>
+      <name-en>Subconscious Mind</name-en>
+    </feature>
+    <feature level="1" uuid="Conscious Mind">
+      <name>Mente Consciente</name>
+      <name-en>Conscious Mind</name-en>
+    </feature>
+    <feature level="1" uuid="Spell Repertoire">
+      <name>Álbum de Feitiços</name>
+      <name-en>Spell Repertoire</name-en>
+    </feature>
+    <feature level="3" uuid="Signature Spells">
+      <name>Feitiços Signatários</name>
+      <name-en>Signature Spells</name-en>
+    </feature>
+    <feature level="5" uuid="Clarity of Focus">
+      <name>Clarividência de Foco</name>
+      <name-en>Clarity of Focus</name-en>
+    </feature>
+    <feature level="5" uuid="Precognitive Reflexes">
+      <name>Reflexos Precognitivos</name>
+      <name-en>Precognitive Reflexes</name-en>
+    </feature>
+    <feature level="7" uuid="Expert Spellcaster">
+      <name>Feitiçar Especializado</name>
+      <name-en>Expert Spellcaster</name-en>
+    </feature>
+    <feature level="9" uuid="Fortitude Expertise">
+      <name>Habilidade: Resistência (Fortitude) como Especialização</name>
+      <name-en>Fortitude Expertise</name-en>
+    </feature>
+    <feature level="11" uuid="Weapon Expertise">
+      <name>Especialização de Arma</name>
+      <name-en>Weapon Expertise</name-en>
+    </feature>
+    <feature level="11" uuid="Extrasensory Perception">
+      <name>Percepção Extrasensorial</name>
+      <name-en>Extrasensory Perception</name-en>
+    </feature>
+    <feature level="11" uuid="Walls of Will">
+      <name>Muros da Vontade</name>
+      <name-en>Walls of Will</name-en>
+    </feature>
+    <feature level="13" uuid="Personal Barrier">
+      <name>Barreira Pessoal</name>
+      <name-en>Personal Barrier</name-en>
+    </feature>
+    <feature level="13" uuid="Psychic Weapon Specialization">
+      <name>Especialização na Arma Psíquica</name>
+      <name-en>Psychic Weapon Specialization</name-en>
+    </feature>
+    <feature level="15" uuid="Master Spellcaster">
+      <name>Mestre Feiticeiro das Mentais</name>
+      <name-en>Master Spellcaster</name-en>
+    </feature>
+    <feature level="17" uuid="Fortress of Will">
+      <name>Cidadela da Vontade</name>
+      <name-en>Fortress of Will</name-en>
+    </feature>
+    <feature level="19" uuid="Infinite Mind">
+      <name>Mente Infinita</name>
+      <name-en>Infinite Mind</name-en>
+    </feature>
+    <feature level="19" uuid="Legendary Spellcaster">
+      <name>Casta Mítica de Feiticeiro</name>
+      <name-en>Legendary Spellcaster</name-en>
+    </feature>
+  </features>
+  <feat-levels>
+    <feat-type type="ancestry" levels="1,5,9,13,17"/>
+    <feat-type type="class" levels="2,4,6,8,10,12,14,16,18,20"/>
+    <feat-type type="general" levels="3,7,11,15,19"/>
+    <feat-type type="skill" levels="2,4,6,8,10,12,14,16,18,20"/>
+  </feat-levels>
+  <skill-increase-levels>3,5,7,9,11,13,15,17,19</skill-increase-levels>
+  <publication>Pathfinder Dark Archive (Remastered)</publication>
+</class>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-uncanny-tinker" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Mestre Inquietante Mecânico</name>
+  <name-en>Effect: Uncanny Tinker</name-en>
+  <descricao>
+    <p>O criatura ganha um bônus de circunstância de +1 em jogadas de ataque.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="advanced-vials-toxicologist" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Vasilhas Avançadas (Tóxicologista)</name>
+  <name-en>Advanced Vials (Toxicologist)</name-en>
+  <descricao>
+    <p>Quando você causa dano em um criatura com uma ampulheta versátil que você usou como veneno de lesão, a criatura leva danos por envenenamento persistente igual ao dano de explosão da ampulheta, além dos danos iniciais.</p>
+  </descricao>
+</item>

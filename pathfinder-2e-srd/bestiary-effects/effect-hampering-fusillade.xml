@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-hampering-fusillade" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fusilada de Inibição</name>
+  <name-en>Effect: Hampering Fusillade</name-en>
+  <descricao>
+    <p>Você sofre uma penalidade de -10 metros ao seu Deslocamento.</p>
+  </descricao>
+</item>

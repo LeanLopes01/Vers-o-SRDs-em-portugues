@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="eldritch-blast" source="Player's Handbook">
+  <name>Rajada Mística</name>
+  <summary>Um truque que lança um raio mágico contra um alvo.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>120 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Warlock</class>
+    </classes>
+  </metadata>
+
+  <description>Um raio de energia mágica surge de sua mão em um alvo que você consegue ver no alcance. O alvo deve fazer um teste de Destreza. Se falhar, ele recebe 1d10 de dano de força. Se passar, recebe metade do dano.</description>
+
+  <notes>
+    <note>O dano aumenta para 2d10 no 5º nível, 3d10 no 11º e 4d10 no 17º</note>
+    <note>Você pode lançar múltiplos raios em uma ação em níveis mais altos</note>
+  </notes>
+</spell>

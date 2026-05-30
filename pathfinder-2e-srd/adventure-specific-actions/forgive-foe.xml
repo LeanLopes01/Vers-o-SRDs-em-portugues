@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="forgive-foe" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Perdoa Inimigo</name>
+  <name-en>Forgive Foe</name-en>
+  <descricao>
+    <p>Você tenta forçar um inimigo a confrontar sua culpa e encarar sua vergonha por suas ações. Ao fazê-lo, tente either uma verificação ou outra verificação conforme indicado na entrada Vergonha do criatura; o DC é a Will DC da criatura.</p>
+    <p>Sucesso crítico: Suas palavras atingem o alvo e permitem que a criatura escape de sua servidão à Casa no Limiar do Tempo. As consequências específicas disso são listadas na entrada Vergonha da criatura.</p>
+    <p>Sucesso: Suas palavras dão ao inimigo uma pausa. Ele sofre em -2 status pena em todas as ataques, DCs de efeito e sua Will DC contra tentativas adicionais Forgive Foe até o fim do seu próximo turno.</p>
+    <p>Falha crítica: Sua tentativa falha de forma tão dramática que você acaba alimentando a raiva da criatura e efetivamente cegando-a para sua vergonha e culpa. Por um período de 24 horas, ela não sofre mais as consequências da vergonha quando ataca você e você já não pode tentar Forgive Foe contra ela.</p>
+  </descricao>
+  <traits>
+    <trait>auditory</trait>
+    <trait>concentrate</trait>
+    <trait>linguistic</trait>
+    <trait>mental</trait>
+  </traits>
+</item>

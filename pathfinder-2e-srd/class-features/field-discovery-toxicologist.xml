@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="field-discovery-toxicologist" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Field Discovery (Toxicologist)</name>
+  <name-en>Field Discovery (Toxicologist)</name-en>
+  <descricao>
+    <p>You have handled enough poisons to become inured to their effects. You gain poison resistance equal to half your level.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

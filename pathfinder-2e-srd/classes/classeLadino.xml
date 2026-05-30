@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='utf-8'?>
+<class id="rogue" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Ladino</name>
+  <name-en>Rogue</name-en>
+  <summary>Você é habilidoso e oportunista. Com seus talentos aguçados e reações rápidas, você aproveita os tropeços dos oponentes e ataca onde mais dói. Você joga um jogo arriscado, buscando emoções fortes e testando suas habilidades, e provavelmente não se importa com leis que possam vir em seu caminho. Embora a jornada de cada ladrão seja única e cheia de perigos, uma coisa é compartilhada por todos: o espectro amplo e profundo de suas habilidades.</summary>
+
+  <metadata>
+    <hp-por-nivel>8</hp-por-nivel>
+    <key-abilities>
+      <ability>DES</ability>
+    </key-abilities>
+    <saving-throws>
+      <save name='Fortitude' proficiency='treinado' />
+      <save name='Reflexo' proficiency='especialista' />
+      <save name='Vontade' proficiency='especialista' />
+    </saving-throws>
+    <perception proficiency='especialista' />
+    <armor-proficiencies>
+      <armor name='Armadura Pesada' proficiency='sem-treinamento' />
+      <armor name='Armadura Leve' proficiency='treinado' />
+      <armor name='Armadura Média' proficiency='sem-treinamento' />
+      <armor name='Sem Armadura' proficiency='treinado' />
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon name='Armas Avançadas' proficiency='sem-treinamento' />
+      <weapon name='Armas Marciais' proficiency='treinado' />
+      <weapon name='Armas Simples' proficiency='treinado' />
+      <weapon name='Desarmado' proficiency='treinado' />
+    </weapon-proficiencies>
+    <trained-skills additional='7' />
+  </metadata>
+
+  <descricao>
+    <p>Você é habilidoso e oportunista. Com seus talentos aguçados e reações rápidas, você aproveita os tropeços dos oponentes e ataca onde mais dói. Você joga um jogo arriscado, buscando emoções fortes e testando suas habilidades, e provavelmente não se importa com leis que possam vir em seu caminho. Embora a jornada de cada ladrão seja única e cheia de perigos, uma coisa é compartilhada por todos: o espectro amplo e profundo de suas habilidades.</p>
+    <p>(Ladrão)</p>
+  </descricao>
+
+  <features>
+    <feature level='1' uuid='Rogue's Racket'>
+      <name>Armadilha de Ladrão</name>
+      <name-en>Rogue's Racket</name-en>
+    </feature>
+    <feature level='1' uuid='Sneak Attack'>
+      <name>Ataque Furtivo</name>
+      <name-en>Sneak Attack</name-en>
+    </feature>
+    <feature level='1' uuid='Surprise Attack'>
+      <name>Ataque Surpresa</name>
+      <name-en>Surprise Attack</name-en>
+    </feature>
+    <feature level='3' uuid='Deny Advantage'>
+      <name>Negar Benefício Advantajoso</name>
+      <name-en>Deny Advantage</name-en>
+    </feature>
+    <feature level='5' uuid='Weapon Tricks'>
+      <name>Truques com Armas</name>
+      <name-en>Weapon Tricks</name-en>
+    </feature>
+    <feature level='7' uuid='Weapon Specialization'>
+      <name>Especialização Arma</name>
+      <name-en>Weapon Specialization</name-en>
+    </feature>
+    <feature level='7' uuid='Perception Mastery'>
+      <name>Mestria da Percepção</name>
+      <name-en>Perception Mastery</name-en>
+    </feature>
+    <feature level='7' uuid='Evasive Reflexes'>
+      <name>Reflexos Elusivos</name>
+      <name-en>Evasive Reflexes</name-en>
+    </feature>
+    <feature level='9' uuid='Rogue Resilience'>
+      <name>Resistência Furtiva</name>
+      <name-en>Rogue Resilience</name-en>
+    </feature>
+    <feature level='9' uuid='Debilitating Strike'>
+      <name>Golpes Debilitantes</name>
+      <name-en>Debilitating Strikes</name-en>
+    </feature>
+    <feature level='11' uuid='Rogue Expertise'>
+      <name>Espera!
+
+Não há texto para ser traduzido.
+
+Você deseja que eu crie um exemplo?</name>
+      <name-en>Rogue Expertise</name-en>
+    </feature>
+    <feature level='13' uuid='Master Tricks'>
+      <name>Truques Mestres</name>
+      <name-en>Master Tricks</name-en>
+    </feature>
+    <feature level='13' uuid='Light Armor Expertise'>
+      <name>Especialista em Armadura Leve</name>
+      <name-en>Light Armor Expertise</name-en>
+    </feature>
+    <feature level='13' uuid='Greater Rogue Reflexes'>
+      <name>Reflexos de Ladrão Destemido</name>
+      <name-en>Greater Rogue Reflexes</name-en>
+    </feature>
+    <feature level='13' uuid='Perception Legend'>
+      <name>Avaliação</name>
+      <name-en>Perception Legend</name-en>
+    </feature>
+    <feature level='15' uuid='Greater Weapon Specialization'>
+      <name>Especialização Maior na Arma</name>
+      <name-en>Greater Weapon Specialization</name-en>
+    </feature>
+    <feature level='15' uuid='Double Debilitation'>
+      <name>Dobro Desabilitado</name>
+      <name-en>Double Debilitation</name-en>
+    </feature>
+    <feature level='17' uuid='Agile Mind'>
+      <name>Mente Agilizada</name>
+      <name-en>Agile Mind</name-en>
+    </feature>
+    <feature level='19' uuid='Light Armor Mastery'>
+      <name>Mestria de Armadura Leve</name>
+      <name-en>Light Armor Mastery</name-en>
+    </feature>
+    <feature level='19' uuid='Master Strike'>
+      <name>Ataque Mestre</name>
+      <name-en>Master Strike</name-en>
+    </feature>
+  </features>
+
+  <feat-levels>
+    <feat-type type='ancestry' levels='1,5,9,13,17' />
+    <feat-type type='class' levels='1,2,4,6,8,10,12,14,16,18,20' />
+    <feat-type type='general' levels='3,7,11,15,19' />
+    <feat-type type='skill' levels='1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20' />
+  </feat-levels>
+
+  <skill-increase-levels>2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20</skill-increase-levels>
+
+  <publication>Pathfinder Player Core</publication>
+</class>

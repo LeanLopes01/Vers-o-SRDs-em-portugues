@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-torags-repairs" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Reparo de Torag</name>
+  <name-en>Effect: Torag's Repairs</name-en>
+  <descricao>
+    <p>Concedido por A dureza do item é dobrada.</p>
+  </descricao>
+</item>

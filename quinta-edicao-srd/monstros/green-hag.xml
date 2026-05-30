@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="green-hag">
+  <name>Vidente Verde</name>
+  <meta>Fada Média, Neutro e Mau</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>82 (11d8 + 33)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">13 (+1)</attribute>
+    <attribute name="WIS">14 (+2)</attribute>
+    <attribute name="CHA">14 (+2)</attribute>
+  </attributes>
+  <details>
+    <skills>Arcanismo +3, Enganação +4, Percepção +4, Furtividade +3</skills>
+    <senses>visão no escuro 18 m, Percepção Passiva 14</senses>
+    <languages>Comum, Dracônico, Silvestre</languages>
+    <challenge>3 (700 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="amphibious">
+      <name>Anfíbio</name>
+      <description> A bruxa pode respirar ar e água. </description>
+    </trait>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> A habilidade nativa da feiticeira para lançar feitiços é Carisma (DC de resistência ao feitiço 12). Ela pode lançar os seguintes feitiços de forma inata, sem componentes materiais:
+
+```
+* Ataque Corpo a Corpo com Arma: +9 para atingir, alcance 3 m, um alvo. Acerto: 12 (2d6 + 5) de dano de concussão.
+* Ataque de Fogo: +9 para atingir, alcance 10 ft., um alvo. Acerto: 13 (1d8 + 5) de dano de fogo.
+``` </description>
+    </trait>
+    <trait id="mimicry">
+      <name>Mimetismo</name>
+      <description> O texto fornecido é incompleto, mas vou traduzir o que foi fornecido:
+
+The hag can mimic animal sounds and humanoid voices. A creature that hears the sounds can tell they are imitations with a successful DC 14 Wisdom (Insight) check.
+
+Tradução:
+A bruxa pode imitar sons de animais e vozes humanóides. Um criatura que ouve os sons pode determinar que são imitações com um teste bem-sucedido em DC 14 Sabedoria (Percepção). </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (2d8 + 4) de dano cortante. </description>
+    </action>
+    <action id="illusory-appearance">
+      <name>Aparência Ilusória</name>
+      <description> A bruxa cobre-se e qualquer coisa que ela esteja usando ou carregando com uma ilusão mágica que faz com que ela pareça outra criatura do seu tamanho geral e forma humana. A ilusão termina se a bruxa tomar uma ação de bônus para encerrá-la ou se ela morrer. </description>
+    </action>
+    <action id="invisible-passage">
+      <name>Passagem Invisível</name>
+      <description> A hag se torna mágicamente invisível até que ela ataque ou lance um feitiço, ou até que a concentração dela termine (como se estivesse concentrando em um feitiço). Enquanto estiver invisível, ela não deixa nenhuma evidência física da sua passagem, então ela pode ser rastreada apenas por magia. Qualquer equipamento que ela use ou carregue fica invisível com ela. </description>
+    </action>
+  </actions>
+</monster>

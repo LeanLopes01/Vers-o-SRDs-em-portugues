@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="flying-sword">
+  <name>Espada Voadora</name>
+  <meta>Constructo Pequeno, imparcial</meta>
+  <categories>
+    <category>Pequeno</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>17 (5d6)</hit-points>
+    <speed>0 m, voo 15 m (flutuar)</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">12 (+1)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">5 (-3)</attribute>
+    <attribute name="CHA">1 (-5)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +4</saving-throws>
+    <damage-immunities>veneno, psíquico</damage-immunities>
+    <condition-immunities>cego, enfeitiçado, surdo, assustado, paralisado, petrificado, envenenado</condition-immunities>
+    <senses>percepção cega 18 m (blind beyond this radius), Percepção Passiva 7</senses>
+    <languages>—</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="antimagic-susceptibility">
+      <name>Susceptibilidade à Anti-magia</name>
+      <description> A espada fica incapacitada enquanto estiver na área de um campo de antimágica. Se alvejada por *dispel magia*, a espada deve ter sucesso em uma jogada de resistência de Constituição contra o DC de resistência ao feitiço do lançador ou cair inconsciente por 1 minuto. </description>
+    </trait>
+    <trait id="false-appearance">
+      <name>Aparência Falsa</name>
+      <description> Enquanto o espada permanece imóvel e não está voando, ela é indistinguível de uma espada normal. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="longsword">
+      <name>Espada Longa</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (1d8 + 1) de dano cortante. </description>
+    </action>
+  </actions>
+</monster>

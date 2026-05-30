@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="approach-duneshadow" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Aproximar-se de Duneshadow</name>
+  <name-en>Approach Duneshadow</name-en>
+  <descricao>
+    <p>Logo que os PCs rastreiam Duneshadow, eles começam a avistá-lo intermitentemente em colinas distantes, ouvir seus berros de chamada, ou sentir outros sinais que indicam sua presença próxima. O camelo é notavelmente astucioso e furtivo, conseguindo explorar as ondulações térmicas para ocultar seus movimentos, prever os próximos passos dos caçadores e fazer uso excepcional do terreno. Enquanto isso, seu caminho leva os PCs cada vez mais fundo nas encostas das Montanhas Bélicas. Tentar se aproximar de Duneshadow é uma atividade lenta e deliberada que leva 1 hora para realizar, durante a qual cada PC tenta fazer um teste de habilidade escolhido entre as seguintes opções: (para se aproximar rapidamente por meio de um atalho), (para enganar Duneshadow em evadir a perseguição na direção errada), (para manter Duneshadow calmo e parecer não ameaçador), (para intrigá-lo com música acalmante) ou (para se aproximar sem ser detectado). As habilidades de investigação podem substituir qualquer uma dessas habilidades, reduzindo o DC em 2. Para alcançar Duneshadow, a turma deve conseguir se aproximar quatro vezes com sucesso. Sucessos críticos contam como dois sucessos e fracassos críticos anulam um sucesso. Se isso diminui para dois ou menos, Duneshadow foge e os PCs precisam caçar o seu local novamente.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>exploration</trait>
+    <trait>move</trait>
+  </traits>
+</item>

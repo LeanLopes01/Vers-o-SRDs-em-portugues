@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="holy-water-flask" source="Livro do Jogador">
+  <name>Água benta (frasco)</name>
+  <summary>Com uma ação, você pode espirrar o conteúdo deste frasco em uma criatura a até 1,5 metros de você ou jogá-lo até 6 metros, quebrando-o com o impacto. Em ambos os casos, faz um ataque à distância contra uma criatura alvo, tratando a água benta como uma arma improvisada.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>1</weight>
+    <cost>25 gp</cost>
+  </metadata>
+  <description>Com uma ação, você pode espirrar o conteúdo deste frasco em uma criatura a até 1,5 metros de você ou jogá-lo até 6 metros, quebrando-o com o impacto. Em ambos os casos, faz um ataque à distância contra uma criatura alvo, tratando a água benta como uma arma improvisada.
+Se o alvo de um demônio ou morto-vivo, sofre 2d6 de dano radiante.
+Um clérigo ou paladino pode criar água benta realizando um ritual especial.
+O ritual leva 1 hora para ser realizado, usa 25 po de prata em pó e exige que o conjurador gaste um espaço de magia de 1º nível.</description>
+</item>

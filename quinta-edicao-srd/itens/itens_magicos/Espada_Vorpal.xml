@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="vorpal-sword" source="Livro do Jogador">
+  <name>Espada Vorpal</name>
+  <summary>Arma (qualquer espada que cause dano cortante), lendária (requer sintonização)</summary>
+  <metadata>
+    <category>Weapon (Item Mágico)</category>
+    <rarity>Legendary</rarity>
+  </metadata>
+  <description>Arma (qualquer espada que cause dano cortante), lendária (requer sintonização)
+Você ganha um bônus de +3 nas jogadas de ataque e dano feitas com esta arma mágica. Além disso, a arma ignora a resistência a danos cortantes.
+Quando você ataca uma criatura que tem pelo menos uma cabeça com esta arma e obtém um 20 na jogada de ataque, você corta uma das cabeças da criatura. A criatura morre se não conseguir sobreviver sem a cabeça perdida. Uma criatura é imune a este efeito se for imune a dano cortante, não tiver ou precisar de uma cabeça, tiver ações lendárias ou se o Mestre decidir que a criatura é grande demais para ter sua cabeça cortada com esta arma. Em vez disso, tal criatura sofre 6d8 de dano cortante extra pelo golpe.</description>
+</item>

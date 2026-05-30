@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="erastil-major-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bônus Maior de Erastil</name>
+  <name-en>Erastil - Major Boon</name-en>
+  <descricao>
+    <p>Você se torna um amigo da terra. Você pode lançar como um feitiço divino inato. Quando você está em um ambiente natural saudável, a terra sustenta você sem necessidade de comida ou bebida. Você pode lançar o ritual sem nenhuma castadora secundária ou verificações secundárias.</p>
+  </descricao>
+</item>

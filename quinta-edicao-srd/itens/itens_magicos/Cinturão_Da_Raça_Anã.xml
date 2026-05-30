@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="belt-of-dwarvenkind" source="Livro do Jogador">
+  <name>Cinturão da Raça Anã</name>
+  <summary>Itens maravilhosos, raros (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Itens maravilhosos, raros (requer sintonização)
+Ao usar este cinto, você ganha os seguintes benefícios:
+Seu valor de Constituição aumenta em 2, até um máximo de 20.
+Você tem vantagem em testes de Carisma (Persuasão) feitos para interagir com Anões.
+Além disso, enquanto estiver sintonizado com o cinto, você tem 50% de chance todos os dias, ao amanhecer, de deixar crescer uma barba cheia, se for capaz de deixar crescer uma, ou uma barba visivelmente mais espessa, se já tiver uma.
+Se você não for um anão, você ganha os seguintes benefícios adicionais ao usar o cinto:
+Você tem vantagem em testes de resistência contra veneno e tem resistência contra dano de veneno.
+Você pode falar, ler e escrever em anão.</description>
+</item>

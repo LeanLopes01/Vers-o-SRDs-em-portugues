@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="spell-scroll-9th" source="Livro do Jogador">
+  <name>Pergaminho de Feitiço (9º)</name>
+  <summary>Pergaminho, lendário</summary>
+  <metadata>
+    <category>Scroll (Item Mágico)</category>
+    <rarity>Legendary</rarity>
+  </metadata>
+  <description>Pergaminho, lendário
+Um pergaminho de feitiço contém as palavras de um único feitiço, escritas em uma cifra mística. Se a magia estiver na lista de magias da sua classe, você poderá ler o pergaminho e lançar sua magia sem fornecer quaisquer componentes materiais. Caso contrário, o pergaminho será ininteligível. Lançar o feitiço lendo o pergaminho requer o tempo normal de lançamento do feitiço. Depois que o feitiço é lançado, as palavras no pergaminho desaparecem e ele se transforma em pó. Se a conjuração for ininterrupta, o pergaminho não será perdido.
+Se a magia estiver na lista de magias da sua classe, mas for de um nível mais alto do que você normalmente pode conjurar, você deve fazer um teste de habilidade usando sua habilidade de conjuração para determinar se você a conjurou com sucesso. A CD é igual a 10 + o nível da magia. Se falhar no teste, a magia desaparece do pergaminho sem nenhum outro efeito.
+Este pergaminho contém um feitiço de 9º nível. O teste de resistência do feitiço é 19 e o bônus de ataque é +11.
+Uma magia de mago em um pergaminho de magia pode ser copiada da mesma forma que as magias em grimórios podem ser copiadas. Quando uma magia é copiada de um pergaminho de magia, o copiador deve ter sucesso em um teste de Inteligência (Arcano) com CD igual a 19. Se o teste for bem sucedido, a magia foi copiada com sucesso. Quer o teste seja bem sucedido ou falhe, o pergaminho mágico é destruído.</description>
+</item>

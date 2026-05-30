@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="cube-of-force" source="Livro do Jogador">
+  <name>Cubo de Força</name>
+  <summary>Item maravilhoso, raro (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro (solicite sintonização)
+Este cubo tem cerca de uma polegada de diâmetro. Cada rosto possui uma marcação distinta que pode ser pressionada. O cubo começa com 36 cargas e recupera 1d20 cargas gastas diariamente ao amanhecer.
+Você pode usar uma ação para iniciar uma das faces do cubo, gastando um número de cargas com base na face escolhida, conforme mostrado na tabela Cubo de Faces de Força. Cada rosto tem um efeito diferente. Se o cubo não tiver cargas suficientes, nada acontece. Caso contrário, uma barreira de força invisível surge, formando um cubo de 4,5 metros de lado. A barreira é focada em você, se mova com você e dura 1 minuto, até que você use uma ação para pressionar a sexta face do cubo ou o cubo fique sem carga. Você pode alterar o efeito da barreira pressionando uma face diferente do cubo e gastando o número necessário de cargas, reiniciando a duração.
+Se o seu movimento fizer com que a barreira entre em contato com um objeto sólido que não possa passar pelo cubo, você não poderá se aproximar desse objeto enquanto a barreira permanecer.
+Cubo de Faces de Força
+| Cara | Encargos | Efeito |
+|---|---|---|
+| 1 | 1 | Gases, vento e neblina não conseguem passar pela barreira.
+| 2 | 2 | Uma matéria inanimada não consegue passar pela barreira. Paredes, pisos e tetos podem passar a seus títulos.
+| 3 | 3 | A matéria viva não pode passar pela barreira.
+| 4 | 4 | Os efeitos do feitiço não podem passar pela barreira.
+| 5 | 5 | Nada pode passar pela barreira. Paredes, pisos e tetos podem passar a seus títulos.
+| 6 | 0 | A barreira está desativada.
+O cubo carrega perde quando a barreira é alvo de certos feitiços ou entra em contato com certos efeitos de feitiços ou itens mágicos, conforme mostrado na tabela abaixo.
+| Feito ou Item | Cobranças Perdidas |
+|---|---|
+| Desintegrar | 1d12 |
+| Chifre de explosão | 1d10 |
+| Passagem | 1d6 |
+| Pulverizador prismático | 1d20 |
+| Parede de fogo | 1d4 |</description>
+</item>

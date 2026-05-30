@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<background id="criminal" source="Player's Handbook">
+  <name>Criminoso</name>
+  <summary>Você passou anos no mundo do crime organizado. Você conhece as ruas, os contatos e os métodos para obter o que deseja.</summary>
+
+  <metadata>
+    <skill-proficiencies>
+      <skill>Deception</skill>
+      <skill>Stealth</skill>
+    </skill-proficiencies>
+    <tool-proficiencies>
+      <tool>Thieves' tools</tool>
+    </tool-proficiencies>
+    <languages>
+      <language>Thieves' cant</language>
+    </languages>
+    <starting-wealth>15 gp</starting-wealth>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <equipment>
+    <choice text="Uma cicatriz ou tatuagem que marca sua lealdade ao crime">
+      <option id="Cicatriz">Uma cicatriz</option>
+      <option id="Tatuagem Que Marca Sua Lealdade Ao Crime">Tatuagem que marca sua lealdade ao crime</option>
+    </choice>
+    <fixed>
+      <item>Ferramentas de ladrão</item>
+      <item>Uma capa escura</item>
+      <item>Uma muda de roupas comuns</item>
+      <item id="Ouro">15</item>
+    </fixed>
+  </equipment>
+
+  <feature id="criminal-contact">
+    <name>Contato Criminoso</name>
+    <description>
+      Você tem uma rede criminosa estabelecida. Você pode se comunicar com contatos para obter informações sobre a cidade, encontrar trabalho ilegal ou desaparecer quando necessário. Seus contatos podem oferecer abrigo seguro e conexões para outras atividades criminosas.
+    </description>
+  </feature>
+
+  <personality>
+    <traits>
+      <option>Sou sempre alerta, procurando por uma saída.</option>
+      <option>Sou rápido para tirar uma lição de meus erros, especialmente se vierem com dor.</option>
+      <option>Confio em minha rua, não em palavras bonitas ou promessas fáceis.</option>
+      <option>Sou leal aos meus companheiros criminosos e os protejo.</option>
+      <option>Sou arrogante com minha capacidade de me sair bem em qualquer situação.</option>
+      <option>Tenho um senso de humor escuro que confunde a maioria das pessoas.</option>
+    </traits>
+
+    <ideals>
+      <option>Honra. Mantenho minha palavra com meus cúmplices acima de tudo. (Leal)</option>
+      <option>Liberdade. Aprendi cedo que liberdade é mais valiosa que riqueza. (Caótico)</option>
+      <option>Ganância. Devo enriquecer o máximo possível. (Mal)</option>
+      <option>Povo. Roubo dos ricos para escapar da pobreza. (Bom)</option>
+      <option>Poder. No crime, o poder é tudo o que importa. (Qualquer)</option>
+      <option>Redenção. Espero deixar o crime e me tornar uma pessoa melhor. (Bom)</option>
+    </ideals>
+
+    <bonds>
+      <option>Estou em dívida com um capo criminal que me salvou da morte.</option>
+      <option>Protejo alguém de meu passado criminoso; sua segurança é minha obsessão.</option>
+      <option>Cometi um crime terrível que me assombra; devo compensar.</option>
+      <option>Sou motivado por vingança contra aquele que traiu minha gang.</option>
+      <option>Cometi um roubo memorável que ainda é falado nas ruas.</option>
+      <option>Um mentor criminoso me mostrou como ser o melhor; honro seu legado.</option>
+    </bonds>
+
+    <flaws>
+      <option>Quando assustado, reajo com violência, às vezes sem pensar.</option>
+      <option>Sou desconfiado e sempre presumo as piores intenções das pessoas.</option>
+      <option>Sou viciado em adrenalina e risco; não consigo viver sem eles.</option>
+      <option>Tenho um alvo nas costas; alguém importante me quer morto.</option>
+      <option>Sou ungrateful e nunca reconheço ajuda ou favores.</option>
+      <option>Não consigo lidar com traição; se alguém me trair, buscarei vingança.</option>
+    </flaws>
+  </personality>
+
+  <notes>
+    O criminoso tem uma rede de contatos e habilidades bem desenvolvidas no submundo. Seus laços podem trazer complicações para o grupo.
+  </notes>
+</background>

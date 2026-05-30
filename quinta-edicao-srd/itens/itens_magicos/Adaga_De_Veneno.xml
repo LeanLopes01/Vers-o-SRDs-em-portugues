@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="dagger-of-venom" source="Livro do Jogador">
+  <name>Adaga de Veneno</name>
+  <summary>Arma (adaga), rara</summary>
+  <metadata>
+    <category>Weapon (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Arma (adaga), rara
+Você ganha um bônus de +1 nas jogadas de ataque e dano feitas com esta arma mágica.
+Você pode usar uma ação para fazer com que um veneno preto e espesso cubra a lâmina. O veneno permanece por 1 minuto ou até que um ataque com esta arma atinja uma criatura. Aquela criatura deve ser bem sucedida em um teste de resistência de Constituição CD 15 ou sofrerá 2d10 de dano de veneno e ficará envenenada por 1 minuto. A adaga não poderá ser usada desta forma novamente até o próximo amanhecer.</description>
+</item>

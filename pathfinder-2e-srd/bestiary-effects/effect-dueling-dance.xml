@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-dueling-dance" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Dança de Duelistas</name>
+  <name-en>Effect: Dueling Dance</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância (+2) para sua CA.</p>
+  </descricao>
+</item>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language id="giant" source="Player's Handbook">
+  <name>Gigante</name>
+  <summary>A língua dos gigantes, caracterizada por palavras grandes e pesadas.</summary>
+  
+  <metadata>
+    <type>Standard</type>
+    <speakers>Gigantes</speakers>
+    <script>Giant</script>
+    <origin>Gigante</origin>
+  </metadata>
+
+  <description>Gigante é a língua dos gigantes, conhecida por palavras longas e imposição verbal. Alguns os conhecedores de Gigante também entendem algumas palavras do Titã.</description>
+
+  <cultural-notes>
+    <note>Linguagem de nações grandes e poderosas</note>
+    <note>Incorpora conhecimento clássico de construção</note>
+    <note>Similares ao Titã, a linguagem das divindades</note>
+  </cultural-notes>
+
+  <sample-words>
+    <word translation="Grande">Big</word>
+    <word translation="Força">Strength</word>
+    <word translation="Raiva">Rage</word>
+    <word translation="Trono">Throne</word>
+  </sample-words>
+</language>

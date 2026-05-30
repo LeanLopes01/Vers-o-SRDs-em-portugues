@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="slow" source="Player's Handbook">
+  <name>Lentidão</name>
+  <summary>Um feitiço de 3º nível que reduz a velocidade de uma criatura.</summary>
+  
+  <metadata>
+    <level>3</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>120 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a drop of molasses)</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma criatura que você consegua ver no alcance deve fazer um teste de Sabedoria. Se falhar, sua velocidade é reduzida à metade e CA diminui em 2 até que o feitiço termine.</description>
+
+  <notes>
+    <note>Requer concentração até 1 minuto</note>
+  </notes>
+</spell>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="irori-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bônus de Irori</name>
+  <name-en>Irori - Minor Boon</name-en>
+  <descricao>
+    <p>Irori concede-lhe grande insighto e conhecimento. Uma vez, quando você rolar um falha em um teste para , ele obtém sucesso crítico em vez disso. Além disso, o teste perde a característica secreta, então você sabe com certeza que o resultado foi um sucesso crítico. Irori geralmente concede essa benção em um teste extremamente importante para Recolher Conhecimento.</p>
+  </descricao>
+</item>

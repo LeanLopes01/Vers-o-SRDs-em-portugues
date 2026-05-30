@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="pharasma-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção de Pharasma - Modesta</name>
+  <name-en>Pharasma - Moderate Boon</name-en>
+  <descricao>
+    <p>Ganhe uma maior mestria sobre as energias da vida e da morte. Suas Ações de Ataque causam 1 dano vital aos mortos-vivos. Seus feitiços que causam dano vital aos mortos-vivos ganham um bônus de status +1 no dano por grau do feitiço, e seus feitiços que curam os vivos ganham um bônus de status +1 nos Pontos de Vida restaurados por grau do feitiço.</p>
+  </descricao>
+</item>

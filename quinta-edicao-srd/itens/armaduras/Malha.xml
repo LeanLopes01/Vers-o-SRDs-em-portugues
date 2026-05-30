@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="chain-shirt" source="Livro do Jogador">
+  <name>Armadura de Malha</name>
+  <summary>Armadura média feita de anéis metálicos ligados entre si.</summary>
+  
+  <metadata>
+    <category>armadura</category>
+    <subcategory>Armadura Média</subcategory>
+    <weight>20</weight>
+    <cost>50 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <armor>
+    <armor-class>13</armor-class>
+    <armor-class-formula>13 + DEX modifier (máx +2)</armor-class-formula>
+    <dex-bonus>true</dex-bonus>
+    <dex-max>2</dex-max>
+    <strength-requirement>None</strength-requirement>
+    <stealth-disadvantage>false</stealth-disadvantage>
+    <armor-type>Medium</armor-type>
+  </armor>
+
+  <description>Anéis metálicos entrelaçados que oferecem proteção média, mantendo certa mobilidade.</description>
+</item>

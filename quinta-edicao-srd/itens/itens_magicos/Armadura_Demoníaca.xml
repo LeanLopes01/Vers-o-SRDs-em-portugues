@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="demon-armor" source="Livro do Jogador">
+  <name>Armadura Demoníaca</name>
+  <summary>Armadura (placa), muito rara (requer sintonização)</summary>
+  <metadata>
+    <category>Armadura (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Armadura (placa), muito rara (requer sintonização)
+Enquanto estiver usando esta armadura, você ganha um bônus de +1 na CA e pode entender e falar com Abissal. Além disso, as manoplas com garras da armadura transformam ataques desarmados com as mãos em armas mágicas que causam dano cortante, com um bônus de +1 nas jogadas de ataque e de dano e um dado de dano de 1d8.
+***Maldição.*** Depois de vestir esta armadura amaldiçoada, você não poderá retirá-la, a menos que seja alvo do feitiço removedor de maldição ou magia semelhante. Enquanto estiver usando uma armadura, você terá manobras de ataque contra demônios e testes de resistência contra suas magias e habilidades especiais.</description>
+</item>

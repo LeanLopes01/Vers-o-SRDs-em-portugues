@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="crown-of-madness" source="Player's Handbook">
+  <name>Coroa da Loucura</name>
+  <summary>Um feitiço de 2º nível que enlouquece uma criatura.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>120 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma criatura que você consegua ver no alcance deve fazer um teste de Sabedoria. Se falhar, ela fica encantada por você. Enquanto encantado, ela usa sua ação a cada turno para fazer um ataque corpo a corpo contra uma criatura que você escolher.</description>
+
+  <notes>
+    <note>Requer concentração até 1 minuto</note>
+  </notes>
+</spell>

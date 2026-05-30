@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="young-gold-dragon">
+  <name>Young Gold Dragon</name>
+  <meta>Dragão Grande, Leal e Bom</meta>
+  <categories>
+    <category>Dragão</category>
+    <category>Grande</category>
+    <category>Leal e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>18 (armadura natural)</armor-class>
+    <hit-points>178 (17d10 + 85)</hit-points>
+    <speed>12 m, voo 24 m, natação 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">23 (+6)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">21 (+5)</attribute>
+    <attribute name="INT">16 (+3)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">20 (+5)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +6, Con +9, Sab +5, Car +9</saving-throws>
+    <skills>Intuição +5, Percepção +9, Persuasão +9, Furtividade +6</skills>
+    <damage-immunities>fogo</damage-immunities>
+    <senses>percepção cega 9 m, visão no escuro 36 m, Percepção Passiva 19</senses>
+    <languages>Comum, Dracônico</languages>
+    <challenge>10 (5.900 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="amphibious">
+      <name>Anfíbio</name>
+      <description> O dragão pode respirar ar e água. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O dragão faz três ataques: um com a mordida e dois com as garras. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +10 para atingir, alcance 3 m, um alvo. Acerto: 17 (2d10 + 6) de dano perfurante. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +10 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (2d6 + 6) de dano cortante. </description>
+    </action>
+    <action id="breath-weapons-recharge-56">
+      <name>Breath Weapons (Recarregar 5-6) (Breath Weapons (Recharge 5–6))</name>
+      <description> O dragão usa uma das seguintes armas de respiração. </description>
+    </action>
+  </actions>
+</monster>

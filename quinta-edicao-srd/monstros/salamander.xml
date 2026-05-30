@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="salamander">
+  <name>Salamandra</name>
+  <meta>Elemental Grande, Neutro e Mau</meta>
+  <categories>
+    <category>Grande</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura natural)</armor-class>
+    <hit-points>90 (12d10 + 24)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">11 (+0)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">12 (+1)</attribute>
+  </attributes>
+  <details>
+    <damage-vulnerabilities>frio</damage-vulnerabilities>
+    <damage-resistances>concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <damage-immunities>fogo</damage-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 10</senses>
+    <languages>Ígneo</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="heated-body">
+      <name>Cor Aquecido</name>
+      <description> Uma criatura que toca o sapo ou é atingida por um ataque corpo a corpo enquanto estiver dentro de 1,5 m do sapo leva 7 (2d6) de dano de fogo. </description>
+    </trait>
+    <trait id="heated-weapons">
+      <name>Armas Quentes</name>
+      <description> Qual é o texto que você gostaria que eu traduzisse? Estou pronto para ajudar. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O salamandre faz dois ataques: um com sua lança e outro com sua cauda. </description>
+    </action>
+    <action id="spear">
+      <name>Lança</name>
+      <description> Ataque com Arma Corpo a Corpo ou de Longo Alcance:* +7 para atingir, alcance 1,5 m ou alcance 6 m/18 m, um alvo. *Acerto:* 11 (2d6 + 4) de dano perfurante, ou 13 (2d8 + 4) de dano perfurante se usado com duas mãos para fazer um ataque corpo a corpo, mais 3 (1d6) de dano de fogo. </description>
+    </action>
+    <action id="tail">
+      <name>Cauda</name>
+      <description> Ataque Corpo a Corpo com Arma:* +7 para atingir, alcance 3 m, um alvo. *Acerto:* 11 (2d6 + 4) de dano de concussão mais 7 (2d6) de dano de fogo, e o alvo é agarrado (DC de escape 14). Até que essa agarrada acabe, o alvo está restringido, o salamandra pode atingir automaticamente o alvo com sua cauda, e a salamandra não consegue fazer ataques de cauda contra outros alvos. </description>
+    </action>
+  </actions>
+</monster>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="kick-dust" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Poe o Poe</name>
+  <name-en>Kick Dust</name-en>
+  <descricao>
+    <p>Requisitos Você está de pé em uma área com solo solto abundante. Por escavar e chutar com o seu pé, você lança um nuvem de poeira para uma espaço adjacente. Tente um Verificar ou Desviar. O tamanho da nuvem depende do resultado de seu verificação. Sucesso Crítico A nuvem enche uma . Criaturas dentro da concha estão cobertas por pó por 2 rodadas, e criaturas com poeira são em vez de . Como ação, uma criatura pode tentar um Salvar para se livrar do pó. Sucesso A núvem enche uma . Falha Você chuta uma pequena quantidade de pó. Falha Crítica Você erra o chute, causando você a tropeçar e ficar até o início da sua próxima roda.</p>
+  </descricao>
+  <traits>
+    <trait>manipulate</trait>
+  </traits>
+</item>

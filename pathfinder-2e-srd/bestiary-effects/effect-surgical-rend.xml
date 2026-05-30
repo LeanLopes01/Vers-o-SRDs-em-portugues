@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-surgical-rend" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Corte Cirúrgico</name>
+  <name-en>Effect: Surgical Rend</name-en>
+  <descricao>
+    <p>Até que a criatura seja restaurada aos seus pontos de dano máximo, fechando a ferida, os Ataques contra a criatura causam 1d6 de dano de precisão adicional.</p>
+  </descricao>
+</item>

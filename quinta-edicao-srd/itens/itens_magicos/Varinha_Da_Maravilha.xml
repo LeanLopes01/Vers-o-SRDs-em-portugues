@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="wand-of-wonder" source="Livro do Jogador">
+  <name>Varinha da Maravilha</name>
+  <summary>Varinha, rara (requer sintonização com um conjurador)</summary>
+  <metadata>
+    <category>Varinha (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Varinha, rara (requer sintonização com um conjurador)
+Esta varinha tem 7 cargas. Enquanto estiver segurando-o, você pode usar uma ação para gastar 1 de suas cargas e escolher um alvo a até 36 metros de você. O pode ser uma criatura, um objeto ou um ponto no espaço. Role d100 e consulte a tabela a seguir para descobrir o que acontece.
+Se o efeito for feito com que você conjure uma magia da varinha, um CD de resistência da magia é 15. Se a magia normalmente tiver um alcance expresso em pés, seu alcance se alcançará 36 metros, se ainda não tiver.
+Se um efeito cobrir uma área, você deverá centralizar a magia e incluir o alvo. Se um efeito tiver vários assuntos possíveis, o Mestre determinará aleatoriamente quais deles serão afetados.
+A varinha recupera 1d6 + 1 carga gasta diariamente ao amanhecer. Se você gastar a última carga da varinha, jogue um d20. Com um 1, a varinha vira pó e é destruída.
+| d100 | Efeito |
+|---|---|
+| 01-05 | Você lança devagar. |
+| 06-10 | Você lança fogo de fada. |
+| 11-15 | Você fica atordoado até o início do seu próximo turno, acreditando que algo incrível aconteceu. 16-20 Você lança rajada de vento. |
+| 21-25 | Você lança pensamentos no alvo que escolheu. Se você não escolheu uma criatura como alvo, você sofre 1d6 de dano psíquico. |
+| 26-30 | Você lançou uma nuvem fedorenta. |
+| 31-33 | Chuva forte cai em um raio de 18 metros centrado no alvo. A área fica levemente obscura. A chuva cai até o início do seu próximo turno. |
+| 34-36 | Um animal aparece no espaço desocupado mais próximo do alvo. O animal não está sob seu controle e envelhece normalmente. Role um d100 para determinar qual animal aparece. Em 25/01, aparece um rinoceronte; em 26-50, aparece um elefante; e em 51-100, aparece um rato. |
+| 37-46 | Você lançou um raio. |
+| 47-49 | Uma nuvem de 600 borboletas enormes preenche um raio de 9 metros centrado no alvo. A área fica fortemente obscura. As borboletas permaneceram por 10 minutos. |
+| 50-53 | Você aumenta o alvo como se tivesse lançado ampliar/reduzir. Se o alvo não puder ser afetado por aquela mágica, ou se você não tiver como alvo uma criatura, você se tornará o alvo. |
+| 54-58 | Você lança escuridão. |
+| 59-62 | A grama cresce no chão em um raio de 18 metros centrado no alvo. Se a grama já estiver lá, ela crescerá até dez vezes seu tamanho normal e permanecerá coberta por 1 minuto. |
+| 63-65 | Um objeto à escolha do Mestre desaparece no Plano Etéreo. O objeto não deve ser usado nem carregado, a até 36 metros do alvo e não deve ser maior que 3 metros em qualquer dimensão. |
+| 66-69 | Você se encolheu como se tivesse lançado ampliar/reduzir em si mesmo. |
+| 70-79 | Você lançou bola de fogo. |
+| 80-84 | Você lança invisibilidade sobre si mesmo. |
+| 85-87 | As folhas crescem a partir do alvo. Se você escolher um ponto no espaço como alvo, folhas brotarão da criatura mais próxima desse ponto. A menos que sejam arrancadas, as folhas ficam marrons e caem após 24 horas. |
+| 88-90 | Uma torrente de 1d4 × 10 gemas, cada uma valendo 1 po, é lançada da ponta da varinha em uma linha de 9 metros de comprimento e 1,5 metro de largura. Cada gema causa 1 dano de concussão e o dano total das gemas é dividido igualmente entre todas as criaturas na linha. |
+| 91-95 | Uma explosão de luz colorida e cintilante se estende de você em um raio de 9 metros. Você e cada criatura na área que pode ver que deve ser bem sucedido em um teste de resistência da Constituição CD 15 ou ficará cego por 1 minuto. Uma criatura pode repetir o teste de resistência no final de cada um de seus turnos, encerrando o efeito sobre si mesma se obtendo sucesso. |
+| 96-97 | A pele do alvo fica azul brilhante por 1d10 dias. Se você escolher um ponto sem espaço, a criatura mais próxima desse ponto será afetada. |
+| 98-100 | Se você tiver como alvo uma criatura, ela deverá realizar um teste de resistência de Constituição CD 15. Se você não escolheu uma criatura como alvo, você se tornará o alvo e deverá fazer um teste de resistência. Se o teste de resistência por 5 ou mais, o alvo fica instantaneamente petrificado. Em qualquer outra falha no teste, o alvo é contido e começa a virar pedra. Enquanto estiver contido desta forma, o alvo deverá repetir o teste de resistência no final do seu próximo turno, ficando petrificado em caso de falha ou encerrando o efeito em caso de sucesso. A petrificação dura até que o alvo seja libertado pelo feitiço de restauração maior ou magia semelhante. |</description>
+</item>

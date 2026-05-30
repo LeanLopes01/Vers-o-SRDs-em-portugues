@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-cloak-in-embers" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Envolto em Chamas</name>
+  <name-en>Effect: Cloak in Embers</name-en>
+  <descricao>
+    <p>Você ganha resistência ao fogo de 10 contra o ataque que está se aproximando.</p>
+  </descricao>
+</item>

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="death-dog">
+  <name>Cão da Morte</name>
+  <meta>Monstruosidade Média, Neutro e Mau</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Médio</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>39 (6d8 + 12)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">15 (+2)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +5, Furtividade +4</skills>
+    <senses>visão no escuro 36 m, Percepção Passiva 15</senses>
+    <languages>—</languages>
+    <challenge>1 (200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="two-headed">
+      <name>Duas Cabeças</name>
+      <description> O cão tem vantagem em veredictos de Sabedoria (Percepção) e em jogos de salvação contra ser cego, encantado, desorientado, assustado, atordoado ou inconsciente. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O cão faz duas ataques de mordida. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +4 para atingir, alcance 1,5 m, um alvo. *Acerto:* 5 (1d6 + 2) de dano perfurante. Se o alvo for uma criatura, ela deve ter sucesso em um teste de resistência de Constituição com DC 12 contra doença ou ficar envenenada até que a doença seja curada. A cada 24 horas que passam, a criatura deve repetir o teste de resistência, reduzindo seu máximo de pontos de vida em 5 (1d10) em um fracasso. Essa redução dura até que a doença seja curada. A criatura morre se a doença reduz seu máximo de pontos de vida a 0. </description>
+    </action>
+  </actions>
+</creature>

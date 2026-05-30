@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-never-enough" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Nunca Há Ouro Suficiente</name>
+  <name-en>Effect: Never Enough</name-en>
+  <descricao>
+    <p>Seu DC de feitiço aumenta em 1 e suas ataques de feitiço ganham um bônus de circunstância (+1).</p>
+  </descricao>
+</item>

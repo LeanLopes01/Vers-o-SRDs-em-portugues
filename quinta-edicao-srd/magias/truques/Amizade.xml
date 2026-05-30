@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="friends" source="Player's Handbook">
+  <name>Amizade</name>
+  <summary>Um truque que torna uma criatura amigável a você por um tempo.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a small amount of makeup applied to the face as an arcane focus)</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Por uma criatura que você consiga ver em 30 pés, você teça sutilmente magia de encantamento conforme você fala. A criatura deve fazer um teste de Carisma resistir. Se ela falhar, ela tem desvantagem em testes de Percepção feitos contra você enquanto você falar com ela.</description>
+
+  <notes>
+    <note>Requer concentração</note>
+    <note>Não afeta criaturas sem inteligência</note>
+  </notes>
+</spell>

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="expeditious-retreat" source="Player's Handbook">
+  <name>Expedição Rápida</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você aprendeu a Se escapar rapidamente da perigo.</summary>
+  <metadata>
+    <category>Mobility</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>DEX</attribute>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Sua velocidade de movimento aumenta em 15 pés.
+    
+    Quando você usa a ação de Desengajar, suas velocidades de movimento aumentam em 30 pés até o fim do turno.
+  </description>
+  <benefits>
+    <benefit type="bonus">+15 pés de movimento base</benefit>
+    <benefit type="bonus">+30 pés adicionais ao usar Desengajar</benefit>
+  </benefits>
+</feat>

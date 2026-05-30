@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="shizuru-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Moderado de Shizuru</name>
+  <name-en>Shizuru - Moderate Boon</name-en>
+  <descricao>
+    <p>A luz de Shizuru flui através da sua lâmina. Seus ataques com armas e desarmados causam um dano adicional de 1d6, escolhendo entre fogo ou espírito a cada vez que realizar um ataque.</p>
+  </descricao>
+</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="mari-lwyd" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Mare de Gado</name>
+  <name-en>Mari Lwyd</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>chaotic</trait>
+    <trait>fey</trait>
+  </traits>
+</item>

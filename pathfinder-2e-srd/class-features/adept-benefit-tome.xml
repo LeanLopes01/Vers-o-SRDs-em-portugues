@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="adept-benefit-tome" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício de Adepto (Livro)</name>
+  <name-en>Adept Benefit (Tome)</name-en>
+  <descricao>
+    <p>Além das recompensas de iniciante, seu tomo inscreve percepções sobre criaturas que você pode usar para abatê-las. Enquanto estiver segurando seu tomo, no início do seu turno em cada rodada, tente um teste de Recordar Conhecimento sobre uma criatura de sua escolha que está observando. Se esse teste for bem-sucedido, você ganha um bônus de circunstância +1 em seu próximo lance de ataque contra essa criatura antes do início do seu próximo turno. Quando você adquire habilidades temporárias com proficiência durante suas preparativos diários, uma é à proficiência especialista e a outra à proficiência mestre. No 9º nível, você tem proficiência mestre em ambas.</p>
+  </descricao>
+  <traits>
+    <trait>thaumaturge</trait>
+  </traits>
+</item>

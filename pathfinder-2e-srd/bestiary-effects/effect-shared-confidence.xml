@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-shared-confidence" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Confiança Compartilhada</name>
+  <name-en>Effect: Shared Confidence</name-en>
+  <descricao>
+    <p>Ganhe um bônus de status de +1 para os Salvos de Volição.</p>
+  </descricao>
+</item>

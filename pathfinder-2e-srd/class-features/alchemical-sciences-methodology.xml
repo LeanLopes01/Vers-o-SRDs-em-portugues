@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="alchemical-sciences-methodology" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Método das Ciências Alquímicas</name>
+  <name-en>Alchemical Sciences Methodology</name-en>
+  <descricao>
+    <p>Sua metodologia destaca a análise química e alquimista, coletando informações de partículas e fluidos incomuns encontrados no local. Você possui conhecimento suficiente em alquimia para criar alguns tinturas que ajudam com seus casos. Você está treinado na habilidade de Confecção e ganha a feição de habilidade. Começa com um livro de fórmulas padrão, que contém as fórmulas para dois itens alquímicos de nível 1 comuns da sua escolha (esses devem ser elixires ou ferramentas), além das fórmulas obtidas através da Confecção Alquímica. Cada vez que você ganhar um nível, aprenderá a fórmula para um elixir alquímico ou ferramenta alquímica comum de qualquer nível de item que você pode criar. Durante as suas preparações diárias, pode criar o número de frascos versáteis igual ao seu modificador de Inteligência. As estatísticas para frascos versáteis aparecem na classe Alquimista. Você ganha a ação, que pode usar para transformar um desses frascos em elixir ou ferramenta alquímica para o qual sabe a fórmula. Se você tem a habilidade de criar frascos versáteis de mais de uma fonte (como a arquitetura multiclass da classe Alquimista), pode usar qualquer um dos seus frascos versáteis para qualquer habilidade que os exija.</p>
+  </descricao>
+  <traits>
+    <trait>investigator</trait>
+  </traits>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-extend-neck" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Alargar o Pescoço</name>
+  <name-en>Effect: Extend Neck</name-en>
+  <descricao>
+    <p>O alcance de sua mandíbula ataque aumenta para 20 pés.</p>
+  </descricao>
+</item>

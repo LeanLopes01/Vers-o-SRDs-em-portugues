@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="skilled" source="Player's Handbook">
+  <name>Periço</name>
+  <description>Você ganha proficiência em qualquer combinação de três perícias ou ferramentas de sua escolha.</description>
+  
+  <skill-choices count="3">
+      <option>Acrobacia</option>
+      <option>Arcanismo</option>
+      <option>Atletismo</option>
+      <option>Atuação</option>
+      <option>Enganação</option>
+      <option>Furtividade</option>
+      <option>História</option>
+      <option>Intimidação</option>
+      <option>Intuição</option>
+      <option>Investigação</option>
+      <option>Medicina</option>
+      <option>Natureza</option>
+      <option>Percepção</option>
+      <option>Persuasão</option>
+      <option>Prestidigitação</option>
+      <option>Religião</option>
+      <option>Sobrevivência</option>
+  </skill-choices>
+</feat>

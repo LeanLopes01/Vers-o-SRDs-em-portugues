@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="clothes-common" source="Livro do Jogador">
+  <name>Roupas, comuns</name>
+  <summary>Item importado do SRD.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>3</weight>
+    <cost>5 sp</cost>
+  </metadata>
+  <description>Sem descrição.</description>
+</item>

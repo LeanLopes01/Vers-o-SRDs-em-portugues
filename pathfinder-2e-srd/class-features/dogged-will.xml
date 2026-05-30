@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="dogged-will" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Dogged Will</name>
+  <name-en>Dogged Will</name-en>
+  <descricao>
+    <p>In your pursuit of truth and knowledge, you won't be dissuaded. Your proficiency rank for Will saves increases to master. When you roll a success on a Will save, you get a critical success instead.</p>
+  </descricao>
+  <traits>
+    <trait>investigator</trait>
+  </traits>
+</item>

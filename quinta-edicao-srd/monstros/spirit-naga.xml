@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="spirit-naga">
+  <name>Dragão Espírito</name>
+  <meta>Monstruosidade Grande, Caótico e Mau</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Grande</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura natural)</armor-class>
+    <hit-points>75 (10d10 + 20)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">17 (+3)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">16 (+3)</attribute>
+    <attribute name="WIS">15 (+2)</attribute>
+    <attribute name="CHA">16 (+3)</attribute>
+  </attributes>
+  <details>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>enfeitiçado, envenenado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 12</senses>
+    <languages>Abissal, Comum</languages>
+    <challenge>8 (3.900 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="rejuvenation">
+      <name>Renovação</name>
+      <description> Se ele morrer, o naga volta à vida em 1d6 dias e recupera todos os seus pontos de vida. Só um feitiço de *desejo* pode impedir que essa característica funcione. </description>
+    </trait>
+    <trait id="spellcasting">
+      <name>Conjuração</name>
+      <description> O texto fornecido é incompleto. Por favor, forneça o restante do texto para que eu possa realizar a tradução correta. Estou aqui para ajudar! </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +7 para atingir, alcance 3 m, um criatura. *Acerto:* 7 (1d6 + 4) de dano perfurante, e o alvo deve fazer uma jogada de salva de Constituição DC 13, tomando 31 (7d8) de dano de veneno em caso de falha na salva ou metade do dano em caso de sucesso. </description>
+    </action>
+  </actions>
+</monster>

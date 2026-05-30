@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-raise-defenses" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Levantar Defesas</name>
+  <name-en>Effect: Raise Defenses</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância de +2 para DC.</p>
+  </descricao>
+</item>

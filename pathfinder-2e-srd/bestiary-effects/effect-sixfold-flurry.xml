@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-sixfold-flurry" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Turbulência de Seis Formas</name>
+  <name-en>Effect: Sixfold Flurry</name-en>
+  <descricao>
+    <p>O criado ganha um acréscimo de circunstância no DC baseado nos Choques que ele não tomou.</p>
+  </descricao>
+</item>

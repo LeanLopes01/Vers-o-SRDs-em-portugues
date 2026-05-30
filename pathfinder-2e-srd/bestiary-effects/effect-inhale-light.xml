@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-inhale-light" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Inalar Luz</name>
+  <name-en>Effect: Inhale Light</name-en>
+  <descricao>
+    <p>O Torcheater ganha uma alcance de 10 pés, um bônus de estatuto adicional de 5 pés para Velocidade e cura rápida de 2. Sua resistência a danos físicos é reduzida para 2.</p>
+  </descricao>
+</item>

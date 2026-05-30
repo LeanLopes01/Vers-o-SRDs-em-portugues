@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-active-mutagen" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Mutagêneo Ativado</name>
+  <name-en>Effect: Active Mutagen</name-en>
+  <descricao>
+    <p>Darius tem um mutagêneo ativado.</p>
+  </descricao>
+</item>

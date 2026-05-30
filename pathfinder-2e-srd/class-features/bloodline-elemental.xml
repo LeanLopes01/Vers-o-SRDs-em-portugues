@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bloodline-elemental" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bloodline: Elemental</name>
+  <name-en>Bloodline: Elemental</name-en>
+  <descricao>
+    <p>An elemental influence has imbued your blood with primal fury. You are granted different sorcerous gift spells and damage type from blood magic depending on which element affected your bloodline (see Elemental Influences below).</p>
+    <p>Tradition primal</p>
+    <p>Bloodline Skills Intimidation, Nature</p>
+    <p>Sorcerous Gifts cantrip: see Elemental Influences below; 1st: see Elemental Influences below; 2nd: ; 3rd: see Elemental Influences below; 4th: ; 5th:  (elemental influence only); 6th :see Elemental Influences below; 7th: ; 8th: ; 9th:</p>
+    <p>Bloodline Spells initial: ; advanced: ; greater:</p>
+    <p>Blood Magic—Elemental Fury Elemental energy wreathes your form and infuses your magic. Either you gain a +2 status bonus to Intimidation checks for 1 round, or a target takes 1 damage per spell rank; this damage type is listed under your elemental influence. If the spell already deals that type of damage, combine it with the spell's initial damage before determining weaknesses and resistances.Elemental Influences
+At 1st level, choose the type of elemental that influenced your bloodline: air, earth, fire, metal, water, or wood. You can't change this later. You are granted different spells at certain ranks according to this influence.Air—Sorcerous Gifts cantrip: ; 1st: ; 3rd: ; 6th: ; Blood Magic Damage slashingEarth—Sorcerous Gifts cantrip: ; 1st: ; 3rd: ; 6th: ; Blood Magic Damage bludgeoningFire—Sorcerous Gifts cantrip: , 1st: ; 3rd: ; 6th:  (all pods are summer); Blood Magic Damage fireMetal—Sorcerous Gifts cantrip ; 1st: ; 3rd: ; 6th: ; Blood Magic Damage piercingWater—Sorcerous Gifts cantrip: ; 1st: ; 3rd: ; 6th: ; Blood Magic Damage bludgeoningWood—Sorcerous Gifts cantrip: ; 1st: ; 3rd: ; 6th: ; Blood Magic Damage bludgeoning</p>
+  </descricao>
+  <traits>
+    <trait>sorcerer</trait>
+  </traits>
+</item>

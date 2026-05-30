@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-false-flag" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Bandeira Falsa</name>
+  <name-en>Effect: False Flag</name-en>
+  <descricao>
+    <p>Os Hellbreakers no local levam uma penalidade de circunstância de -1 às tentativas de salvação e aos DCs contra os efeitos que causam a condição assustada ou confusa.</p>
+  </descricao>
+</item>

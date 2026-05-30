@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<background id="soldier" source="Player's Handbook">
+  <name>Soldado</name>
+  <summary>Você serviu em um exército, participando de campanhas, batalhas e possivelmente atrocidades. Você sabe disciplina militar, estratégia e como sobreviver à guerra.</summary>
+
+  <metadata>
+    <skill-proficiencies>
+      <skill>Athletics</skill>
+      <skill>Intimidation</skill>
+    </skill-proficiencies>
+    <tool-proficiencies>
+      <tool>Gaming set of your choice</tool>
+    </tool-proficiencies>
+    <languages>
+    </languages>
+    <starting-wealth>10 gp</starting-wealth>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <equipment>
+    <choice text="Uma insígnia militar ou uniforme">
+      <option id="Insígnia Militar">Uma insígnia militar</option>
+      <option id="Uniforme">Uniforme</option>
+    </choice>
+    <fixed>
+      <item>Uma medalha de serviço</item>
+      <item>Um jogo de mesa</item>
+      <item>Roupas comuns</item>
+      <item id="Ouro">10</item>
+    </fixed>
+  </equipment>
+
+  <feature id="military-rank">
+    <name>Patente Militar</name>
+    <description>
+      Você mantém sua patente militar e é reconhecido como veterano. Outros soldados e oficiais o respeitam. Você pode encontrar abrigo e comida em fortes e acampamentos militares. Você tem contatos militares que podem ajudar com informações ou recrutamento.
+    </description>
+  </feature>
+
+  <personality>
+    <traits>
+      <option>Sou disciplinado e gosto de rotina e ordem.</option>
+      <option>Tenho respeito pela cadeia de comando, mesmo depois de servir.</option>
+      <option>Sou experiente em combate e não me intimido facilmente.</option>
+      <option>Tenho cicatrizes físicas que contam histórias de batalha.</option>
+      <option>Sou franco e direto; sem tempo para sutilezas.</option>
+      <option>Tenho pesadelos sobre a guerra que vivi.</option>
+    </traits>
+
+    <ideals>
+      <option>Dever. Servir é a maisgrand honra e responsabilidade. (Leal)</option>
+      <option>Justiça. Lutar pela causa certa é mais importante que vencer. (Bom)</option>
+      <option>Coragem. O medo é o inimigo; devo ser corajoso. (Leal)</option>
+      <option>Poder. Poder é tudo no mundo militar. (Qualquer)</option>
+      <option>Paz. Lutei para que outros pudessem viver em paz. (Bom)</option>
+      <option>Honra. Minha palavra e honra são meu tesouro mais precioso. (Leal)</option>
+    </ideals>
+
+    <bonds>
+      <option>Uma unidade específica é minha família verdadeira.</option>
+      <option>Estou buscando vingança contra aqueles que traíram minha unidade.</option>
+      <option>Um superior me salvou e sou leal a ele para sempre.</option>
+      <option>Sou motivado redimation por um erro que cometi na guerra.</option>
+      <option>Um camarada caiu em combate e cumpro uma promessa feita a ele.</option>
+      <option>Possuo um artefato militar que é meu tesouro mais precioso.</option>
+    </bonds>
+
+    <flaws>
+      <option>Sou viciado em adrenalina da batalha e sinto-me vazio em paz.</option>
+      <option>Tenho dificuldade em confiar em civis que nunca serviram.</option>
+      <option>Sou incapaz de deixar a lealdade militar; sempre obedeço ordens.</option>
+      <option>Tenho raiva de autoridades que não servem junto com seus soldados.</option>
+      <option>Tenho um trauma de guerra que me deixa em pânico em certas situações.</option>
+      <option>Sou incapaz de perdoar desertor ou quem quer fugir da guerra.</option>
+    </flaws>
+  </personality>
+
+  <notes>
+    O soldado é disciplinado e experiente em combate. Sua experiência marca ele e pode criar conflitos éticos ou emocionais.
+  </notes>
+</background>

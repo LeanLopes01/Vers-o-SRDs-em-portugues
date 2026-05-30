@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="monsoon-curtain" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Curtaina de Tempestade</name>
+  <name-en>Monsoon Curtain</name-en>
+  <descricao>
+    <p>Aspecto Água Ativar 3 (ataque, concentrar) Frequência uma vez por dia Efeito Você chama uma cortina de chuva violenta em um local dentro de 120 metros. A parede é de 5 pés de espessura, 30 pés de comprimento, até 30 pés de altura e dura 1 minuto. A parede fica verticalmente, mas você pode moldar seu caminho. A parede tem os seguintes efeitos: Se um efeito de fogo passa pela parede, ele usa o resultado do lance de dados com uma desvantagem de um grau de sucesso a menos ou as criaturas no outro lado usam o resultado com uma vantagem de um grau de sucesso a mais. As criaturas com fraqueza ao água que atravessam a parede ou começam sua vez dentro dela tomam dano igual à sua fraqueza. A parede impõe uma penalidade de –2 em verificações de Percepção para detectar criaturas ou objetos do outro lado.</p>
+  </descricao>
+  <traits>
+    <trait>air</trait>
+    <trait>water</trait>
+  </traits>
+</item>

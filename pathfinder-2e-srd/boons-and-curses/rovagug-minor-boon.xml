@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="rovagug-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Boa de Rovagug</name>
+  <name-en>Rovagug - Minor Boon</name-en>
+  <descricao>
+    <p>Seu ataque se torna mais destrutivo. Uma vez, um dos seus ataques falhados ou bem-sucedidos se torna um golpe crítico, e seu ataque com arma ou sem ela ganha o traço letal d12 para esse ataque, substituindo qualquer traço letal que ele já tivesse. Rovagug geralmente concede essa benção quando o golpe crítico poderia destruir algo precioso ou significativo.</p>
+  </descricao>
+</item>

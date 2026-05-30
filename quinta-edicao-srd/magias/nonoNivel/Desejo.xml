@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="wish" source="Player's Handbook">
+  <name>Desejo</name>
+  <summary>Um feitiço lendário que permite ao mago realizar qualquer coisa.</summary>
+  
+  <metadata>
+    <level>9</level>
+    <school>Conjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Desejo é o feitiço mais poderoso que um mortal pode lançar. Ao lançar desejo, você pode alterar os aspectos muito fundamentais da realidade, mas cada uso do feitiço danifica você. Depois de lançar este feitiço, você sofre 1d10 de dano necrótico por nível de magia acima de 8.</description>
+
+  <notes>
+    <note>Feitiço de 9º nível mais poderoso</note>
+    <note>Efeito: praticamente qualquer coisa</note>
+    <note>Causa dano ao conjurador</note>
+  </notes>
+</spell>

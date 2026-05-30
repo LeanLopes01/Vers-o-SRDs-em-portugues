@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="bag-of-tricks-rust" source="Livro do Jogador">
+  <name>Saco de truques enferrujados</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Esta sacola comum, feita de tecido enferrujado, parece vazia. Alcançar o interior da sacola, porém, revela a presença de um objeto pequeno e difuso. A bolsa pesa 1/2 libra.
+Você pode usar uma ação para puxar o objeto felpudo da bolsa e jogá-lo até 6 metros. Quando o objeto pousa, ele se transforma em uma criatura que você determina rolando um d8 e consultando a tabela que corresponde à cor da bolsa. A criatura desaparece no próximo amanhecer ou quando for reduzida a 0 Pontos de Vida.
+A criatura é amigável com você e seus companheiros e age no seu turno. Você pode usar uma Ação Bônus para comandar como a criatura se move e qual ação ela realizará em seu próximo turno, ou para dar ordens gerais, como atacar seus inimigos. Na ausência de tais ordens, a criatura age de uma forma apropriada à sua Natureza.
+Depois que três objetos felpudos forem retirados da sacola, a sacola não poderá ser usada novamente até o próximo amanhecer.
+Saco de ferrugem:
+| d8 | Criatura |
+|---|---|
+| 01 | Rato |
+| 02 | Coruja |
+| 03 | Mastim |
+| 04 | Cabra |
+| 05 | Cabra Gigante |
+| 06 | Javali Gigante |
+| 07 | Leão |
+| 08 | Urso Pardo |</description>
+</item>

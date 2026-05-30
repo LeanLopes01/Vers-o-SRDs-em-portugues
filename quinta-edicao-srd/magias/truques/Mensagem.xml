@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="message" source="Player's Handbook">
+  <name>Mensagem</name>
+  <summary>Um truque que permite comunicação telepatica a distância.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>120 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a short piece of copper wire)</component>
+    </components>
+    <duration>1 round</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você aponta para um alvo que pode ver no alcance. Se o alvo conseguir ver e ouvir você, ele compreende a mensagem silenciosamente. A criatura pode responder na sua próxima volta com uma resposta igualmente silenciosa.</description>
+
+  <notes>
+    <note>Mensagens bloqueadas por barreiras de proteção não conseguem passar</note>
+  </notes>
+</spell>

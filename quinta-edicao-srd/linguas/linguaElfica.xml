@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language id="elvish" source="Player's Handbook">
+  <name>Élfico</name>
+  <summary>A língua dos elfos, conhecida por sua fluidez e beleza lírica.</summary>
+  
+  <metadata>
+    <type>Standard</type>
+    <speakers>Elfos</speakers>
+    <script>Elvish</script>
+    <origin>Élfico</origin>
+  </metadata>
+
+  <description>Élfico é a língua dos elfos, caracterizada por sílabas suaves e sons melódicos. Muitos nomes élficos têm significados poéticos e profundos.</description>
+
+  <cultural-notes>
+    <note>Linguagem antiga e elegante</note>
+    <note>Influenciada pela magia arcana</note>
+    <note>Diferentes dialetos entre elfos florestais e altos elfos</note>
+  </cultural-notes>
+
+  <sample-words>
+    <word translation="Floresta">Forest</word>
+    <word translation="Lua">Moon</word>
+    <word translation="Magia">Magic</word>
+    <word translation="Gracioso">Graceful</word>
+  </sample-words>
+</language>

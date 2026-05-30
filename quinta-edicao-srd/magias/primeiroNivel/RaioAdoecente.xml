@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="ray-of-sickness" source="Player's Handbook">
+  <name>Raio Adoecente</name>
+  <summary>Um feitiço de 1º nível que causa doença e fraqueza.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Necromancy</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Um raio de doente energia surge de sua mão em um alvo que você consegue ver no alcance. O alvo deve fazer um teste de Constituição. Se falhar, ele sofre 3d8 de dano de veneno.</description>
+
+  <notes>
+    <note>O alvo pode sofrer desvantagem adicional em certos testes</note>
+  </notes>
+</spell>

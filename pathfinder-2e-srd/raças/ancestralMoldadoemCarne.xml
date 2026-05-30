@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="fleshwarp" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Moldado em Carne</name>
+  <name-en>Fleshwarp</name-en>
+  <summary>As Carnefusão são pessoas cujas formas foram criadas ou radicalmente transformadas por magia, alquimia ou energias não naturais. Sua aparência não ortodoxa pode tornar difícil para elas encontrar um lugar no mundo.</summary>
+  <metadata>
+    <hp>10</hp>
+    <speed unit="pés">25</speed>
+    <size>Médio</size>
+    <reach unit="pés">5</reach>
+    <vision>Visão com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>CON</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+    </languages>
+    <additional-languages count="0">
+      <language>aklo</language>
+      <language>draconic</language>
+      <language>dwarven</language>
+      <language>elven</language>
+      <language>goblin</language>
+      <language>sakvroth</language>
+    </additional-languages>
+    <traits>
+      <trait>aberration</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>As Carnefusão são pessoas cujas formas foram criadas ou radicalmente transformadas por magia, alquimia ou energias não naturais. Sua aparência não ortodoxa pode tornar difícil para elas encontrar um lugar no mundo.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Unusual Anatomy">
+      <name>Anatomia Inusitada</name>
+      <name-en>Unusual Anatomy</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens Ancestry Guide</publication>
+</ancestry>

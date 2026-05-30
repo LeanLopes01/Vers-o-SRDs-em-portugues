@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="giant-crocodile">
+  <name>Crocodilo Gigante</name>
+  <meta>Fera Enorme, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Enorme</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>14 (armadura natural)</armor-class>
+    <hit-points>85 (9d12 + 27)</hit-points>
+    <speed>9 m, natação 15 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">21 (+5)</attribute>
+    <attribute name="DEX">9 (-1)</attribute>
+    <attribute name="CON">17 (+3)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+  <details>
+    <senses>Percepção Passiva 10</senses>
+    <languages>—</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="hold-breath">
+      <name>Agarre a Respiração</name>
+      <description> O caimã pode manter a respiração por 30 minutos. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O cágado faz dois ataques: um com a mordida e outro com a cauda. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +8 para atingir, alcance 1,5 m, um alvo. *Acerto:* 21 (3d10 + 5) de dano perfurante, e o alvo é agarrado (DC de escape 16). Até que essa agarrada acabe, o alvo está restringido, e o crocodilo não pode morder outro alvo. </description>
+    </action>
+    <action id="tail">
+      <name>Cauda</name>
+      <description> Ataque Corpo a Corpo com Arma:* +8 para atingir, alcance 3 m, um alvo não agarrado pelo crocodilo. *Acerto:* 14 (2d8 + 5) de dano de concussão. Se o alvo for uma criatura, ela deve realizar um lançamento de salva de Força com DC 16 ou ser jogada no chão. </description>
+    </action>
+  </actions>
+</creature>

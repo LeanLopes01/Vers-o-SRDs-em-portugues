@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="kashrishi" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Kashrishi</name>
+  <name-en>Kashrishi</name-en>
+  <summary>Os kashrishi fazem suas casas em áreas remotas do mundo. Estes seres quietos têm corpos robustos e duráveis, além de cornos cristalinos distintivos. Suas habilidades psíquicas inerentes os tornam empatia naturais, mas também ocasionalmente os prejudicam com as incessantes pensamentos dos seus vizinhos.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pés">25</speed>
+    <size>Pequeno</size>
+    <reach unit="pés">5</reach>
+    <vision>normal</vision>
+    <attribute-boosts>
+      <boost>CON</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+    </languages>
+    <additional-languages count="0">
+      <language>draconic</language>
+      <language>empyrean</language>
+      <language>fey</language>
+      <language>petran</language>
+      <language>thalassic</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>kashrishi</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os kashrishi fazem suas casas em áreas remotas do mundo. Estes seres quietos têm corpos robustos e duráveis, além de cornos cristalinos distintivos. Suas habilidades psíquicas inerentes os tornam empatia naturais, mas também ocasionalmente os prejudicam com as incessantes pensamentos dos seus vizinhos.</p>
+  </descricao>
+  <features>
+    <feature level="0" uuid="Empathic Sense">
+      <name>Conhecimento Empático</name>
+      <name-en>Empathic Sense</name-en>
+    </feature>
+    <feature level="0" uuid="Glowing Horn">
+      <name>Corno Brilhante</name>
+      <name-en>Glowing Horn</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens Impossible Lands</publication>
+</ancestry>

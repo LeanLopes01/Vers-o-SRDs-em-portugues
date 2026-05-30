@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="gorum-major-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Maior de Gorum</name>
+  <name-en>Gorum - Major Boon</name-en>
+  <descricao>
+    <p>Gorum alimenta você com a fé dos seus guerreiros eternos, permitindo que você se alimente da sua própria força vital para lutar sem cair. Quanto estiver reduzido às 0 Hit Points, você é curado até metade de seu máximo em Hit Points e fica Dômio 1 (ou aumenta a condição dômia por 1).</p>
+  </descricao>
+</item>

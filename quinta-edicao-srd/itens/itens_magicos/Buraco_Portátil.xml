@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="portable-hole" source="Livro do Jogador">
+  <name>Buraco portátil</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Este pano preto fino, macio como seda, é dobrado nas dimensões de um lenço. Ele se desdobra em uma folha circular de 6 pés de diâmetro.
+Você pode usar uma ação para desdobrar um buraco portátil e colocá-lo sobre ou contra uma superfície sólida, e então o buraco portátil cria um buraco extradimensional com 3 metros de profundidade. O espaço cilíndrico dentro do furo existe em um plano diferente, portanto não pode ser usado para criar passagens abertas. Qualquer criatura dentro de um buraco portátil aberto pode sair do buraco saindo dele.
+Você pode usar uma ação para fechar um buraco portátil segurando as bordas do pano e dobrando-o. Dobrar o pano fechado o buraco e quaisquer criaturas ou objetos permanecem no espaço extradimensional. Não importa o que você esteja nele, o buraco não pesa quase nada.
+Se o buraco estiver dobrado, uma criatura dentro do espaço extradimensional do buraco pode usar uma ação para fazer um teste de Força CD 10. Se obtiver sucesso no teste, a criatura força sua saída e aparece a até 1,5 metro do buraco portátil ou da criatura que a carrega. Uma criatura que respira dentro de um buraco portátil fechado pode sobreviver por até 10 minutos, após os quais começa a sufocar.
+Coloque um buraco portátil dentro de um espaço extradimensional criado por uma bolsa de carregamento, uma mochila prática ou item semelhante, destruição instantânea de ambos os itens e abra um portão para o Plano Astral. O portão é originado onde um item foi colocado dentro do outro. Qualquer criatura a até 3 metros do portão é sugada através dele e depositada em um local aleatório no Plano Astral. O portão então fecha. O portão é de mão única e não pode ser aberto.</description>
+</item>

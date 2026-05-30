@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="efficient-quiver" source="Livro do Jogador">
+  <name>Aljava Eficiente</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Cada um dos três compartimentos da aljava se conecta a um espaço extradimensional que permite que a aljava guarde vários itens sem nunca pesar mais de 2 libras. O compartimento mais curto pode conter até sessenta flechas, dardos ou objetos semelhantes. O compartimento de tamanho médio comporta até dezoito dardos ou objetos similares. O compartimento mais longo comporta até seis objetos longos, como arcos, bastões ou lanças.
+Você pode desenhar qualquer item que a aljava contenha como se estivesse fazendo isso com uma aljava ou bainha normal.</description>
+</item>

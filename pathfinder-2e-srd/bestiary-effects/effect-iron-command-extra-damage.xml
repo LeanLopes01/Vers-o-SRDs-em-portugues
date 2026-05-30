@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-iron-command-extra-damage" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Comando de Ferro (Dano Adicional)</name>
+  <name-en>Effect: Iron Command (Extra Damage)</name-en>
+  <descricao>
+    <p>O ataque de Seldeg contra a criatura desencadeadora causa um dano adicional de 3 até o fim do próximo turno dele. O Seldeg escolhe, cada vez que usa essa reação, se o dano adicional é espiritual ou vazio.</p>
+  </descricao>
+</item>

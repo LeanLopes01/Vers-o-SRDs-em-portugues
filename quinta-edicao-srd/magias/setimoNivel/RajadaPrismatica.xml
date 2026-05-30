@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="prismatic-spray" source="Player's Handbook">
+  <name>Rajada Prismática</name>
+  <summary>Um feitiço de 7º nível que lança múltiplos raios coloridos.</summary>
+  
+  <metadata>
+    <level>7</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>Self (60-foot line)</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Um arco-íris de luz multicor surge da sua mão. Cada criatura na linha deve fazer um teste de Destreza, sofrendo dano de múltiplos tipos.</description>
+
+  <notes>
+    <note>Múltiplos tipos de dano prismático</note>
+  </notes>
+</spell>

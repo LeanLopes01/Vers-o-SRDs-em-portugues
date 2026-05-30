@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="barber" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Cabeleireiro</name>
+  <name-en>Barber</name-en>
+  <descricao>
+    <p>Cortes de cabelo, odontologia, sangria e cirurgia - se preciso de uma mão firme e uma navalha, você consegue fazer. Talvez tenha viajado para expandir suas habilidades ou testar-se contra um mundo que deixou seus pacientes tão machucados e surdos. Escolha dois aumentos de atributo. Um deve ser para Dextreza ou Sabedoria e o outro é um aumento de atributo livre. Você está treinado nas habilidades Médico e Lore da Cirurgia.</p>
+  </descricao>
+</item>

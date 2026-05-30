@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="iruxi-ossature" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Iruxi Ossature</name>
+  <name-en>Iruxi Ossature</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>lizardfolk</trait>
+    <trait>undead</trait>
+  </traits>
+</item>

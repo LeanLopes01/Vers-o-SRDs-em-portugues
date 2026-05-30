@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="fireball" source="Player's Handbook">
+  <name>Bola de Fogo</name>
+  <summary>Um feitiço clássico que cria uma explosão de fogo.</summary>
+  
+  <metadata>
+    <level>3</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>150 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a tiny ball of bat guano and sulfur)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma bola de fogo brilhante surge do ponto designado dentro do alcance. Cada criatura em uma esfera de 20 pés centrada naquele ponto deve fazer uma salvaguarda de Destreza. Uma criatura sofre 8d6 de dano de fogo se falhar na salvaguarda, ou metade se tiver sucesso.</description>
+
+  <notes>
+    <note>Feitiço clássico de dano de área</note>
+    <note>Dano aumenta com slot de magia mais alto</note>
+    <note>20 pés de raio de explosão</note>
+  </notes>
+</spell>

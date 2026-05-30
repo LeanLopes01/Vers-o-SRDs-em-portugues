@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document id="descricao-monstros">
+  <title><![CDATA[ <color=#890502><size=24>O que são Monstros</size></color> ]]></title>
+  
+  <section id="introducao">
+    <description>
+      <![CDATA[
+        A estatística de um monstro, às vezes chamada de seu <b>bloco de estatísticas (stat block)</b>, fornece as informações essenciais que você precisa para narrar e rolar o monstro em combate.
+      ]]>
+    </description>
+  </section>
+
+  <section id="modificando-criaturas">
+    <title><![CDATA[ <color=#6300B0>Modificando Criaturas</color> ]]></title>
+    <description>
+      <![CDATA[
+        Apesar da coleção versátil de monstros, você pode sentir falta da criatura perfeita para uma aventura. Sinta-se livre para ajustar uma criatura existente, pegando emprestado um traço de outro monstro ou usando uma <b>variante</b> ou <b>modelo</b>. Tenha em mente que modificar um monstro pode alterar seu nível de desafio.
+      ]]>
+    </description>
+  </section>
+  
+  <section id="tamanho">
+    <title>Tamanho</title>
+    <description>
+      <![CDATA[
+        Um monstro pode ser Miúdo, Pequeno, Médio, Grande, Enorme ou Imenso. A tabela abaixo mostra o espaço que cada um controla:
+      ]]>
+    </description>
+    <table title="Categorias de Tamanho">
+      <headers>
+        <col>Tamanho</col>
+        <col>Espaço</col>
+        <col>Exemplos</col>
+      </headers>
+      <rows>
+        <row><cell>Miúdo (Tiny)</cell><cell>2½ por 2½ pés</cell><cell>Diabrete, Sprite</cell></row>
+        <row><cell>Médio (Medium)</cell><cell>5 por 5 pés</cell><cell>Orc, Lobisomem</cell></row>
+        <row><cell>Imenso (Gargantuan)</cell><cell>20 por 20 pés ou maior</cell><cell>Kraken, Verme Púrpura</cell></row>
+      </rows>
+    </table>
+  </section>
+</document>

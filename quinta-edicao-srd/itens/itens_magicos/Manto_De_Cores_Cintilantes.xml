@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="robe-of-scintillating-colors" source="Livro do Jogador">
+  <name>Manto de Cores Cintilantes</name>
+  <summary>Item maravilhoso, muito raro (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro (solicite sintonização)
+Este manto tem 3 cargas e recupera 1d3 cargas gastas diariamente ao amanhecer. Enquanto você veste, você pode usar uma ação e gastar 1 carga para fazer com que a vestimenta exiba um padrão mutável de toneladas deslumbrantes até o final do seu próximo turno. Durante esse tempo, o manto emite luz brilhante em um raio de 9 metros e luz fraca por mais 9 metros adicionais. Criaturas que podem fazer com que você evite as ações de ataque contra você. Além disso, qualquer criatura sob a luz brilhante que possa ver você quando o poder do manto para ativado deve ser bem sucedida em um teste de resistência de Sabedoria CD 15 ou ficará atordoada até que o efeito termine.</description>
+</item>

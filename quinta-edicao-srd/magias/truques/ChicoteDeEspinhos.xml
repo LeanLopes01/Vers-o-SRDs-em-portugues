@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="thorn-whip" source="Player's Handbook">
+  <name>Chicote de Espinhos</name>
+  <summary>Um truque que ataca com espinhos e puxa a criatura mais perto.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (the stem of a plant with thorns)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Druid</class>
+    </classes>
+  </metadata>
+
+  <description>Você cria um chicote de espinhos mágicos que sai de sua mão e faz um ataque corpo a corpo contra um alvo que você consegue ver no alcance. A criatura deve fazer um teste de Destreza. Se ela falhar, ela recebe 1d6 de dano cortante e você puxa a criatura para cima de 5 pés em sua direção.</description>
+
+  <notes>
+    <note>O dano aumenta para 2d6 no 5º nível, 3d6 no 11º e 4d6 no 17º</note>
+  </notes>
+</spell>

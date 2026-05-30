@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="incandescent-sight" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Visão de Faísca</name>
+  <name-en>Incandescent Sight</name-en>
+  <descricao>
+    <p>Aspecto fogo Ativar 2 (concentrar) Frequência uma vez por dia Efeito Seus olhos se tornam sensíveis a sinais de calor enquanto sua visão se estende para o infravermelho, concedendo-lhe um sentido de calor precisa por 1 minuto. Sua visão de calor pode ver gradientes de temperatura até uma distância de 30 pés, permitindo que você detecte criaturas vivas e objetos quentes mesmo nas sombras. Objetos quentes bloqueiam sua visão de calor mesmo se forem transparentes, como água quente.</p>
+  </descricao>
+  <traits>
+    <trait>fire</trait>
+  </traits>
+</item>

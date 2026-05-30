@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="double-spellstrike" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Double Spellstrike</name>
+  <name-en>Double Spellstrike</name-en>
+  <descricao>
+    <p>You can extend the magic of spells you store with Spellstrike. After you make a Spellstrike with a spell cast from a spell slot, you retain an echo of the spell, stored in your body. The next time you Spellstrike, you can cast the same spell again without expending a spell slot.</p>
+    <p>If you choose to cast a different spell with Spellstrike, or you go 1 minute without using the stored spell, the stored spell dissipates harmlessly.</p>
+  </descricao>
+  <traits>
+    <trait>magus</trait>
+  </traits>
+</item>

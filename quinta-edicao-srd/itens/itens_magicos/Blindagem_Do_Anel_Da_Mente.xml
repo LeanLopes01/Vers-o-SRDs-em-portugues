@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-mind-shielding" source="Livro do Jogador">
+  <name>Blindagem do Anel da Mente</name>
+  <summary>Anel, incomum (requer sintonização)</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Anel, incomum (requer sintonização)
+Enquanto estiver usando este anel, você fica imune à magia que permite que outras criaturas leiam seus pensamentos, determinem se você está mentindo, conheçam sua tendência ou seu tipo de criatura. As criaturas só podem se comunicar telepaticamente com você se você permitir.
+Você pode usar uma ação para tornar o anel invisível até que você use outra ação para torná-lo visível, até remover o anel ou até morrer.
+Se você morrer enquanto estiver usando o anel, sua alma entrará nele, a menos que já abrigue uma alma. Você pode permanecer no ringue ou partir para a vida após a morte. Enquanto sua alma estiver no anel, você poderá se comunicar telepaticamente com qualquer criatura que o use. Um usuário não pode impedir esta comunicação telepática.</description>
+</item>

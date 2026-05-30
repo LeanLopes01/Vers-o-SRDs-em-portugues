@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-elemental-command-water" source="Livro do Jogador">
+  <name>Comando Elemental do Anel da Água</name>
+  <summary>Anel, lendário (requer sintonização)</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Legendary</rarity>
+  </metadata>
+  <description>Anel, lendário (requer sintonização)
+Este anel está ligado ao Plano Elemental da Água.
+Enquanto estiver usando este anel, você terá vantagem nas jogadas de ataque contra elementais da água, e eles terão desvantagem nas jogadas de ataque contra você. Além disso, você tem acesso a propriedades baseadas no Plano Elemental da Água.
+O anel tem 5 cargas. Ele recupera 1d4 + 1 carga gasta diariamente ao amanhecer. Feitiços lançados do anel têm CD de resistência de 17.
+Você pode gastar 2 das cargas do anel para lançar dominar monstro em um elemental da água. Além disso, você pode ficar de pé e caminhar sobre superfícies líquidas como se fossem solo sólido. Você também pode falar e entender Aquan.
+Se você ajudar a matar um elemental da água enquanto estiver sintonizado com o anel, você terá acesso às seguintes propriedades adicionais:
+Você pode respirar debaixo d'água e ter uma velocidade de natação igual à sua velocidade de caminhada.
+Você pode lançar os seguintes feitiços do anel, gastando o número necessário de cargas: criar ou destruir água (1 carga), controlar água (3 cargas), tempestade de gelo (2 cargas) ou parede de gelo (3 cargas).</description>
+</item>

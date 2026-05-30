@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-numbing-strike" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Golpe Analgésico</name>
+  <name-en>Effect: Numbing Strike</name-en>
+  <descricao>
+    <p>Você se torna desajeitado e sofre uma penalidade de -10 no seu pé na velocidade para todas as suas Velocidades.</p>
+  </descricao>
+</item>

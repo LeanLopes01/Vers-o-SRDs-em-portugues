@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-near-death-experience-healing" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Experiência Perto da Morte de Curas</name>
+  <name-en>Effect: Near-Death Experience Healing</name-en>
+  <descricao>
+    <p>Você ganha cura rápida.</p>
+  </descricao>
+</item>

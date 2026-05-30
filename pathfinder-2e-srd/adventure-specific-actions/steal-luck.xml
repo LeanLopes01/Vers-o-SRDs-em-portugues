@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="steal-luck" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Roubar Sorte</name>
+  <name-en>Steal Luck</name-en>
+  <descricao>
+    <p>Aspecto da Sorte Ativa r Visão Frequência Uma vez por dia Desencadear Você ou um criatura dentro de 30 metros de você rola dois d20s para um efeito de fortuna ou desfortuna e você escolhe o maior resultado Efeito Você rouba o maior dos dois números que o alvo que ativou rolou; o alvo deve usar o outro resultado. Até você fizer suas próximas preparações diárias, pode substituir esse número por um rolo de d20 feito para uma tentativa de salvação ou verificação de habilidade que você precise fazer contra um efeito criado por um inimigo, obstáculo ou o ambiente. Fazendo isso é um efeito de fortuna. Se você falhar em fazê-lo antes das próximas preparações diárias, você perde o número guardado.</p>
+  </descricao>
+  <traits>
+    <trait>contingency</trait>
+  </traits>
+</item>

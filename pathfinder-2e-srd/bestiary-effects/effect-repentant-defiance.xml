@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-repentant-defiance" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desafio da Arrependida</name>
+  <name-en>Effect: Repentant Defiance</name-en>
+  <descricao>
+    <p>Você ganha resistência física 3 à lesão física.</p>
+  </descricao>
+</item>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-nymph-queens-inspiration" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Inspiração da Rainha Sílfide</name>
+  <name-en>Effect: Nymph Queen's Inspiration</name-en>
+  <descricao>
+    <p>A criatura ganha um bônus de status +1 em todos os controles de Oficinas, Controles de Performance e Salvos da Vontade. Os bardos recebem benefícios adicionais:</p>
+    <p>Enigma Muse: Bônus de status +1 a todos os controles de Conhecimento (não incluído) Maestro Muse: Bônus de status +2 a Controles de Performance para o propósito de determinar os efeitos das composições Polymath Muse: Bônus de status +4 a controles de habilidade não treinados Outros Museus: Bônus de status +2 a Salvos da Vontade contra a feia</p>
+  </descricao>
+</item>

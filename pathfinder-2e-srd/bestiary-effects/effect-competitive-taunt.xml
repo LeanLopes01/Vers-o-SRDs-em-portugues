@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-competitive-taunt" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Taunt Competitivo</name>
+  <name-en>Effect: Competitive Taunt</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância de +2 no seu dano contra o criado deixado desavisado por sua provocação.</p>
+  </descricao>
+</item>

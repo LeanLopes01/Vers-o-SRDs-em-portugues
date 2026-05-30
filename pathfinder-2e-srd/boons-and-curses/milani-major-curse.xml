@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="milani-major-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Feitiço Maior da Maldição</name>
+  <name-en>Milani - Major Curse</name-en>
+  <descricao>
+    <p>Pequenas feridas sangram mais do que parece fisicamente possível. Sempre que você tomar dano cortante ou perfurante, também leva dano de sangramento persistente igual ao nível da criatura ou efeito que o infligiu.</p>
+  </descricao>
+</item>

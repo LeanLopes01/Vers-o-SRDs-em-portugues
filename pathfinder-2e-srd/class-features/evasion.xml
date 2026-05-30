@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="evasion" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Evasion</name>
+  <name-en>Evasion</name-en>
+  <descricao>
+    <p>You've learned to move quickly to avoid explosions, dragon's breath, and worse. Your proficiency rank for Reflex saves increases to master. When you roll a success on a Reflex save, you get a critical success instead.</p>
+  </descricao>
+  <traits>
+    <trait>gunslinger</trait>
+  </traits>
+</item>

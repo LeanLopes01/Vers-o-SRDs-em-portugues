@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="arazni-major-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção Máxima de Arazni</name>
+  <name-en>Arazni - Major Boon</name-en>
+  <descricao>
+    <p>Ao morrer, você retorna à vida com os efeitos de um sucesso crítico em um ritual para infligir vingança contra seus assassinos. Quando você obtém vingança com sucesso, abandona sua vingança por outras aventuras ou falha diretamente, desmoronando em poeira alaranjada.</p>
+  </descricao>
+</item>

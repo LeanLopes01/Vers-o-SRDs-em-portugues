@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="build-workshop-crafting" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Fábrica de Construção (Montagem)</name>
+  <name-en>Build Workshop (Crafting)</name-en>
+  <descricao>
+    <p>Requisitos: Conhecimento de Construção (mestre), Especialização em Construção (qualquer uma) ou qualquer especialista contratado; Organização de especialistas Escolha uma sala no Citadel Altaerein para servir como área de construção para um habilidade de construção específica escolhida entre as especialidades de construção listadas sob o feito. Pode haver múltiplas oficinas, cada uma dedicada à sua própria habilidade. O uso de uma oficina concede um bônus circunstancial de +1 para verificações de Construção, ou um bônus circunstancial de +3 para verificações da habilidade de Construção associadas à especialização da oficina. Este upgrade leva 20 dias de trabalho e uma verificação.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

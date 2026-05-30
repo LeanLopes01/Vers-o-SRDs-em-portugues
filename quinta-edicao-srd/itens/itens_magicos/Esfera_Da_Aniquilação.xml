@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="sphere-of-annihilation" source="Livro do Jogador">
+  <name>Esfera da Aniquilação</name>
+  <summary>Item maravilhoso, lendário</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Legendary</rarity>
+  </metadata>
+  <description>Item maravilhoso, lendário
+Esta esfera negra de 60 centímetros de diâmetro é um buraco no multiverso, pairando no espaço e estabilizada por um campo mágico que a rodeia.
+A esfera oblitera toda a matéria por onde passa e toda a matéria que passa por ela. Os artefatos são a exceção. A menos que um artefato seja suscetível a danos de uma esfera de aniquilação, ele passa ileso pela esfera. Qualquer outra coisa que toque a esfera, mas não seja totalmente engolfada e obliterada por ela, sofre 4d10 de dano energético.
+A esfera fica parada até que alguém a controle. Se você estiver a até 18 metros de uma esfera não controlada, você pode usar uma ação para fazer um teste de Inteligência (Arcanismo) CD 25. Se obtiver sucesso, a esfera levita em uma direção de sua escolha, até um número de metros igual a 5 × seu modificador de Inteligência (mínimo de 1,5 metros). Em caso de falha, a esfera se move 3 metros em sua direção. Uma criatura cujo espaço a esfera entra deve ser bem sucedida em um teste de resistência de Destreza CD 13 ou será tocada por ela, sofrendo 4d10 de dano de força.
+Se você tentar controlar uma esfera que está sob o controle de outra criatura, você faz um teste de Inteligência (Arcano) contestado pelo teste de Inteligência (Arcano) da outra criatura. O vencedor do concurso ganha o controle da esfera e pode levitá-la normalmente.
+Se a esfera entrar em contato com um portal planar, como aquele criado pela magia portal, ou com um espaço extradimensional, como aquele dentro de um buraco portátil, o Mestre determina aleatoriamente o que acontece, usando a tabela a seguir.
+| d100 | Resultado |
+|---|---|
+| 01-50 | A esfera é destruída. |
+| 51-85 | A esfera se move através do portal ou para o espaço extradimensional. |
+| 86-00 | Uma fenda espacial envia cada criatura e objeto a até 55 metros da esfera, incluindo a esfera, para um plano de existência aleatório. |</description>
+</item>

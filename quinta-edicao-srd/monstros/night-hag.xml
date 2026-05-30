@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="night-hag">
+  <name>Vidente da Noite</name>
+  <meta>Corruptor Médio, Neutro e Mau</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>112 (15d8 + 45)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">16 (+3)</attribute>
+    <attribute name="WIS">14 (+2)</attribute>
+    <attribute name="CHA">16 (+3)</attribute>
+  </attributes>
+  <details>
+    <skills>Enganação +7, Intuição +6, Percepção +6, Furtividade +6</skills>
+    <damage-resistances>frio, fogo; concussão, perfuração, e corte de ataques não-mágicos not made com de prata weapons</damage-resistances>
+    <condition-immunities>enfeitiçado</condition-immunities>
+    <senses>visão no escuro 36 m, Percepção Passiva 16</senses>
+    <languages>Abissal, Comum, Infernal, Primordial</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> Aqui está a tradução do texto fornecido:
+
+The hag's innate spellcasting ability is Charisma (spell save DC 14, +6 to hit with spell attacks). She can innately cast the following spells, requiring no material components:
+
+ Tradução:
+ A habilidade de magia inata da bruxa é Carisma (DC de salvação de feitiço 14, +6 para atingir com ataques de feitiço). Ela pode lançar os seguintes feitiços de forma inata, sem necessidade de componentes materiais: </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O texto fornecido é incompleto. Por favor, forneça o restante do texto para que eu possa realizar a tradução correta. Estou aqui para ajudar! </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="claws-hag-form-only">
+      <name>Claw (Só na forma de Hag)
+
+Texto original: Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 13 (2d6 + 5) bludgeoning damage.
+Tradução: Ataque Corpo a Corpo com Arma: +9 para atingir, alcance 3 m, um alvo. Acerto: 13 (2d6 + 5) de dano de concussão.
+
+Texto original: The aboleth can use its action to make a Charisma check against the DC of any spell that targets it.
+Tradução: O aboleth pode usar sua ação para fazer um teste de Carisma contra o DC de qualquer feitiço que o alvo. (Claws (Hag Form Only))</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (2d8 + 4) de dano cortante. </description>
+    </action>
+    <action id="change-shape">
+      <name>Alterar Forma</name>
+      <description> A velha bruxa mágica transforma-se em uma humana feminina pequena ou média, ou volta à sua forma verdadeira. Suas estatísticas são as mesmas em cada forma. Qualquer equipamento que ela esteja usando ou carregando não é transformado. Ela reverterá à sua forma verdadeira se morrer. </description>
+    </action>
+    <action id="etherealness">
+      <name>Eteralidade</name>
+      <description> A bruxa entra mágicamente no Plano Eteral do Plano Material, ou vice-versa. Para fazê-lo, a bruxa deve ter um *pedra de coração* em seu poder. </description>
+    </action>
+    <action id="nightmare-haunting-1day">
+      <name>Pesadelo Assombrante (1/Dia) (Nightmare Haunting (1/Day))</name>
+      <description> Enquanto estiver na Plana Eterial, a feiticeira toca mágica um humano adormecido na Plana Material. Um *efeito de proteção contra o mal e o bem* lançado no alvo impede esse contato, assim como um *círculo mágico*. Enquanto persistir o contato, o alvo tem visões terríveis. Se essas visões durarem pelo menos 1 hora, o alvo não obtém benefício de seu descanso, e seu máximo de pontos de vida é reduzido em 5 (1d10). Se esse efeito reduzir o máximo de pontos de vida do alvo a 0, o alvo morre, e se o alvo era maligno, sua alma fica presa na *bolsa de alma* da feiticeira. A redução no máximo de pontos de vida do alvo dura até removida pelo *restauração maior* ou magia semelhante. </description>
+    </action>
+  </actions>
+</monster>

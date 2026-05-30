@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="tent-two-person" source="Livro do Jogador">
+  <name>Tenda para duas pessoas</name>
+  <summary>Abrigo de lona simples e portátil, uma barraca acomoda duas pessoas.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>20</weight>
+    <cost>2 gp</cost>
+  </metadata>
+  <description>Abrigo de lona simples e portátil, uma barraca acomoda duas pessoas.</description>
+</item>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="envy" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Envy</name>
+  <name-en>Envy</name-en>
+  <descricao>
+    <p>The Cutting Eye reveals weaknesses in yourself and others, creating those weaknesses when you need to humble those who dare surpass you.</p>
+    <p>Anathema Use your magic to cause harm with the elements or void.</p>
+    <p>Sin Spellscantrips: , 1st: , 2nd: , 3rd: , 4th: , 5th: , 6th: , 7th: , 8th: 9th: 
+Initial School Spell</p>
+  </descricao>
+  <traits>
+    <trait>wizard</trait>
+  </traits>
+</item>

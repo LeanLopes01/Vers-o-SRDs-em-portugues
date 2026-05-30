@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-invisibility" source="Livro do Jogador">
+  <name>Poção da Invisibilidade</name>
+  <summary>Poção, muito rara</summary>
+  <metadata>
+    <category>Potion (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Poção, muito rara
+O recipiente desta poção parece vazio, mas parece que contém líquido. Ao beber, você fica invisível por 1 hora. Qualquer coisa que você veste ou carrega fica invisível para você. O efeito termina mais cedo se você atacar ou lançar um feitiço.</description>
+</item>

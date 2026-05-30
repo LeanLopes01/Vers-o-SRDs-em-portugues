@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bloodline-shadow" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bloodline: Shadow</name>
+  <name-en>Bloodline: Shadow</name-en>
+  <descricao>
+    <p>Whether due to a velstrac's manipulations or a planar jaunt gone horribly wrong, your bloodline was infused with a vein of shadow.</p>
+    <p>Spell List occult</p>
+    <p>Bloodline Skills Occultism, Stealth</p>
+    <p>Granted Spells cantrip: ; 1st: ; 2nd: ; 3rd: ; 4th: ; 5th: ; 6th: ; 7th: ; 8th: ; 9th:</p>
+    <p>Bloodline Spells initial: ; advanced: ; greater:</p>
+    <p>Blood Magic Shadows grow deeper around you or one target, either granting a +1 status bonus to Stealth or imposing a -1 status penalty to Perception for 1 round.</p>
+  </descricao>
+  <traits>
+    <trait>sorcerer</trait>
+  </traits>
+</item>

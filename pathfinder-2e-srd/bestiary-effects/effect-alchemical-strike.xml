@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-alchemical-strike" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Luta Química</name>
+  <name-en>Effect: Alchemical Strike</name-en>
+  <descricao>
+    <p>Escolha dano ácido, frio, elétrico ou fogo. O drudge imbuí sua ataques de punho com este dano. Cada golpe causa 1d6 pontos de dano do mesmo tipo da bomba carregado nela. Cada bomba tem fluido suficiente para 10 ataques bem-sucedidos.</p>
+  </descricao>
+</item>

@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document id="combat-rules">
+  <title><![CDATA[ <size=24><color=#890502>Combate</color></size> ]]></title>
+  
+  <description>
+    <![CDATA[ 
+      O tilintar das espadas, o cheiro de magia no ar... 
+      Este capítulo fornece as regras para você jogar combates.
+    ]]>
+  </description>
+
+  <section id="order-of-combat">
+    <title><![CDATA[ <color=#6300B0>A Ordem do Combate</color> ]]></title>
+    <description>
+      <![CDATA[ Um encontro de combate típico é um embate rápido entre dois lados... ]]>
+    </description>
+
+    <section id="surprise">
+      <title>Surpresa</title>
+      <description>
+        <![CDATA[ O Mestre determina quem pode estar surpreso... ]]>
+      </description>
+    </section>
+    
+    <section id="initiative">
+      <title>Iniciativa</title>
+      <description>
+        <![CDATA[ A iniciativa determina a ordem de turnos... ]]>
+      </description>
+    </section>
+  </section>
+
+</document>

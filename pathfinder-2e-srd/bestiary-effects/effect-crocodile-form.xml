@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-crocodile-form" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Forma de Caiman</name>
+  <name-en>Effect: Crocodile Form</name-en>
+  <descricao>
+    <p>O banyip ganha uma Velocidade Terrestre de 6 metros, mas sua Investida com Boca de Crocodilo perde o dano persistente de sangramento.</p>
+  </descricao>
+</item>

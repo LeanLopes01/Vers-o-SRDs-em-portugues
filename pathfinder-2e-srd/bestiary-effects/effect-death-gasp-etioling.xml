@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-death-gasp-etioling" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Grito da Morte (Etiolinguismo)</name>
+  <name-en>Effect: Death Gasp (Etioling)</name-en>
+  <descricao>
+    <p>A criatura adquire as traços de morto e incorporal, uma velocidade voando de 25 pés, resistência 10 a todos os danos (exceto força, toque fantasma ou vital; dobre essa resistência vs não mágico) e torna-se imune ao sangramento, efeitos da morte, doenças, paralisia, veneno e sono.</p>
+  </descricao>
+</item>

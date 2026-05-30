@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="hellish-rebuke" source="Player's Handbook">
+  <name>Repreensão Infernal</name>
+  <summary>Um feitiço de 1º nível que retalia com fogo infernal.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Evocation</school>
+    <casting-time>1 reaction</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Warlock</class>
+    </classes>
+  </metadata>
+
+  <description>Quando uma criatura que você consegue ver no alcance te fere com um ataque, você pode usar sua reação para ofuscar chamas infernais em resposta. O alvo deve fazer um teste de Destreza. Se falhar, sofre 2d10 de dano de fogo.</description>
+
+  <notes>
+    <note>Reação ao ser atacado</note>
+  </notes>
+</spell>

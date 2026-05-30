@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="robe-of-useful-items" source="Livro do Jogador">
+  <name>Manto de Itens Úteis</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Este manto tem manchas de tecido de vários formatos e cores cobrindo-o. Enquanto estiver vestindo o manto, você pode usar uma ação para separar um dos remendos, fazendo com que ele se torne o objeto ou criatura que representa. Uma vez removido o último remendo, o manto se torna uma vestimenta comum.
+O manto tem dois de cada um dos seguintes remendos:
+Adaga
+Lanterna Bullseye (cheia e acesa)
+Espelho de aço
+Poste de 10 pés
+Corda de cânhamo (50 pés, enrolada)
+Saco
+Além disso, o manto possui 4d4 outros remendos. O Mestre escolhe os patches ou os determina aleatoriamente.
+| d100 | Remendo |
+|---|---|
+| 01-08 | Saco de 100 po |
+| 15/09 | Cofre de prata (1 pé de comprimento, 6 polegadas de largura e profundidade) no valor de 500 po |
+| 16-22 | Porta de ferro (até 3 metros de largura e 3 metros de altura, barrada de um lado à sua escolha), que você pode colocar em uma abertura ao seu alcance; adapta-se à abertura, fixando-se e articulando-se |
+| 23-30 | 10 gemas valendo 100 po cada |
+| 31-44 | Escada de madeira (24 pés de comprimento) 45-51 Um cavalo com alforjes |
+| 52-59 | Poço (um cubo de 3 metros de lado), que você pode colocar no chão a até 3 metros de você |
+| 60-68 | 4 poções de cura |
+| 69-75 | Barco a remo (12 pés de comprimento) |
+| 76-83 | Pergaminho de feitiço contendo um feitiço de 1º a 3º nível |
+| 84-90 | 2 mastins |
+| 91-96 | Janela (2 pés por 4 pés, até 2 pés de profundidade), que você pode colocar em uma superfície vertical que possa alcançar |
+| 97-100 | Carneiro portátil |</description>
+</item>

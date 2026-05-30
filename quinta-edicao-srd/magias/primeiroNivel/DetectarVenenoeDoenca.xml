@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="detect-poison-disease" source="Player's Handbook">
+  <name>Detectar Veneno e Doença</name>
+  <summary>Um feitiço de 1º nível que detecta venenos e doenças.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Divination</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a raven feather)</component>
+    </components>
+    <duration>Concentration, up to 10 minutes</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+      <class>Ranger</class>
+    </classes>
+  </metadata>
+
+  <description>Por até 10 minutos, você detecta veneno e doença no alcance de 30 pés. Você sabe a localização de cada tipo de veneno não-mágico e doença.</description>
+
+  <notes>
+    <note>Requer concentração até 10 minutos</note>
+  </notes>
+</spell>

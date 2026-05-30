@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="spell-scroll-cantrip" source="Livro do Jogador">
+  <name>Pergaminho de Feitiço (Cantrip)</name>
+  <summary>Rolar, comum</summary>
+  <metadata>
+    <category>Pergaminho (Item Mágico)</category>
+    <rarity>Comum</rarity>
+  </metadata>
+  <description>Rolar, comum
+Um pergaminho de feitiço contém palavras de um único feitiço, escritas em uma cifra mística. Se a magia estiver na lista de magias da sua aula, você poderá ler o pergaminho e lançar sua magia sem fornecer todos os componentes materiais. Caso contrário, o pergaminho será ininteligível. Lançar o feitiço o pergaminho lendo requer o tempo normal de lançamento do feitiço. Depois que o feitiço é lançado, as palavras no pergaminho desaparecem e ele se transforma em pó. Se uma conjuração for ininterrupta, o pergaminho não será perdido.
+Se a magia estiver na lista de magias de sua classe, mas para um nível mais alto do que você normalmente pode conjurar, você deve fazer um teste de habilidade usando sua habilidade de conjuração para determinar se você conjurou com sucesso. Um CD é igual a 10 + o nível da magia. Se falhar no teste, a magia desaparece do pergaminho sem nenhum outro efeito.
+Este pergaminho contém um truque. O teste de resistência do feitiço é 13 e o bônus de ataque é +5.</description>
+</item>

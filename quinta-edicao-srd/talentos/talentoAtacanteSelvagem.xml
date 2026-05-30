@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="savage-attacker" source="Player's Handbook">
+  <name>Atacante Selvagem</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Seus ataques com armas são particularmente destrutivos.</summary>
+  <metadata>
+    <category>Origin</category>
+    <level-requirement>1</level-requirement>
+    <affected-attributes />
+    <affected-skills />
+    <modifiers>
+      <modifier type="advantage" target="weapon_damage" value="1"/>
+    </modifiers>
+  </metadata>
+  <description>
+    Você foi treinado para desferir golpes particularmente danosos.
+    Uma vez por turno, quando você atinge um alvo com uma arma, pode rolar os dados de dano da arma duas vezes e usar qualquer uma das rolagens contra o alvo.
+  </description>
+  <benefits>
+    <benefit type="misc">1/turno rolar dano da arma duas vezes e usar a melhor rolagem</benefit>
+  </benefits>
+</feat>

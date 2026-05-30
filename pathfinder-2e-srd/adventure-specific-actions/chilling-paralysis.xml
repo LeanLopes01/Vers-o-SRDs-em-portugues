@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="chilling-paralysis" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Paralisia Gelada</name>
+  <name-en>Chilling Paralysis</name-en>
+  <descricao>
+    <p>Frequência: uma vez por hora.</p>
+    <p>O congelante frio da sua toque congela os músculos e fecha os juntas, deixando seus vítimas tremendo e não podendo se mover.
+Faça um ataque com arma branca ou sem armas contra um alvo. Se acertar, além de todos os efeitos normais do ataque, o alvo deve tentar uma salva.</p>
+    <p>Sucesso Crítico: O alvo não é afetado.</p>
+    <p>Sucesso: O frio sobrenatural causa ao alvo a tremer e sacudir, tornando-o Lento 1 até o fim da próxima jornada.</p>
+    <p>Falha: O frio sobrenatural paralisa o alvo por 1 turno, em seguida deixa-os lento 1 por 1 turno após.</p>
+  </descricao>
+  <traits>
+    <trait>cold</trait>
+    <trait>incapacitation</trait>
+    <trait>occult</trait>
+  </traits>
+</item>

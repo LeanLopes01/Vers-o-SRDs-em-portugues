@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="daqqanoenyent" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Não encontrei o texto original em inglês para realizar a tradução. Pode fornecer o contexto completo e/ou o texto original em inglês, para que possa ser feita a tradução correta para português do Brasil? Se estiver referente ao nome de um NPC específico (Daqqanoenyent), poderia informar se é da fonte oficial ou de alguma fonte adicional como livro, pdf, etc?</name>
+  <name-en>Daqqanoenyent</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

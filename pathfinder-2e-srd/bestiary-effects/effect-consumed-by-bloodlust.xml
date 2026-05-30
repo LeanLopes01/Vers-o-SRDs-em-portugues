@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-consumed-by-bloodlust" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Consumido pela Fúria Sanguínea.</name>
+  <name-en>Effect: Consumed by Bloodlust</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status de +2 para ataques e danos com sua adaga, mas está enlevado por 2.</p>
+  </descricao>
+</item>

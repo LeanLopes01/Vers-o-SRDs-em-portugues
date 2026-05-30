@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-nanite-surge-glow" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Soco de Nanites (Brilho)</name>
+  <name-en>Effect: Nanite Surge (Glow)</name-en>
+  <descricao>
+    <p>A criatura emite luz fraca em uma emissão de 3 metros.</p>
+  </descricao>
+</item>

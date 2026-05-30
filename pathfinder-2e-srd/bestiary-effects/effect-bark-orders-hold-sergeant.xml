@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bark-orders-hold-sergeant" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Dê ordens de Lobo (Aguardar o Sargento)</name>
+  <name-en>Effect: Bark Orders (Hold Sergeant)</name-en>
+  <descricao>
+    <p>Obtém um bônus de status de +1 nas jogadas de ataque e dano.</p>
+  </descricao>
+</item>

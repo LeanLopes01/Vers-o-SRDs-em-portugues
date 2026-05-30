@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="elementally-infused" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Infundido Elementalmente</name>
+  <name-en>Elementally Infused</name-en>
+  <descricao>
+    <p>Você foi exposta a uma forte explosão de essência elementar originada diretamente de um plano elemental, provavelmente causada por uma falha planar. Seu corpo absorveu a essência elementar sem efeitos indesejados, e agora ela se coalesce dentro de você. Com o tempo, você aprendeu a projetar poder elemental da maneira segura para si mesmo, mas ainda letal para os outros. Escolha dois incrementos de atributo. Um deve ser Constituição ou Carisma, e o outro é um aumento livre em atributos. Escolha um plano elemental: Ar, Terra, Fogo, Metais, Água ou Madeira. Você está treinado na habilidade Lore correspondente: Conhecimento do Plano do Ar, Conhecimento do Plano da Terra, Conhecimento do Plano do Fogo, Conhecimento do Plano dos Metais, Conhecimento do Plano da Água ou Conhecimento do Plano da Madeira. Além disso, você ganha um cantrip de acordo com o seu plano escolhido: Ar: Terra: Fogo: Metais: Água: Madeira: Você pode lançar esse feitiço como um feitiço inato primitivo a critério.</p>
+  </descricao>
+</item>

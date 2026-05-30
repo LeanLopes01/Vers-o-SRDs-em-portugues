@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feat id="mobile" source="Player's Handbook">
+  <name>Celeridade</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você é excepcional em movimento e mobilidade em combate.</summary>
+
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>DEX</attribute>
+    </affected-attributes>
+    <affected-skills>
+      <skill>Acrobatics</skill>
+    </affected-skills>
+  </metadata>
+
+  <description>
+    Você se torna mais capaz de combate enquanto se move rapidamente. Você ganha os seguintes benefícios:
+    
+    - Seu movimento aumenta em 10 pés.
+    - Quando você faz um ataque corpo-a-corpo contra uma criatura, esse ataque não irá provocar ataques de oportunidade do alvo, contanto que você não termine seu turno próximo a ele.
+    - Quando você se move pelo espaço de uma criatura hostil durante seu turno, você não precisa gastar movimento extra para fazer isso.
+  </description>
+
+  <benefits>
+    <benefit type="movement">+10 pés de movimento</benefit>
+    <benefit type="mechanic">Ataques corpo-a-corpo não provocam ataques de oportunidade</benefit>
+    <benefit type="mechanic">Passar por inimigos sem custo extra</benefit>
+  </benefits>
+</feat>

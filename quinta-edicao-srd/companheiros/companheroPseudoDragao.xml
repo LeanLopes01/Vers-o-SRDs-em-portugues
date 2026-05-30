@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<companion id="pseudo-dragon" source="Player's Handbook" type="animal">
+  <name>Pseudo-Dragão</name>
+  <category>Magical Familiar</category>
+  <summary>Uma pequena criatura dracônica mágica, familiar de feiticeiros poderosos.</summary>
+
+  <description>
+    Um pequeno dragão mágico, frequentemente escolhido por feiticeiros e magos de alto nível por suas capacidades mágicas e ligação dracônica.
+  </description>
+
+  <attributes>
+    <size>Tiny</size>
+    <type>Dragon</type>
+    <armor-class>12</armor-class>
+    <hit-points>2</hit-points>
+    <speed unit="ft">15</speed>
+    <fly-speed unit="ft">60</fly-speed>
+  </attributes>
+
+  <ability-scores>
+    <str>6</str>
+    <dex>15</dex>
+    <con>10</con>
+    <int>10</int>
+    <wis>12</wis>
+    <cha>10</cha>
+  </ability-scores>
+
+  <languages>
+    <language>Dracônico</language>
+  </languages>
+
+  <special-traits>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description>O Pseudo-Dragão tem vantagem em testes de salvaguarda contra feitiços.</description>
+    </trait>
+    <trait id="telepathy">
+      <name>Telepatia</name>
+      <description>O Pseudo-Dragão pode se comunicar telepaticamente com sua bonded criador.</description>
+    </trait>
+  </special-traits>
+
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <attack-bonus>+4</attack-bonus>
+      <damage>1d4+2</damage>
+      <damage-type>Perfurante</damage-type>
+    </action>
+    <action id="sting">
+      <name>Ferrão Venenoso</name>
+      <attack-bonus>+4</attack-bonus>
+      <damage>1d4+2</damage>
+      <damage-type>Perfurante</damage-type>
+      <special>O alvo faz uma salvaguarda de CON contra veneno (DC 12), sofrendo 1d4 dano de veneno em um fracasso.</special>
+    </action>
+  </actions>
+
+  <uses>
+    <use>Feiticeiro - Familiar</use>
+    <use>Mago - Familiar Dracônico</use>
+    <use>Warlock - Familiar</use>
+  </uses>
+
+  <notes>
+    Pseudo-Dragões são companheiros mágicos raros com resistência à magia e capacidade telepática. Representam uma conexão genuína ao poder dracônico.
+  </notes>
+</companion>

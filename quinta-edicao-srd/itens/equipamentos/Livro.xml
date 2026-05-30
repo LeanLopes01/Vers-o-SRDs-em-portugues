@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="book" source="Livro do Jogador">
+  <name>Livro</name>
+  <summary>Um livro pode conter poesia, relatos históricos, informações pertencentes a um determinado campo de conhecimento, diagramas e notas sobre engenhocas gnômicas ou qualquer outra coisa que possa ser representada por meio de texto ou imagens. Um livro de feitiços é um livro de feitiços (descrito posteriormente nesta seção).</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>5</weight>
+    <cost>25 gp</cost>
+  </metadata>
+  <description>Um livro pode conter poesia, relatos históricos, informações pertencentes a um determinado campo de conhecimento, diagramas e notas sobre engenhocas gnômicas ou qualquer outra coisa que possa ser representada por meio de texto ou imagens. Um livro de feitiços é um livro de feitiços (descrito posteriormente nesta seção).</description>
+</item>

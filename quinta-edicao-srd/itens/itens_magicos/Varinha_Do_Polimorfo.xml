@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="wand-of-polymorph" source="Livro do Jogador">
+  <name>Varinha do Polimorfo</name>
+  <summary>Varinha, muito rara (requer sintonização com um conjurador)</summary>
+  <metadata>
+    <category>Wand (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Varinha, muito rara (requer sintonização com um conjurador)
+Esta varinha tem 7 cargas. Enquanto estiver segurando-o, você pode usar uma ação para gastar 1 de suas cargas para lançar o feitiço polimorfo (CD de resistência 15) dele.
+A varinha recupera 1d6 + 1 carga gasta diariamente ao amanhecer. Se você gastar a última carga da varinha, jogue um d20. Com um 1, a varinha se transforma em cinzas e é destruída.</description>
+</item>

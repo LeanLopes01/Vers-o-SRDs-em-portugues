@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="norgorber-major-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Maldição Maior de Norgorber</name>
+  <name-en>Norgorber - Major Curse</name-en>
+  <descricao>
+    <p>O Norgorber rouba suas memórias. Uma vez por dia, ao acordar do repouso, faça um [[/r 1d4 #Maldição]]. Se o resultado for 1, você esquece os eventos do último dia para sempre. Se o resultado for 2, você experimenta amnésia retrograda completa por um dia inteiro, sem capacidade de lembrar informações do passado, incluindo quem é você mesmo. Se o resultado for 3, você esquece uma única matéria importante por um dia (o Norgorber tende a escolher intencionalmente uma memória para causar dor, como se esquecendo da esposa em seu aniversário). Se o resultado for 4, você liga falsas memórias em uma matéria importante por um dia inteiro, misturadas sem solavancos às suas lembranças verdadeiras.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-devils-cursed-breath" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Sopro Maldito do Demônio</name>
+  <name-en>Effect: Devil's Cursed Breath</name-en>
+  <descricao>
+    <p>A criatura maldita recebe um penalidade de estatuto -2 em todos os ataques.</p>
+  </descricao>
+</item>

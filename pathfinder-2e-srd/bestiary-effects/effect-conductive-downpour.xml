@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-conductive-downpour" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Chuva Condutiva</name>
+  <name-en>Effect: Conductive Downpour</name-en>
+  <descricao>
+    <p>Criaturas na aura adquirem fraqueza de 10 em elétrico.</p>
+  </descricao>
+</item>

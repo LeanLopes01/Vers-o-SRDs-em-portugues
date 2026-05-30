@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-sea-chantey" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Música Marítima</name>
+  <name-en>Effect: Sea Chantey</name-en>
+  <descricao>
+    <p>Todos os feiticeiros dentro de 18 metros ganham um bônus de status de +1 para arremessos, rolos de dano e salvos contra efeitos de medo.</p>
+  </descricao>
+</item>

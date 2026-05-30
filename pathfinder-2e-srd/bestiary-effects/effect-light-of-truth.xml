@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-light-of-truth" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Lâmpada da Verdade</name>
+  <name-en>Effect: Light of Truth</name-en>
+  <descricao>
+    <p>Contra criaturas afetadas por essa luz, os zoaé e seus aliados ganham um bônus de status de +1 para rolagens de dano e verificação de conhecimento prévio.</p>
+  </descricao>
+</item>

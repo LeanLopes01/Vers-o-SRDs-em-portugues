@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-ancestral-response" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Resposta Ancestral</name>
+  <name-en>Effect: Ancestral Response</name-en>
+  <descricao>
+    <p>O criatura ganha um bônus circunstancial de +2 em lançamentos de conservação.</p>
+  </descricao>
+</item>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<race id="goliath" source="Player's Handbook">
+  <name>Goliath</name>
+  <summary>Descendentes de gigantes, os goliaths são fortes, grandes e possuem habilidades relacionadas a seus ancestrais gigantes.</summary>
+
+  <metadata>
+    <size>Medium</size>
+    <speed unit="ft">35</speed>
+    <alignment>Geralmente neutros</alignment>
+    <age>Adulto aos 18, expectativa de vida de quase 100 anos</age>
+    <average-height>7'0"-8'0"</average-height>
+    <average-weight>280-340 lbs</average-weight>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <appearance>
+    <description>Goliaths são imensos e musculosos. Sua pele geralmente varia entre cinza, marrom e tons de pedra, frequentemente exibindo marcas naturais.</description>
+    <notable-features>
+      <feature>Altura imponente e musculatura densa</feature>
+      <feature>Pele dura com texturas ou padrões únicos</feature>
+    </notable-features>
+  </appearance>
+
+  <languages>
+    <language>Comum</language>
+    <language>Gigante</language>
+  </languages>
+
+  <traits>
+    <trait id="giant-ancestry">
+      <name>Ancestralidade de Gigante</name>
+      <description>Você descende de Gigantes. Escolha um dos seguintes benefícios, que é uma dádiva sobrenatural de sua ancestralidade. Você pode usar o benefício escolhido um número de vezes igual ao seu Bônus de Proficiência, e você recupera todos os usos gastos quando termina um Descanso Longo:
+- Salto das Nuvens (Gigante das Nuvens): Como uma Ação Bônus, você se teletransporta magicamente até 9 metros (30 pés) para um espaço desocupado que você possa ver.
+- Queima de Fogo (Gigante de Fogo): Quando você atinge um alvo com uma jogada de ataque e causa dano a ele, você pode causar 1d10 de dano de Fogo adicional a esse alvo.
+- Frio da Geada (Gigante de Gelo): Quando você atinge um alvo com uma jogada de ataque e causa dano a ele, você pode causar 1d6 de dano de Frio adicional a esse alvo e reduzir o Deslocamento dele em 3 metros (10 pés) até o início do seu próximo turno.
+- Queda da Colina (Gigante da Colina): Quando você atinge uma criatura Grande ou menor com uma jogada de ataque e causa dano a ela, você pode aplicar a condição Caído ao alvo.
+- Resistência da Pedra (Gigante de Pedra): Quando você sofre dano, pode usar uma Reação para rolar 1d12. Adicione seu modificador de Constituição ao número rolado e reduza o dano sofrido por esse total.
+- Trovão da Tempestade (Gigante da Tempestade): Quando você sofre dano de uma criatura a até 18 metros (60 pés) de você, pode usar uma Reação para causar 1d8 de dano Trovejante àquela criatura.</description>
+      <usage>
+        <type>LongRest</type>
+        <limit>ProficiencyBonus</limit>
+      </usage>
+    </trait>
+
+    <trait id="large-form">
+      <name>Forma Grande</name>
+      <description>A partir do nível de personagem 5, você pode mudar seu tamanho para Grande como uma Ação Bônus se estiver em um espaço suficientemente grande. Esta transformação dura 10 minutos ou até você terminá-la (nenhuma ação necessária). Durante essa duração, você tem Vantagem em testes de Força e seu Deslocamento aumenta em 3 metros (10 pés). Uma vez que você usa este traço, não pode usá-lo novamente até terminar um Descanso Longo.</description>
+      <usage>
+        <type>LongRest</type>
+        <limit>1</limit>
+      </usage>
+    </trait>
+
+    <trait id="powerful-build">
+      <name>Compleição Poderosa</name>
+      <description>Você tem Vantagem em qualquer teste de habilidade que fizer para encerrar a condição Agarrado. Você também conta como um tamanho maior ao determinar sua capacidade de carga.</description>
+    </trait>
+  </traits>
+
+  <notes>
+    Goliaths habitam principalmente as montanhas e ambientes isolados, mas alguns viajam o mundo. A força e resistência derivadas de seus ancestrais gigantes os tornam oponentes formidáveis.
+  </notes>
+</race>

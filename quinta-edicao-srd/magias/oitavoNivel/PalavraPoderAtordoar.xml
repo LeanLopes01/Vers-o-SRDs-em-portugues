@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="word-of-power-stun" source="Player's Handbook">
+  <name>Palavra de Poder Atordoar</name>
+  <summary>Um feitiço de 8º nível que atordoa com uma palavra de poder.</summary>
+  
+  <metadata>
+    <level>8</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>250 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você grita uma palavra mágico e cada criatura em uma esfera de 250 pés que você consegua ver é atordoada se tiver até 60 pontos de vida.</description>
+
+  <notes>
+    <note>Atordoamento instantâneo em massa</note>
+  </notes>
+</spell>

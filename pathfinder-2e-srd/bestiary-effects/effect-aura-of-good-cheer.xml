@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-aura-of-good-cheer" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura de Boa Vontade</name>
+  <name-en>Effect: Aura of Good Cheer</name-en>
+  <descricao>
+    <p>Todas as aliadas dentro da aurora ganham um bônus de status de +1 em poupanças contra efeitos emocionais.</p>
+  </descricao>
+</item>

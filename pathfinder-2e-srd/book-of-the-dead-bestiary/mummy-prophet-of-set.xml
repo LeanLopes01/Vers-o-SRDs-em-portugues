@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="mummy-prophet-of-set" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Profeta Mumificado de Set</name>
+  <name-en>Mummy Prophet Of Set</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>mummy</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

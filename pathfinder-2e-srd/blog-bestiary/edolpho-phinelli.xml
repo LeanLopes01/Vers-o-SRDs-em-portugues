@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="edolpho-phinelli" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Eduardo Pinéli</name>
+  <name-en>Edolpho Phinelli</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>aiuvarin</trait>
+    <trait>elf</trait>
+    <trait>evil</trait>
+    <trait>human</trait>
+    <trait>humanoid</trait>
+  </traits>
+</item>

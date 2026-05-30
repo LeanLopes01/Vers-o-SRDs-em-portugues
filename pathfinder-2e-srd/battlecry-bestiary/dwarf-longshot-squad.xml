@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="dwarf-longshot-squad" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Equipa de Artilheiro Dwarf</name>
+  <name-en>Dwarf Longshot Squad</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>dwarf</trait>
+    <trait>humanoid</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

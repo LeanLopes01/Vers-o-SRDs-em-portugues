@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="automaton" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Automato</name>
+  <name-en>Automaton</name-en>
+  <summary>Essas construções inteligentes abrigam almas reais e representam o que resta do último esforço de uma civilização moribunda para se manter forte. As Ancestrais Combinam ingenuidade tecnológica com poder mágico, criando uma entidade híbrida inédita em Golarion.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>FOR</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>utopian</language>
+    </languages>
+    <additional-languages count="0">
+      <language>chthonian</language>
+      <language>diabolic</language>
+      <language>dwarven</language>
+      <language>elven</language>
+      <language>empyrean</language>
+      <language>jistkan</language>
+      <language>petran</language>
+      <language>pyric</language>
+      <language>sussuran</language>
+      <language>thalassic</language>
+    </additional-languages>
+    <traits>
+      <trait>automaton</trait>
+      <trait>construct</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Essas construções inteligentes abrigam almas reais e representam o que resta do último esforço de uma civilização moribunda para se manter forte. As Ancestrais Combinam ingenuidade tecnológica com poder mágico, criando uma entidade híbrida inédita em Golarion.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Automaton Core">
+      <name>Núcleo da Máquina</name>
+      <name-en>Automaton Core</name-en>
+    </feature>
+    <feature level="1" uuid="Constructed Body">
+      <name>Corpo Construído</name>
+      <name-en>Constructed Body</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Guns &amp; Gears</publication>
+</ancestry>

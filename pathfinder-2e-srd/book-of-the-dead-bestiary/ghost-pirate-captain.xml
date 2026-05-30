@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="ghost-pirate-captain" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Capitão Pirata Fantasma</name>
+  <name-en>Ghost Pirate Captain</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>chaotic</trait>
+    <trait>evil</trait>
+    <trait>ghost</trait>
+    <trait>incorporeal</trait>
+    <trait>spirit</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

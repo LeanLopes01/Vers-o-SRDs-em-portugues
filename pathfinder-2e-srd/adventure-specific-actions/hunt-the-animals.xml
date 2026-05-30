@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="hunt-the-animals" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Caçar Animais (ação)</name>
+  <name-en>Hunt the Animals</name-en>
+  <descricao>
+    <p>Quando a caça começa, os elfos ekujae e os PCs trabalham juntos para abater a presa. Contra uma impressiva presa, cada PC que participa ativamente (e não apenas Ajudar) tenta um verificação Contra presa comum, Verificar Nenhuma verificação é necessária para caçar tartarugas de rio ou morcegos—caçando tal espécie é bem-sucedido automaticamente (mas nunca pode ser um sucesso crítico). Sucesso Crítico Você ajuda a levar os animais ao chão rapidamente e relativamente indolor, mostrando-lhes misericórdia. Sucesso Seu envolvimento na caça ajuda à parte da caça a levar os animais ao chão rapidamente. Falha Sua participação complica a caça - um ou dois animais escapam ilesos. Cada PC toma [[/r 2d6]] dano de ataques de animal (ou [[/r 4d6]] se as presas eram uma presa impressionante). Falha Crítica Vários dos animais morrem mal, e muitos escapam com lesões mortais. Bem pouco o suficiente dos animais são capturados para a ceia, mas o fato de eles terem morrido em dor ou escapado com lesões envergonha os ekujae - o grupo perde 2 IP. Cada PC toma [[/r (2d6+6)]] dano de ataques de animal (ou [[/r (4d6+12)]] se as presas eram uma presa impressionante).</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+  </traits>
+</item>

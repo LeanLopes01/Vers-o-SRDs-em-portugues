@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="lion">
+  <name>Leão</name>
+  <meta>Fera Grande, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>26 (4d10 + 4)</hit-points>
+    <speed>15 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">17 (+3)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">8 (-1)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +3, Furtividade +6</skills>
+    <senses>Percepção Passiva 13</senses>
+    <languages>—</languages>
+    <challenge>1 (200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-smell">
+      <name>Olfato Aguçada</name>
+      <description> O leão tem vantagem em verificação de Percepção (Sabedoria) que dependem do cheiro. </description>
+    </trait>
+    <trait id="pack-tactics">
+      <name>Táticas de Matilha</name>
+      <description> O leão tem vantagem em um lance de ataque contra uma criatura se, pelo menos, um dos aliados do leão estiver a dentro de 1,5 metros da criatura e o aliado não estiver incapacitado. </description>
+    </trait>
+    <trait id="pounce">
+      <name>Saltar sobre</name>
+      <description> Se o leão se mover pelo menos 6 metros retos em direção a uma criatura e então atingi-la com um ataque de garras na mesma rodada, esse alvo deve ter sucesso em um teste de salvação de Força com DC 13 ou ficar caído. Se o alvo estiver caído, o leão pode fazer um ataque de mordida contra ele como ação bônus. </description>
+    </trait>
+    <trait id="running-leap">
+      <name>Pulo de Corrida</name>
+      <description> Com um início de corrida de 10 pés, o leão pode saltar longo até 25 pés. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 7 (1d8 + 3) de dano perfurante. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 6 (1d6 + 3) de dano cortante. </description>
+    </action>
+  </actions>
+</creature>

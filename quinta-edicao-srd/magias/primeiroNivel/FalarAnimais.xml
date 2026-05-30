@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="speak-with-animals" source="Player's Handbook">
+  <name>Falar com Animais</name>
+  <summary>Um feitiço de 1º nível que permite comunicação com animais.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Divination</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="somatic">S</component>
+    </components>
+    <duration>10 minutes</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Druid</class>
+      <class>Ranger</class>
+    </classes>
+  </metadata>
+
+  <description>Você ganha a capacidade de compreender e de maneira verbal se comunicar com bestas por 10 minutos. Muitos bestas têm pouca inteligência ou opinião sobre tópicos que você tentaria discutir, mas os animais podem fornecer informações sobre áreas selvagens próximas.</description>
+
+  <notes>
+    <note>Apenas funciona com bestas naturais</note>
+  </notes>
+</spell>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ammunition" source="Livro do Jogador">
+  <name>Munição, +1, +2 ou +3</name>
+  <summary>Arma (qualquer munição), incomum (+1), rara (+2) ou muito rara (+3)</summary>
+  <metadata>
+    <category>Munição (Item Mágico)</category>
+    <rarity>Varia</rarity>
+  </metadata>
+  <description>Arma (qualquer munição), incomum (+1), rara (+2) ou muito rara (+3)
+Você tem um bônus nas jogadas de ataque e dano feitas com esta munição mágica. O bônus é determinado pela raridade da munição. Depois de atingir um alvo, a munição não é mais mágica.</description>
+</item>

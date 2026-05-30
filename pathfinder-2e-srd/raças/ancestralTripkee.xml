@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="tripkee" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Tripkee</name>
+  <name-en>Tripkee</name-en>
+  <summary>Os trikkes são uma gente tímida e cautelosa que geralmente busca evitar se envolver nas questões dos outros. Apesar de sua perspectiva cautelosa e estatura pequena, os trikkes aventureiros ainda tomam medidas corajosas e nobres quando a situação o exigir.</summary>
+  <metadata>
+    <hp>6</hp>
+    <speed unit="pés">25</speed>
+    <size>Pequeno</size>
+    <reach unit="pés">5</reach>
+    <vision>Visão com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost>SAB</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>FOR</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>tripkee</language>
+    </languages>
+    <additional-languages count="0">
+      <language>boggard</language>
+      <language>chthonian</language>
+      <language>draconic</language>
+      <language>elven</language>
+      <language>fey</language>
+      <language>iruxi</language>
+      <language>thalassic</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>tripkee</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os trikkes são uma gente tímida e cautelosa que geralmente busca evitar se envolver nas questões dos outros. Apesar de sua perspectiva cautelosa e estatura pequena, os trikkes aventureiros ainda tomam medidas corajosas e nobres quando a situação o exigir.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Natural Climber">
+      <name>Escalador Natural</name>
+      <name-en>Natural Climber</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Player Core 2</publication>
+</ancestry>

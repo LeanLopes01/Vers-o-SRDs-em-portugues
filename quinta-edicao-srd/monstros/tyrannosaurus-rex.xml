@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="tyrannosaurus-rex">
+  <name>Tiranossauro Rex</name>
+  <meta>Fera Enorme, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Enorme</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>13 (armadura natural)</armor-class>
+    <hit-points>136 (13d12 + 52)</hit-points>
+    <speed>15 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">25 (+7)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">19 (+4)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">9 (-1)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +4</skills>
+    <senses>Percepção Passiva 14</senses>
+    <languages>—</languages>
+    <challenge>8 (3.900 XP)</challenge>
+  </details>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O tiranossauro faz dois ataques: um com a mordida e outro com a cauda. Ele não pode fazer ambos os ataques contra o mesmo alvo. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +10 para atingir, alcance 3 m, um alvo. *Acerto:* 33 (4d12 + 7) de dano perfurante. Se o alvo for uma criatura Média ou menor, é agarrado (DC de escape 17). Até que essa agarrada acabe, o alvo está restringido e o tiranossauro não pode morder outro alvo. </description>
+    </action>
+    <action id="tail">
+      <name>Cauda</name>
+      <description> Ataque Corpo a Corpo com Arma: +10 para atingir, alcance 3 m, um alvo. Acerto: 20 (3d8 + 7) de dano de concussão. </description>
+    </action>
+  </actions>
+</monster>

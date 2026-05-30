@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="command" source="Player's Handbook">
+  <name>Comando</name>
+  <summary>Um feitiço de 1º nível que força uma criatura a obedecer um comando.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>1 round</duration>
+    <classes>
+      <class>Cleric</class>
+      <class>Paladin</class>
+    </classes>
+  </metadata>
+
+  <description>Você ordena uma criatura que você consegue ver no alcance. A criatura deve fazer um teste de Sabedoria. Se falhar, ela segue seu comando no seu próximo turno.</description>
+
+  <notes>
+    <note>Comandos possíveis: Aproximar, Afastar-se, Cair, Fugir, Soltar, Cair do cavalo, etc.</note>
+  </notes>
+</spell>

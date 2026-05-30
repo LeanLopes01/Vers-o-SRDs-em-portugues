@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<companion id="wolf" source="Player's Handbook" type="animal">
+  <name>Lobo</name>
+  <category>Ranger Companion</category>
+  <summary>Um lobo selvagem, leal e treinado para combate.</summary>
+
+  <description>
+    Um lobo de tamanho médio que foi treinado e domesticado para ser um companheiro de combate confiável para um aventureiro.
+  </description>
+
+  <attributes>
+    <size>Medium</size>
+    <type>Beast</type>
+    <armor-class>13</armor-class>
+    <hit-points>11</hit-points>
+    <speed unit="ft">40</speed>
+  </attributes>
+
+  <ability-scores>
+    <str>12</str>
+    <dex>15</dex>
+    <con>12</con>
+    <int>3</int>
+    <wis>12</wis>
+    <cha>6</cha>
+  </ability-scores>
+
+  <skills>
+    <skill name="Percepção">+3</skill>
+  </skills>
+
+  <special-traits>
+    <trait id="pack-tactics">
+      <name>Táticas em Rebanho</name>
+      <description>O lobo tem vantagem em testes de ataque contra uma criatura se pelo menos outro lobo está em 5 pés da criatura.</description>
+    </trait>
+    <trait id="keen-hearing">
+      <name>Audição Aguçada</name>
+      <description>O lobo tem vantagem em testes de Percepção que dependem de audição.</description>
+    </trait>
+  </special-traits>
+
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <attack-bonus>+4</attack-bonus>
+      <damage>1d6+2</damage>
+      <damage-type>Perfurante</damage-type>
+    </action>
+  </actions>
+
+  <uses>
+    <use>Ranger - Companheiro Animal</use>
+    <use>Bardo - Familiar Especial</use>
+  </uses>
+
+  <notes>
+    Lobos são companheiros guerreiros tradicionais, oferecendo resistência e capacidade de combate. São especialmente úteis em espaços abertos e em ambientes selvagens.
+  </notes>
+</companion>

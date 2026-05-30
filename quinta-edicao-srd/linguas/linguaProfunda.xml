@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language id="deep-speech" source="Player's Handbook">
+  <name>Fala Profunda</name>
+  <summary>A língua dos seres abissais e do exterior, alienígena e perturbadora.</summary>
+  
+  <metadata>
+    <type>Exotic</type>
+    <speakers>Aboleth, Grandes Antigos</speakers>
+    <script>Desconhecido</script>
+    <origin>Planos Exteriores</origin>
+  </metadata>
+
+  <description>Fala Profunda é a linguagem dos seres alienígenas e criaturas dos planos exteriores. Sua natureza é profundamente perturbadora para a mente humana.</description>
+
+  <cultural-notes>
+    <note>Linguagem alienígena e cósmica</note>
+    <note>Sons desagradáveis e descrição</note>
+    <note>Conhecimento de Grandes Antigos</note>
+  </cultural-notes>
+
+  <sample-words>
+    <word translation="exterior">Outside</word>
+    <word translation="abismo">Void</word>
+    <word translation="antigo">Ancient</word>
+    <word translation="conhecimento">Knowledge</word>
+  </sample-words>
+</language>

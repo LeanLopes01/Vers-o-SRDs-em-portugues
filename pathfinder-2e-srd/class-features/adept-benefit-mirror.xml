@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="adept-benefit-mirror" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Adepto (Espelho)</name>
+  <name-en>Adept Benefit (Mirror)</name-en>
+  <descricao>
+    <p>Seu self espelho se quebra em lascas punitivas quando danificado. Quando um inimigo adjacente a uma das suas posições o danifica enquanto Mirror está em efeito, você pode causar essa versão de você explodir em lascas do espelho como uma ação gratuita. Isso termina Reflexão do Espelho (estabelecendo a versão restante de você como a real) e causa dano cortante a todas as criaturas dentro de 1,5 metros daonde seu self espelho estava. O dano é igual a |opções:danodamagearea|{2 + metade do seu nível} ou o dano da ataque que desencadeou, o que for menor. Você é imune a este dano.</p>
+  </descricao>
+  <traits>
+    <trait>thaumaturge</trait>
+  </traits>
+</item>

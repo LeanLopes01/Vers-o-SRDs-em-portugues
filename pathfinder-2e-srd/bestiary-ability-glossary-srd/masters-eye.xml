@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="masters-eye" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Olho Mestre</name>
+  <name-en>Master's Eye</name-en>
+  <descricao>
+    <p>O mestre observa o mundo através dos olhos do raktavarna em vez de seus próprios, usando a percepção do raktavarna e sua visão noturna. Isso dura até o fim da próxima ação do mestre, mas ele pode manter atividade. Esta habilidade funciona em qualquer distância, mesmo em planos diferentes de existência. Se o raktavarna morrer enquanto seu mestre está usando essa habilidade, o mestre fica Ensonado 5.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>divine</trait>
+    <trait>scrying</trait>
+  </traits>
+</item>

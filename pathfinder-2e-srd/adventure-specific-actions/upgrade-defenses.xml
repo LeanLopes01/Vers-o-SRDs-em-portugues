@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="upgrade-defenses" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Melhore Defesas</name>
+  <name-en>Upgrade Defenses</name-en>
+  <descricao>
+    <p>Requisitos: Oficina de Criacão Mestra ou Especialização em Alvenaria ou alquele contrata um alveneiro especializado; grupos de especialistas Você reforça as paredes do Castelo Altaerein com vãos metálicos, engenharia habilidosa e outras ajudas. Essa melhoria leva 40 dias de trabalho e uma verificação.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

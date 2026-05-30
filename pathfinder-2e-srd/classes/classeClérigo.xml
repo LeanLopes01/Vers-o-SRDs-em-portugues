@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="cleric" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Clérigo</name>
+  <name-en>Cleric</name-en>
+  <summary>Deidades trabalham seu plano sobre o mundo de maneiras infinitas, e você serve como um dos seus mais leais servos mortais. Bendito com magia divina, você vive os ideais da sua fé, adorna-se com as símbolos da sua igreja e treina diligentemente para manusear a arma favorita de sua deidade. Seus feitiços podem proteger e curar seus aliados ou punir inimigos e opositores à sua fé, conforme a vontade de sua deidade. A vida é de devotamento, espalhando os ensinamentos da sua fé através de palavra e a</summary>
+  <metadata>
+    <hp-por-nivel>8</hp-por-nivel>
+    <key-abilities>
+      <ability>SAB</ability>
+    </key-abilities>
+    <saving-throws>
+      <save name="Fortitude" proficiency="treinado"/>
+      <save name="Reflexo" proficiency="treinado"/>
+      <save name="Vontade" proficiency="especialista"/>
+    </saving-throws>
+    <perception proficiency="treinado"/>
+    <armor-proficiencies>
+      <armor name="Armadura Pesada" proficiency="sem-treinamento"/>
+      <armor name="Armadura Leve" proficiency="sem-treinamento"/>
+      <armor name="Armadura Média" proficiency="sem-treinamento"/>
+      <armor name="Sem Armadura" proficiency="treinado"/>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon name="Armas Avançadas" proficiency="sem-treinamento"/>
+      <weapon name="Armas Marciais" proficiency="sem-treinamento"/>
+      <weapon name="Armas Simples" proficiency="treinado"/>
+      <weapon name="Desarmado" proficiency="treinado"/>
+    </weapon-proficiencies>
+    <trained-skills additional="2"/>
+    <spellcasting proficiency="treinado"/>
+  </metadata>
+  <descricao>
+    <p>Deidades trabalham seu plano sobre o mundo de maneiras infinitas, e você serve como um dos seus mais leais servos mortais. Bendito com magia divina, você vive os ideais da sua fé, adorna-se com as símbolos da sua igreja e treina diligentemente para manusear a arma favorita de sua deidade. Seus feitiços podem proteger e curar seus aliados ou punir inimigos e opositores à sua fé, conforme a vontade de sua deidade. A vida é de devotamento, espalhando os ensinamentos da sua fé através de palavra e ação. Clérigo</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Deity (Cleric)">
+      <name>Divindade</name>
+      <name-en>Deity</name-en>
+    </feature>
+    <feature level="1" uuid="Cleric Spellcasting">
+      <name>Pregação de Magia</name>
+      <name-en>Cleric Spellcasting</name-en>
+    </feature>
+    <feature level="1" uuid="Doctrine">
+      <name>Dogma</name>
+      <name-en>Doctrine</name-en>
+    </feature>
+    <feature level="1" uuid="First Doctrine">
+      <name>Primeiro Dogma</name>
+      <name-en>First Doctrine</name-en>
+    </feature>
+    <feature level="1" uuid="Divine Font">
+      <name>FonTe Divina</name>
+      <name-en>Divine Font</name-en>
+    </feature>
+    <feature level="3" uuid="Second Doctrine">
+      <name>Doutrina Secundária</name>
+      <name-en>Second Doctrine</name-en>
+    </feature>
+    <feature level="5" uuid="Perception Expertise">
+      <name>Especialista na Percepção</name>
+      <name-en>Perception Expertise</name-en>
+    </feature>
+    <feature level="7" uuid="Third Doctrine">
+      <name>Dogma Terceiro</name>
+      <name-en>Third Doctrine</name-en>
+    </feature>
+    <feature level="9" uuid="Resolute Faith">
+      <name>Crença Inabalável</name>
+      <name-en>Resolute Faith</name-en>
+    </feature>
+    <feature level="11" uuid="Reflex Expertise">
+      <name>Habilidade: Especialização (Especializar em Reflexos)</name>
+      <name-en>Reflex Expertise</name-en>
+    </feature>
+    <feature level="11" uuid="Fourth Doctrine">
+      <name>Quarta Doutrina</name>
+      <name-en>Fourth Doctrine</name-en>
+    </feature>
+    <feature level="13" uuid="Divine Defense">
+      <name>Defesa Divina</name>
+      <name-en>Divine Defense</name-en>
+    </feature>
+    <feature level="13" uuid="Weapon Specialization">
+      <name>Especialização em Arma</name>
+      <name-en>Weapon Specialization</name-en>
+    </feature>
+    <feature level="15" uuid="Fifth Doctrine">
+      <name>Cinquesaibas</name>
+      <name-en>Fifth Doctrine</name-en>
+    </feature>
+    <feature level="19" uuid="Final Doctrine">
+      <name>Dogma Final</name>
+      <name-en>Final Doctrine</name-en>
+    </feature>
+    <feature level="19" uuid="Miraculous Spell">
+      <name>Feitiço Milagroso</name>
+      <name-en>Miraculous Spell</name-en>
+    </feature>
+  </features>
+  <feat-levels>
+    <feat-type type="ancestry" levels="1,5,9,13,17"/>
+    <feat-type type="class" levels="2,4,6,8,10,12,14,16,18,20"/>
+    <feat-type type="general" levels="3,7,11,15,19"/>
+    <feat-type type="skill" levels="2,4,6,8,10,12,14,16,18,20"/>
+  </feat-levels>
+  <skill-increase-levels>3,5,7,9,11,13,15,17,19</skill-increase-levels>
+  <publication>Pathfinder Player Core</publication>
+</class>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-adaptive-strike" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Golpe Adaptável</name>
+  <name-en>Effect: Adaptive Strike</name-en>
+  <descricao>
+    <p>As agressões em combate corpo-a-corpo do criado contam como de adamantino, aço frio ou prata.</p>
+  </descricao>
+</item>

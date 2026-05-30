@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-hypnotic-gaze" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Olhar Hipnótico</name>
+  <name-en>Effect: Hypnotic Gaze</name-en>
+  <descricao>
+    <p>Criaturas dentro da área de influência têm um custo de status –1 em verificação de percepção contra e contra DC de Percepção de Ezio.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-tail-lash" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Mordida de Cauda</name>
+  <name-en>Effect: Tail Lash</name-en>
+  <descricao>
+    <p>Você leva uma penalidade de circunstância de -2 na rolagem desencadeante.</p>
+  </descricao>
+</item>

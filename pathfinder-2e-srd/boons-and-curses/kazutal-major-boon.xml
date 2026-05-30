@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="kazutal-major-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Maior de Kazutal</name>
+  <name-en>Kazutal - Major Boon</name-en>
+  <descricao>
+    <p>Kazutal sorri sobre aqueles que buscam oferecer ajuda, independentemente de serem meigos ou desamparados. Qualquer vez que criaturas tentam um teste para você, elas podem escolher passar automaticamente. Se uma criatura escolhe rolar para o tentativa e obtém sucesso, ela obteve sucesso crítico em vez disso, concedendo um bônus circunstancial de +4 mesmo se não tiver proficiência lendária nessa habilidade. Você obtém os mesmos benefícios quando tenta ajudar os outros.</p>
+  </descricao>
+</item>

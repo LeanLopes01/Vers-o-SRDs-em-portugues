@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="prestidigitação" source="Player's Handbook"><name>Prestidigitação</name><summary>Você realiza efeitos mágicos menores dentro de 10 pés de você. Você pode:
+- Criar uma pequena mudanç...</summary><metadata><level>0</level><school>Transmutação</school><classes><class>Wizard</class></classes></metadata><description>Você realiza efeitos mágicos menores dentro de 10 pés de você. Você pode:
+- Criar uma pequena mudança não mágica
+- Causar chama dar uma pequena mudança de cor
+- Limpar ou sujar uma área
+- Fazer objetos simples aparecer no final do feitiço</description></spell>

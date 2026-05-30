@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-lunar-blaze" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Incêndio Lunar</name>
+  <name-en>Effect: Lunar Blaze</name-en>
+  <descricao>
+    <p>O Diskah se torna imune ao dano de fogo e suas Arremessadas de Mele estão a infligir um adicional de 1d6 dano persistente de fogo.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-guards-parry-guard" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desviar com a Proteção</name>
+  <name-en>Effect: Guard's Parry (Guard)</name-en>
+  <descricao>
+    <p>O guarda da corte recebe um bônus circunstancial de +2 nas rodadas de ataque e dano até o final da próxima rotação dele.</p>
+  </descricao>
+</item>

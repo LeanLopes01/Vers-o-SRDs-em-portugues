@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="ability-score-improvement" source="Player's Handbook">
+  <name>Aumento de Valor de Habilidade</name>
+  <prerequisite>Nível 4+</prerequisite>
+  <summary>Melhora os seus atributos fundamentais.</summary>
+  <metadata>
+    <category>General</category>
+    <level-requirement>4</level-requirement>
+    <affected-attributes />
+    <affected-skills />
+    <modifiers>
+      <modifier type="asi" target="any" value="2"/>
+    </modifiers>
+  </metadata>
+  <description>
+    Você pode aumentar um valor de habilidade à sua escolha em 2, ou aumentar dois valores de habilidade à sua escolha em 1. Este talento não pode aumentar um valor de habilidade acima de 20.
+    Repetível: Você pode pegar este talento mais de uma vez.
+  </description>
+  <benefits>
+    <benefit type="misc">+2 em um Atributo ou +1 em dois Atributos (máx 20)</benefit>
+  </benefits>
+</feat>

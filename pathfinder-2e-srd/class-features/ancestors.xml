@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="ancestors" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Anciãos</name>
+  <name-en>Ancestors</name-en>
+  <descricao>
+    <p>As vozes de gerações passadas falam conosco e você ouve suas palavras. Você pode sentir-se ressentido com as constantes interrupções, ou reverenciar os espíritos dos que vieram antes. Talvez você venha de uma cultura com tradições ancestrais fortes, como o Skoan-Quah (Culto do Crânio), um grupo étnico tradicional dos nainos que adoram a pantheon familiar de Torag ou outro grupo que reverencia Erastil ou Pharasma. Você pode comunicar-se com poderosos psicópompas que conduzem as almas para o além, com o rio das Almas em si mesmo, ou com aqueles espíritos que se tornaram presos fora do grande ciclo de renascimento espiritual. Você aprende com seus sussurros e os fragmentos de suas memórias, mas ao abrir sua mente a seu conhecimento e experiência também permite que eles intervenham em suas questões mundanas. Feito: Revelação dos Encantamentos inicial: avançado: maior: Domínios Relacionados morte, dever, família, alma Habilidade Misteriosa Sociedade Oráculo</p>
+  </descricao>
+  <traits>
+    <trait>oracle</trait>
+  </traits>
+</item>

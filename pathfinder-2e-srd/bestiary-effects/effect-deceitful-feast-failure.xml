@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-deceitful-feast-failure" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Jantar Enganoso (Fracasso)</name>
+  <name-en>Effect: Deceitful Feast (Failure)</name-en>
+  <descricao>
+    <p>O criatura recebe uma penalidade de circunstância de -1 para os salvamentos da Vontade contra qualquer um dos feitiços ou habilidades do brughadatch. A penalidade aumenta com cada salvo falho, até um máximo de -5.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-will-not-falter" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Não Vai Faltar (Efeito)</name>
+  <name-en>Effect: Will Not Falter</name-en>
+  <descricao>
+    <p>Você ganha um bônus de estatuto de +2 nas jogadas de ataque e em jogadas de salvação contra medo.</p>
+  </descricao>
+</item>

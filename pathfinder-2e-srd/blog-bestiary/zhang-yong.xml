@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="zhang-yong" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Zhang Yong</name>
+  <name-en>Zhang Yong</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>dromaar</trait>
+    <trait>human</trait>
+    <trait>humanoid</trait>
+    <trait>lawful</trait>
+    <trait>orc</trait>
+  </traits>
+</item>

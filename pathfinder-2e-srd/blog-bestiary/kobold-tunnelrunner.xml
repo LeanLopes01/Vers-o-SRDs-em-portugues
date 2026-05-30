@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="kobold-tunnelrunner" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Escorregador de Túneis do Kobold</name>
+  <name-en>Kobold Tunnelrunner</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>humanoid</trait>
+    <trait>kobold</trait>
+    <trait>lawful</trait>
+  </traits>
+</item>

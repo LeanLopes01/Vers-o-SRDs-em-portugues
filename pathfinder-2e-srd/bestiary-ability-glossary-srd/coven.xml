@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="coven" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Convocar um feitiço associado ao seu círculo de feiticeiros e lançá-lo contra alvos inimigos em uma área de 30 metros. Este é o seu melhor ataque e você pode usá-lo mesmo se não tiver magias disponíveis no momento. O feitiço escolhido deve ser um que você esteja familiarizado.</name>
+  <name-en>Coven</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>mental</trait>
+    <trait>occult</trait>
+  </traits>
+</item>

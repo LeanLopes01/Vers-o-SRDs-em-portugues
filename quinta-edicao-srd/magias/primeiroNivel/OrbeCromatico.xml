@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="chromatic-orb" source="Player's Handbook">
+  <name>Orbe Cromático</name>
+  <summary>Um feitiço de 1º nível que lança um orbe de energia.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>90 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a mica loop)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você lança um orbe de energia destrutiva em um alvo que você consegue ver no alcance. O alvo deve fazer um teste de Destreza. Se falhar, sofre 3d8 de dano do tipo que você escolher. Se passar, sofre metade.</description>
+
+  <notes>
+    <note>Dano: ácido, frio, fogo, trovão, veneno ou radiante</note>
+  </notes>
+</spell>

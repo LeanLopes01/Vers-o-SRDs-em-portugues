@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="propelling-winds" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Ventos Impulsionados (ação)</name>
+  <name-en>Propelling Winds</name-en>
+  <descricao>
+    <p>O item Propelling Winds é uma ação que ativa um aspecto de ar e pode ser usada duas vezes por comando. A frequência de uso é uma vez por hora e seu efeito é lançar ventos que alvejam você.</p>
+  </descricao>
+  <traits>
+    <trait>air</trait>
+  </traits>
+</item>

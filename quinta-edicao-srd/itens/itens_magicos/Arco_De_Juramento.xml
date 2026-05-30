@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="oathbow" source="Livro do Jogador">
+  <name>Arco de Juramento</name>
+  <summary>Arma (arco longo), muito rara (requer sintonização)</summary>
+  <metadata>
+    <category>Arma (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Arma (arco longo), muito rara (requer sintonização)
+Quando você coloca uma flecha neste arco, ele sussurra em élfico: "Derrota rápida para meus inimigos." Quando você usa esta arma para fazer um ataque à distância, você pode, como frase de comando, dizer: "Morte rápida para você que me ofendeu." O alvo do seu ataque se torna seu inimigo jurado até morrer ou até o amanhecer sete dias depois. Você só pode ter um inimigo jurado por vez. Quando seu inimigo jurado morrer, você poderá escolher um novo após o próximo amanhecer.
+Quando você faz uma jogada de ataque à distância com esta arma contra seu inimigo jurado, você tem vantagem na jogada. Além disso, seu alvo não ganha nenhum benefício de cobertura, exceto cobertura total, e você não sofre nenhuma desvantagem devido ao longo alcance. Se o ataque acertar, seu inimigo jurado sofre 3d6 de dano perfurante extra.
+Enquanto seu inimigo jurado viver, você terá desvantagem nas jogadas de ataque com todas as outras armas.</description>
+</item>

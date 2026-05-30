@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-tip-the-scales" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Ponderar o Equilíbrio</name>
+  <name-en>Effect: Tip the Scales</name-en>
+  <descricao>
+    <p>Rolar duas vezes no seu próximo lance de dado de 20 antes do fim da sua próxima ação e considerar o resultado mais vantajoso.</p>
+  </descricao>
+</item>

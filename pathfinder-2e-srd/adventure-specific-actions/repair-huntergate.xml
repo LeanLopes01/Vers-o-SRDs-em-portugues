@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="repair-huntergate" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Reparar Cortejo dos Caçadores</name>
+  <name-en>Repair Huntergate</name-en>
+  <descricao>
+    <p>Requisitos: Treinamento em Artesanato ou Furto Obrigatoriedade Você tem a chave do portal de Huntergate (Huntergate portal key). Você usa o focinho de flecha do caçador para guiar o magia desalinhada de Huntergate de volta às vias corretas através das carvagens e decorações intrincadas da pedra. Você deve tentar um teste de Reparo (se assim for, o focinho de flecha do caçador serve como o kit de reparo necessário para essa atividade) ou um teste de Abri Trinco (caso contrário, o focinho de flecha do caçador serve como as ferramentas do ladrão necessárias para essa atividade). Independente da habilidade utilizada, a atividade leva uma hora para ser realizada e o DC do teste é 24, com os seguintes efeitos. Sucesso Crítico O Huntergate está reparado e a visão do perigo Dahak dentro da estação de passagem do Huntergate é reduzida em poder; diminua todos os modificadores e DCs do perigo em 2. Sucesso O Huntergate foi reparado. Falha O Huntergate não foi reparado, e o personagem que tentou a reparo se torna Péssimo 2 por uma hora como um arco de energia mágica lance dolorosamente pelo seu corpo. Uma nova tentativa para reparar o portal não pode ser feita novamente em 24 horas. Falha Crítica Assim como falha, mas a reação mágica também causa ] dano ao personagem que está fazendo as reparos.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

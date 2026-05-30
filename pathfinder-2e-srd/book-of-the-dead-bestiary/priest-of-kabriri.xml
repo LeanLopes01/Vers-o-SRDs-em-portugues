@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="priest-of-kabriri" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Sacerdote de Kabriri</name>
+  <name-en>Priest Of Kabriri</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>chaotic</trait>
+    <trait>evil</trait>
+    <trait>ghoul</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="boots-of-elvenkind" source="Livro do Jogador">
+  <name>Botas dos Elfos</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Enquanto você usa essas botas, seus passos não emitem nenhum som, independentemente da superfície pela qual você está se movendo. Você também tem vantagem em testes de Destreza (Furtividade) que dependem de movimento silencioso.</description>
+</item>

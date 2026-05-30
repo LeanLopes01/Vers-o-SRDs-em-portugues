@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="tinderbox" source="Livro do Jogador">
+  <name>Caixa de Isca</name>
+  <summary>Ferramentas para iniciar fogo portátil.</summary>
+  
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>1</weight>
+    <cost>5 sp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <description>Uma caixa contém palha seca, pedestal, aço e equipamento para fazer fogo.</description>
+</item>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="shield-of-missile-attraction" source="Livro do Jogador">
+  <name>Atração do Escudo de Mísseis</name>
+  <summary>Armadura (escudo), rara (requer sintonização)</summary>
+  <metadata>
+    <category>Armor (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Armadura (escudo), rara (requer sintonização)
+Enquanto segura este escudo, você tem resistência a danos de ataques com armas de longo alcance.
+***Maldição.*** Este escudo está amaldiçoado. Sintonizar-se com ele amaldiçoa você até que você seja alvo do feitiço remover maldição ou magia semelhante. Remover o escudo não acaba com a maldição sobre você. Sempre que um ataque com arma de longo alcance é feito contra um alvo a até 3 metros de você, a maldição faz com que você se torne o alvo.</description>
+</item>

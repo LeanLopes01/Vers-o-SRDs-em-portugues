@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="de-animating-gestures-true" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Mudança de Movimentos Animados (Verdadeiro)</name>
+  <name-en>De-Animating Gestures (True)</name-en>
+  <descricao>
+    <p>Você designa um único construto em uma distância de até 30 pés que você possa ver ou ouvir. O construto fica Entorpecido por 1 minuto.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

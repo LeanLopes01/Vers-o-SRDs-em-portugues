@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="glaive" source="Livro do Jogador">
+  <name>Alabarda</name>
+  <summary>Uma arma marcial de duas mãos com ponta cortante.</summary>
+  
+  <metadata>
+    <category>arma</category>
+    <subcategory>Corpo a Corpo Marcial</subcategory>
+    <weight>6</weight>
+    <cost>20 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <weapon>
+    <type>Melee</type>
+    <damage>1d10</damage>
+    <damage-type>Slashing</damage-type>
+    <properties>
+      <property>Heavy</property>
+      <property>Reach</property>
+      <property>Two-Handed</property>
+    </properties>
+  </weapon>
+
+  <description>Uma arma de pressa com uma lâmina em forma de machado, excelente para alcance.</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-aura-of-vitality" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura de Vida</name>
+  <name-en>Effect: Aura of Vitality</name-en>
+  <descricao>
+    <p>Todos os aliados na aura da deusa do mova recebem um bônus de status +1 em todas as tentativas de salvar, resistência 10 ao dano vital e vazio e não são afetados pelos efeitos dos traços vitalício e vazio do plano. Animais no raio com nível 12 ou menor não atacam a deusa do mova ou os aliados da deusa a menos que sejam controlados ou forçados a atacar.</p>
+  </descricao>
+</item>

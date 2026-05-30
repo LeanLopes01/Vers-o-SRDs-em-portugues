@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="rhinoceros">
+  <name>Rinoceronte</name>
+  <meta>Fera Grande, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>11 (armadura natural)</armor-class>
+    <hit-points>45 (6d10 + 12)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">21 (+5)</attribute>
+    <attribute name="DEX">8 (-1)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <senses>Percepção Passiva 11</senses>
+    <languages>—</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="charge">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> Se o rinoceronte se mover pelo menos 6 metros retos em direção a um alvo e então atingi-lo com um ataque de chifre na mesma rodada, o alvo leva um dano adicional de concussão de 9 (2d8). Se o alvo for uma criatura, ela deve fazer um lançamento de salva de Força com DC 15 ou ser derrubada. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="gore">
+      <name>Escornar</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 14 (2d8 + 5) de dano de concussão. </description>
+    </action>
+  </actions>
+</creature>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="gloves-of-swimming-and-climbing" source="Livro do Jogador">
+  <name>Luvas de Natação e Escalada</name>
+  <summary>Item maravilhoso, incomum (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (requer sintonização)
+Enquanto estiver usando essas luvas, escalar e nadar não custam movimento extra e você ganha +5 de bônus em testes de Força (Atletismo) feitos para escalar ou nadar.</description>
+</item>

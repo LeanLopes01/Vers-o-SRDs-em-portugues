@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-giant-strength-fire" source="Livro do Jogador">
+  <name>Poção de Força do Gigante de Fogo</name>
+  <summary>Poção, rara</summary>
+  <metadata>
+    <category>Potion (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Poção, rara
+Quando você bebe esta poção, seu valor de Força muda para 25 por 1 hora. A poção não tem efeito sobre você se sua Força for igual ou maior que esse valor.
+O líquido transparente desta poção contém flutuando um pedaço de unha de um gigante do fogo.</description>
+</item>

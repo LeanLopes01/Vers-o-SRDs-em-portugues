@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="sword-of-sharpness" source="Livro do Jogador">
+  <name>Espada da Afiação</name>
+  <summary>Arma (qualquer espada que causa dano cortante), muito rara (requer sintonização)</summary>
+  <metadata>
+    <category>Arma (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Arma (qualquer espada que causa dano cortante), muito rara (requer sintonização)
+Quando você ataca um objeto com esta espada mágica e acertada, maximize seus dados de dano de arma contra o alvo.
+Quando você ataca uma criatura com esta arma e obtém um 20 na jogada de ataque, o alvo sofre 4d6 de dano cortante extra. Em seguida, joguei outro d20. Se você obteve 20, você decepcionou um dos membros do alvo, e o efeito dessa perda é determinado pelo Mestre. Se uma criatura não tiver nenhum membro para enganar, você corta uma parte de seu corpo.
+Além disso, você pode falar a palavra de comando da espada para fazer com que a lâmina emita luz brilhante em um raio de 3 metros e penumbra por mais 3 metros adicionais. Falar a palavra de comando novamente ou embainhar a espada apagada a luz.</description>
+</item>

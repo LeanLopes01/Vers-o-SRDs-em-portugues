@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="two-weapon-fighting" source="Player's Handbook">
+  <name>Luta com Duas Armas</name>
+  <prerequisite>Característica Estilo de Luta</prerequisite>
+  <summary>Você consegue atacar letalmente empunhando duas armas leves.</summary>
+  <metadata>
+    <category>Fighting Style</category>
+    <level-requirement>1</level-requirement>
+    <affected-attributes />
+    <affected-skills />
+    <modifiers>
+      <modifier type="bonus" target="offhand_damage" condition="light_weapon" value="ability_modifier"/>
+    </modifiers>
+  </metadata>
+  <description>
+    Quando você faz um ataque extra como resultado do uso de uma arma que tem a propriedade Leve, você pode adicionar seu modificador de habilidade ao dano desse ataque se você já não o estiver adicionando ao dano.
+  </description>
+  <benefits>
+    <benefit type="combat">Adiciona modificador de habilidade ao dano do ataque extra com arma leve</benefit>
+  </benefits>
+</feat>

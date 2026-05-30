@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-diabolic-certitude" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Certeza Diabólica</name>
+  <name-en>Effect: Diabolic Certitude</name-en>
+  <descricao>
+    <p>Quando Gredress expõe publicamente a superioridade do Inferno, ela ganha um bônus de status de +1 em checagens de habilidade, AC e salvações por um dia. Esses bônus não se aplicam contra demônios.</p>
+  </descricao>
+</item>

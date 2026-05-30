@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="berserker-axe" source="Livro do Jogador">
+  <name>Machado Berserker</name>
+  <summary>Arma (qualquer machado), rara (requer sintonização)</summary>
+  <metadata>
+    <category>Arma (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Arma (qualquer machado), rara (requer sintonização)
+Você ganha um bônus de +1 nas jogadas de ataque e dano feitas com esta arma mágica. Além disso, enquanto você estiver sintonizado com esta arma, seu máximo de Pontos de Vida aumenta em 1 para cada nível que você atingiu.
+***Maldição.*** Este machado é Amaldiçoado, e ficar sintonizado com ele estende a maldição a você. Enquanto você permanecer Amaldiçoado, você não estará disposto a se desfazer do machado, mantendo-o sempre ao seu alcance. Você também tem desvantagens em jogadas de Ataque com Armas que não sejam esta, a menos que nenhum inimigo te deixe a até 18 metros de você para que você possa ver ou ouvir.
+Sempre que uma criatura Hostil causar dano a você enquanto o machado estiver em sua posse, você deve ser bem sucedido em um teste de resistência de Sabedoria CD 15 ou ficar furioso. Enquanto estiver furioso, você deve usar sua ação a cada rodada para atacar a criatura mais próxima de você com o machado. Se você puder fazer ataques extras como parte da ação de Ataque, você usa esses ataques extras, passando a atacar a próxima criatura mais próxima depois de atacar seu alvo atual. Se você tiver vários alvos possíveis, você pode atacar aleatoriamente. Você fica furioso até começar seu turno sem nenhuma criatura a até 18 metros de você que você possa ver ou ouvir.</description>
+</item>

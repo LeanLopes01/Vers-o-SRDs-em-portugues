@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="eidolon-symbiosis" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Eidolon Symbiosis</name>
+  <name-en>Eidolon Symbiosis</name-en>
+  <descricao>
+    <p>Your connection with your eidolon strengthens, granting your eidolon access to a new ability depending on its type, as described in Eidolon Abilities in each eidolon's entry.</p>
+  </descricao>
+  <traits>
+    <trait>summoner</trait>
+  </traits>
+</item>

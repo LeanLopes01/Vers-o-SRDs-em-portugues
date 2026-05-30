@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="monk" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Monge</name>
+  <name-en>Monk</name-en>
+  <summary>A força de seu punho flui da sua mente e espírito. Você busca a perfeição - afinando o seu corpo em uma invenção sem falhas e a sua mente em um baluarte ordenado de sabedoria. Você é um combatente feroz renomado por habilidades de artes marciais e posições de combate que lhe concedem movimentos de luta únicos. Embora o desafio de dominar muitas escolas de combate a impulsiona a grandes alturas, também gosta de meditar em questões filosóficas e descobrir novas maneiras de alcançar paz e iluminaçã</summary>
+  <metadata>
+    <hp-por-nivel>10</hp-por-nivel>
+    <key-abilities>
+      <ability>DES</ability>
+      <ability>FOR</ability>
+    </key-abilities>
+    <saving-throws>
+      <save name="Fortitude" proficiency="especialista"/>
+      <save name="Reflexo" proficiency="especialista"/>
+      <save name="Vontade" proficiency="especialista"/>
+    </saving-throws>
+    <perception proficiency="treinado"/>
+    <armor-proficiencies>
+      <armor name="Armadura Pesada" proficiency="sem-treinamento"/>
+      <armor name="Armadura Leve" proficiency="sem-treinamento"/>
+      <armor name="Armadura Média" proficiency="sem-treinamento"/>
+      <armor name="Sem Armadura" proficiency="especialista"/>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon name="Armas Avançadas" proficiency="sem-treinamento"/>
+      <weapon name="Armas Marciais" proficiency="sem-treinamento"/>
+      <weapon name="Armas Simples" proficiency="treinado"/>
+      <weapon name="Desarmado" proficiency="treinado"/>
+    </weapon-proficiencies>
+    <trained-skills additional="4"/>
+  </metadata>
+  <descricao>
+    <p>A força de seu punho flui da sua mente e espírito. Você busca a perfeição - afinando o seu corpo em uma invenção sem falhas e a sua mente em um baluarte ordenado de sabedoria. Você é um combatente feroz renomado por habilidades de artes marciais e posições de combate que lhe concedem movimentos de luta únicos. Embora o desafio de dominar muitas escolas de combate a impulsiona a grandes alturas, também gosta de meditar em questões filosóficas e descobrir novas maneiras de alcançar paz e iluminação. Monge</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Flurry of Blows">
+      <name>Ebulição de Golpes</name>
+      <name-en>Flurry of Blows</name-en>
+    </feature>
+    <feature level="1" uuid="Powerful Fist">
+      <name>Punho Poderoso</name>
+      <name-en>Powerful Fist</name-en>
+    </feature>
+    <feature level="3" uuid="Mystic Strikes">
+      <name>Golpes Misteriosos</name>
+      <name-en>Mystic Strikes</name-en>
+    </feature>
+    <feature level="3" uuid="Incredible Movement">
+      <name>Movimento incrível</name>
+      <name-en>Incredible Movement</name-en>
+    </feature>
+    <feature level="5" uuid="Expert Strikes">
+      <name>Ataques Expertos</name>
+      <name-en>Expert Strikes</name-en>
+    </feature>
+    <feature level="5" uuid="Perception Expertise">
+      <name>Espera Percepção</name>
+      <name-en>Perception Expertise</name-en>
+    </feature>
+    <feature level="7" uuid="Weapon Specialization">
+      <name>Especialização com Armas</name>
+      <name-en>Weapon Specialization</name-en>
+    </feature>
+    <feature level="7" uuid="Path to Perfection">
+      <name>Caminho para a Perfeição</name>
+      <name-en>Path to Perfection</name-en>
+    </feature>
+    <feature level="9" uuid="Monk Expertise">
+      <name>Especialista do Mônaco</name>
+      <name-en>Monk Expertise</name-en>
+    </feature>
+    <feature level="9" uuid="Metal Strikes">
+      <name>Ataque de metal</name>
+      <name-en>Metal Strikes</name-en>
+    </feature>
+    <feature level="11" uuid="Second Path to Perfection">
+      <name>Segundo Caminho para a Perfeição</name>
+      <name-en>Second Path to Perfection</name-en>
+    </feature>
+    <feature level="13" uuid="Graceful Mastery">
+      <name>Mestria Agilizada</name>
+      <name-en>Graceful Mastery</name-en>
+    </feature>
+    <feature level="13" uuid="Master Strikes">
+      <name>Golpes Mestres</name>
+      <name-en>Master Strikes</name-en>
+    </feature>
+    <feature level="15" uuid="Greater Weapon Specialization">
+      <name>Especialização com Arma Maior (Nível 15)</name>
+      <name-en>Greater Weapon Specialization (Level 15)</name-en>
+    </feature>
+    <feature level="15" uuid="Third Path to Perfection">
+      <name>Terceiro Caminho para a Perfeição</name>
+      <name-en>Third Path to Perfection</name-en>
+    </feature>
+    <feature level="17" uuid="Graceful Legend">
+      <name>Lenda Suave</name>
+      <name-en>Graceful Legend</name-en>
+    </feature>
+    <feature level="17" uuid="Adamantine Strikes">
+      <name>Ataques Adamantino</name>
+      <name-en>Adamantine Strikes</name-en>
+    </feature>
+    <feature level="19" uuid="Perfected Form">
+      <name>Forma Perfeita</name>
+      <name-en>Perfected Form</name-en>
+    </feature>
+  </features>
+  <feat-levels>
+    <feat-type type="ancestry" levels="1,5,9,13,17"/>
+    <feat-type type="class" levels="1,2,4,6,8,10,12,14,16,18,20"/>
+    <feat-type type="general" levels="3,7,11,15,19"/>
+    <feat-type type="skill" levels="2,4,6,8,10,12,14,16,18,20"/>
+  </feat-levels>
+  <skill-increase-levels>3,5,7,9,11,13,15,17,19</skill-increase-levels>
+  <publication>Pathfinder Player Core 2</publication>
+</class>

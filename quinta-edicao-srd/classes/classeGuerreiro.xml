@@ -1,0 +1,363 @@
+<?xml version='1.0' encoding='utf-8'?>
+<class id="fighter" source="Player's Handbook">
+  <name>Guerreiro</name>
+  <summary>Um mestre do combate armado, que combina força, técnica e disciplina para dominar o campo de batalha.</summary>
+
+  <metadata>
+    <hit-die>d10</hit-die>
+    <hp>
+      <description>Cálculo de PV da classe: no 1º nível use o valor máximo do dado de vida + modificador de Constituição; do 2º nível em diante use 1 dado de vida da classe (ou valor médio da mesa) + modificador de Constituição por nível.</description>
+      <formula id="1" when="level==1">hitDieMax+CON</formula>
+      <formula id="2" when="level!=1">hitDieRollOrAverage+CON</formula>
+    </hp>
+    <primary-abilities>
+      <ability>STR</ability>
+      <ability>CON</ability>
+    </primary-abilities>
+    <saving-throws>
+      <save>STR</save>
+      <save>CON</save>
+    </saving-throws>
+    <armor-proficiencies>
+      <armor>Light</armor>
+      <armor>Medium</armor>
+      <armor>Heavy</armor>
+      <armor>Shield</armor>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon>Simple weapons</weapon>
+      <weapon>Martial weapons</weapon>
+    </weapon-proficiencies>
+    <tool-proficiencies>
+      <tool>None</tool>
+    </tool-proficiencies>
+    <skill-choices count="2">
+      <option>Acrobatics</option>
+      <option>Animal Handling</option>
+      <option>Athletics</option>
+      <option>History</option>
+      <option>Insight</option>
+      <option>Intimidation</option>
+      <option>Perception</option>
+      <option>Survival</option>
+    </skill-choices>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <equipment>
+    <choice text="(a) Cota de malha ou (b) Armadura de couro, arco longo e 20 flechas">
+      <option id="chain-mail">Cota de malha</option>
+      <option id="leather-armor">Armadura de couro, arco longo e 20 flechas</option>
+    </choice>
+    <choice text="(a) Uma arma marcial e um escudo ou (b) Duas armas marciais">
+      <option id="martial-melee-weapon">Uma arma marcial e um escudo</option>
+      <option id="martial-melee-weapon">Duas armas marciais</option>
+    </choice>
+    <choice text="(a) Um pacote de aventureiro ou (b) Um pacote de explorador">
+      <option id="adventurer-pack">Um pacote de aventureiro</option>
+      <option id="explorer-pack">Um pacote de explorador</option>
+    </choice>
+  </equipment>
+
+  <features>
+    <feature id="fighting-style">
+      <name>Estilo de Luta</name>
+      <level>1</level>
+      <description>Escolha um estilo de luta especializado.</description>
+      <choices min="1" max="2">
+        <option>Arquearia</option>
+        <option>Defesa</option>
+        <option>Duelo</option>
+        <option>Proteção</option>
+      </choices>
+    </feature>
+
+    <feature id="second-wind">
+      <name>Fôlego Renovado (Second Wind)</name>
+      <level>1</level>
+      <description>Você pode usar uma ação bônus para recuperar 1d10 + seu nível de guerreiro em pontos de vida. Recarga após um descanso curto ou longo.</description>
+      <usage>
+        <type>ShortRest</type>
+        <limit>1</limit>
+      </usage>
+      <effects>
+        <effect type="healing">1d10 + Fighter Level</effect>
+      </effects>
+    </feature>
+
+    <feature id="action-surge">
+      <name>Surto de Ação (Action Surge)</name>
+      <level>2</level>
+      <description>Uma vez por descanso curto ou longo, você pode realizar uma ação adicional em seu turno. Ganha um segundo uso a partir do 17º nível.</description>
+      <usage>
+        <type>ShortRest</type>
+        <limit>1</limit>
+      </usage>
+    </feature>
+
+    <feature id="martial-archetype">
+      <name>Arquétipo Marcial</name>
+      <level>3</level>
+      <description>Escolha um arquétipo marcial que representa o seu estilo de combate, como Campeão, Mestre de Batalha ou Cavaleiro Arcano.</description>
+    </feature>
+
+    <feature id="ability-improvement">
+      <name>Melhoria de Atributo</name>
+      <level>4</level>
+      <description>Você pode aumentar um atributo em 2 pontos ou dois atributos em 1 ponto cada, ou escolha um talento. Não pode exceder 20 em nenhum atributo.</description>
+    </feature>
+
+    <feature id="extra-attack">
+      <name>Ataque Extra</name>
+      <level>5</level>
+      <description>Você pode atacar duas vezes em vez de uma ao realizar a ação de Ataque em seu turno. Esse número aumenta para 3 ataques no nível 11 e 4 ataques no nível 20.</description>
+    </feature>
+
+    <feature id="indomitable">
+      <name>Indomável (Indomitable)</name>
+      <level>9</level>
+      <description>Você pode repetir um teste de resistência que falhou. Deve aceitar o novo resultado. Recupera o uso após um descanso longo. Ganha usos adicionais nos níveis 13 e 17.</description>
+      <usage>
+        <type>LongRest</type>
+        <limit>1</limit>
+      </usage>
+    </feature>
+  </features>
+
+  <spellcasting /><level-progression>
+    <level number="1">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="fighting-style" />
+        <feature-ref id="second-wind" />
+      </features>
+    </level>
+    <level number="2">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="action-surge" />
+      </features>
+    </level>
+    <level number="3">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="martial-archetype" />
+      </features>
+    </level>
+    <level number="4">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+    </level>
+    <level number="5">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="extra-attack" />
+      </features>
+    </level>
+    <level number="6">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+    </level>
+    <level number="7">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="martial-archetype" />
+      </features>
+    </level>
+    <level number="8">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+    </level>
+    <level number="9">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="indomitable" />
+      </features>
+    </level>
+    <level number="10">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="martial-archetype" />
+      </features>
+    </level>
+    <level number="11">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="extra-attack" />
+      </features>
+    </level>
+    <level number="12">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+    </level>
+    <level number="13">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="indomitable" />
+      </features>
+    </level>
+    <level number="14">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+    </level>
+    <level number="15">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="martial-archetype" />
+      </features>
+    </level>
+    <level number="16">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+    </level>
+    <level number="17">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="action-surge" />
+        <feature-ref id="indomitable" />
+      </features>
+    </level>
+    <level number="18">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="martial-archetype" />
+      </features>
+    </level>
+    <level number="19">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+    </level>
+    <level number="20">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="extra-attack" />
+      </features>
+    </level>
+  </level-progression>
+
+  <subclasses>
+    <subclass id="champion">
+      <name>Campeão</name>
+      <summary>Um guerreiro que busca a perfeição física e a maestria em combate.</summary>
+      <level-gain>3</level-gain>
+      <features>
+        <feature id="improved-critical">
+          <name>Crítico Aprimorado</name>
+          <level>3</level>
+          <description>Seus ataques causam acertos críticos com 19–20 no d20.</description>
+        </feature>
+        <feature id="remarkable-athlete">
+          <name>Atleta Notável</name>
+          <level>7</level>
+          <description>Adicione metade do seu bônus de proficiência a testes de Força, Destreza e Constituição que não usem proficiência.</description>
+        </feature>
+        <feature id="additional-fighting-style">
+          <name>Estilo de Luta Adicional</name>
+          <level>10</level>
+          <description>Escolha um segundo estilo de luta.</description>
+        </feature>
+        <feature id="superior-critical">
+          <name>Crítico Superior</name>
+          <level>15</level>
+          <description>Seus ataques causam acertos críticos com 18–20 no d20.</description>
+        </feature>
+        <feature id="survivor">
+          <name>Sobrevivente</name>
+          <level>18</level>
+          <description>No início de cada turno, se tiver menos da metade dos PVs e não estiver a 0, recupere PVs iguais a 5 + seu modificador de Constituição.</description>
+        </feature>
+      </features>
+    </subclass>
+
+    <subclass id="battle-master">
+      <name>Mestre de Batalha</name>
+      <summary>Um estrategista marcial que utiliza manobras táticas e perícia em combate.</summary>
+      <level-gain>3</level-gain>
+      <features>
+        <feature id="combat-superiority">
+          <name>Superioridade em Combate</name>
+          <level>3</level>
+          <description>Você aprende manobras que aprimoram seus ataques. Possui 4 dados de superioridade (d8), usados para realizar manobras especiais. Recupera todos após um descanso curto ou longo.</description>
+        </feature>
+        <feature id="student-of-war">
+          <name>Estudioso da Guerra</name>
+          <level>3</level>
+          <description>Ganha proficiência com um tipo de ferramenta de artesão à sua escolha.</description>
+        </feature>
+        <feature id="know-your-enemy">
+          <name>Conheça Seu Inimigo</name>
+          <level>7</level>
+          <description>Após observar uma criatura por 1 minuto, pode compará-la a si mesmo em termos de Força, Destreza, Constituição, CA, PVs, níveis, etc.</description>
+        </feature>
+        <feature id="improved-combat-superiority">
+          <name>Superioridade em Combate Aprimorada</name>
+          <level>10</level>
+          <description>Seus dados de superioridade tornam-se d10 (e d12 no nível 18).</description>
+        </feature>
+        <feature id="relentless">
+          <name>Implacável</name>
+          <level>15</level>
+          <description>Quando rolar iniciativa e não tiver nenhum dado de superioridade restante, recupera 1 dado.</description>
+        </feature>
+      </features>
+    </subclass>
+
+    <subclass id="eldritch-knight">
+      <name>Cavaleiro Arcano</name>
+      <summary>Um guerreiro que combina maestria marcial com magia arcana.</summary>
+      <level-gain>3</level-gain>
+      <features>
+        <feature id="spellcasting">
+          <name>Conjuração</name>
+          <level>3</level>
+          <description>Aprende a conjurar magias da lista de Mago. Usa Inteligência como atributo de conjuração. Conhece 3 truques e algumas magias de 1º nível, com limite baseado em nível de guerreiro.</description>
+        </feature>
+        <feature id="weapon-bond">
+          <name>Vínculo com Arma</name>
+          <level>3</level>
+          <description>Realiza um ritual para vincular até duas armas. Não pode ser desarmado delas enquanto estiverem no mesmo plano de existência, e pode invocá-las com uma ação bônus.</description>
+        </feature>
+        <feature id="war-magic">
+          <name>Magia de Guerra</name>
+          <level>7</level>
+          <description>Após usar uma ação para conjurar um truque, pode realizar um ataque com arma corpo a corpo como ação bônus.</description>
+        </feature>
+        <feature id="eldritch-strike">
+          <name>Golpe Místico</name>
+          <level>10</level>
+          <description>Quando acerta uma criatura com um ataque, ela tem desvantagem no próximo teste de resistência contra uma magia que você lançar antes do fim do seu próximo turno.</description>
+        </feature>
+        <feature id="arcane-charge">
+          <name>Carga Arcana</name>
+          <level>15</level>
+          <description>Quando usa Ação Surpreendente, pode se teleportar até 9 metros para um espaço desocupado que possa ver antes ou depois da ação adicional.</description>
+        </feature>
+        <feature id="improved-war-magic">
+          <name>Magia de Guerra Aprimorada</name>
+          <level>18</level>
+          <description>Após usar uma ação para conjurar uma magia (não apenas truque), pode realizar um ataque com arma corpo a corpo como ação bônus.</description>
+        </feature>
+      </features>
+    </subclass>
+  </subclasses>
+
+  <notes>
+    O Guerreiro é a classe mais versátil em combate.  
+    Ganha mais melhorias de atributo do que qualquer outra classe e pode ser moldado para quase qualquer estilo de luta — tanque, duelista, arqueiro ou cavaleiro.  
+    Seus arquétipos marciais representam diferentes escolas e filosofias de combate.
+  </notes>
+</class>

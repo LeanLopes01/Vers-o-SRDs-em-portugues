@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-hobble-pursuit" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Perseguir Abalroado</name>
+  <name-en>Effect: Hobble Pursuit</name-en>
+  <descricao>
+    <p>Você leva uma penalidade de circunstância ao seu Velocidades. Em um Falha ou Fim Crítico, você fica Atordoado 1.</p>
+  </descricao>
+</item>

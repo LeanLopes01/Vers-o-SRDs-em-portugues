@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="elemental-attack" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Ataque Elemental</name>
+  <name-en>Elemental Attack</name-en>
+  <descricao>
+    <p>Escolha entre ar, terra, fogo, metalo, água ou madeira (esta escolha não pode ser alterada uma vez selecionado para o impersonator). O noppera-bo impersonator alvo um criatura dentro de 60 pés e cria uma detonação desse elemento; essa criatura leva ] (cortante (ar), cavitante (terra, água ou madeira), perfurante (metal) ou fogo (fogo)) dano (salvar). Ataque Elemental ganha o traço adequado elemental.</p>
+  </descricao>
+  <traits>
+    <trait>magical</trait>
+  </traits>
+</item>

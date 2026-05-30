@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-gluttons-feast-aezar" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Festa de Degolador (Aezar)</name>
+  <name-en>Effect: Glutton's Feast (Aezar)</name-en>
+  <descricao>
+    <p>Você ganha pontos de vida temporários.</p>
+  </descricao>
+</item>

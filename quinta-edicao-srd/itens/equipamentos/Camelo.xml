@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="camel" source="Livro do Jogador">
+  <name>Camelo</name>
+  <summary>Item importado do SRD.</summary>
+  <metadata>
+    <category>Montaria ou Veículo</category>
+    <cost>50 gp</cost>
+  </metadata>
+  <description>Sem descrição.</description>
+</item>

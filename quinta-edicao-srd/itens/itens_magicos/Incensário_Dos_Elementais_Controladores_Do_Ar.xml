@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="censer-of-controlling-air-elementals" source="Livro do Jogador">
+  <name>Incensário dos Elementais Controladores do Ar</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Enquanto o incenso estiver queimando neste incensário, você pode usar uma ação para falar a palavra de comando do incensário e invocar um elemental do ar, como se você tivesse lançado uma magia conjurar elemental. O incensário não poderá ser usado desta forma novamente até o próximo amanhecer.
+Este vaso de 15 centímetros de largura e 30 centímetros de altura lembra um cálice com tampa decorada. Ele pesa 1 quilo.</description>
+</item>

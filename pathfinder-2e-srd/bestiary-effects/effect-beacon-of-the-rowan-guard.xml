@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-beacon-of-the-rowan-guard" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Farol da Guarda das Rowans</name>
+  <name-en>Effect: Beacon of the Rowan Guard</name-en>
+  <descricao>
+    <p>Enquanto se encontrar dentro da emissão, um ser com o traço elementar e, alternativamente, o traço vegetal ou madeirado ganha cura rápida 10 e um acerto circunstancial +2 em todos os arremessos de ataque e dano.</p>
+  </descricao>
+</item>

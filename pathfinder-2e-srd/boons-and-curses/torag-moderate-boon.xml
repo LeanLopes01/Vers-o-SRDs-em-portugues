@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="torag-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Boa de Torag Moderada</name>
+  <name-en>Torag - Moderate Boon</name-en>
+  <descricao>
+    <p>Você é contado como família entre Torag e seus seguidores. Você ganha os efeitos de uma única feição de ancestralidade dos dourados escolhida por Torag, mesmo se você não for um dourado, desde que mantenha a bênção de Torag.</p>
+  </descricao>
+</item>

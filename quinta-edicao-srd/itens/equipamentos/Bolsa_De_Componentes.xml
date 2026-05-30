@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="component-pouch" source="Livro do Jogador">
+  <name>Bolsa de componentes</name>
+  <summary>Uma bolsa de componentes é uma pequena bolsa de couro impermeável que possui compartimentos para guardar todos os componentes, materiais e outros itens especiais que você precisa para lançar seus feitiços, exceto aqueles componentes que possuem um custo específico (conforme indicado na descrição de um feitiço).</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>2</weight>
+    <cost>25 gp</cost>
+  </metadata>
+  <description>Uma bolsa de componentes é uma pequena bolsa de couro impermeável que possui compartimentos para guardar todos os componentes, materiais e outros itens especiais que você precisa para lançar seus feitiços, exceto aqueles componentes que possuem um custo específico (conforme indicado na descrição de um feitiço).</description>
+</item>

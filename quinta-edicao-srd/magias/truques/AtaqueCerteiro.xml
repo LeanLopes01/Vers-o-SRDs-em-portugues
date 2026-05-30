@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="true-strike" source="Player's Handbook">
+  <name>Ataque Certeiro</name>
+  <summary>Um truque que lhe concede vantagem no próximo ataque.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Divination</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Concentration, up to 1 round</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você estende sua mão e aponta para um alvo que você consiga ver no alcance. Você obtém vantagem em seu próximo ataque de arma contra o alvo antes do final do seu próximo turno.</description>
+
+  <notes>
+    <note>Requer concentração</note>
+    <note>Só funciona se você atacar o alvo</note>
+  </notes>
+</spell>

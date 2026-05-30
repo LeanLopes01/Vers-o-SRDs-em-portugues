@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-compel-courage" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Impor Coragem</name>
+  <name-en>Effect: Compel Courage</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status +1 em rolos de ataque, dano e salvos contra efeitos de medo. Se você não é uma velstrac, você sofre 1 dano de sangramento persistente e não pode tentar fazer um teste plano para encerrar esse dano enquanto estiver compelido.</p>
+  </descricao>
+</item>

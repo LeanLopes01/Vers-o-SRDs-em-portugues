@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-cite-precedent" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Citar Precedente</name>
+  <name-en>Effect: Cite Precedent</name-en>
+  <descricao>
+    <p>Você sofre uma penalidade de circunstância de -2 em seu próximo teste de Diplomacia em um argumento jurídico.</p>
+  </descricao>
+</item>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="entangle" source="Player's Handbook">
+  <name>Constrição</name>
+  <summary>Um feitiço de 1º nível que envolve criaturas em vegetação.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Conjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>90 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Druid</class>
+      <class>Ranger</class>
+    </classes>
+  </metadata>
+
+  <description>Plantas retorcidas explodem do chão em um espaço de 20 pés de raio que você consegua ver. Cada criatura naquele espaço deve fazer um teste de Força. Se falhar, ela fica contida. Uma criatura contida pode usar sua ação para fazer um teste de Força e se libertar.</description>
+
+  <notes>
+    <note>A vegetação desaparece quando o feitiço termina</note>
+  </notes>
+</spell>

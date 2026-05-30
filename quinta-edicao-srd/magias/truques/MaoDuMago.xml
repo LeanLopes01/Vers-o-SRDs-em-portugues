@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="mage-hand" source="Player's Handbook">
+  <name>Mão do Mago</name>
+  <summary>Um truque que cria uma mão invisível para manipular objetos à distância.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="somatic">S</component>
+    </components>
+    <duration>1 minute</duration>
+    <classes>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+      <class>Bard</class>
+    </classes>
+  </metadata>
+
+  <description>Você cria uma mão espectral, invisível que flutua no espaço dentro do alcance. Você pode usar sua ação para controlar a mão e manipular objetos, abrir portas não trancadas, ou usar objetos à distância.</description>
+
+  <notes>
+    <note>A mão pode transportar no máximo 5 libras</note>
+    <note>Não pode atacar ou danificar criaturas</note>
+    <note>Desaparece quando a magia termina</note>
+  </notes>
+</spell>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="homunculus">
+  <name>Homúnculo</name>
+  <meta>Constructo Miúdo, Neutro</meta>
+  <categories>
+    <category>Miúdo</category>
+    <category>Neutro</category>
+  </categories>
+  <stats>
+    <armor-class>13 (armadura natural)</armor-class>
+    <hit-points>5 (2d4)</hit-points>
+    <speed>6 m, voo 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">4 (-3)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+  <details>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>enfeitiçado, envenenado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 10</senses>
+    <languages>understands the idiomas of its creator but can’t speak</languages>
+    <challenge>0 (10 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="telepathic-bond">
+      <name>Liga Psíquica</name>
+      <description> Enquanto o homúnculo estiver na mesma plano de existência que seu mestre, ele pode transmitir magicamente o que sente a seu mestre e os dois podem se comunicar telepaticamente. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +4 para atingir, alcance 1,5 m, um criatura. *Acerto:* 1 de dano perfurante, e o alvo deve ter sucesso em uma jogada de salvação de Constituição DC 10 ou ficar envenenado por 1 minuto. Se a jogada de salvação falhar em 5 ou mais, o alvo é em vez disso envenenado por 5 (1d10) minutos e inconsciente enquanto envenenado dessa forma. </description>
+    </action>
+  </actions>
+</monster>

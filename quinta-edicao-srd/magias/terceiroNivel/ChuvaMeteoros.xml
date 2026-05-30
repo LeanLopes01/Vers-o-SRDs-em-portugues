@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="chuva-meteoros" source="Player's Handbook"><name>Chuva Meteoros</name><summary>Você convoca meteoros que caem em uma área de 40 pés de raio. Cada criatura deve fazer um teste de r...</summary><metadata><level>3</level><school>Evocação</school><classes><class>Wizard</class></classes></metadata><description>Você convoca meteoros que caem em uma área de 40 pés de raio. Cada criatura deve fazer um teste de resistência de Destreza. Uma criatura que falha recebe 5d6 de dano de fogo.</description></spell>

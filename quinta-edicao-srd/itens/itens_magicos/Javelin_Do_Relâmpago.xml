@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="javelin-of-lightning" source="Livro do Jogador">
+  <name>Dardo do Relâmpago</name>
+  <summary>Arma (dardo), incomum</summary>
+  <metadata>
+    <category>Arma (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Arma (dardo), incomum
+Este dardo é uma arma mágica. Quando você o arremessa e fala sua palavra de comando, ele se transforma em um raio, formando uma linha de 1,5 metro de largura que se estende de você até um alvo em um raio de 36 metros. Cada criatura na linha, exceto você e o alvo, deve realizar um teste de resistência de Destreza CD 13, causando 4d6 de dano elétrico se falhar na resistência e metade desse dano se obtiver sucesso. O raio volta a ser um dardo quando atinge o alvo. Faça um ataque com arma de longo alcance contra o alvo. Se acertar, o alvo sofre dano da lança mais 4d6 de dano elétrico.
+A propriedade do dardo não poderá ser usada novamente até o próximo amanhecer. Enquanto isso, o dardo ainda pode ser usado como arma mágica.</description>
+</item>

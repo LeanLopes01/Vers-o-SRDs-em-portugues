@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="nocticula-moderate-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Maldição Moderada da Nocticula</name>
+  <name-en>Nocticula - Moderate Curse</name-en>
+  <descricao>
+    <p>Você está assombrado por dúvidas sobre suas próprias habilidades. Você sempre é inábil em Artesanato, Performance e uma outra habilidade (determinada pelo GM, mas temática à situação que causou a maldição), independente de qualquer efeito que melhore sua habilidade. Você não pode requalificar essas habilidades.</p>
+  </descricao>
+</item>

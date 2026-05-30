@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="sarangay" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Sarangay</name>
+  <name-en>Sarangay</name-en>
+  <summary>Os sarangai são uma tribo de pessoas com cabeça de carabao que há muito tempo sobreviveu profundamente nas florestas que cobrem a Tian Xia. Muitos aventureiros os consideraram monstros ao começar, mas os sarangai não são mais do que uma sociedade próspera que valoriza sua comunidade e suas almas acima de tudo. Suas culturas são baseadas na intensa necessidade de proteger suas comunidades e seu líd</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pés">25</speed>
+    <size>Médio</size>
+    <reach unit="pés">5</reach>
+    <vision>normal</vision>
+    <attribute-boosts>
+      <boost>FOR</boost>
+      <boost>CAR</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>SAB</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+    </languages>
+    <additional-languages count="0">
+      <language>empyrean</language>
+      <language>fey</language>
+      <language>nagaji</language>
+      <language>petran</language>
+      <language>pyric</language>
+      <language>sussuran</language>
+      <language>thalassic</language>
+      <language>yaksha</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>sarangay</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os sarangai são uma tribo de pessoas com cabeça de carabao que há muito tempo sobreviveu profundamente nas florestas que cobrem a Tian Xia. Muitos aventureiros os consideraram monstros ao começar, mas os sarangai não são mais do que uma sociedade próspera que valoriza sua comunidade e suas almas acima de tudo. Suas culturas são baseadas na intensa necessidade de proteger suas comunidades e seu líder escolhido. Dizem-se que seus chifres são um crescente lunar, e que suas estaturas imponentes são resultado de seus ancestrais terem sido alongados ao máximo para alcançar o Pai Lua enquanto a Mãe Terra os mantinha perto do seu seio. Eles reverenciam o grande Pai Lua, seu Primeiro Antepassado, e buscam proteger e exaltar a natureza acima de tudo, pois eles entendem que são parte dela.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Head Gem">
+      <name>Jóia da Cabeça</name>
+      <name-en>Head Gem</name-en>
+    </feature>
+    <feature level="1" uuid="Horns (Sarangay)">
+      <name>Corno (Sarangay)</name>
+      <name-en>Horns (Sarangay)</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens Tian Xia Character Guide</publication>
+</ancestry>

@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="oni">
+  <name>Oni</name>
+  <meta>Gigante Grande, Leal e Mau</meta>
+  <categories>
+    <category>Gigante</category>
+    <category>Grande</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>16 (cota de malha)</armor-class>
+    <hit-points>110 (13d10 + 39)</hit-points>
+    <speed>9 m, voo 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">19 (+4)</attribute>
+    <attribute name="DEX">11 (+0)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">14 (+2)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">15 (+2)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +3, Con +6, Sab +4, Car +5</saving-throws>
+    <skills>Arcanismo +5, Enganação +8, Percepção +4</skills>
+    <senses>visão no escuro 18 m, Percepção Passiva 14</senses>
+    <languages>Comum, Gigante</languages>
+    <challenge>7 (2.900 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> A habilidade nativa do oni para lançar feitiços é Carisma (DC de salvação de feitiço 13). O oni pode lançar os seguintes feitiços de forma inata, sem componentes materiais:
+
+Nota: A tradução foi realizada com base no texto fornecido. </description>
+    </trait>
+    <trait id="magic-weapons">
+      <name>Armas Mágicas</name>
+      <description> As armas de ataque do oni são mágicas. </description>
+    </trait>
+    <trait id="regeneration">
+      <name>Regeneração</name>
+      <description> O oni recupera 10 pontos de vida no início do seu turno, se ele tiver pelo menos 1 ponto de vida. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O oni faz dois ataques, seja com suas garras ou sua lança. </description>
+    </action>
+    <action id="claw-oni-form-only">
+      <name>Claro, estou aqui para ajudar com a tradução do texto fornecido do inglês para o português do Brasil. Aqui vai a tradução:
+
+Claw (Só na forma Oni)
+
+Se você precisar de mais alguma coisa, basta me dizer! (Claw (Oni Form Only))</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 8 (1d8 + 4) de dano cortante. </description>
+    </action>
+    <action id="glaive">
+      <name>Espada de Lança</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 3 m, um alvo. *Acerto:* 15 (2d10 + 4) de dano cortante, ou 9 (1d10 + 4) de dano cortante em forma Pequena ou Média. </description>
+    </action>
+    <action id="change-shape">
+      <name>Alterar Forma</name>
+      <description> O oni se transforma magicamente em um humanoide Pequeno ou Médio, em um gigante Grande ou volta à sua forma verdadeira. Além de seu tamanho, suas estatísticas são as mesmas em cada forma. Apenas o equipamento que é transformado é a sua lança, que diminui para que possa ser empunhada na forma humana. Se o oni morre, ele reverterá à sua forma verdadeira e sua lança voltará ao seu tamanho normal. </description>
+    </action>
+  </actions>
+</monster>

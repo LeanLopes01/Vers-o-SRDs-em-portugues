@@ -1,0 +1,119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<class id="bard" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Bardo</name>
+  <name-en>Bard</name-en>
+  <summary>Você é um mestre da arte, um estudioso de segredos ocultos e um persuasor cativante. Usando performances poderosas, influencia mente e eleva almas a novos níveis de heroicidade. Você pode usar seus poderes para se tornar um líder carismático, ou talvez seja em vez disso um conselheiro, manipulador, estudioso, trapaceiro ou virtuoso. Enquanto sua versatilidade leva alguns a considerá-lo um enganoso sem-vergonha e um mestre de nada, é perigoso descartá-lo como mestre de nenhum. Barde</summary>
+
+  <metadata>
+    <hp-por-nivel>8</hp-por-nivel>
+    <key-abilities>
+      <ability>CAR</ability>
+    </key-abilities>
+    <saving-throws>
+      <save name='Fortitude' proficiency='treinado' />
+      <save name='Reflexo' proficiency='treinado' />
+      <save name='Vontade' proficiency='especialista' />
+    </saving-throws>
+    <perception proficiency='especialista' />
+    <armor-proficiencies>
+      <armor name='Armadura Pesada' proficiency='sem-treinamento' />
+      <armor name='Armadura Leve' proficiency='treinado' />
+      <armor name='Armadura Média' proficiency='sem-treinamento' />
+      <armor name='Sem Armadura' proficiency='treinado' />
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon name='Armas Avançadas' proficiency='sem-treinamento' />
+      <weapon name='Armas Marciais' proficiency='treinado' />
+      <weapon name='Armas Simples' proficiency='treinado' />
+      <weapon name='Desarmado' proficiency='treinado' />
+    </weapon-proficiencies>
+    <trained-skills additional='4' />
+    <spellcasting proficiency='treinado' />
+  </metadata>
+
+  <descricao>
+    <p>Você é um mestre da arte, um estudioso de segredos ocultos e um persuasor cativante. Usando performances poderosas, influencia mente e eleva almas a novos níveis de heroicidade. Você pode usar seus poderes para se tornar um líder carismático, ou talvez seja em vez disso um conselheiro, manipulador, estudioso, trapaceiro ou virtuoso. Enquanto sua versatilidade leva alguns a considerá-lo um enganoso sem-vergonha e um mestre de nada, é perigoso descartá-lo como mestre de nenhum. Barde</p>
+  </descricao>
+
+  <features>
+    <feature level='1' uuid='Spell Repertoire'>
+      <name>Repertório de Magia</name>
+      <name-en>Spell Repertoire</name-en>
+    </feature>
+    <feature level='1' uuid='Composition Spells'>
+      <name>Composição de Mágias</name>
+      <name-en>Composition Spells</name-en>
+    </feature>
+    <feature level='1' uuid='Muses'>
+      <name>Inspiração Artística</name>
+      <name-en>Muses</name-en>
+    </feature>
+    <feature level='1' uuid='Occult Spellcasting'>
+      <name>Casting de Feitiços Ocultos</name>
+      <name-en>Occult Spellcasting</name-en>
+    </feature>
+    <feature level='3' uuid='Reflex Expertise'>
+      <name>Habilidade na Especialização: Perícias Reflexivas do Bardo</name>
+      <name-en>Reflex Expertise</name-en>
+    </feature>
+    <feature level='3' uuid='Signature Spells'>
+      <name>Feitiços Signatários</name>
+      <name-en>Signature Spells</name-en>
+    </feature>
+    <feature level='7' uuid='Expert Spellcaster'>
+      <name>Mestre das Artes Mágicas</name>
+      <name-en>Expert Spellcaster</name-en>
+    </feature>
+    <feature level='9' uuid='Performer's Heart'>
+      <name>Coração de Palco</name>
+      <name-en>Performer's Heart</name-en>
+    </feature>
+    <feature level='9' uuid='Fortitude Expertise'>
+      <name>Habilidades de Resistência</name>
+      <name-en>Fortitude Expertise</name-en>
+    </feature>
+    <feature level='11' uuid='Perception Mastery'>
+      <name>Mestre da Percepção</name>
+      <name-en>Perception Mastery</name-en>
+    </feature>
+    <feature level='11' uuid='Bard Weapon Expertise'>
+      <name>Mestria de Armas para o Bardo</name>
+      <name-en>Bard Weapon Expertise</name-en>
+    </feature>
+    <feature level='13' uuid='Weapon Specialization'>
+      <name>Especialização em Arma</name>
+      <name-en>Weapon Specialization</name-en>
+    </feature>
+    <feature level='13' uuid='Light Armor Expertise'>
+      <name>Experto em Armadura Leve</name>
+      <name-en>Light Armor Expertise</name-en>
+    </feature>
+    <feature level='15' uuid='Master Spellcaster'>
+      <name>Mestre Feiticeiro</name>
+      <name-en>Master Spellcaster</name-en>
+    </feature>
+    <feature level='17' uuid='Greater Performer's Heart'>
+      <name>Coração do Grande Artista</name>
+      <name-en>Greater Performer's Heart</name-en>
+    </feature>
+    <feature level='19' uuid='Magnum Opus'>
+      <name>Obra-Prima</name>
+      <name-en>Magnum Opus</name-en>
+    </feature>
+    <feature level='19' uuid='Legendary Spellcaster'>
+      <name>Mestre das Fórmulas Lendárias</name>
+      <name-en>Legendary Spellcaster</name-en>
+    </feature>
+  </features>
+
+  <feat-levels>
+    <feat-type type='ancestry' levels='1,5,9,13,17' />
+    <feat-type type='class' levels='2,4,6,8,10,12,14,16,18,20' />
+    <feat-type type='general' levels='3,7,11,15,19' />
+    <feat-type type='skill' levels='2,4,6,8,10,12,14,16,18,20' />
+  </feat-levels>
+
+  <skill-increase-levels>3,5,7,9,11,13,15,17,19</skill-increase-levels>
+
+  <publication>Pathfinder Player Core</publication>
+</class>

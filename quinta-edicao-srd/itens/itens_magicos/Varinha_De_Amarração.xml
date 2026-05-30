@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="wand-of-binding" source="Livro do Jogador">
+  <name>Varinha de Amarração</name>
+  <summary>Varinha, rara (requer sintonização com um conjurador)</summary>
+  <metadata>
+    <category>Varinha (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Varinha, rara (requer sintonização com um conjurador)
+Esta varinha tem 7 cargas para as seguintes propriedades. Ele recupera 1d6 + 1 carga gasta diariamente ao amanhecer. Se você gastar a última carga da varinha, jogue um d20. Com um 1, a varinha se transforma em cinzas e é destruída.
+***Feitiços.*** Enquanto segura a varinha, você pode usar uma ação para gastar algumas de suas cargas para lançar um dos seguintes feitiços (CD de resistência 17): segurar monstro (5 cargas) ou segurar pessoa (2 cargas).
+***Escape Assistido.*** Enquanto segura a varinha, você pode usar sua ocorrência para gastar 1 carga e ganhar vantagem em um teste de resistência que você faz para evitar ficar paralisado ou contido, ou você pode gastar 1 carga e ganhar vantagem em qualquer teste que fizer para escapar de uma luta agarrada.</description>
+</item>

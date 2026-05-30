@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="fire-giant">
+  <name>Gigante de Fogo</name>
+  <meta>Gigante Enorme, Leal e Mau</meta>
+  <categories>
+    <category>Gigante</category>
+    <category>Enorme</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>18 (placas)</armor-class>
+    <hit-points>162 (13d12 + 78)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">25 (+7)</attribute>
+    <attribute name="DEX">9 (-1)</attribute>
+    <attribute name="CON">23 (+6)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">14 (+2)</attribute>
+    <attribute name="CHA">13 (+1)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +3, Con +10, Car +5</saving-throws>
+    <skills>Atletismo +11, Percepção +6</skills>
+    <damage-immunities>fogo</damage-immunities>
+    <senses>Percepção Passiva 16</senses>
+    <languages>Gigante</languages>
+    <challenge>9 (5.000 XP)</challenge>
+  </details>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O gigante faz duas ataques com grande espada. </description>
+    </action>
+    <action id="greatsword">
+      <name>Espada Grande</name>
+      <description> Ataque Corpo a Corpo com Arma: +11 para atingir, alcance 3 m, um alvo. Acerto: 28 (6d6 + 7) de dano cortante. </description>
+    </action>
+    <action id="rock">
+      <name>Pedra</name>
+      <description> Ataque com Arma a Distância: *+11 para atingir, alcance 18 m / 73 m, um alvo.* Acerto: *29 (4d10 + 7) de dano de concussão.* </description>
+    </action>
+  </actions>
+</monster>

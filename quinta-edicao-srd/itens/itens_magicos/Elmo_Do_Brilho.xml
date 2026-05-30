@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="helm-of-brilliance" source="Livro do Jogador">
+  <name>Elmo do Brilho</name>
+  <summary>Item maravilhoso, muito raro (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro (solicite sintonização)
+Este elmo deslumbrante é desejado com 1d10 diamantes, 2d10 rubis, 3d10 opalas de fogo e 4d10 opalas. Qualquer gema retirada do elmo vira pó. Quando todas as gemas são removidas ou destruídas, o elmo perde sua magia.
+Você ganha os seguintes benefícios ao usá-lo:
+Você pode usar uma ação para conjurar uma das seguintes magias (CD de resistência 18), usando uma das gemas do elmo do tipo especificado como componente: luz do dia (opala), bola de fogo (opala de fogo), spray prismático (diamante) ou parede de fogo (rubi). A gema é destruída quando o feitiço é lançado e desaparece do elmo.
+Contanto que tenha pelo menos um diamante, o elmo emite luz fraca em um raio de 9 metros quando pelo menos um morto-vivo estiver naquela área. Qualquer morto-vivo que inicia seu turno naquela área sofre 1d6 de dano radiante.
+Contanto que o elmo tenha pelo menos um rubi, você terá resistência a danos de fogo.
+Contanto que o elmo tenha pelo menos uma opala de fogo, você pode usar uma ação e falar uma palavra de comando para fazer com que uma arma que você está segurando pegue fogo. As chamas emitem luz brilhante em um raio de 3 metros e luz fraca por mais 3 metros adicionais. As chamadas são inofensivas para você e para a arma. Quando você acerta um ataque usando uma arma flamejante, o alvo sofre 1d6 de dano de fogo extra. As chamadas duram até você usar um bônus de ação para falar a palavra de comando novamente ou até você largar ou salvar uma arma.
+Role um d20 se você estiver usando o elmo e sofrer dano de fogo como resultado de falha em um teste de resistência contra um feitiço. Com um resultado de 1, o elmo emite raios de luz de suas gemas restantes. Cada criatura a até 18 metros do elmo, exceto você, deve ser bem sucedida em um teste de resistência de Destreza CD 17 ou será atingida por um raio, causando dano radiante igual ao número de gemas no elmo. O elmo e suas joias são então destruídos.</description>
+</item>

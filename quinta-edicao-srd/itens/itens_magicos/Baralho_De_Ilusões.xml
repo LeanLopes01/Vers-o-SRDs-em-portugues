@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="deck-of-illusions" source="Livro do Jogador">
+  <name>Baralho de Ilusões</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Esta caixa contém um conjunto de cartões de pergaminho. Um baralho completo possui 34 cartas. Um baralho encontrado como tesouro geralmente tem 1d20 - 1 cartas faltando.
+A magia do baralho funciona apenas se as cartas forem sorteadas aleatoriamente (você pode usar um baralho de cartas alterado para simular o baralho). Você pode usar uma ação para comprar uma carta aleatoriamente do baralho e jogá-la no chão em um ponto a até 9 metros de você.
+Uma ilusão de uma ou mais criaturas se forma sobre a carta jogada e permanece até ser dissipada. Uma criatura ilusória real, tem o tamanho protegido e se comporta como se fosse uma criatura real, exceto pelo fato de não parecer poder causar danos. Enquanto você estiver a até 36 metros da criatura ilusória e puder vê-la, você pode usar uma ação para mover magicamente para qualquer lugar a até 9 metros de sua carta. Qualquer interação física com a criatura ilusória revela que ela é uma ilusão, porque os objetos passam por ela. Alguém que usa uma ação para funcionar visualmente a criatura a identifica como ilusória com um teste bem-sucedido de Inteligência (Investigação) CD 15. A criatura então parece translúcida.
+A ilusão dura até que sua carta seja movida ou a ilusão seja dissipada. Quando a ilusão termina, a imagem da carta desaparece e essa carta não pode ser usada novamente.
+| Carta de jogar | Ilusão |
+|---|---|
+| Ás de copas | Dragão vermelho |
+| Rei dos corações | Cavaleiro e quatro guardas |
+| Rainha de copas | Súcubo ou íncubo |
+| Valete de copas | Druida |
+| Dez de copas | Gigante das nuvens |
+| Nove de copas | Ettin |
+| Oito de copas | Bicho-papão |
+| Dois de corações | Duende |
+| Ás de ouro | Observador |
+| Rei dos diamantes | Arquimago e aprendiz de mago |
+| Rainha dos Ouros | Bruxa da noite |
+| Valete de ouro | Assassino |
+| Dez de ouro | Gigante do fogo |
+| Nove de ouro | Mago ogro |
+| Oito de ouro | Gnoll |
+| Dois de ouro | Kobold |
+| Ás de espadas | Lich |
+| Rei de espadas | Padre e dois acólitos |
+| Rainha de espadas | Medusa |
+| Valete de espadas | Veterano |
+| Dez de espadas | Gigante de gelo |
+| Nove de espadas | Troll |
+| Oito de espadas | Duende Macabro |
+| Dois de espadas | Duende |
+| Ás de pausa | Golem de ferro |
+| Rei dos clubes | Capitão bandido e três bandidos |
+| Rainha dos clubes | Erínias |
+| Valete de pausas | Berserker |
+| Dez de clubes | Gigante da Colina |
+| Nove de clubes | Ogro |
+| Oito de clubes | Orc |
+| Dois dos clubes | Kobold |
+| Curingas (2) | Você (o dono do baralho) |</description>
+</item>

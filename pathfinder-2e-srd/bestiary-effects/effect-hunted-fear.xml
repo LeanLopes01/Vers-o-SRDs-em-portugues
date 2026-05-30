@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-hunted-fear" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Medo da Caça</name>
+  <name-en>Effect: Hunted Fear</name-en>
+  <descricao>
+    <p>A criatura sofre uma penalidade circunstancial de –2 em verificações de Sobrevivência para evitar se perder.</p>
+  </descricao>
+</item>

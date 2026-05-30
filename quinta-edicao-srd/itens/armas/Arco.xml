@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="longbow" source="Livro do Jogador">
+  <name>Arco Longo</name>
+  <summary>Uma arma marcial de ataque à distância usando flechas.</summary>
+  
+  <metadata>
+    <category>arma</category>
+    <subcategory>Combate Marcial</subcategory>
+    <weight>2</weight>
+    <cost>50 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <weapon>
+    <type>Ranged</type>
+    <damage>1d8</damage>
+    <damage-type>Piercing</damage-type>
+    <range>
+      <normal>150</normal>
+      <long>600</long>
+    </range>
+    <properties>
+      <property>Ammunition</property>
+      <property>Heavy</property>
+      <property>Two-Handed</property>
+    </properties>
+  </weapon>
+
+  <description>Um arco tradicional de grande alcance, eficaz em batalhas à distância.</description>
+</item>

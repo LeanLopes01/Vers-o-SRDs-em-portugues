@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="fighter" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Guerreiro</name>
+  <name-en>Fighter</name-en>
+  <summary>Lutando pela honra, pelo lucro, pela lealdade ou simplesmente pelo prazer da batalha, você é um mestre indiscutível de armas e técnicas de combate. Você combina suas ações por meio de combinações hábeis de movimentos iniciais, golpes decisivos e contra-ataques sempre que seus oponentes forem imprudentes o suficiente para abaixar sua guarda. Seja você um cavaleiro, mercenário, caçador afiado ou mestre da espada, você refinou suas habilidades marciais em uma forma de arte e executa ataques crítico</summary>
+  <metadata>
+    <hp-por-nivel>10</hp-por-nivel>
+    <key-abilities>
+      <ability>DES</ability>
+      <ability>FOR</ability>
+    </key-abilities>
+    <saving-throws>
+      <save name="Fortitude" proficiency="especialista"/>
+      <save name="Reflexo" proficiency="especialista"/>
+      <save name="Vontade" proficiency="treinado"/>
+    </saving-throws>
+    <perception proficiency="especialista"/>
+    <armor-proficiencies>
+      <armor name="Armadura Pesada" proficiency="treinado"/>
+      <armor name="Armadura Leve" proficiency="treinado"/>
+      <armor name="Armadura Média" proficiency="treinado"/>
+      <armor name="Sem Armadura" proficiency="treinado"/>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon name="Armas Avançadas" proficiency="treinado"/>
+      <weapon name="Armas Marciais" proficiency="especialista"/>
+      <weapon name="Armas Simples" proficiency="especialista"/>
+      <weapon name="Desarmado" proficiency="especialista"/>
+    </weapon-proficiencies>
+    <trained-skills additional="3"/>
+  </metadata>
+  <descricao>
+    <p>Lutando pela honra, pelo lucro, pela lealdade ou simplesmente pelo prazer da batalha, você é um mestre indiscutível de armas e técnicas de combate. Você combina suas ações por meio de combinações hábeis de movimentos iniciais, golpes decisivos e contra-ataques sempre que seus oponentes forem imprudentes o suficiente para abaixar sua guarda. Seja você um cavaleiro, mercenário, caçador afiado ou mestre da espada, você refinou suas habilidades marciais em uma forma de arte e executa ataques críticos devastadores nos inimigos. Lutador</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Reactive Strike">
+      <name>Ataque Instantâneo</name>
+      <name-en>Reactive Strike</name-en>
+    </feature>
+    <feature level="1" uuid="Shield Block">
+      <name>Bloqueio de Escudo</name>
+      <name-en>Shield Block</name-en>
+    </feature>
+    <feature level="3" uuid="Bravery">
+      <name>Coragem</name>
+      <name-en>Bravery</name-en>
+    </feature>
+    <feature level="5" uuid="Fighter Weapon Mastery">
+      <name>Mestre de Armas</name>
+      <name-en>Fighter Weapon Mastery</name-en>
+    </feature>
+    <feature level="7" uuid="Battlefield Surveyor">
+      <name>Pioneiro de Campo de Batalha</name>
+      <name-en>Battlefield Surveyor</name-en>
+    </feature>
+    <feature level="7" uuid="Weapon Specialization">
+      <name>Especialização em Arma</name>
+      <name-en>Weapon Specialization</name-en>
+    </feature>
+    <feature level="9" uuid="Battle Hardened">
+      <name>Durável na Batalha</name>
+      <name-en>Battle Hardened</name-en>
+    </feature>
+    <feature level="9" uuid="Combat Flexibility">
+      <name>Agilidade no Combate</name>
+      <name-en>Combat Flexibility</name-en>
+    </feature>
+    <feature level="11" uuid="Fighter Expertise">
+      <name>Especialização no Combate</name>
+      <name-en>Fighter Expertise</name-en>
+    </feature>
+    <feature level="11" uuid="Armor Expertise">
+      <name>Experto em Armadura</name>
+      <name-en>Armor Expertise</name-en>
+    </feature>
+    <feature level="13" uuid="Weapon Legend">
+      <name>Lenda de Arma</name>
+      <name-en>Weapon Legend</name-en>
+    </feature>
+    <feature level="15" uuid="Tempered Reflexes">
+      <name>Reflexos Acomodados</name>
+      <name-en>Tempered Reflexes</name-en>
+    </feature>
+    <feature level="15" uuid="Improved Flexibility">
+      <name>Agilidade Aprimorada</name>
+      <name-en>Improved Flexibility</name-en>
+    </feature>
+    <feature level="15" uuid="Greater Weapon Specialization">
+      <name>Especialização em Arma Principal Aumentada</name>
+      <name-en>Greater Weapon Specialization</name-en>
+    </feature>
+    <feature level="17" uuid="Armor Mastery">
+      <name>Másteria de Aumento de Armadura</name>
+      <name-en>Armor Mastery</name-en>
+    </feature>
+    <feature level="19" uuid="Versatile Legend">
+      <name>Lenda Versátil</name>
+      <name-en>Versatile Legend</name-en>
+    </feature>
+  </features>
+  <feat-levels>
+    <feat-type type="ancestry" levels="1,5,9,13,17"/>
+    <feat-type type="class" levels="1,2,4,6,8,10,12,14,16,18,20"/>
+    <feat-type type="general" levels="3,7,11,15,19"/>
+    <feat-type type="skill" levels="2,4,6,8,10,12,14,16,18,20"/>
+  </feat-levels>
+  <skill-increase-levels>3,5,7,9,11,13,15,17,19</skill-increase-levels>
+  <publication>Pathfinder Player Core</publication>
+</class>

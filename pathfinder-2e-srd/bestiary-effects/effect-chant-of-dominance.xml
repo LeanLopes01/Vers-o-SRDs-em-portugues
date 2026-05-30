@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-chant-of-dominance" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Canto da Dominação</name>
+  <name-en>Effect: Chant of Dominance</name-en>
+  <descricao>
+    <p>Qualquer criatura danificada nesse turno também toma 1d6 dano persistente de espírito.</p>
+  </descricao>
+</item>

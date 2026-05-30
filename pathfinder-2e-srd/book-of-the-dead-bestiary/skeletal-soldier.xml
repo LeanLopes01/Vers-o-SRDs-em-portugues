@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="skeletal-soldier" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Soldado Esqueleto</name>
+  <name-en>Skeletal Soldier</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>mindless</trait>
+    <trait>skeleton</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

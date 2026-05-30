@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="giant-crab">
+  <name>Caranguejo Gigante</name>
+  <meta>Fera Média, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura natural)</armor-class>
+    <hit-points>13 (3d8)</hit-points>
+    <speed>9 m, natação 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">13 (+1)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">9 (-1)</attribute>
+    <attribute name="CHA">3 (-4)</attribute>
+  </attributes>
+  <details>
+    <skills>Furtividade +4</skills>
+    <senses>percepção cega 9 m, Percepção Passiva 9</senses>
+    <languages>—</languages>
+    <challenge>1/8 (25 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="amphibious">
+      <name>Anfíbio</name>
+      <description> O caranguejo pode respirar ar e água. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: *+3 para atingir, alcance 1,5 m, um alvo.* *Acerto:* 4 (1d6 + 1) de dano de concussão, e o alvo é agarrado (DC de escape 11). O caranguejo tem duas garras, cada uma das quais pode agarrar apenas um alvo. </description>
+    </action>
+  </actions>
+</creature>

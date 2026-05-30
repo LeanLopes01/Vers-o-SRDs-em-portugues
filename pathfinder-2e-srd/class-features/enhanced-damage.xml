@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="enhanced-damage" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Enhanced Damage</name>
+  <name-en>Enhanced Damage</name-en>
+  <descricao>
+    <p>You've made your innovation more powerful than other weapons of its kind. Increase your innovation's weapon damage die by one step (d4 to d6, d6 to d8, d8 to d10, d10 to d12). As normal, you can't increase your die by more than one size, so this modification isn't cumulative with complex simplicity.</p>
+  </descricao>
+  <traits>
+    <trait>inventor</trait>
+  </traits>
+</item>

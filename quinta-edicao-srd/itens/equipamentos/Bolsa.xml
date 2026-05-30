@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="pouch" source="Livro do Jogador">
+  <name>Bolsa</name>
+  <summary>Uma bolsa de tecido ou couro pode conter até 20 balas de funda ou 50 agulhas de zarabatana, entre outras coisas. Uma bolsa compartimentada para guardar componentes de magia é chamada de bolsa de componentes (descrita anteriormente nesta seção).</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>1</weight>
+    <cost>5 sp</cost>
+  </metadata>
+  <description>Uma bolsa de tecido ou couro pode conter até 20 balas de funda ou 50 agulhas de zarabatana, entre outras coisas. Uma bolsa compartimentada para guardar componentes de magia é chamada de bolsa de componentes (descrita anteriormente nesta seção).</description>
+</item>

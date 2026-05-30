@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="pierce-the-veil" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Quebre o véu</name>
+  <name-en>Pierce the Veil</name-en>
+  <descricao>
+    <p>Aspecto da Morte
+Requisito: presente como doação da morte
+O relicário permite que você perfure o véu entre a vida e a morte. Enquanto você estiver segurando ou usando o relicário, ele lhe confere a habilidade de cura do vazio (como se você fosse um morto-vivo; as energias da vitalidade prejudicam e as energias do vazio curam). Além disso, sempre que você for curado por um feitiço ou efeito de vazio, ele ganha resistência 5 a todos os danos (exceto força, , espírito e vitalidade) até o início da sua próxima vez de ação. Finalmente, você ganha um bônus de item +2 a todas as salvas contra efeitos da morte enquanto é portador do relicário; este aumenta para +3 item bônus no nível 13.</p>
+  </descricao>
+  <traits>
+    <trait>void</trait>
+  </traits>
+</item>

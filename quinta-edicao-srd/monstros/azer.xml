@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="azer">
+  <name>Azer</name>
+  <meta>Elemental Médio, Leal e Neutro</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Leal e Neutro</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural, escudo)</armor-class>
+    <hit-points>39 (6d8 + 12)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">17 (+3)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">12 (+1)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">10 (+0)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Con +4</saving-throws>
+    <damage-immunities>fogo, veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>Percepção Passiva 11</senses>
+    <languages>Ígneo</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="heated-body">
+      <name>Cor Aquecido</name>
+      <description> Uma criatura que toca no azero ou o atinge com um ataque corpo a corpo enquanto estiver dentro de 1,5 metros dele leva 5 (1d10) de dano de fogo. </description>
+    </trait>
+    <trait id="heated-weapons">
+      <name>Armas Quentes</name>
+      <description> Quando o azar atinge com uma arma de metal corpo a corpo, ele causa um dano adicional de fogo de 3 (1d6) (incluído no ataque). </description>
+    </trait>
+    <trait id="illumination">
+      <name>Iluminação</name>
+      <description> O azar emite luz brilhante em um raio de 3 metros e luz diminuta para mais 3 metros. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="warhammer">
+      <name>Guerra do Hárbal</name>
+      <description> Ataque Corpo a Corpo com Arma:* +5 para atingir, alcance 1,5 m, um alvo. *Acerto:* 7 (1d8 + 3) de dano de concussão, ou 8 (1d10 + 3) de dano de concussão se usado com duas mãos para fazer um ataque corpo a corpo, mais 3 (1d6) de dano de fogo. </description>
+    </action>
+  </actions>
+</monster>

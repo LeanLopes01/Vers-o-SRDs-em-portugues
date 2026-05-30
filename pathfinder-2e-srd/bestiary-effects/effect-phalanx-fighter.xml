@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-phalanx-fighter" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Luta em Fila</name>
+  <name-en>Effect: Phalanx Fighter</name-en>
+  <descricao>
+    <p>O criatura ganha um bônus circunstancial de +1 no CA.</p>
+  </descricao>
+</item>

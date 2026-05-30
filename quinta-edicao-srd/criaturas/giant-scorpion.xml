@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="giant-scorpion">
+  <name>Escorpião Gigante</name>
+  <meta>Fera Grande, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura natural)</armor-class>
+    <hit-points>52 (7d10 + 14)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">15 (+2)</attribute>
+    <attribute name="DEX">13 (+1)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">9 (-1)</attribute>
+    <attribute name="CHA">3 (-4)</attribute>
+  </attributes>
+  <details>
+    <senses>percepção cega 18 m, Percepção Passiva 9</senses>
+    <languages>—</languages>
+    <challenge>3 (700 XP)</challenge>
+  </details>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O escorpião faz três ataques: dois com suas garras e um com sua picada. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: *+4 para atingir, alcance 1,5 m, um alvo.* *Acerto:* 6 (1d8 + 2) de dano de concussão, e o alvo é agarrado (DC de escape 12). O escorpião tem duas garras, cada uma das quais pode agarrar apenas um alvo. </description>
+    </action>
+    <action id="sting">
+      <name>Agulha</name>
+      <description> Ataque Corpo a Corpo com Arma:* +4 para atingir, alcance 1,5 m, um criatura. *Acerto:* 7 (1d10 + 2) de dano perfurante, e o alvo deve fazer uma jogada de salva de Constituição DC 12, tomando 22 (4d10) de dano de veneno em caso de falha na salva, ou metade desse dano em caso de sucesso. </description>
+    </action>
+  </actions>
+</creature>

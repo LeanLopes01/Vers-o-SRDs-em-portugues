@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="constrictor-snake">
+  <name>Serpente Constritora</name>
+  <meta>Fera Grande, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>13 (2d10 + 2)</hit-points>
+    <speed>9 m, natação 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">15 (+2)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">12 (+1)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">3 (-4)</attribute>
+  </attributes>
+  <details>
+    <senses>percepção cega 3 m, Percepção Passiva 10</senses>
+    <languages>—</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um criatura.* Acerto:* 5 (1d6 + 2) de dano perfurante. </description>
+    </action>
+    <action id="constrict">
+      <name>Constrição</name>
+      <description> Ataque Corpo a Corpo com Arma:* +4 para atingir, alcance 1,5 m, um criatura. *Acerto:* 6 (1d8 + 2) de dano de concussão, e o alvo é agarrado (DC de escape 14). Até que essa agarrada acabe, a criatura está restringida, e a cobra não pode constrictar outro alvo. </description>
+    </action>
+  </actions>
+</creature>

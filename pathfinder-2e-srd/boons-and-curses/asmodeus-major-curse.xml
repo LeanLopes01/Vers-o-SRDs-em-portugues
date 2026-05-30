@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="asmodeus-major-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Cura Maior de Asmodeus</name>
+  <name-en>Asmodeus - Major Curse</name-en>
+  <descricao>
+    <p>O Asmodeus levou nota da destruição que você causou. Você recebe uma ferida antiga que parece ser mais velha do que o próprio tempo. Você se torna permanentemente Exausto 4, e nada menos que outra intervenção pode remover esse estado. Sua ferida dói intensamente sempre que você executa alguma ação caótica, fazendo com que você fique Tóxico 1.</p>
+  </descricao>
+</item>

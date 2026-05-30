@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="artisan" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Artefator</name>
+  <name-en>Artisan</name-en>
+  <descricao>
+    <p>Como aprendiz, você praticou uma forma específica de construção ou confecção, desenvolvendo habilidade especializada. Você poderia ter sido o aprendiz de um ourives que trabalhava no forno por horas incontáveis, um jovem alfaiate costurando todas as espécies de vestuário, ou um encanador moldando a estrutura dos navios. Escolha duas melhorias em atributos. Uma delas deve ser Forteza ou Inteligência, e uma é uma melhoria em atributo livre. Você está treinado nas habilidades Confecção e Conhecimento da Guilda. Você ganha o feitiço Habilidade.</p>
+  </descricao>
+</item>

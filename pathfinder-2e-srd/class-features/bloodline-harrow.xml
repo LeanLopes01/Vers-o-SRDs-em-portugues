@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bloodline-harrow" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bloodline: Harrow</name>
+  <name-en>Bloodline: Harrow</name-en>
+  <descricao>
+    <p>Spell List occult</p>
+    <p>Bloodline Skills Occultism, Performance</p>
+    <p>Granted Spells cantrip: ; 1st: , 2nd: ; 3rd: ; 4th: ; 5th: ; 6th: ; 7th: ; 8th: ; 9th:</p>
+    <p>Bloodline Spells initial: ; advanced: ; greater:</p>
+    <p>Blood Magic You become enveloped in possibility, represented as multiple versions of yourself from your possible futures overlaid on each other. You gain Concealment for 1 round, but can't use the concealment to .</p>
+  </descricao>
+  <traits>
+    <trait>sorcerer</trait>
+  </traits>
+</item>

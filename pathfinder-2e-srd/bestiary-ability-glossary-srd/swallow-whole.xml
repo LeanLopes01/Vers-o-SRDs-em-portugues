@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="swallow-whole" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Engulha-Inteiro</name>
+  <name-en>Swallow Whole</name-en>
+  <descricao>
+    <p>Tamanho Listado], ), Ruptura [0]</p>
+  </descricao>
+  <traits>
+    <trait>attack</trait>
+  </traits>
+</item>

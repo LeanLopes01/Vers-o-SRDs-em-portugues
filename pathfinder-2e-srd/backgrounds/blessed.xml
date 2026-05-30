@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="blessed" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Benedito</name>
+  <name-en>Blessed</name-en>
+  <descricao>
+    <p>Você foi abençoado por uma divindade. Por um motivo desconhecido e independentemente das suas crenças reais, uma deidade concedeu-lhe um favor para usá-lo no bem ou no mal. Seu abençoamento concede sabedoria e perspicácia para ajudá-lo em suas lutas. Você pode ou não até mesmo saber a identidade da pessoa que o abençoou, e o abençoamento poderia vir com um custo que você descobrir mais tarde.</p>
+    <p>Escolha dois aumentos de atributos. Um deve ser Sabedoria ou Carisma, e o outro é um aumento gratuito de atributo. Você está treinado em uma habilidade de pesquisa associada à deidade que o abençoou (como Shelyn Lore) se você souber a sua identidade, ou então em uma habilidade de pesquisa escolhida pelo GM se não sabe. O seu abençoamento permite que você lance um feitiço divino como um feitiço nativo inato à vontade, ou ganhe um benefício similar determinado pelo GM.</p>
+  </descricao>
+</item>

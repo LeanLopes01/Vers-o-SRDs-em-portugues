@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-mortal-reflection" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Reflexão Mortal</name>
+  <name-en>Effect: Mortal Reflection</name-en>
+  <descricao>
+    <p>A automação imperfeita desenha sobre as emoções da alvo para lembrar uma semelhança de sentimento mortal, ganhando um bônus de status de 5 pés ao seu Velocidade por 1 minuto.</p>
+  </descricao>
+</item>

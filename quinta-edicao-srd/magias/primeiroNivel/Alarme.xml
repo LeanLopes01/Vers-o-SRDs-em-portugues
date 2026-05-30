@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="alarme" source="Player's Handbook"><name>Alarme</name><summary>Você coloca um alarme psíquico em um local de sua escolha. Quando uma criatura que não seja você sai...</summary><metadata><level>1</level><school>Abjuração</school><classes><class>Wizard</class></classes></metadata><description>Você coloca um alarme psíquico em um local de sua escolha. Quando uma criatura que não seja você sair ou entrar da área em um raio de 20 pés, o alarme soará se você estiver a uma milha de distância.</description></spell>

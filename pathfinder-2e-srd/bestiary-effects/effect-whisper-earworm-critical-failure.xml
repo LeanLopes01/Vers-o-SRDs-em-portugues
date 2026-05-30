@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-whisper-earworm-critical-failure" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Verme de Ouvido Sussurrado (Fracasso Crítico)</name>
+  <name-en>Effect: Whisper Earworm (Critical Failure)</name-en>
+  <descricao>
+    <p>Você fica atordoado e sofre uma penalidade de status de –4 em salvamentos contra efeitos causados por criaturas sobrenaturais.</p>
+  </descricao>
+</item>

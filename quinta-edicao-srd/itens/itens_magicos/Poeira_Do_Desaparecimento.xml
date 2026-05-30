@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="dust-of-disappearance" source="Livro do Jogador">
+  <name>Poeira do Desaparecimento</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Encontrado em um pacote pequeno, esse pó lembra areia muito fina. Há o suficiente para um uso. Quando você usa uma ação para jogar poeira no ar, você e cada criatura e objeto a até 3 metros de você ficam invisíveis por 2d4 minutos. A duração é a mesma para todos os assuntos, e a poeira é consumida quando sua magia entra em vigor. Se uma criatura afetada pela poeira atacar ou lançar um feitiço, a invisibilidade daquela criatura termina.</description>
+</item>

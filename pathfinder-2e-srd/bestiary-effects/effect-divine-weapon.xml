@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-divine-weapon" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Arma Divina</name>
+  <name-en>Effect: Divine Weapon</name-en>
+  <descricao>
+    <p>A espada serrilhada da Irmã Maéri inflige um dano espiritual adicional de 1d4.</p>
+  </descricao>
+</item>

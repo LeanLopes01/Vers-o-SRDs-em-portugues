@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="elemental-adept" source="Player's Handbook">
+  <name>Adepto Elementar</name>
+  <prerequisite>Capacidade de lançar pelo menos um feitiço</prerequisite>
+  <summary>Você pode escolher um tipo de dano elementar e aumentar sua eficácia com ele.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>CON</attribute>
+      <attribute>INT</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Você tem afinidade com uma forma de magia elementar. Escolha um dos seguintes tipos de dano: ácido, frio, fogo, relâmpago ou trovão.
+    
+    Sempre que você lança um feitiço que causa dano do tipo escolhido, você pode rolar novamente em qualquer dado de 1 do dano. Você deve usar o novo resultado.
+    
+    Além disso, quando você obter resistência ao dano do tipo escolhido, você pode gastar 1 ponto de magia para perder essa resistência até o fim de seu próximo turno.
+  </description>
+  <benefits>
+    <benefit type="misc">Reroll 1s em rolagens de dano elementar</benefit>
+    <benefit type="misc">Gasta ponto de magia para penetrar resistência elementar</benefit>
+  </benefits>
+</feat>

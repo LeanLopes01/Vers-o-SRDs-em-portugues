@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="alchemical-mastery" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Mestria Alquímica</name>
+  <name-en>Alchemical Mastery</name-en>
+  <descricao>
+    <p>Suas misturas são incrivelmente eficazes. O seu grau de proficiência no valor da prova da classe Alquimista aumenta para mestre.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

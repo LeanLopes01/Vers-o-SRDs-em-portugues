@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="gloves-of-missile-snaring" source="Livro do Jogador">
+  <name>Luvas de captura de mísseis</name>
+  <summary>Item maravilhoso, incomum (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (requer sintonização)
+Essas luvas parecem quase se fundir em suas mãos quando você as calça. Quando um ataque com arma de longo alcance atinge você enquanto você a usa, você pode usar sua reação para reduzir o dano em 1d10 + seu modificador de Destreza, desde que tenha a mão livre. Se você reduzir o dano a 0, poderá pegar o míssil se ele for pequeno o suficiente para ser segurado com a mão.</description>
+</item>

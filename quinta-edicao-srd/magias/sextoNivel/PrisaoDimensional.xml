@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="prisão-dimension" source="Player's Handbook"><name>Prisão Dimension</name><summary>Você tenta enviar uma criatura para uma dimensão de bolso. A criatura deve fazer um teste de resistê...</summary><metadata><level>6</level><school>Conjuração</school><classes><class>Wizard</class></classes></metadata><description>Você tenta enviar uma criatura para uma dimensão de bolso. A criatura deve fazer um teste de resistência de Carisma. Se falhar, desaparece e fica presa.</description></spell>

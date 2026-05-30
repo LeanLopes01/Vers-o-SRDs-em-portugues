@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="wereboar">
+  <name>Urso-homem</name>
+  <meta>Humanoide (Human Médio, shapechanger)</meta>
+  <categories>
+    <category>Médio</category>
+    <category>shapechanger)</category>
+  </categories>
+  <stats>
+    <armor-class>10 in humanoid form, 11 (armadura natural) in boar or hybrid form</armor-class>
+    <hit-points>78 (12d8 + 24)</hit-points>
+    <speed>9 m (12 m in boar form)</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">17 (+3)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">8 (-1)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +2</skills>
+    <damage-immunities>concussão, perfuração, e corte de ataques não-mágicos not made com de prata weapons</damage-immunities>
+    <senses>Percepção Passiva 12</senses>
+    <languages>Comum (can’t speak in boar form)</languages>
+    <challenge>4 (1.100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="shapechanger">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O urso-lobo pode usar sua ação para polimorfizar em um híbrido de javali-antropoide ou em um javali, ou voltar à sua forma verdadeira, que é antropoide. Suas estatísticas, exceto seu AC, são as mesmas em cada forma. Qualquer equipamento que esteja usando ou carregando não é transformado. Ele reverterá à sua forma verdadeira se morrer. </description>
+    </trait>
+    <trait id="charge-boar-or-hybrid-form-only">
+      <name>Charge (Só em Forma de Javali ou Híbrido)
+
+Nota: Sua pergunta não continha texto para traduzir. Se você fornecer o texto, eu posso ajudá-lo com a tradução.</name>
+      <description> Se o javali lobisomem se move pelo menos 4,5 m diretamente em direção a um alvo e, em seguida, atinge-o com suas presas na mesma rodada, o alvo leva mais 7 (2d6) de dano cortante. Se o alvo for uma criatura, ela deve fazer um teste de salvação de Força com DC 13 ou ser derrubada. </description>
+    </trait>
+    <trait id="relentless-recharges-after-a-short-or-long-rest">
+      <name>Inexorável</name>
+      <description> Se o javali lobisomem tomar 14 pontos de dano ou menos que reduziria-o a 0 pontos de ataque, ele é reduzido a 1 ponto de ataque em vez disso. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack-humanoid-or-hybrid-form-only">
+      <name>Multiataque (Só em Forma Humanoide ou Híbrida)
+
+Nota: A tradução foi feita estritamente do texto fornecido, mantendo as tags originais. (Multiattack (Humanoid or Hybrid Form Only))</name>
+      <description> O javali lobo faz dois ataques, apenas um dos quais pode ser com seus chifres. </description>
+    </action>
+    <action id="maul-humanoid-or-hybrid-form-only">
+      <name>Maula (Forma Humanoide ou Híbrida somente) (Maul (Humanoid or Hybrid Form Only))</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 10 (2d6 + 3) de dano de concussão. </description>
+    </action>
+    <action id="tusks-boar-or-hybrid-form-only">
+      <name>Toucas (Somente em forma de javali ou híbrido)
+
+(Texto original completo não fornecido, apenas a parte solicitada foi traduzida) (Tusks (Boar or Hybrid Form Only))</name>
+      <description> Ataque Corpo a Corpo com Arma: *+5 para atingir, alcance 1,5 m, um alvo.* *Acerto:* 10 (2d6 + 3) de dano cortante. Se o alvo for um humanoide, ele deve ter sucesso em uma jogada de salvação de Constituição com DC 12 ou ser maldito com licantrópia de javali. </description>
+    </action>
+  </actions>
+</monster>

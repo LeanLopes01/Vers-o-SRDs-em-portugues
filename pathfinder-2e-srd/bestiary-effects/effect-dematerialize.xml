@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-dematerialize" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desmatérializar</name>
+  <name-en>Effect: Dematerialize</name-en>
+  <descricao>
+    <p>Você ganha o traço incorpóreo, resistência a todos os danos (exceto força, toque fantasma e espírito) igual a metade do seu nível (duplo contra danos não mágicos), e imunidade a dano de precisão. Se você tentar um Golpe contra uma criatura com qualquer bônus de circunstância ao AC, reduza esse bônus em 2.</p>
+  </descricao>
+</item>

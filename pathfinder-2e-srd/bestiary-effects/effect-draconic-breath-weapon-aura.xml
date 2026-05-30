@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-draconic-breath-weapon-aura" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura da Respiração Dragão</name>
+  <name-en>Effect: Draconic Breath Weapon Aura</name-en>
+  <descricao>
+    <p>Depois que o dragão usa sua Arma de Respiração, uma aura rodeia seu corpo por 1 rodada.</p>
+  </descricao>
+</item>

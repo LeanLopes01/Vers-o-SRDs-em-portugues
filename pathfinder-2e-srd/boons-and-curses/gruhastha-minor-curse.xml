@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="gruhastha-minor-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Cura Menor da Família</name>
+  <name-en>Gruhastha - Minor Curse</name-en>
+  <descricao>
+    <p>A medida que você se afasta da verdade, parece que notas desafinadas interrompem sua fala sempre que você fala. Você sofre uma penalidade de status de -2 em todos os testes de Desoneração.</p>
+  </descricao>
+</item>

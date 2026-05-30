@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="expert-tactician" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Expert Tactician</name>
+  <name-en>Expert Tactician</name-en>
+  <descricao>
+    <p>Your time spent leading and training others on battlefield tactics has improved your combat acumen. Your proficiency rank for your commander class DC increases to expert, and you add two new tactics to your folio; these can be any mobility or offensive tactics you don't already know, or you can choose from expert tactics you have access to. The total number of tactics you can have prepared increases to four. In addition, your proficiency rank in Warfare Lore increases to master.</p>
+  </descricao>
+  <traits>
+    <trait>commander</trait>
+  </traits>
+</item>

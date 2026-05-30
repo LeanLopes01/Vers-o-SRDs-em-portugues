@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="combat-flexibility" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Combat Flexibility</name>
+  <name-en>Combat Flexibility</name-en>
+  <descricao>
+    <p>You can prepare your tactics to suit different situations. When you make your daily preparations, you gain one fighter feat of 8th level or lower that you meet the prerequisites for and don't already have. You can use that feat until your next daily preparations.</p>
+  </descricao>
+  <traits>
+    <trait>fighter</trait>
+  </traits>
+</item>

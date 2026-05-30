@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="wand-of-fear" source="Livro do Jogador">
+  <name>Varinha do Medo</name>
+  <summary>Varinha, rara (requer sintonização)</summary>
+  <metadata>
+    <category>Wand (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Varinha, rara (requer sintonização)
+Esta varinha tem 7 cargas para as seguintes propriedades. Ele recupera 1d6 + 1 carga gasta diariamente ao amanhecer. Se você gastar a última carga da varinha, jogue um d20. Com um 1, a varinha se transforma em cinzas e é destruída.
+***Comando.*** Enquanto segura a varinha, você pode usar uma ação para gastar 1 carga e ordenar que outra criatura fuja ou rasteje, como acontece com a magia comando (CD de resistência 15).
+***Cone do Medo.*** Enquanto segura a varinha, você pode usar uma ação para gastar 2 cargas, fazendo com que a ponta da varinha emita um cone de luz âmbar de 18 metros. Cada criatura no cone deve ser bem sucedida em um teste de resistência de Sabedoria CD 15 ou ficará com medo de você por 1 minuto. Enquanto estiver assustada dessa forma, uma criatura deve passar seus turnos tentando se mover o mais longe possível de você e não pode se mover voluntariamente para um espaço a até 9 metros de você. Também não pode reagir. Para sua ação, ele pode utilizar apenas a ação Dash ou tentar escapar de um efeito que o impeça de se mover. Se não tiver para onde se mover, a criatura pode usar a ação Esquivar. No final de cada um de seus turnos, uma criatura pode repetir o teste de resistência, encerrando o efeito sobre si mesma em caso de sucesso.</description>
+</item>

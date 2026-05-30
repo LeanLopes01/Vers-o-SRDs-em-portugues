@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="iron-spike" source="Livro do Jogador">
+  <name>Pino de Ferro</name>
+  <summary>Um pino de ferro para escalar e segurança.</summary>
+  
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight-per-unit>0.10</weight-per-unit>
+    <quantity>10 spikes</quantity>
+    <cost>5 cp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <description>Pinos de ferro para usar em escalada e para prender cordas.</description>
+</item>

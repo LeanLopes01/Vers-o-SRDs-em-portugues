@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="ghast">
+  <name>Ghast</name>
+  <meta>Morto-Vivo Médio, Caótico e Mau</meta>
+  <categories>
+    <category>Morto-vivo</category>
+    <category>Médio</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>13</armor-class>
+    <hit-points>36 (8d8)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">17 (+3)</attribute>
+    <attribute name="CON">10 (+0)</attribute>
+    <attribute name="INT">11 (+0)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">8 (-1)</attribute>
+  </attributes>
+  <details>
+    <damage-resistances>necrótico</damage-resistances>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>enfeitiçado, exaustão, envenenado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 10</senses>
+    <languages>Comum</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="stench">
+      <name>Fedorento</name>
+      <description> Qualquer criatura que comece sua vez dentro de 1,5 m do ghas deve ter sucesso em um teste de resistência de Constituição DC 10 ou ficar envenenada até o início da próxima vez. Em um teste bem-sucedido, a criatura é imune à Fedor do Ghas por 24 horas. </description>
+    </trait>
+    <trait id="turning-defiance">
+      <name>Desafiando a Rebelião</name>
+      <description> O espectro e qualquer lobisomem dentro de 9 metros dele têm vantagem em jogos de resistência contra efeitos que transformam criaturas mortas-vivas. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um criatura.* Acerto: 12 (2d8 + 3) de dano perfurante. </description>
+    </action>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma:* +5 para atingir, alcance 1,5 m, um alvo. *Acerto:* 10 (2d6 + 3) de dano cortante. Se o alvo for uma criatura diferente de um morto-vivo, ele deve ter sucesso em uma jogada de salvação de Constituição com DC 10 ou ficar paralisado por 1 minuto. O alvo pode repetir a jogada de salvação ao final de cada uma de suas rodadas, encerrando o efeito sobre si mesmo em um sucesso. </description>
+    </action>
+  </actions>
+</monster>

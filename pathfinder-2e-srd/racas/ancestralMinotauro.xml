@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="minotaur" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Minotauro</name>
+  <name-en>Minotaur</name-en>
+  <summary>Minotauros percorrem corredores complexos, seja naturais ou artificiais, e são mestres da arquitetura de pedra. Inquisitivos e obstinados, esses bovinoides humanóides passam suas vidas perfeccionando a perseguição que os chama, o que pode às vezes levar-nos longe dos enclaves onde foram criados. Os minotauros originalmente são da arquipélago de Iblydos, mas têm se espalhado por todo Golarion, form</summary>
+  <metadata>
+    <hp>10</hp>
+    <speed unit="pes">25</speed>
+    <size>Grande</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao no Escuro</vision>
+    <attribute-boosts>
+      <boost>FOR</boost>
+      <boost>CON</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CAR</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>jotun</language>
+    </languages>
+    <additional-languages count="0">
+      <language>cyclops</language>
+      <language>dwarven</language>
+      <language>fey</language>
+      <language>petran</language>
+      <language>sakvroth</language>
+    </additional-languages>
+    <traits>
+      <trait>beast</trait>
+      <trait>humanoid</trait>
+      <trait>minotaur</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Minotauros percorrem corredores complexos, seja naturais ou artificiais, e são mestres da arquitetura de pedra. Inquisitivos e obstinados, esses bovinoides humanóides passam suas vidas perfeccionando a perseguição que os chama, o que pode às vezes levar-nos longe dos enclaves onde foram criados. Os minotauros originalmente são da arquipélago de Iblydos, mas têm se espalhado por todo Golarion, formando comunidades apertadas frequentemente perto das montanhas ou abaixo a superfície do solo. Embora às vezes confundidos com brutos simples, os minotauros têm estudiosos e guerreiros juntos. Quem conseguir olhar além de sua aparência encontrará afinidade por construção e navegação, bem como resoluções criativas de problemas.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Horns (Minotaur)">
+      <name>Corno</name>
+      <name-en>Horns</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Howl of the Wild</publication>
+</ancestry>

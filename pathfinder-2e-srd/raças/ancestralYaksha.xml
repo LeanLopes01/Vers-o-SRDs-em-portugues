@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="yaksha" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Yaksha</name>
+  <name-en>Yaksha</name-en>
+  <summary>Longe das cidadelas radiantes e palácios opulentos, os yakshas reticentes protegem a zona rural de Tian Xia contra desastres naturais e depredações sobrenaturais. Famosos por seus votos resolutos e habilidades mágicas primordiais, os yakshas defendem o povo indigente e protegem a natureza, castigando aqueles que ameaçam uma das duas coisas com fúria sufocante de ossos. As lendas dos yakshas lembra</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pés">25</speed>
+    <size>Médio</size>
+    <reach unit="pés">5</reach>
+    <vision>Visão com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>CON</boost>
+      <boost>CAR</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>INT</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>fey</language>
+      <language>yaksha</language>
+    </languages>
+    <additional-languages count="0">
+      <language>diabolic</language>
+      <language>empyrean</language>
+      <language>nagaji</language>
+      <language>tang</language>
+      <language>tengu</language>
+      <language>vudrani</language>
+    </additional-languages>
+    <traits>
+      <trait>spirit</trait>
+      <trait>yaksha</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Longe das cidadelas radiantes e palácios opulentos, os yakshas reticentes protegem a zona rural de Tian Xia contra desastres naturais e depredações sobrenaturais. Famosos por seus votos resolutos e habilidades mágicas primordiais, os yakshas defendem o povo indigente e protegem a natureza, castigando aqueles que ameaçam uma das duas coisas com fúria sufocante de ossos. As lendas dos yakshas lembram suas origens como espíritos divinos, responsáveis pela segurança de estradas e habitações em um mundo primevo de vastas florestas tempestuosas e inundações de chamas titânicas – o Primeiro Mundo, um reino de potencial infinito. Durante a Grande Abandonagem, quando os deuses deixaram o Primeiro Mundo, muitos yakshas recusaram-se a seguir essa emigração, preferindo permanecer para desempenhar suas funções como cuidadores. Apesar do vazio repentino da esfera sobrenatural, os yakshas restantes juraram votos primordiais, permitindo-lhes canalizar poder do Forno de criação mais próximo em magia primitiva e transformar extensões do mundo metamórfico Primeiro em regiões estáveis para abrigar fey desafortunados.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Lost Omens Tian Xia Character Guide</publication>
+</ancestry>

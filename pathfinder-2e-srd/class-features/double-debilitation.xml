@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="double-debilitation" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Double Debilitation</name>
+  <name-en>Double Debilitation</name-en>
+  <descricao>
+    <p>Your opportunistic attacks are particularly detrimental. When you use , you can apply two debilitations simultaneously; removing one removes both.</p>
+  </descricao>
+  <traits>
+    <trait>rogue</trait>
+  </traits>
+</item>

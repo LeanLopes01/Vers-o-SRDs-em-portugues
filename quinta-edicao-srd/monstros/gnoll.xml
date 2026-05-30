@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="gnoll">
+  <name>Gnoll</name>
+  <meta>Humanoide (Gnoll) Médio, Caótico e Mau</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura de pele, escudo)</armor-class>
+    <hit-points>22 (5d8)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">14 (+2)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">6 (-2)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+  <details>
+    <senses>visão no escuro 18 m, Percepção Passiva 10</senses>
+    <languages>Gnoll</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="rampage">
+      <name>Furor de Massa</name>
+      <description> Quando o gnomo reduz uma criatura a 0 pontos de dano com um ataque corpo a corpo em sua vez, o gnomo pode realizar uma ação bônus para se mover até metade da velocidade e fazer um ataque de mordida. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um criatura.* Acerto:* 4 (1d4 + 2) de dano perfurante. </description>
+    </action>
+    <action id="spear">
+      <name>Lança</name>
+      <description> Ataque com Arma Corpo a Corpo ou de Longo Alcance:* +4 para atingir, alcance 1,5 m ou alcance 6/18 m, um alvo. *Acerto:* 5 (1d6 + 2) de dano perfurante, ou 6 (1d8 + 2) de dano perfurante se usado com duas mãos para fazer um ataque corpo a corpo. </description>
+    </action>
+    <action id="longbow">
+      <name>Arco Longo</name>
+      <description> Ataque com Arma a Distância: *+3 para atingir, alcance 45/180 m, um alvo.* Acerto: *5 (1d8 + 1) de dano perfurante.* </description>
+    </action>
+  </actions>
+</monster>

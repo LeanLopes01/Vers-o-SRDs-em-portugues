@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-aura-of-righteousness" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura da Ressurreição (ou, mais propriamente, Aurra de Direitosa)</name>
+  <name-en>Effect: Aura of Righteousness</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status de +2 para CA contra criaturas imortais e um bônus de status de +2 nas rodadas de dano contra criaturas imortais.</p>
+  </descricao>
+</item>

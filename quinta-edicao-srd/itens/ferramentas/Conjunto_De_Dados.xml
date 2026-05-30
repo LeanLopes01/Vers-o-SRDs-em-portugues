@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="dice-set" source="Livro do Jogador">
+  <name>Conjunto de dados</name>
+  <summary>Este item abrange uma ampla variedade de peças de jogo, incluindo dados e barras de cartas (para jogos como Three-Dragon Ante). Alguns exemplos comuns aparecem na tabela Ferramentas, mas existem outros tipos de conjuntos de jogos. Se você for proficiente com um conjunto de jogos, poderá adicionar seus bônus de proficiência aos testes de habilidade que você fizer para jogar com esse conjunto. Cada tipo de conjunto de jogos requer uma proficiência separada.</summary>
+  <metadata>
+    <category>Ferramenta</category>
+    <weight>0</weight>
+    <cost>1 sp</cost>
+  </metadata>
+  <description>Este item abrange uma ampla variedade de peças de jogo, incluindo dados e barras de cartas (para jogos como Three-Dragon Ante). Alguns exemplos comuns aparecem na tabela Ferramentas, mas existem outros tipos de conjuntos de jogos. Se você for proficiente com um conjunto de jogos, poderá adicionar seus bônus de proficiência aos testes de habilidade que você fizer para jogar com esse conjunto. Cada tipo de conjunto de jogos requer uma proficiência separada.</description>
+</item>

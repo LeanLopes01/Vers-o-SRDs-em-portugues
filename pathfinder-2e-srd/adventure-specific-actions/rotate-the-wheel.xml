@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="rotate-the-wheel" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Gire a Roda</name>
+  <name-en>Rotate the Wheel</name-en>
+  <descricao>
+    <p>O personagem leva tempo para rotacionar a roda. Fazê-lo é esgotante e, ao fim de uma rodada, o PC deve tentar um salto de resistência. A DC desse salto aumenta à medida que o personagem tenta Rodar a Roda.</p>
+    <p>Sucesso Crítico: A roda gira 2 vezes. A DC para Rodar a Roda aumenta em 1. Sucesso: A roda gira uma vez. A DC para Rodar a Roda aumenta em 1. Falha: O personagem falha em completar uma revolução. A DC para Rodar a Roda aumenta em 2. Falha Crítica: O personagem tropeça e perde o apoio na roda, ativando o perigo de Teste de Resistência.</p>
+  </descricao>
+  <traits>
+    <trait>manipulate</trait>
+  </traits>
+</item>

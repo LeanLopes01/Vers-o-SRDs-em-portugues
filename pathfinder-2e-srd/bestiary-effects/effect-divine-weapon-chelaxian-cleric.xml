@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-divine-weapon-chelaxian-cleric" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Arma Divina (Clerigo Chelaxiano)</name>
+  <name-en>Effect: Divine Weapon (Chelaxian Cleric)</name-en>
+  <descricao>
+    <p>Os Ataques do Sacerdote chelaxiano ganham a característica "inhumano" e causam mais um d4 de dano espiritual; este dano aumenta para 2d4 contra criaturas com a característica "sagrado".</p>
+  </descricao>
+</item>

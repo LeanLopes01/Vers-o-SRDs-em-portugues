@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="groetus-minor-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Piedade - Cura Menor</name>
+  <name-en>Groetus - Minor Curse</name-en>
+  <descricao>
+    <p>Quando você estiver iluminado por uma fonte de luz diferente da luz solar natural, sua cabeça aparece como um crânio nu. O DC para suas verificações de recuperação é 12 + seu valor moribundo, em vez de 10 + seu valor moribundo, e você não beneficia-se com os efeitos que reduzem o DC, tais como da feitiçaria.</p>
+  </descricao>
+</item>

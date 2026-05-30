@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="greater-restoration" source="Player's Handbook">
+  <name>Restauração Maior</name>
+  <summary>Um feitiço que cura aflições magicamente conferidas.</summary>
+  
+  <metadata>
+    <level>5</level>
+    <school>Abjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (diamond dust worth at least 100 gp, which the spell consumes)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+    </classes>
+  </metadata>
+
+  <description>Você toca uma criatura e removente uma condição. O alvo é curado de todas as doenças e de condições que o tenham levado. O feitiço também remove qualquer maldição que afete uma criatura ou um item mágico do alvo.</description>
+
+  <notes>
+    <note>Remove maldições e doenças</note>
+    <note>Componente material caro</note>
+    <note>Feitiço de 5º nível</note>
+  </notes>
+</spell>

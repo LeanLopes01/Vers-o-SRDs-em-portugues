@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="rope-of-entanglement" source="Livro do Jogador">
+  <name>Corda do Emaranhado</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Esta corda tem 30 pés de comprimento e pesa 3 libras. Se você segurar uma ponta da corda e usar uma ação para falar sua palavra de comando, a outra ponta avança para enredar uma criatura que você possa ver a até 6 metros de você. O alvo deve ser bem sucedido em um teste de resistência de Destreza CD 15 ou ficará restringido.
+Você pode libertar a criatura usando uma ação bônus para falar uma segunda palavra de comando. Um alvo contido pela corda pode usar uma ação para fazer um teste de Força ou Destreza CD 15 (à escolha do alvo). Se obtiver sucesso, a criatura não estará mais presa pela corda.
+A corda tem CA 20 e 20 pontos de vida. Ele recupera 1 ponto de vida a cada 5 minutos, desde que tenha pelo menos 1 ponto de vida. Se a corda chegar a 0 pontos de vida, ela será destruída.</description>
+</item>

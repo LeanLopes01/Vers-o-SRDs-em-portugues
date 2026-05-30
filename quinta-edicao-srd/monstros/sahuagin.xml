@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="sahuagin">
+  <name>Sahuagin</name>
+  <meta>Humanoide (Sahuagin) Médio, Leal e Mau</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>12 (armadura natural)</armor-class>
+    <hit-points>22 (4d8 + 4)</hit-points>
+    <speed>9 m, natação 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">13 (+1)</attribute>
+    <attribute name="DEX">11 (+0)</attribute>
+    <attribute name="CON">12 (+1)</attribute>
+    <attribute name="INT">12 (+1)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">9 (-1)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +5</skills>
+    <senses>visão no escuro 36 m, Percepção Passiva 15</senses>
+    <languages>Sahuagin</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="blood-frenzy">
+      <name>Fúria Sanguinária</name>
+      <description> O sahuagim tem vantagem em ataques corpo a corpo contra qualquer criatura que não tenha todos seus pontos de vida. </description>
+    </trait>
+    <trait id="limited-amphibiousness">
+      <name>Limited Amphibiousness</name>
+      <description> O sahuagim pode respirar ar e água, mas precisa estar submerso pelo menos uma vez a cada 4 horas para evitar sufocamento. </description>
+    </trait>
+    <trait id="shark-telepathy">
+      <name>Telepatia do Tubarão</name>
+      <description> O sahuagin pode magicamente comandar qualquer tubarão dentro de 36 metros dele, usando uma telepatia limitada. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O sahuagim faz dois ataques corpo a corpo: um com sua mordida e outro com suas garras ou lança. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 3 (1d4 + 1) de dano perfurante. </description>
+    </action>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 3 (1d4 + 1) de dano cortante. </description>
+    </action>
+    <action id="spear">
+      <name>Lança</name>
+      <description> Ataque Corpo a Corpo ou Ataque de Arma de Fogo com Arma:* +3 para atingir, alcance 1,5 m ou alcance 6/18 m, um alvo. *Acerto:* 4 (1d6 + 1) de dano perfurante, ou 5 (1d8 + 1) de dano perfurante se usado com duas mãos para fazer um ataque corpo a corpo. </description>
+    </action>
+  </actions>
+</monster>

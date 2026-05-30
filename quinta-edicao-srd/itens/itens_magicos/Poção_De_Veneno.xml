@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-poison" source="Livro do Jogador">
+  <name>Poção de Veneno</name>
+  <summary>Poção, incomum</summary>
+  <metadata>
+    <category>Potion (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Poção, incomum
+Esta mistura parece, cheira e tem gosto de uma poção de cura ou outra poção benéfica. No entanto, na verdade é um veneno mascarado por magia de ilusão. Um feitiço identificar revela sua verdadeira natureza.
+Se você beber, você sofre 3d6 de dano de veneno e deve ser bem sucedido em um teste de resistência de Constituição CD 13 ou será envenenado. No início de cada um dos seus turnos enquanto estiver envenenado dessa forma, você sofre 3d6 de dano de veneno. No final de cada um dos seus turnos, você pode repetir o teste de resistência. Em um teste bem-sucedido, o dano de veneno que você sofre nos turnos subsequentes diminui em 1d6. O veneno termina quando o dano diminui para 0.</description>
+</item>

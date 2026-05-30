@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="explosion-dodger" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Explosion Dodger</name>
+  <name-en>Explosion Dodger</name-en>
+  <descricao>
+    <p>Your experiments taught you to fling yourself out of the way of sudden explosions. Your proficiency rank for Reflex saves increases to master. When you roll a success on a Reflex save, you get a critical success instead.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

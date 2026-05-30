@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="echoes-of-the-scrolls" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Echoes of the Scrolls</name>
+  <name-en>Echoes of the Scrolls</name-en>
+  <descricao>
+    <p>The comprehension of Scrollmasters past flows through you. When you Decipher Writing, Gather Information, or , you can spend a Mythic Point to make the check at mythic proficiency. The first time each day that you critically succeed on any check while Deciphering Writing, Gathering Information, or Recalling Knowledge, you regain a Mythic Point.</p>
+  </descricao>
+  <traits>
+    <trait>calling</trait>
+    <trait>mythic</trait>
+  </traits>
+</item>

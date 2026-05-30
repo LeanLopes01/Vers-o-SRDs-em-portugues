@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="armor-of-resistance" source="Livro do Jogador">
+  <name>Armadura de Resistência</name>
+  <summary>Armadura (leve, média ou pesada), rara (requer sintonização)</summary>
+  <metadata>
+    <category>Armor (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Armadura (leve, média ou pesada), rara (requer sintonização)
+Você tem resistência a um tipo de dano enquanto usa esta armadura. O Mestre escolhe o tipo ou determina-o aleatoriamente a partir das opções abaixo.
+| d10 | Tipo de dano |
+|---|---|
+| 1 | Ácido |
+| 2 | Frio |
+| 3 | Fogo |
+| 4 | Força |
+| 5 | Relâmpago |
+| 6 | Necrótico |
+| 7 | Veneno |
+| 8 | Psíquico |
+| 9 | Radiante |
+| 10 | Trovão |</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-one-for-all" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Um para Todos</name>
+  <name-en>Effect: One for All</name-en>
+  <descricao>
+    <p>Você ganha um bônus circunstancial de +1 no AC. Se você seria beneficiado por mais do que uma criatura com a habilidade "Todos para Um", o bônus é +2 em vez de +1.</p>
+  </descricao>
+</item>

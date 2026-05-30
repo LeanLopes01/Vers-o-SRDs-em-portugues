@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="boots-of-the-winterlands" source="Livro do Jogador">
+  <name>Botas das Terras Invernais</name>
+  <summary>Item maravilhoso, incomum (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (requer sintonização)
+Estas botas de pele são confortáveis ​​e bastante quentes. Ao usá-los, você obtém os seguintes benefícios:
+* Você tem resistência a danos de frio.
+* Você ignora terreno difícil criado por gelo ou neve.
+* Você pode tolerar temperaturas tão baixas quanto -50 graus Fahrenheit sem qualquer proteção adicional. Se você usar roupas pesadas, poderá tolerar temperaturas tão baixas quanto -100 graus Fahrenheit.</description>
+</item>

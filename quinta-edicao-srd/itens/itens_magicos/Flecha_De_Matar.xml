@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="arrow-of-slaying" source="Livro do Jogador">
+  <name>Flecha de Matar</name>
+  <summary>Arma (flecha), muito rara</summary>
+  <metadata>
+    <category>Ammunition (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Arma (flecha), muito rara
+Uma flecha assassina é uma arma mágica destinada a matar um tipo específico de criatura. Alguns são mais focados que outros; por exemplo, existem flechas para matar o dragão e flechas para matar o dragão azul. Se uma criatura pertencente ao tipo, raça ou grupo associado a uma flecha de matar sofrer dano da flecha, a criatura deve realizar um teste de resistência de Constituição CD 17, sofrendo 6d10 de dano perfurante extra se falhar na resistência, ou metade desse dano extra se obtiver sucesso.
+Uma vez que uma flecha de matar causa dano extra a uma criatura, ela se torna uma flecha não-mágica.
+Existem outros tipos de munição mágica desse tipo, como virotes mortais destinados a uma besta, embora flechas sejam mais comuns.</description>
+</item>

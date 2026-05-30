@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="goodberry" source="Player's Handbook">
+  <name>Bom Fruto</name>
+  <summary>Um feitiço de 1º nível que cria bagas curativas mágicas.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a sprig of mistletoe)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Druid</class>
+      <class>Ranger</class>
+    </classes>
+  </metadata>
+
+  <description>Até 10 bagas mágicas aparecem nas suas mãos e desaparecem magicamente no final do feitiço. Uma criatura pode usar sua ação e consumir uma baga. Comendo a baga cura 1d4 + seu modificador de habilidade de conjuração em pontos de vida.</description>
+
+  <notes>
+    <note>As bagas desaparecem no final do dia se não consumidas</note>
+  </notes>
+</spell>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="candle" source="Livro do Jogador">
+  <name>Vela</name>
+  <summary>Por 1 hora, uma vela emite luz brilhante em um raio de 1,5 metro e luz fraca por mais 1,5 metro adicional.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>0</weight>
+    <cost>1 cp</cost>
+  </metadata>
+  <description>Por 1 hora, uma vela emite luz brilhante em um raio de 1,5 metro e luz fraca por mais 1,5 metro adicional.</description>
+</item>

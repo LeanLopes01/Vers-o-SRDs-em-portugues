@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-read-the-cards" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Ler os Cartões</name>
+  <name-en>Effect: Read the Cards</name-en>
+  <descricao>
+    <p>Rode 1d6 para determinar um naipe. O harrowkin ganha os efeitos do naipe por 1 minuto. Se o naipe coincidir com o naipe do harrowkin, o valor é dobrado. Martelos Ganhar um bônus de status +2 em rolos de dano. Chaves O harrowkin ganha um bônus de status +1 à AC. Escudos O harrowkin ganha rápido cura 5. Livros O harrowkin ganha um bônus de status +1 nos testes de habilidade. Estrelas O harrowkin ganha um bônus de status +1 nas jogadas de defesa. Coroa O harrowkin pode rerolar 1 teste dentro do próximo minuto e tomar o resultado mais alto. Este é um efeito da fortuna.</p>
+  </descricao>
+</item>

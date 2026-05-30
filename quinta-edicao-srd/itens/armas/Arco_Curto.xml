@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="shortbow" source="Livro do Jogador">
+  <name>Arco Curto</name>
+  <summary>Uma arma simples de ataque à distância usando flechas.</summary>
+  
+  <metadata>
+    <category>arma</category>
+    <subcategory>Alcance Simples</subcategory>
+    <weight>2</weight>
+    <cost>25 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <weapon>
+    <type>Ranged</type>
+    <damage>1d6</damage>
+    <damage-type>Piercing</damage-type>
+    <range>
+      <normal>80</normal>
+      <long>320</long>
+    </range>
+    <properties>
+      <property>Ammunition</property>
+      <property>Two-Handed</property>
+    </properties>
+  </weapon>
+
+  <description>Um arco compacto, fácil de transportar e manusear.</description>
+</item>

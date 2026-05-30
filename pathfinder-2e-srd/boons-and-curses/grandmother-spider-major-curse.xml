@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="grandmother-spider-major-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Avó Água Viva - Maldição Maior</name>
+  <name-en>Grandmother Spider - Major Curse</name-en>
+  <descricao>
+    <p>A Vovó Aranha lança toda sua força ao lado perdedor. Em qualquer momento em que um criatura com um nível inferior ao seu obtém sucesso em um teste contra você, ela obtém êxito crítico em vez disso; a cada vez que você obtém falha em um teste contra uma criatura com nível inferior ao seu, você também obtém falha crítica.</p>
+  </descricao>
+</item>

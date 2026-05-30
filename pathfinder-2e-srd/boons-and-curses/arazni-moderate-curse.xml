@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="arazni-moderate-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Feitiço de Maldição Moderada.</name>
+  <name-en>Arazni - Moderate Curse</name-en>
+  <descricao>
+    <p>Criaturas mais fracas que você ganham um bônus de status em todas as rodadas de ataque contra você igual ao seu diferencial em níveis, até um máximo de +4.</p>
+    <p>Quando você é danificado por uma tal criatura, você sofre dano persistente de sangramento igual a duas vezes o diferencial entre seus níveis (sem máximo).</p>
+  </descricao>
+</item>

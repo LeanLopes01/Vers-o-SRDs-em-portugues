@@ -1,0 +1,83 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="mummy-lord">
+  <name>Senhor Mumificado</name>
+  <meta>Morto-Vivo Médio, Leal e Mau</meta>
+  <categories>
+    <category>Morto-vivo</category>
+    <category>Médio</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>97 (13d8 + 39)</hit-points>
+    <speed>6 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">17 (+3)</attribute>
+    <attribute name="INT">11 (+0)</attribute>
+    <attribute name="WIS">18 (+4)</attribute>
+    <attribute name="CHA">16 (+3)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Con +8, Int +5, Sab +9, Car +8</saving-throws>
+    <skills>História +5, Religião +5</skills>
+    <damage-vulnerabilities>fogo</damage-vulnerabilities>
+    <damage-immunities>necrótico, veneno; concussão, perfuração, e corte de ataques não-mágicos</damage-immunities>
+    <condition-immunities>enfeitiçado, exaustão, assustado, paralisado, envenenado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 14</senses>
+    <languages>the idiomas it knew in life</languages>
+    <challenge>15 (13.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O senhor mumificado tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+    <trait id="rejuvenation">
+      <name>Renovação</name>
+      <description> Um lorde mumificado destruído ganha um novo corpo em 24 horas se seu coração estiver intacto, recuperando todos os seus pontos de vida e se tornando ativo novamente. O novo corpo aparece dentro de 1,5 metros do coração do lorde mumificado. </description>
+    </trait>
+    <trait id="spellcasting">
+      <name>Conjuração</name>
+      <description> O senhor mumificado é um feiticeiro de nível 10. Sua habilidade para lançar feitiços é Sabedoria (DC de resistência ao feitiço 17, +9 para atingir com ataques mágicos). O senhor mumificado tem os seguintes feitiços do clérigo preparados: </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O mumificado pode usar sua Olhar Terrível e fazer um ataque com seu punho apodrecido. </description>
+    </action>
+    <action id="rotting-fist">
+      <name>Punho Podre</name>
+      <description> Ataque Corpo a Corpo com Arma:* +9 para atingir, alcance 1,5 m, um alvo. *Acerto:* 14 (3d6 + 4) de dano de concussão mais 21 (6d6) de dano necrótico. Se o alvo for uma criatura, ela deve ter sucesso em uma jogada de salvação de Constituição com DC 16 ou ficar maldita com a podridão de mumia. O alvo maldito não pode recuperar pontos de vida e seu máximo de pontos de vida diminui em 10 (3d6) por cada 24 horas que passam. Se o mal-estar reduzir o máximo de pontos de vida do alvo a 0, o alvo morre e seu corpo se transforma em pó. O mal-estar dura até ser removido pelo *feitiço de remover maldição* ou outra magia. </description>
+    </action>
+    <action id="dreadful-glare">
+      <name>Olhar Terrível</name>
+      <description> O senhor dos mumiformes alvoa uma criatura que possa ver dentro de 18,3 metros dele. Se o alvo puder ver o senhor dos mumiformes, ele deve ter sucesso em um lançamento de salva DC 16 de Sabedoria contra essa magia ou ficar assustado até o fim do próximo turno do mumiforme. Se o alvo falhar no lançamento da salva por 5 ou mais, também fica paralisado pela mesma duração. Um alvo que tiver sucesso no lançamento da salva é imune ao Olhar Terrível de todos os mumiformes e senhores dos mumiformes durante as próximas 24 horas. </description>
+    </action>
+  </actions>
+  <legendary-actions>
+    <action id="attack">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil, mantendo todas as tags originais. Qual é o texto que precisa ser traduzido?</name>
+      <description> O senhor mumificado faz uma única ataque com sua mão podre ou usa seu Olhar Terrível. </description>
+    </action>
+    <action id="blinding-dust">
+      <name>Pó Cegante</name>
+      <description> Poeira cegante e areia se revolvem magicamente ao redor do senhor mumificado. Cada criatura dentro de 1,5 m do senhor mumificado deve ter sucesso em uma jogada de salvação de Constituição DC 16 ou ficar cega até o final da próxima vez de turno da criatura. </description>
+    </action>
+    <action id="blasphemous-word-costs-2-actions">
+      <name>Blasfemo (Custa 2 Ações) (Blasphemous Word (Costs 2 Actions))</name>
+      <description> O senhor mumificado pronuncia uma palavra blasfema. Cada criatura não-undead que estiver dentro de 3 metros do senhor mumificado e possa ouvir a pronúncia mágica deve fazer um teste de resistência de Constituição com DC 16, caso contrário ficará atordoado até o fim da próxima vez que for sua vez. </description>
+    </action>
+    <action id="channel-negative-energy-costs-2-actions">
+      <name>Canalizar Energia Negativa (Custa 2 Ações) (Channel Negative Energy (Costs 2 Actions))</name>
+      <description> O senhor mumificado lança energia negativa magicamente. Criaturas dentro de 18 metros do senhor mumificado, incluindo aquelas atrás de obstáculos e em cantos, não podem recuperar pontos de vida até o fim da próxima vez que for a vez do senhor mumificado. </description>
+    </action>
+    <action id="whirlwind-of-sand-costs-2-actions">
+      <name>Tornado de Areia (Custa 2 Ações) (Whirlwind of Sand (Costs 2 Actions))</name>
+      <description> O senhor mumificado mágicamente se transforma em uma tempestade de areia, se move até 18 metros e reverter para sua forma normal. Enquanto na forma da tempestade, o senhor mumificado é imune a todos os danos e não pode ser agarrado, petrificado, derrubado, restringido ou atordoado. Equipamentos usados ou transportados pelo senhor mumificado permanecem em sua posse. </description>
+    </action>
+  </legendary-actions>
+</monster>

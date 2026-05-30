@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-tempest-rage" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fúria da Tempestade</name>
+  <name-en>Effect: Tempest Rage</name-en>
+  <descricao>
+    <p>Akki ganha 5 pontos de vida temporários e causa um dano adicional de eletricidade com base em 1d4 quando ela efetua Golpes.</p>
+  </descricao>
+</item>

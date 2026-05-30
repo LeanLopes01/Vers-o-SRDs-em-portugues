@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-necrotic-field" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Campo Nefasto</name>
+  <name-en>Effect: Necrotic Field</name-en>
+  <descricao>
+    <p>Mortos-vivos dentro da aura causam um dano adicional de ]] em seus ataques naturais.</p>
+  </descricao>
+</item>

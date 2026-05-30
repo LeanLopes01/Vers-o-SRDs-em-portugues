@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-scent-of-blood" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Odores de Sangue</name>
+  <name-en>Effect: Scent of Blood</name-en>
+  <descricao>
+    <p>Você ganha 10 pontos de vida temporários e um bônus de status de +4 para arremessos de dano com suas habilidades desarmadas, mas se torna desatento.</p>
+  </descricao>
+</item>

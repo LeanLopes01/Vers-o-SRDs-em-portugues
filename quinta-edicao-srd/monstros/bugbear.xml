@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="bugbear">
+  <name>Bugbear</name>
+  <meta>Humanoide (Goblinoid) Médio, Caótico e Mau</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>16 (armadura de pele, escudo)</armor-class>
+    <hit-points>27 (5d8 + 5)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">15 (+2)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">8 (-1)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">9 (-1)</attribute>
+  </attributes>
+  <details>
+    <skills>Furtividade +6, Sobrevivência +2</skills>
+    <senses>visão no escuro 18 m, Percepção Passiva 10</senses>
+    <languages>Comum, Goblin</languages>
+    <challenge>1 (200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="brute">
+      <name>Bruto</name>
+      <description> Ataque Corpo a Corpo com Arma: O dano da arma corpo a corpo é aumentado em um dado adicional quando o bicho-urso atinge com ela (incluído no ataque). </description>
+    </trait>
+    <trait id="surprise-attack">
+      <name>Ataque Surpresa</name>
+      <description> Se o bicho-papão surpreender um criatura e acertá-la com um ataque durante a primeira rodada de combate, o alvo leva mais 7 (2d6) de dano do ataque. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="morningstar">
+      <name>Estrela da Manhã</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 11 (2d8 + 2) de dano perfurante. </description>
+    </action>
+    <action id="javelin">
+      <name>Azagaia</name>
+      <description> Ataque Corpo a Corpo ou Ataque de Arma de Fogo com Arma: +4 para atingir, alcance 1,5 m ou alcance 9/36 m, um alvo. *Acerto:* 9 (2d6 + 2) de dano perfurante em corpo a corpo ou 5 (1d6 + 2) de dano perfurante a distância. </description>
+    </action>
+  </actions>
+</monster>

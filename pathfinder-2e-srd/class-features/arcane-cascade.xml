@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="arcane-cascade" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Cascata Arcana</name>
+  <name-en>Arcane Cascade</name-en>
+  <descricao>
+    <p>Após manusear magia, você pode adentrar uma postura especial para tornar suas ataques mais eficazes.</p>
+  </descricao>
+  <traits>
+    <trait>magus</trait>
+  </traits>
+</item>

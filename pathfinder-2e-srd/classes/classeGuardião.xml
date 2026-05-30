@@ -1,0 +1,122 @@
+<?xml version='1.0' encoding='utf-8'?>
+<class id="guardian" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Guardião</name>
+  <name-en>Guardian</name-en>
+  <summary>A morte e o perigo de todas as formas de inimigos ameaçam tudo aquilo que você e seus companheiros têm caro. Mas você é a proteção, a parede de aço que segura as ondas da oposição. Você está vestido com a armadura que usa como uma segunda pele e consegue anglei-a para proteger-se e seus aliados do dano e manter inimigos à distância. Seus aliados olham para você para os garantir, seja ao seu lado no campo de batalha ou permanecendo nas linhas de fundo, e inimigos veem você como a ameaça imponente</summary>
+
+  <metadata>
+    <hp-por-nivel>12</hp-por-nivel>
+    <key-abilities>
+      <ability>FOR</ability>
+    </key-abilities>
+    <saving-throws>
+      <save name='Fortitude' proficiency='especialista' />
+      <save name='Reflexo' proficiency='treinado' />
+      <save name='Vontade' proficiency='especialista' />
+    </saving-throws>
+    <perception proficiency='treinado' />
+    <armor-proficiencies>
+      <armor name='Armadura Pesada' proficiency='treinado' />
+      <armor name='Armadura Leve' proficiency='treinado' />
+      <armor name='Armadura Média' proficiency='treinado' />
+      <armor name='Sem Armadura' proficiency='treinado' />
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon name='Armas Avançadas' proficiency='sem-treinamento' />
+      <weapon name='Armas Marciais' proficiency='treinado' />
+      <weapon name='Armas Simples' proficiency='treinado' />
+      <weapon name='Desarmado' proficiency='treinado' />
+    </weapon-proficiencies>
+    <trained-skills additional='3' />
+  </metadata>
+
+  <descricao>
+    <p>A morte e o perigo de todas as formas de inimigos ameaçam tudo aquilo que você e seus companheiros têm caro. Mas você é a proteção, a parede de aço que segura as ondas da oposição. Você está vestido com a armadura que usa como uma segunda pele e consegue anglei-a para proteger-se e seus aliados do dano e manter inimigos à distância. Seus aliados olham para você para os garantir, seja ao seu lado no campo de batalha ou permanecendo nas linhas de fundo, e inimigos veem você como a ameaça imponente que é. Quer seja amigo ou inimigo, sua presença é difícil de ignorar. Guardião</p>
+  </descricao>
+
+  <features>
+    <feature level='1' uuid='Taunt'>
+      <name>Ofender</name>
+      <name-en>Taunt</name-en>
+    </feature>
+    <feature level='1' uuid='Guardian's Techniques'>
+      <name>Técnicas do Guardião</name>
+      <name-en>Guardian's Techniques</name-en>
+    </feature>
+    <feature level='1' uuid='Shield Block'>
+      <name>Bloqueio com Escudo</name>
+      <name-en>Shield Block</name-en>
+    </feature>
+    <feature level='1' uuid='Guardian's Armor'>
+      <name>Armadura do Guardião</name>
+      <name-en>Guardian's Armor</name-en>
+    </feature>
+    <feature level='3' uuid='Tough To Kill'>
+      <name>Ágil para Morrer</name>
+      <name-en>Tough To Kill</name-en>
+    </feature>
+    <feature level='5' uuid='Unbreakable Expertise'>
+      <name>Especialista Imortal</name>
+      <name-en>Unbreakable Expertise</name-en>
+    </feature>
+    <feature level='5' uuid='Weapon Expertise'>
+      <name>Mestre da Arma</name>
+      <name-en>Weapon Expertise</name-en>
+    </feature>
+    <feature level='7' uuid='Reaction Time'>
+      <name>Tempo de Reação</name>
+      <name-en>Reaction Time</name-en>
+    </feature>
+    <feature level='7' uuid='Reflex Expertise'>
+      <name>Especialista de Refleitos</name>
+      <name-en>Reflex Expertise</name-en>
+    </feature>
+    <feature level='9' uuid='Battle Hardened'>
+      <name>Cético ao Combate</name>
+      <name-en>Battle Hardened</name-en>
+    </feature>
+    <feature level='9' uuid='Guardian Expertise'>
+      <name>Especialista na guarda.</name>
+      <name-en>Guardian Expertise</name-en>
+    </feature>
+    <feature level='11' uuid='Unbreakable Mastery'>
+      <name>Mestria Inabalável</name>
+      <name-en>Unbreakable Mastery</name-en>
+    </feature>
+    <feature level='11' uuid='Weapon Specialization'>
+      <name>Especialização com Arma</name>
+      <name-en>Weapon Specialization</name-en>
+    </feature>
+    <feature level='13' uuid='Weapon Mastery'>
+      <name>Mestre da Arma</name>
+      <name-en>Weapon Mastery</name-en>
+    </feature>
+    <feature level='15' uuid='Unbreakable Legend'>
+      <name>Lenda Indesculpável</name>
+      <name-en>Unbreakable Legend</name-en>
+    </feature>
+    <feature level='17' uuid='Unyielding Resolve'>
+      <name>Resolução Irredutível</name>
+      <name-en>Unyielding Resolve</name-en>
+    </feature>
+    <feature level='17' uuid='Greater Weapon Specialization'>
+      <name>Especialização Maior com Arma</name>
+      <name-en>Greater Weapon Specialization</name-en>
+    </feature>
+    <feature level='19' uuid='Guardian Mastery'>
+      <name>Mestria do Guardião</name>
+      <name-en>Guardian Mastery</name-en>
+    </feature>
+  </features>
+
+  <feat-levels>
+    <feat-type type='ancestry' levels='1,5,9,13,17' />
+    <feat-type type='class' levels='1,2,4,6,8,10,12,14,16,18,20' />
+    <feat-type type='general' levels='3,7,11,15,19' />
+    <feat-type type='skill' levels='2,4,6,8,10,12,14,16,18,20' />
+  </feat-levels>
+
+  <skill-increase-levels>3,5,7,9,11,13,15,17,19</skill-increase-levels>
+
+  <publication>Pathfinder Battlecry!</publication>
+</class>

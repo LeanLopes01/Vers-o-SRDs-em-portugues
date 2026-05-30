@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="restore-the-mausoleum" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Restaurar o Mausoléu</name>
+  <name-en>Restore the Mausoleum</name-en>
+  <descricao>
+    <p>O primeiro passo para restaurar o mausoléu é gastar quatro dias limpando áreas A10-A12, reparando danos menores, repintando e talvez mais significativamente, limpar as escadas que levam ao cemitério da área A11. Cada PC adicional que ajuda no limpeza diminui o tempo necessário para limpar o mausoléu em 1 dia, com um mínimo de 1 dia. Não é necessário um teste de habilidade para completar essa tarefa inicial, mas se ninguém ainda encontrou o tesouro escondido na área A11, ele é descoberto automaticamente durante esse período. Os PC podem delegar esta tarefa aos locais, mas se eles fizerem isso por conta própria, processo de ter as mãos sujas e gastar tanto tempo trabalhando no mausoléu fortalece seus espíritos e concede a cada PC um bônus circunstancial +1 em qualquer teste de habilidade feito nos próximos passos. Uma vez que o mausoléu estiver limpo, um PC pode gastar 1 dia físico reparando danos aos vasos espirais da área A10 ou à estátua da área A11, ou rezando pelos favores de Pharasma sobre os vasos espirais da área A10 ou nos sarcófagos da área A12. Esses são testes para ganhar pontos de vitória. Uma vez que os PCs atingirem um total de 8 Pontos de Vitória, Pharasma, Arazni e qualquer dos deuses dos PCs tomam nota do seu trabalho; a esse ponto o mausoléu já foi restaurado e pode ser foco da ritua de consagração (uma tarefa que provavelmente cairá em um sacerdote local no futuro), mas o favor dos deuses é mais imediato para qualquer PC que participou da restauração. Cada PC ganha uma intercessão divina de um deus específico uma vez que o mausoléu for restaurado. O efeito concedido é o do bônus menor de Pharasma, que concede ao PC um status +2 temporário em apenas 1 teste que pode ser aplicado após o resultado do teste ser determinado (isso pode potencialmente mudar a grau de sucesso). Se um PC particularmente devoto adora outro deus, você pode conceder ao invés disso seu bônus menor.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

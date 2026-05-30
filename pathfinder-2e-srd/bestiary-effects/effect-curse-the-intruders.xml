@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-curse-the-intruders" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Maldição aos Invadidos</name>
+  <name-en>Effect: Curse the Intruders</name-en>
+  <descricao>
+    <p>Você leva uma penalidade de status de -2 em Salvamentos de Fortitude.</p>
+  </descricao>
+</item>

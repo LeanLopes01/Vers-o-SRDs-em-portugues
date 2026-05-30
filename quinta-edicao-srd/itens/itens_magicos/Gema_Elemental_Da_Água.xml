@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="elemental-gem-water" source="Livro do Jogador">
+  <name>Gema Elemental da Água</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Esta esmeralda contém uma partícula de energia elementar. Quando você usa uma ação para quebrar a gema, um elemental da água é invocado como se você tivesse lançado o feitiço conjurar elemental, e a magia da gema é perdida.</description>
+</item>

@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="perdido---spray-de-fogo" source="Player's Handbook"><name>Perdido - Spray de Fogo</name><summary>Você projeta fogo em forma de spray. Criaturas em uma área de 15 pés de cone devem fazer um teste de...</summary><metadata><level>0</level><school>Evocação</school><classes><class>Wizard</class></classes></metadata><description>Você projeta fogo em forma de spray. Criaturas em uma área de 15 pés de cone devem fazer um teste de resistência de Destreza. Se falharem, recebem 1d6 de dano de fogo.</description></spell>

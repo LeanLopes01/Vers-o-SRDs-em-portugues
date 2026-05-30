@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="shadow">
+  <name>Sombra</name>
+  <meta>Morto-Vivo Médio, Caótico e Mau</meta>
+  <categories>
+    <category>Morto-vivo</category>
+    <category>Médio</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>16 (3d8 + 3)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">6 (-2)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">6 (-2)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">8 (-1)</attribute>
+  </attributes>
+  <details>
+    <skills>Furtividade +4 (+6 in dim light or darkness)</skills>
+    <damage-vulnerabilities>radiante</damage-vulnerabilities>
+    <damage-resistances>ácido, frio, fogo, eletricidade, trovão; concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <damage-immunities>necrótico, veneno</damage-immunities>
+    <condition-immunities>exaustão, assustado, agarrado, paralisado, petrificado, envenenado, caído, impedido</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 10</senses>
+    <languages>—</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="amorphous">
+      <name>Forma Amorfa</name>
+      <description> O texto fornecido é incompleto. Por favor, forneça o restante do texto para que eu possa realizar a tradução correta. Estou pronto para começar assim que receber as informações adicionais. </description>
+    </trait>
+    <trait id="shadow-stealth">
+      <name>Fim de Sombra</name>
+      <description> Enquanto estiver em luz tenue ou escuridão, o sombra pode realizar a Ação Esconder como uma ação bônus. </description>
+    </trait>
+    <trait id="sunlight-weakness">
+      <name>Fraca à Luz do Sol</name>
+      <description> Enquanto estiver em luz solar, a sombra tem desvantagem nos lançamentos de ataque, nos testes de habilidade e nas jogadas de salvação. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="strength-drain">
+      <name>Drain de Força</name>
+      <description> Ataque Corpo a Corpo com Arma:* +4 para atingir, alcance 1,5 m, um criatura. *Acerto:* 9 (2d6 + 2) de dano necrótico, e o escore de Força do alvo é reduzido em 1d4. O alvo morre se essa redução diminui sua Força para 0. Caso contrário, a redução persiste até que o alvo finalize um descanso curto ou longo. </description>
+    </action>
+  </actions>
+</monster>

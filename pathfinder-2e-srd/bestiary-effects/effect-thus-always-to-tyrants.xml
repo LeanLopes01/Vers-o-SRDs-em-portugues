@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-thus-always-to-tyrants" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Assim Sempre aos Tiranos.</name>
+  <name-en>Effect: Thus Always to Tyrants</name-en>
+  <descricao>
+    <p>Aliado: Ganha um bônus de status +1 em rolos de ataque.
+Inimigo: Sente um penalidade -1 em rolos de ataque.</p>
+  </descricao>
+</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="jet-propulsion" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Propulsão a Jato</name>
+  <name-en>Jet Propulsion</name-en>
+  <descricao>
+    <p>Aspecto fogo Ativar 1 (concentrar) Frequência uma vez por hora Efeito Lágrimas de chamas do seu objeto sagrado passam pelo seu corpo, explodindo das suas pernas, mãos ou outros membros com força suficiente para impulsionar você ao longo da terra e através do ar. Por 1 minuto, ganha um bônus de +10 pés para sua Velocidade e ganha uma velocidade de voo igual à sua nova Velocidade ou 20 pés, o que for maior. Você deve terminar seu turno em solo firme, caso contrário você cairá.</p>
+  </descricao>
+  <traits>
+    <trait>fire</trait>
+  </traits>
+</item>

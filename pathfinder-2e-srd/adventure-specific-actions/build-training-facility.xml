@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="build-training-facility" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Instalar Instalação de Treinamento</name>
+  <name-en>Build Training Facility</name-en>
+  <descricao>
+    <p>Requisitos: especialista na habilidade listada abaixo ou treinador contratado; especialistas organizados Escolha uma sala no Citadel Altaerein para servir como área de treinamento para uma classe específica do personagem (pode ter múltiplos locais de treinamento, cada um dedicado a uma classe diferente). Uma vez concluído, o local de treinamento assume o papel de um professor quando usando a atividade Retrain downtime para a classe escolhida, e reduz o tempo necessário para reestruturar habilidades ou aumentos de habilidade em 2 dias e o tempo necessário para reestruturar uma característica da classe em 1 semana. Este upgrade leva 40 dias de trabalho. Construir o local de treinamento requer um teste de habilidade com DC 25, usando a habilidade dependente da classe em questão, listada abaixo. Se uma classe listar múltiplas habilidades, o PC pode escolher qual quer queira (mas precisa ser especialista na habilidade escolhida, conforme mencionado no item Requisitos acima). Alquimista Cavaleiro Bárbaro Bardo ou Campeão Padre Dríade Lutador ou Monge ou Caçador , , ou Ladino ou Mago , , ,</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

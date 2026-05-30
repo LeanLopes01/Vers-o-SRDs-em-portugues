@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="champion" source="Player's Handbook">
+  <name>Campeão</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você é um guerreiro excepcional em combate.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>CON</attribute>
+      <attribute>DEX</attribute>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Você tem treinamento de combate excepcional. Escolha um atributo: Força ou Destreza. Seus bônus de ataque com armas que usam esse atributo aumentam em 1.
+    
+    Além disso, aumentar a pontuação do atributo escolhido em 1, até um máximo de 20.
+    
+    Quando você acerta um crítico em um ataque, a criatura deve fazer um teste de Constituição. Em um fracasso, a criatura fica presa até o fim do seu próximo turno.
+  </description>
+  <benefits>
+    <benefit type="bonus">+1 de bônus de ataque</benefit>
+    <benefit type="bonus">+1 no atributo de combate</benefit>
+    <benefit type="misc">Críticos podem prender alvos</benefit>
+  </benefits>
+</feat>

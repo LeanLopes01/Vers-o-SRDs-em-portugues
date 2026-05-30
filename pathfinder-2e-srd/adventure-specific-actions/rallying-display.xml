@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="rallying-display" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Exibição de Incentivo</name>
+  <name-en>Rallying Display</name-en>
+  <descricao>
+    <p>Você rugiu ou deu um espetáculo de força feroz. Você rola com sucesso automaticamente para estimular a multidão em prol da sua equipe.</p>
+  </descricao>
+  <traits>
+    <trait>auditory</trait>
+    <trait>visual</trait>
+  </traits>
+</item>

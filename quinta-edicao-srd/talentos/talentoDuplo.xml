@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="dual-wielder" source="Player's Handbook">
+  <name>Portador Duplo</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você é experiente em combate com duas armas.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>CON</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Você pode usar duas armas com um aumento de +1 para sua CA. Você pode usar qualquer arma com a propriedade light, contanto que você segure uma em cada mão.
+    
+    Você ganha um bônus de ação para fazer um ataque corpo-a-corpo com uma segunda arma. Você pode fazer este ataque bônus no mesmo turno como seu ataque de ação.
+  </description>
+  <benefits>
+    <benefit type="ac">+1 AC quando usando duas armas</benefit>
+    <benefit type="misc">Bônus de ação para segunda arma</benefit>
+  </benefits>
+</feat>

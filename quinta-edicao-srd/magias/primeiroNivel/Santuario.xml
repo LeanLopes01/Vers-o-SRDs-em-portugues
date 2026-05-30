@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="sanctuary" source="Player's Handbook">
+  <name>Santuário</name>
+  <summary>Um feitiço de 1º nível que protege uma criatura de ser atacada.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Abjuration</school>
+    <casting-time>1 bonus action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a small silver reliquary worth at least 25 gp)</component>
+    </components>
+    <duration>1 minute</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Cleric</class>
+    </classes>
+  </metadata>
+
+  <description>Você abençoa uma criatura no alcance. Se a criatura for atacada, ela pode usar sua reação para fazer um teste de Sabedoria contra seu DC. Se passar, o atacante terá que escolher um novo alvo ou perder a ação.</description>
+
+  <notes>
+    <note>Se a criatura atacar sair do santuário, o feitiço termina</note>
+  </notes>
+</spell>

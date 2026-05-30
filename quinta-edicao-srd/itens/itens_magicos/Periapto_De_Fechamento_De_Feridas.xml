@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="periapt-of-wound-closure" source="Livro do Jogador">
+  <name>Periapto de fechamento de feridas</name>
+  <summary>Item maravilhoso, incomum (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (solicite sintonização)
+Enquanto você usa este pingente, você se estabiliza sempre que estiver morrendo no início do seu turno. Além disso, sempre que você lançar um Dado de Vida para recuperar pontos de vida, dobre o número de pontos de vida que ele restaura.</description>
+</item>

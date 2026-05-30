@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="distract-guards" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Desvia Guardas (ação)</name>
+  <name-en>Distract Guards</name-en>
+  <descricao>
+    <p>Você tenta distrair um grupo específico de guardas da sua rota de patrulha ou do seu posto. Você pode fazê-lo tentando um verificação, ou usando um efeito de feitiço, no qual você tenta uma , , ou verificação (conforme apropriado) para determinar o sucesso. Cada tentativa de Distracar Guardas leva um minuto para se desenrolar - da distração inicial à reação dos guardas.</p>
+    <p>Sucesso Crítico Você distraid significativamente os guardas afastando-os da área de patrulha ou posto para uma área no coração do castelo escolhida por você. Os guardas retornam ao seu poste original após um hora ter passado.</p>
+    <p>Sucesso Você distrai os guardas afastando-os da área de patrulha ou posto para uma área no coração do castelo escolhida por você. Os guardas retornam ao seu posto original após 20 minutos terem passado.</p>
+    <p>Falha Você não consegue distrair os guardas. Qualquer tentativa feita nos próximos 10 minutos para distrair o mesmo grupo de guardas leva uma penalidade de -2 na verificação.</p>
+    <p>Falha Crítica, como falha acima, mas os guardas percebem que você está tentando distraí-los e você é escoltado da construção. Se isso for seu terceiro fracasso crítico contra aquele grupo específico de guardas, o guarda em vez disso o coloca sob prisão preventiva.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+    <trait>manipulate</trait>
+    <trait>move</trait>
+  </traits>
+</item>

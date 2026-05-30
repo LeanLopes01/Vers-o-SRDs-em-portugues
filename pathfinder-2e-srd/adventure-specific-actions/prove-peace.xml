@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="prove-peace" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Prova de Paz</name>
+  <name-en>Prove Peace</name-en>
+  <descricao>
+    <p>Requisitos: Você conhece o conflito que criou um fragmento de cerco específico e o fragmento de cerco está presente. Toque no fragmento de cerco, estabeleça uma conexão mental e relatar fatos da resolução do conflito. Tente um teste sobre o conflito que criou o fragmento, usando a DC Vontade do fragmento de cerco. Se você tiver sucesso, prova o fim do conflito e o fragmento de cerco reverterá à pedra comum. Em falha crítica, imagens do passado do conflito o sobrecarregam, e você está paralisado até o final de sua próxima ação.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

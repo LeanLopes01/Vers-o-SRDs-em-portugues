@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-resonance" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Resonância</name>
+  <name-en>Effect: Resonance</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status de +1 nos rolos de ataque e dano para os efeitos com o traço selecionado; um criatura com os traços elementar e selecionados ganha esse bônus em todos os rolos de ataque e dano.</p>
+  </descricao>
+</item>

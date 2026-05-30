@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-vicious-bluster-critical-success" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desafio Feroz de Velocidade</name>
+  <name-en>Effect: Vicious Bluster (Critical Success)</name-en>
+  <descricao>
+    <p>Quando um gargarthezul demoralizar com sucesso um oponente, ele ganha pontos de vida temporários que duram 1 minuto: 1d6 (2d6 em um sucesso crítico).</p>
+  </descricao>
+</item>

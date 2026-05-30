@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="desna-minor-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Maldição de Desna</name>
+  <name-en>Desna - Minor Curse</name-en>
+  <descricao>
+    <p>Você sempre parece perder o caminho ou ter estranhos incidentes na estrada que atrasam seu trajeto. Você (e assim qualquer grupo que viaja com você) percorre apenas 3/4 da velocidade normal de exploração, antes de levar em conta as características do território e outros fatores que possam lhe dar um desempenho ainda mais ruim.</p>
+  </descricao>
+</item>

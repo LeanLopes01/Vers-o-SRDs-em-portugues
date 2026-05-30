@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-inspired-recitation" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Récita Inspiradora</name>
+  <name-en>Effect: Inspired Recitation</name-en>
+  <descricao>
+    <p>Todos os aliados dentro de 18,3 metros ganham um bônus de status de +1 às tentativas de salvação e 10 pontos de dano temporário por 1 minuto.</p>
+  </descricao>
+</item>

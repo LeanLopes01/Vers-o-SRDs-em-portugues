@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-giant-strength-stone" source="Livro do Jogador">
+  <name>Poção de Força do Gigante de Pedra</name>
+  <summary>Poção, rara</summary>
+  <metadata>
+    <category>Poção (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Poção, rara
+Quando você bebe esta poção, seu valor de Força muda para 23 por 1 hora. A poção não tem efeito sobre você se sua Força for igual ou maior que esse valor.
+O líquido transparente desta poção contém flutuando um pedaço de unha de um gigante de pedra.</description>
+</item>

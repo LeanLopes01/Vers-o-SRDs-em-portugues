@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-depth-charge" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Carga de Profundidade</name>
+  <name-en>Effect: Depth Charge</name-en>
+  <descricao>
+    <p>Você tem uma penalidade de circunstância de -2 nos testes de Aqüeducto para Equilibrar e de Atletismo para Nadar. Se você falhar criticamente no salvamento, também fica surdo.</p>
+  </descricao>
+</item>

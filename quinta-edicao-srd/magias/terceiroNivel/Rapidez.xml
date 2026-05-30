@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="haste" source="Player's Handbook">
+  <name>Rapidez</name>
+  <summary>Um feitiço que aumenta drasticamente a velocidade e ações de uma criatura.</summary>
+  
+  <metadata>
+    <level>3</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a shaving of licorice root)</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Escolha uma criatura que você possa ver dentro do alcance. Até o final da magia, a CA da criatura aumenta em 2 e tem vantagem em salvaguardas de Destreza. A criatura ganha uma ação adicional em cada turno.</description>
+
+  <notes>
+    <note>Requer concentração</note>
+    <note>Dura até 1 minuto</note>
+    <note>Aumenta significativamente o poder ofensivo</note>
+  </notes>
+</spell>

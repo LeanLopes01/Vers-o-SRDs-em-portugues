@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="chain-10-feet" source="Livro do Jogador">
+  <name>Corrente (10 pés)</name>
+  <summary>Uma corrente tem 10 pontos de vida. Ele pode explodir com um teste bem-sucedido do Força CD 20.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>10</weight>
+    <cost>5 gp</cost>
+  </metadata>
+  <description>Uma corrente tem 10 pontos de vida. Ele pode explodir com um teste bem-sucedido do Força CD 20.</description>
+</item>

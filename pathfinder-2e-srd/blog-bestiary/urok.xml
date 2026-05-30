@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="urok" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Urok</name>
+  <name-en>Urok</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>aphorite</trait>
+    <trait>humanoid</trait>
+    <trait>kobold</trait>
+    <trait>lawful</trait>
+  </traits>
+</item>

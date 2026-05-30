@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="maços-queimantes" source="Player's Handbook"><name>Maços Queimantes</name><summary>Você dispara raios de fogo. Cada criatura em um cone de 15 pés faz um teste de resistência de Destre...</summary><metadata><level>1</level><school>Evocação</school><classes><class>Wizard</class></classes></metadata><description>Você dispara raios de fogo. Cada criatura em um cone de 15 pés faz um teste de resistência de Destreza. Se falhar, ela recebe 3d6 de dano de fogo. Um alvo que passa no teste recebe metade do dano.</description></spell>

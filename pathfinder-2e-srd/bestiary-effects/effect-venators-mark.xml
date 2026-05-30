@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-venators-mark" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Marcas do Caçador</name>
+  <name-en>Effect: Venator's Mark</name-en>
+  <descricao>
+    <p>Você sofre uma penalidade de status -1 em todos os ataques contra eternos, bem como em tentativas de salvação contra efeitos dos eternos.</p>
+  </descricao>
+</item>

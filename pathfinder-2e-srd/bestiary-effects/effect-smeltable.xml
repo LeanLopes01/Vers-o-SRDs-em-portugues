@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-smeltable" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fundível</name>
+  <name-en>Effect: Smeltable</name-en>
+  <descricao>
+    <p>Você sofre uma penalidade de -10 pés em seu Velocidade e seus golpes causam um dano de fogo adicional de 1d6. Você também perde sua fraqueza ao dano cortante e resistência ao dano elétrico.</p>
+  </descricao>
+</item>

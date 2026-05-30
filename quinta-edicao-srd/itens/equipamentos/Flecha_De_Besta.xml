@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="crossbow-bolt" source="Livro do Jogador">
+  <name>Flecha de melhor</name>
+  <summary>Item importado do SRD.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>1.5</weight>
+    <cost>1 gp</cost>
+  </metadata>
+  <description>Sem descrição.</description>
+</item>

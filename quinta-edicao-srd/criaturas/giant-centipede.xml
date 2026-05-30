@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="giant-centipede">
+  <name>Centipede Gigante</name>
+  <meta>Fera Pequena, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Pequeno</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>13 (armadura natural)</armor-class>
+    <hit-points>4 (1d6 + 1)</hit-points>
+    <speed>9 m, escalada 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">5 (-3)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">12 (+1)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">7 (-2)</attribute>
+    <attribute name="CHA">3 (-4)</attribute>
+  </attributes>
+  <details>
+    <senses>percepção cega 9 m, Percepção Passiva 8</senses>
+    <languages>—</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +4 para atingir, alcance 1,5 m, um criatura. *Acerto:* 4 (1d4 + 2) de dano perfurante, e o alvo deve ter sucesso em uma jogada de salvação de Constituição DC 11 ou tomar 10 (3d6) de dano por veneno. Se o dano por veneno reduzir o alvo a 0 pontos de vida, o alvo fica estável mas envenenado por 1 hora, mesmo após recuperar pontos de vida, e fica paralisado enquanto estiver assim envenenado. </description>
+    </action>
+  </actions>
+</creature>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-clinging-smoke" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fumaça Sedenta</name>
+  <name-en>Effect: Clinging Smoke</name-en>
+  <descricao>
+    <p>Sucesso Você recebe uma penalidade de -5 pés em todos os valores de velocidade.</p>
+    <p>Falha Apenas como sucesso, exceto que você também sofre um deslocamento -10 pés e está também tonto.</p>
+    <p>Falha Crítica Apenas como falha, exceto que você também está cansado 1.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-air-of-authority" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura de Autoridade</name>
+  <name-en>Effect: Air of Authority</name-en>
+  <descricao>
+    <p>Você sofre uma penalidade de status de –2 em sua DC da Vontade contra os tentativos do origen de Coercer ou Desanimar você.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-fiendish-order" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Ordem Infernal</name>
+  <name-en>Effect: Fiendish Order</name-en>
+  <descricao>
+    <p>Cada aliado dentro da área de efeito ganha um bônus circunstancial de +1 às rodadas de ataque e dano.</p>
+  </descricao>
+</item>

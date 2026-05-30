@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="carpet-of-flying-6x9" source="Livro do Jogador">
+  <name>Tapete Voador (6 pés x 9 pés)</name>
+  <summary>Item maravilhoso, muito raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro
+Você pode falar a palavra de comando do tapete como uma ação para fazer o tapete pairar e voar. Ele se move de acordo com suas instruções faladas, desde que você esteja a até 9 metros dele.
+Este tapete mede 6 pés por 9 pés e tem uma velocidade de vôo de 30 pés. Ele pode carregar até 1.600 libras, mas sua velocidade de vôo chega a 15 pés enquanto carrega mais de 800 libras.</description>
+</item>

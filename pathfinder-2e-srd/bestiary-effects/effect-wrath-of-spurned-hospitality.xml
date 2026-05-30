@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-wrath-of-spurned-hospitality" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Raiva da Ocupação Desdenhada</name>
+  <name-en>Effect: Wrath of Spurned Hospitality</name-en>
+  <descricao>
+    <p>O nyktera ganha um bônus de status de +2 em jogadas de ataque e dano para seus golpes com o punho.</p>
+  </descricao>
+</item>

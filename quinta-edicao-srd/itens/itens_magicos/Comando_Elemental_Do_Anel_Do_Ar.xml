@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-elemental-command-air" source="Livro do Jogador">
+  <name>Comando Elemental do Anel do Ar</name>
+  <summary>Anel, lendário (requer sintonização)</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Legendary</rarity>
+  </metadata>
+  <description>Anel, lendário (requer sintonização)
+Este anel está ligado ao Plano Elemental do Ar.
+Enquanto estiver usando este anel, você terá vantagem nas jogadas de ataque contra elementais do ar, e eles terão desvantagem nas jogadas de ataque contra você. Além disso, você tem acesso a propriedades baseadas no Plano Elemental do Ar.
+O anel tem 5 cargas. Ele recupera 1d4 + 1 carga gasta diariamente ao amanhecer. Feitiços lançados do anel têm CD de resistência de 17.
+Você pode gastar 2 das cargas do anel para lançar dominar monstro em um elemental do ar. Além disso, quando você cai, você desce 18 metros por rodada e não sofre nenhum dano por cair. Você também pode falar e compreender Auran.
+Se você ajudar a matar um elemental do ar enquanto estiver sintonizado com o anel, você ganha acesso às seguintes propriedades adicionais:
+Você tem resistência a danos causados por raios.
+Você tem um deslocamento de vôo igual ao seu deslocamento de caminhada e pode pairar.
+Você pode lançar os seguintes feitiços do anel, gastando o número necessário de cargas: corrente de raios (3 cargas), rajada de vento (2 cargas) ou parede de vento (1 carga).</description>
+</item>

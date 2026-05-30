@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="dwarven-thrower" source="Livro do Jogador">
+  <name>Anão Atirador</name>
+  <summary>Arma (martelo de guerra), muito rara (requer sintonização com um anão)</summary>
+  <metadata>
+    <category>Weapon (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Arma (martelo de guerra), muito rara (requer sintonização com um anão)
+Você ganha um bônus de +3 nas jogadas de ataque e dano feitas com esta arma mágica. Possui propriedade de arremesso com alcance normal de 20 pés e longo alcance de 60 pés. Quando você acerta um ataque à distância usando esta arma, ela causa 1d8 de dano extra ou, se o alvo for um gigante, 2d8 de dano. Imediatamente após o ataque, a arma voa de volta para sua mão.</description>
+</item>

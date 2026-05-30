@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="attack-refiner" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Attack Refiner</name>
+  <name-en>Attack Refiner</name-en>
+  <descricao>
+    <p>Your weapon makes minute recalibrations after every missed attack to ensure the next lands with vicious efficacy. Your innovation gains the backswing and forceful traits.</p>
+  </descricao>
+  <traits>
+    <trait>inventor</trait>
+  </traits>
+</item>

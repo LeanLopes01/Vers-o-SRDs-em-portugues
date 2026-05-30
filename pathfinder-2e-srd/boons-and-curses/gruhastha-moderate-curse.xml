@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="gruhastha-moderate-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Oração de Maldição Moderada.</name>
+  <name-en>Gruhastha - Moderate Curse</name-en>
+  <descricao>
+    <p>Quando você tenta um veredicto de conhecimento, você usa o resultado que obteve, mas uma grau pior do que esperado.</p>
+  </descricao>
+</item>

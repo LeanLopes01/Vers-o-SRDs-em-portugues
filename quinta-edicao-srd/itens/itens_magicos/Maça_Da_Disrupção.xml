@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="mace-of-disruption" source="Livro do Jogador">
+  <name>Maça da Disrupção</name>
+  <summary>Arma (maça), rara (requer sintonização)</summary>
+  <metadata>
+    <category>Weapon (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Arma (maça), rara (requer sintonização)
+Quando você atinge um demônio ou um morto-vivo com esta arma mágica, aquela criatura sofre 2d6 de dano radiante extra. Se o alvo tiver 25 pontos de vida ou menos após sofrer esse dano, ele deverá ser bem sucedido em um teste de resistência de Sabedoria CD 15 ou será destruído. Se obtiver sucesso, a criatura ficará com medo de você até o final do seu próximo turno.
+Enquanto você segura esta arma, ela emite luz brilhante em um raio de 6 metros e luz fraca por mais 6 metros adicionais.</description>
+</item>

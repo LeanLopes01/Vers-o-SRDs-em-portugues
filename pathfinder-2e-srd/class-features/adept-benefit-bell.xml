@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="adept-benefit-bell" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício de Adepto (Sino)</name>
+  <name-en>Adept Benefit (Bell)</name-en>
+  <descricao>
+    <p>Sua campainha ressoa poderosamente, fazendo com que o efeito dure mais tempo. As condições duram da última 3 rodadas em vez de 1 rodada.</p>
+  </descricao>
+  <traits>
+    <trait>thaumaturge</trait>
+  </traits>
+</item>

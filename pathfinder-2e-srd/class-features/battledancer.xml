@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="battledancer" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Battledancer</name>
+  <name-en>Battledancer</name-en>
+  <descricao>
+    <p>To you, a fight is a kind of performance art, and you command your foes' attention with mesmerizing motions. You are trained in Performance and gain the  skill feat. When you , the action gains the bravado trait.</p>
+  </descricao>
+  <traits>
+    <trait>swashbuckler</trait>
+  </traits>
+</item>

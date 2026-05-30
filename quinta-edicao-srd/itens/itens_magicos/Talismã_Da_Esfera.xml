@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="talisman-of-the-sphere" source="Livro do Jogador">
+  <name>Talismã da Esfera</name>
+  <summary>Item maravilhoso, lendário (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Lendário</rarity>
+  </metadata>
+  <description>Item maravilhoso, lendário (solicite sintonização)
+Quando você faz um teste de Inteligência (Arcanismo) para controlar uma esfera de aniquilação enquanto seguro este talismã, você dobra seus bônus de proficiência no teste. Além disso, quando você inicia seu turno com controle sobre uma esfera de aniquilação, você pode usar uma ação para levita-la 3 metros mais um número de metros adicionais igual a 10 × seu modificador de Inteligência.</description>
+</item>

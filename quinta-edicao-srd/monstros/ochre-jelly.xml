@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="ochre-jelly">
+  <name>Marmelada de Óxido de Ferro</name>
+  <meta>Limo Grande, imparcial</meta>
+  <categories>
+    <category>Limo</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>8</armor-class>
+    <hit-points>45 (6d10 + 12)</hit-points>
+    <speed>3 m, escalada 3 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">15 (+2)</attribute>
+    <attribute name="DEX">6 (-2)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">6 (-2)</attribute>
+    <attribute name="CHA">1 (-5)</attribute>
+  </attributes>
+  <details>
+    <damage-resistances>ácido</damage-resistances>
+    <damage-immunities>eletricidade, corte</damage-immunities>
+    <condition-immunities>cego, enfeitiçado, surdo, exaustão, assustado, caído</condition-immunities>
+    <senses>percepção cega 18 m (blind beyond this radius), Percepção Passiva 8</senses>
+    <languages>—</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="amorphous">
+      <name>Forma Amorfa</name>
+      <description> O jellie pode se mover através de um espaço tão estreito quanto 2,5 cm sem precisar se espremer. </description>
+    </trait>
+    <trait id="spider-climb">
+      <name>Escalada de Aranha</name>
+      <description> O jellie pode escalar superfícies difíceis, incluindo para cima em teto, sem precisar fazer um teste de habilidade. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="pseudopod">
+      <name>Pseudópode</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. *Acerto:* 9 (2d6 + 2) de dano de concussão mais 3 (1d6) de dano ácido. </description>
+    </action>
+    <action id="split">
+      <name>Dividir-se</name>
+      <description> Quando um gelo que é Médio ou maior for submetido a dano de raio ou cortante, ele se divide em dois novos géisos se tiver pelo menos 10 pontos de vida. Cada novo gelo tem pontos de vida iguais à metade do original, arredondados para baixo. Novos géisos são um tamanho menor que o gelo original. </description>
+    </action>
+  </actions>
+</monster>

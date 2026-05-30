@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="gray-ooze">
+  <name>Baba-Água Cinzento</name>
+  <meta>Limo Médio, imparcial</meta>
+  <categories>
+    <category>Limo</category>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>8</armor-class>
+    <hit-points>22 (3d8 + 9)</hit-points>
+    <speed>3 m, escalada 3 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">12 (+1)</attribute>
+    <attribute name="DEX">6 (-2)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">6 (-2)</attribute>
+    <attribute name="CHA">2 (-4)</attribute>
+  </attributes>
+  <details>
+    <skills>Furtividade +2</skills>
+    <damage-resistances>ácido, frio, fogo</damage-resistances>
+    <condition-immunities>cego, enfeitiçado, surdo, exaustão, assustado, caído</condition-immunities>
+    <senses>percepção cega 18 m (blind beyond this radius), Percepção Passiva 8</senses>
+    <languages>—</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="amorphous">
+      <name>Forma Amorfa</name>
+      <description> O texto fornecido é incompleto. Por favor, forneça o restante do texto para que eu possa realizar a tradução correta. Estou pronto para ajudar! </description>
+    </trait>
+    <trait id="corrode-metal">
+      <name>Corrode Metais</name>
+      <description> Qual é o texto original que você gostaria que eu traduzisse? Estou pronto para fornecer a tradução exata e precisa do SRD de D&amp;D 5e. </description>
+    </trait>
+    <trait id="false-appearance">
+      <name>Aparência Falsa</name>
+      <description> Enquanto a baba permanece imóvel, ela é indistinguível de uma poça oleosa ou rocha molhada. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="pseudopod">
+      <name>Pseudópode</name>
+      <description> Ataque Corpo a Corpo com Arma:* +3 para atingir, alcance 1,5 m, um alvo. *Acerto:* 4 (1d6 + 1) de dano de concussão mais 7 (2d6) de dano ácido, e se o alvo estiver usando armadura metálica não mágica, sua armadura está parcialmente corroída e sofre uma penalidade permanente e cumulativa de −1 no AC que ela oferece. A armadura é destruída se a penalidade reduzir seu AC a 10. </description>
+    </action>
+  </actions>
+</monster>

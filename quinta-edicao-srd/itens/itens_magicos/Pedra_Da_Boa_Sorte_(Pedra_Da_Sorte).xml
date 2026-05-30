@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="stone-of-good-luck-luckstone" source="Livro do Jogador">
+  <name>Pedra da Boa Sorte</name>
+  <summary>Item maravilhoso, incomum (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (solicite sintonização)
+Enquanto esta ágata polida estiver com você, você ganha um bônus de +1 em testes de habilidade e testes de resistência.</description>
+</item>

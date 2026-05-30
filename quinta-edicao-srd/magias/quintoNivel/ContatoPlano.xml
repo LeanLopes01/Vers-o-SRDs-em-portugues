@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="contact-other-plane" source="Player's Handbook">
+  <name>Contato com Plano</name>
+  <summary>Um feitiço de 5º nível que contata entidades em outro plano.</summary>
+  
+  <metadata>
+    <level>5</level>
+    <school>Divination</school>
+    <casting-time>1 minute</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>1 minute</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você contata uma entidade inteligente de outro plano. A entidade pode escolher não responder, mas se o fizer, você consegue fazer perguntas e receberá respostas.</description>
+
+  <notes>
+    <note>Duração: 1 minuto</note>
+  </notes>
+</spell>

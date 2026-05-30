@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="slippers-of-spider-climbing" source="Livro do Jogador">
+  <name>Chinelos de escalada de aranha</name>
+  <summary>Item maravilhoso, incomum (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (solicite sintonização)
+Enquanto você usa esses sapatos leves, você pode mover-se para cima, para baixo e através de superfícies verticais e de cabeça para baixo ao longo do teto, deixando as mãos livres. Você tem uma velocidade de subida igual à sua velocidade de caminhada. Porém, os chinelos não permitem que você se mova dessa forma em uma superfície escorregadia, como uma coberta de gelo ou óleo.</description>
+</item>

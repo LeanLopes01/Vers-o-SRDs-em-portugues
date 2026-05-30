@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-pall-of-silence" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Manto de Silêncio (Pall of Silence)</name>
+  <name-en>Effect: Pall of Silence</name-en>
+  <descricao>
+    <p>Você não pode usar ataques sonoros, realizar ações auditivas ou lançar um Feitiço sem a característica Subtis (Subtlo).</p>
+  </descricao>
+</item>
