@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="goblin">
+  <name>Goblin</name>
+  <meta>Humanoide (Goblinoid) Pequeno, Neutro e Mau</meta>
+  <categories>
+    <category>Pequeno</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura de couro, escudo)</armor-class>
+    <hit-points>7 (2d6)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">8 (-1)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">10 (+0)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">8 (-1)</attribute>
+    <attribute name="CHA">8 (-1)</attribute>
+  </attributes>
+  <details>
+    <skills>Furtividade +6</skills>
+    <senses>visão no escuro 18 m, Percepção Passiva 9</senses>
+    <languages>Comum, Goblin</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="nimble-escape">
+      <name>Fuga Ágil</name>
+      <description> O goblino pode realizar a ação Desengatar ou Esconder como uma ação bônus em cada uma de suas rodadas. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="scimitar">
+      <name>Escudo de Cimitarra</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (1d6 + 2) de dano cortante. </description>
+    </action>
+    <action id="shortbow">
+      <name>Arco Curto</name>
+      <description> Ataque com Arma a Distância: *+4 para atingir, alcance 24/97 m, um alvo.* Acerto: *5 (1d6 + 2) de dano perfurante.* </description>
+    </action>
+  </actions>
+</monster>

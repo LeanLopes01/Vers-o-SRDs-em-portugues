@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="nocticula-minor-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Purga Noturna</name>
+  <name-en>Nocticula - Minor Curse</name-en>
+  <descricao>
+    <p>Meia-noite se aproxima e obscurece seu destino. Você pode apenas ver até 60 pés de distância de você, independentemente da iluminação ou dos sentidos que tem.</p>
+  </descricao>
+</item>

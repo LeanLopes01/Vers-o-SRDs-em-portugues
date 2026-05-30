@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-healing-superior" source="Livro do Jogador">
+  <name>Poção de Cura Superior</name>
+  <summary>Poção, rara</summary>
+  <metadata>
+    <category>Poção (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Poção, rara
+Você recupera 8d4 + 8 pontos de vida ao beber esta poção. O líquido da poção brilha quando agitado.</description>
+</item>

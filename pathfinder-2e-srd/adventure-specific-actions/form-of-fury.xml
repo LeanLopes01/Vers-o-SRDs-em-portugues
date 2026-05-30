@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="form-of-fury" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Modo de Fúria</name>
+  <name-en>Form of Fury</name-en>
+  <descricao>
+    <p>Descrição do item Forma de Fúria (ação)</p>
+    <p>Aspecto besta Requisitos prévios O relicário é um objeto desgastado. Ativação 2 (concentrar) Frequência duas vezes por dia Efeito Chamando a natureza feroz dentro de si, você muda sua forma para aquela de um animal. O relicário projeta sobre si, transformando-o na mesma espécie de animal todas as vezes, escolhida quando o presente é ganho; o grau do feitiço é metade do nível do item, arredondado para baixo.</p>
+  </descricao>
+</item>

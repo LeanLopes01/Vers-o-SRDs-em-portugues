@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-avenge-the-fallen" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Vingar os Caídos</name>
+  <name-en>Effect: Avenge the Fallen</name-en>
+  <descricao>
+    <p>Você lança o ataque duas vezes e usa o resultado mais alto.</p>
+  </descricao>
+</item>

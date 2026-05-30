@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="champions-aura" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Champion's Aura</name>
+  <name-en>Champion's Aura</name-en>
+  <descricao>
+    <p>You're surrounded by an aura in a 15-foot emanation. It has the aura and divine traits. Any follower of your deity within the aura immediately knows you're a champion of your deity. This aura is used as the range for your champion's reaction and for various other effects. You can suppress or resume the aura as a single action, which has the concentrate trait, and it ends if you fall .</p>
+  </descricao>
+  <traits>
+    <trait>champion</trait>
+  </traits>
+</item>

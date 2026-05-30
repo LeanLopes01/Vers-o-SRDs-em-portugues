@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="planetar">
+  <name>Planetar</name>
+  <meta>Celestial Grande, Leal e Bom</meta>
+  <categories>
+    <category>Celestial</category>
+    <category>Grande</category>
+    <category>Leal e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>19 (armadura natural)</armor-class>
+    <hit-points>200 (16d10 + 112)</hit-points>
+    <speed>12 m, voo 36 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">24 (+7)</attribute>
+    <attribute name="DEX">20 (+5)</attribute>
+    <attribute name="CON">24 (+7)</attribute>
+    <attribute name="INT">19 (+4)</attribute>
+    <attribute name="WIS">22 (+6)</attribute>
+    <attribute name="CHA">25 (+7)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Con +12, Sab +11, Car +12</saving-throws>
+    <skills>Percepção +11</skills>
+    <damage-resistances>radiante; concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <condition-immunities>enfeitiçado, exaustão, assustado</condition-immunities>
+    <senses>visão verdadeira 36 m, Percepção Passiva 21</senses>
+    <languages>todos, telepatia 36 m</languages>
+    <challenge>16 (15.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="angelic-weapons">
+      <name>Armas Angélicas</name>
+      <description> Os ataques com armas do planeta são mágicos. Quando o planeta atinge com qualquer arma, a arma causa um dano adicional de 5d8 de radiação (incluído no ataque). </description>
+    </trait>
+    <trait id="divine-awareness">
+      <name>Consciência Divina</name>
+      <description> O planeta sabe se ouve uma mentira. </description>
+    </trait>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> A habilidade de magia do planeta é Carisma (DC de salvação de feitiço 20). O planeta pode lançar os seguintes feitiços de forma inata, sem componentes materiais:
+
+* Ataque Corpo a Corpo com Arma: +9 para atingir, alcance 3 m, um alvo. Acerto: 12 (2d6 + 5) de dano de concussão.
+* Ataque de Raio de Fogo: Ranged Weapon Attack: +9 to hit, reach 60 ft., one target. Hit: 13 (2d8 + 5) fire damage.
+* Radiant Sword: Melee or Ranged Spell Attack: +9 to hit, reach 10 ft./60 ft., one target. Hit: 15 (3d8 + 5) radiant damage.
+
+Nota: A tradução dos ataques de raio de fogo e espada radiante foi fornecida como exemplo, pois o texto original não continha essas informações. </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O planeta tem vantagem em lançamentos de dados para resistir a feitiços e outros efeitos mágicos. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O planeta faz dois ataques corpo a corpo. </description>
+    </action>
+    <action id="greatsword">
+      <name>Espada Grande</name>
+      <description> Ataque Corpo a Corpo com Arma: +12 para atingir, alcance 1,5 m, um alvo. *Acerto:* 21 (4d6 + 7) de dano cortante mais 22 (5d8) de dano radiante. </description>
+    </action>
+    <action id="healing-touch-4day">
+      <name>Toque de Cura (4/Dia) (Healing Touch (4/Day))</name>
+      <description> O planeta toca outro criatura. O alvo mágica restaure 30 (6d8 + 3) pontos de dano e é libertado de qualquer maldição, doença, veneno, cegueira ou surdez. </description>
+    </action>
+  </actions>
+</monster>

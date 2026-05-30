@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="restorative-ointment" source="Livro do Jogador">
+  <name>Pomada Restauradora</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Este frasco de vidro, com 7 centímetros de diâmetro, contém 1d4 + 1 doses de uma mistura espessa que tem um leve cheiro de babosa. O frasco e seu conteúdo pesam 1/2 libra.
+Como ação, uma dose da pomada pode ser engolida ou aplicada na pele. A criatura que o recebe recupera 2d8 + 2 pontos de vida, deixa de ser envenenada e é curada de qualquer doença.</description>
+</item>

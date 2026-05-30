@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="elemental-school" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Elemental School</name>
+  <name-en>Elemental School</name-en>
+  <descricao>
+    <p>If you choose an elemental school, your curriculum spells can be any spells that you have access to and that have your chosen element's trait. Your school spells are the elemental focus spells of your chosen element, with the 1st-rank spell as your initial school spell and the 3rd-rank spell as the advanced school spell.</p>
+  </descricao>
+</item>

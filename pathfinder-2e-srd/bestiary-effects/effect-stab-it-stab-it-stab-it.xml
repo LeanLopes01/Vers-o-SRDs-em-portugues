@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-stab-it-stab-it-stab-it" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Estipe! Estipe! Estipe!</name>
+  <name-en>Effect: Stab it! Stab it! Stab it!</name-en>
+  <descricao>
+    <p>Seus ataques contra o alvo marcado causam 1 dado de dano adicional.</p>
+  </descricao>
+</item>

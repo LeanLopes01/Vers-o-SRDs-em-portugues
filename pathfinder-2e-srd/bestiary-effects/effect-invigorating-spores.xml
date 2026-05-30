@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-invigorating-spores" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Esporas Revitalizantes</name>
+  <name-en>Effect: Invigorating Spores</name-en>
+  <descricao>
+    <p>Você ganha pontos de vida temporários iguais ao seu nível, e você ganha resistência a dano contundente, perfuração e cortante igual à metade do seu nível.</p>
+  </descricao>
+</item>

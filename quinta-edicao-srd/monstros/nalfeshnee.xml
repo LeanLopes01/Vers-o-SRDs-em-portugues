@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="nalfeshnee">
+  <name>Nalfeshnee</name>
+  <meta>Corruptor (Demon) Grande, Caótico e Mau</meta>
+  <categories>
+    <category>Grande</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>18 (armadura natural)</armor-class>
+    <hit-points>184 (16d10 + 96)</hit-points>
+    <speed>6 m, voo 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">21 (+5)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">22 (+6)</attribute>
+    <attribute name="INT">19 (+4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">15 (+2)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Con +11, Int +9, Sab +6, Car +7</saving-throws>
+    <damage-resistances>frio, fogo, eletricidade; concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão verdadeira 36 m, Percepção Passiva 11</senses>
+    <languages>Abissal, telepatia 36 m</languages>
+    <challenge>13 (10.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O nalfeshnee tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O nalfeshnee usa Nimbus do Terror se puder. Em seguida, ele faz três ataques: um com sua mordida e dois com suas garras. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +10 para atingir, alcance 1,5 m, um alvo. Acerto: 32 (5d10 + 5) de dano perfurante. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +10 para atingir, alcance 3 m, um alvo. Acerto: 15 (3d6 + 5) de dano cortante. </description>
+    </action>
+    <action id="horror-nimbus-recharge-56">
+      <name>Horror Nimbus (Recarregar 5-6) (Horror Nimbus (Recharge 5–6))</name>
+      <description> O nalfeshnee emite magicamente luz cintilante e multicolorida. Cada criatura dentro de 15 pés do nalfeshnee que possa ver a luz deve ter sucesso em um lançamento de salva DC 15 de Sabedoria ou ficar assustado por 1 minuto. Uma criatura pode repetir o lançamento de salva no final de cada uma de suas rodadas, encerrando o efeito nela mesma com um sucesso. Se o lançamento de salva de uma criatura for bem-sucedido ou o efeito terminar para ela, a criatura é imune ao Horror Nimbus do nalfeshnee por mais 24 horas. </description>
+    </action>
+    <action id="teleport">
+      <name>Teletransporte</name>
+      <description> O nalfeshnee se teleporta magicamente, juntamente com qualquer equipamento que ele esteja usando ou carregando, até 36 metros para um espaço desocupado que ele possa ver. </description>
+    </action>
+  </actions>
+</monster>

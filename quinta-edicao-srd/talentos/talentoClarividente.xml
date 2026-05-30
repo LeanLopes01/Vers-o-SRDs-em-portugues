@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="magic-initiate" source="Player's Handbook">
+  <name>Clarividente</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você ganhou acesso a magia através de treinamento ou costume.</summary>
+  <metadata>
+    <category>Magic</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>DEX</attribute>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Escolha uma classe: Bardo, Bruxo, Clérigo, Druida, Feiticeiro, Mago ou Paladino. Você aprende dois truques de sua escolha da lista dessa classe.
+    
+    Além disso, escolha um feitiço de nível 1 da mesma classe. Você aprende esse feitiço e pode lançá-lo uma vez sem usar um espaço de magia. Você deve terminar um descanso longo antes de poder lançá-lo desta forma novamente.
+    
+    Seu modificador de habilidade para esses feitiços é determinado pela classe escolhida.
+  </description>
+  <benefits>
+    <benefit type="misc">2 truques de uma classe de magia</benefit>
+    <benefit type="misc">1 feitiço de nível 1 uma vez por descanso longo</benefit>
+  </benefits>
+</feat>

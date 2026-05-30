@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-inspiring-presence-augustanas-pride" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Presença Inspiradora (Orgulho de Augustana)</name>
+  <name-en>Effect: Inspiring Presence (Augustana's Pride)</name-en>
+  <descricao>
+    <p>Você ganha um bônus de estatuto de +1 nas rodadas de ataque, dano e salvamento contra medo por 1 rodada.</p>
+  </descricao>
+</item>

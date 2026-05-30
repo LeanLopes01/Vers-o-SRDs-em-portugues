@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="adept-benefit-wand" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício de Aprendiz (Varinha)</name>
+  <name-en>Adept Benefit (Wand)</name-en>
+  <descricao>
+    <p>Você ganha versatilidade e benefícios adicionais ao disparar seu bastão. O alcance do Fling Magic aumenta para 120 pés. Escolha um segundo tipo de dano da lista; sempre que você realizar o Fling Magic, pode selecionar entre qualquer um dos dois tipos de dano escolhidos. O Fling Magic tem um efeito adicional se o alvo falhar em sua salva e tomar dano, dependendo do tipo.</p>
+    <p>Frio: O alvo fica resfriado, tomando uma penalidade de -10 pés ao seu Velocidade por 1 rodada.
+Eletricidade: O alvo é choqueado, ficando assim até o fim do seu próximo turno.
+Fogo: O alvo prende fogo, tomando... (ou ... em caso de falha crítica). Se você tiver o benefício de parágrafo de bastão, isso aumenta para... (ou ... em caso de falha crítica).</p>
+  </descricao>
+  <traits>
+    <trait>thaumaturge</trait>
+  </traits>
+</item>

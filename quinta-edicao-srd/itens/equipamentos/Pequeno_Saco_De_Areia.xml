@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="little-bag-of-sand" source="Livro do Jogador">
+  <name>Pequeno saco de areia</name>
+  <summary>Um pequeno saco de areia, normalmente encontrado na mochila de um estudioso.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>0</weight>
+    <cost>0 cp</cost>
+  </metadata>
+  <description>Um pequeno saco de areia, normalmente encontrado na mochila de um estudioso.</description>
+</item>

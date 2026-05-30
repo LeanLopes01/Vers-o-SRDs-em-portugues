@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-aura-of-protection-solar" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura de Proteção (Solar)</name>
+  <name-en>Effect: Aura of Protection (Solar)</name-en>
+  <descricao>
+    <p>Alados na aura do sol ganham um bônus de status de +2 em AC contra criaturas malignas e um bônus de salvação de +2 contra efeitos de criaturas malignas. O bônus aumenta para +4 contra controle por criaturas malignas e ataques por criaturas malignas convocadas.</p>
+  </descricao>
+</item>

@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="magia-de-detecção" source="Player's Handbook"><name>Magia de Detecção</name><summary>Você sente a presença de magia. Para a duração do feitiço, você detecta as auras de magia em uma áre...</summary><metadata><level>1</level><school>Adivinação</school><classes><class>Wizard</class></classes></metadata><description>Você sente a presença de magia. Para a duração do feitiço, você detecta as auras de magia em uma área de 30 pés de você. Se você sente magia, pode usar uma ação para ver qual escola é a magia.</description></spell>

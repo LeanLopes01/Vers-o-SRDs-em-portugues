@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-prepare-fangs" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Prepare Os Focos</name>
+  <name-en>Effect: Prepare Fangs</name-en>
+  <descricao>
+    <p>Adagas causam dano por veneno adicional igual ao valor da conta.</p>
+  </descricao>
+</item>

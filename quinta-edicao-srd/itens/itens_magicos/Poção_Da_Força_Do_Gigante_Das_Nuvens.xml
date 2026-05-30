@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-giant-strength-cloud" source="Livro do Jogador">
+  <name>Poção da Força do Gigante das Nuvens</name>
+  <summary>Poção, muito rara</summary>
+  <metadata>
+    <category>Potion (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Poção, muito rara
+Quando você bebe esta poção, seu valor de Força muda para 27 por 1 hora. A poção não tem efeito sobre você se sua Força for igual ou maior que esse valor.
+O líquido transparente desta poção contém flutuando um pedaço de unha de um gigante das nuvens.</description>
+</item>

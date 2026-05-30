@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="frost-brand" source="Livro do Jogador">
+  <name>Marca Geada</name>
+  <summary>Arma (qualquer espada), muito rara (requer sintonização)</summary>
+  <metadata>
+    <category>Weapon (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Arma (qualquer espada), muito rara (requer sintonização)
+Quando você acerta um ataque usando esta espada mágica, o alvo sofre 1d6 de dano de frio extra. Além disso, enquanto segura a espada, você tem resistência a danos de fogo.
+Em temperaturas congelantes, a lâmina emite luz brilhante em um raio de 3 metros e luz fraca por mais 3 metros adicionais.
+Ao sacar esta arma, você pode extinguir todas as chamas não-mágicas em um raio de 9 metros de você. Esta propriedade não pode ser usada mais do que uma vez por hora.</description>
+</item>

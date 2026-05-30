@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="arazni-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Arazni - Bônus Menor (feitiço)</name>
+  <name-en>Arazni - Minor Boon</name-en>
+  <descricao>
+    <p>Uma vez, quando você falha em uma tentativa de salvação contra um efeito que o faria agir contra a sua vontade, ele consegue fazer isso em vez disso. Normalmente, Arazni concede esse benefício para ações consequentes ou violações graves da liberdade de escolha.</p>
+  </descricao>
+</item>

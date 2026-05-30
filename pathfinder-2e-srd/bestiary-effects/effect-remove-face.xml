@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-remove-face" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Remova Caracterização Facial</name>
+  <name-en>Effect: Remove Face</name-en>
+  <descricao>
+    <p>O criatura sofre um pena permanente de -4 em verificações de Carisma e em habilidades baseadas em Carisma. Esta penalidade pode ser removida apenas se o víctima recuperar seu rosto e tiver uma magia posta sobre ele.</p>
+  </descricao>
+</item>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-spell-storing" source="Livro do Jogador">
+  <name>Armazenamento do Anel de Feitiços</name>
+  <summary>Anel, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Anel, raro (requer sintonização)
+Este anel armazena feitiços lançados nele, mantendo-os até que o usuário sintonizado os use. O anel pode armazenar até 5 níveis de feitiços por vez. Quando encontrado, ele contém 1d6 – 1 níveis de magias armazenadas escolhidas pelo Mestre.
+Qualquer criatura pode lançar uma magia de 1º a 5º nível no anel tocando no anel enquanto a magia é lançada. O feitiço não tem efeito, a não ser ser armazenado no anel. Se o anel não conseguir segurar o feitiço, o feitiço será gasto sem efeito. O nível do espaço usado para lançar o feitiço determina quanto espaço ele ocupa.
+Enquanto estiver usando este anel, você pode lançar qualquer feitiço armazenado nele. A magia usa o nível do slot, a CD de resistência da magia, o bônus de ataque da magia e a habilidade de conjuração do conjurador original, mas é tratada como se você tivesse lançado a magia. O feitiço lançado do anel não fica mais armazenado nele, liberando espaço.</description>
+</item>

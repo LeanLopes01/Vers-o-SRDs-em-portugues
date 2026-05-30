@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-brand-of-the-impenitent" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Marca do Inabalável</name>
+  <name-en>Effect: Brand of the Impenitent</name-en>
+  <descricao>
+    <p>A criatura sofre uma penalidade de estatuto de -1 no AC e nas salvações, reduz suas resistências em 2 e adquire fraqueza 2 a divino.</p>
+  </descricao>
+</item>

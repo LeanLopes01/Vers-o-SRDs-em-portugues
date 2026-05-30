@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-three-wishes" source="Livro do Jogador">
+  <name>Anel dos Três Desejos</name>
+  <summary>Anel, lendário</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Legendary</rarity>
+  </metadata>
+  <description>Anel, lendário
+Enquanto estiver usando este anel, você pode usar uma ação para gastar 1 de suas 3 cargas para lançar o feitiço desejo dele. O anel se torna não-mágico quando você usa a última carga.</description>
+</item>

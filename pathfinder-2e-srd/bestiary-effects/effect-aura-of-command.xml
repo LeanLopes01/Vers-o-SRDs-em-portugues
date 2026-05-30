@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-aura-of-command" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura de Comando</name>
+  <name-en>Effect: Aura of Command</name-en>
+  <descricao>
+    <p>Ganhe um bônus de status de +1 em seus lançamentos de ataque e um bônus de status de +2 em suas tentativas de salvar sua Vontade.</p>
+  </descricao>
+</item>

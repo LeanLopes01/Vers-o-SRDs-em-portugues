@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-eat-a-pickle" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Comer uma Picles</name>
+  <name-en>Effect: Eat a Pickle</name-en>
+  <descricao>
+    <p>Ganhe 4 Pontos de Vida Temporários.</p>
+  </descricao>
+</item>

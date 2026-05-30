@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-heroism" source="Livro do Jogador">
+  <name>Poção do Heroísmo</name>
+  <summary>Poção, rara</summary>
+  <metadata>
+    <category>Potion (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Poção, rara
+Por 1 hora depois de beber, você ganha 10 pontos de vida temporários que duram 1 hora. Pela mesma duração, você estará sob o efeito do feitiço abençoar (não é necessária concentração). Esta poção azul borbulha e fumega como se estivesse fervendo.</description>
+</item>

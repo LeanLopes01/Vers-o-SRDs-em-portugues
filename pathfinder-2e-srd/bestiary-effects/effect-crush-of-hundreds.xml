@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-crush-of-hundreds" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Esmagar Centenas</name>
+  <name-en>Effect: Crush of Hundreds</name-en>
+  <descricao>
+    <p>A criatura sofre uma penalidade de –10 pés para todos os Velocidades.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-swig" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Bebedeira</name>
+  <name-en>Effect: Swig</name-en>
+  <descricao>
+    <p>Você ganha um bônus de item de +2 em rolos de dano em combate corpo-a-coro e em tentativas de salvar contra o medo, mas está desatento.</p>
+  </descricao>
+</item>

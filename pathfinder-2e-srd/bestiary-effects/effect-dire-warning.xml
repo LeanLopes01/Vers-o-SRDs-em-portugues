@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-dire-warning" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aviso Direto</name>
+  <name-en>Effect: Dire Warning</name-en>
+  <descricao>
+    <p>O criatura ganha um bônus de status (+bônus) de 1 para rolos de ataque e rolos de dano.</p>
+  </descricao>
+</item>

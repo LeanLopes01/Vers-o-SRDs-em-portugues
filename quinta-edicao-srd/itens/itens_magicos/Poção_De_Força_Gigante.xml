@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-giant-strength" source="Livro do Jogador">
+  <name>Poção de Força Gigante</name>
+  <summary>Poção, varia</summary>
+  <metadata>
+    <category>Potion (Item Mágico)</category>
+    <rarity>Varies</rarity>
+  </metadata>
+  <description>Poção, varia
+Quando você bebe esta poção, seu valor de Força muda por 1 hora. O tipo de gigante determina a pontuação (veja tabela abaixo). A poção não tem efeito sobre você se sua Força for igual ou maior que esse valor.
+O líquido transparente desta poção contém flutuando um pedaço de unha de um gigante do tipo apropriado. A poção de força do gigante de gelo e a poção de força do gigante de pedra têm o mesmo efeito.
+| Tipo de gigante | Força | Raridade |
+|---|---|---|
+| Gigante da colina | 21 | Incomum |
+| Gigante de gelo/pedra | 23 | Raro |
+| Gigante do fogo | 25 | Raro |
+| Gigante das nuvens | 27 | Muito raro |
+| Gigante da tempestade | 29 | Lendário |</description>
+</item>

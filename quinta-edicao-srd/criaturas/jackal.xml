@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="jackal">
+  <name>Chacal</name>
+  <meta>Fera Pequena, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Pequeno</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>3 (1d6)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">8 (-1)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +3</skills>
+    <senses>Percepção Passiva 13</senses>
+    <languages>—</languages>
+    <challenge>0 (10 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-hearing-and-smell">
+      <name>Audição e Olfato Aguçados</name>
+      <description> O jumento tem vantagem em verificação de Percepção (Sabedoria) que dependem da audição ou do olfato. </description>
+    </trait>
+    <trait id="pack-tactics">
+      <name>Táticas de Matilha</name>
+      <description> O jumento tem vantagem em um lance de ataque contra uma criatura se, pelo menos, um dos aliados do jumento estiver a menos de 1,5 metros da criatura e o aliado não estiver incapacitado. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +1 para atingir, alcance 1,5 m, um alvo. Acerto: 1 (1d4 - 1) de dano perfurante. </description>
+    </action>
+  </actions>
+</creature>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<background id="noble" source="Player's Handbook">
+  <name>Nobre</name>
+  <summary>Você nasceu em uma família nobre e foi criado com privilégios. Você conhece a política de corte, as etiquetas da nobreza e as intrigas do poder.</summary>
+
+  <metadata>
+    <skill-proficiencies>
+      <skill>Insight</skill>
+      <skill>Persuasion</skill>
+    </skill-proficiencies>
+    <tool-proficiencies>
+      <tool>Gaming set of your choice</tool>
+    </tool-proficiencies>
+    <languages>
+      <language>One of your choice</language>
+    </languages>
+    <starting-wealth>25 gp</starting-wealth>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <equipment>
+    <choice text="Um brasão familiar ou sigilo com seu brasão">
+      <option id="Brasão Familiar">Um brasão familiar</option>
+      <option id="Sigilo Com Seu Brasão">Sigilo com seu brasão</option>
+    </choice>
+    <fixed>
+      <item>Roupas finas de nobre</item>
+      <item>Um jogo de mesa de sua escolha</item>
+      <item id="Ouro">25</item>
+    </fixed>
+  </equipment>
+
+  <feature id="position-of-privilege">
+    <name>Posição de Privilégio</name>
+    <description>
+      Graças ao seu nascimento nobre, você é bem recebido em círculos de nobreza. Outras pessoas nobres o reconhecem como um par. Você tem acesso a facilidades da nobreza, banquetes da corte e informações políticas. O povo comum geralmente o trata com respeito, embora possa haver inveja.
+    </description>
+  </feature>
+
+  <personality>
+    <traits>
+      <option>Sou cortês e refinado em minhas maneiras.</option>
+      <option>Tenho uma profunda lealdade ao meu título e família.</option>
+      <option>Gosto de conversar sobre política e intriga de corte.</option>
+      <option>Sou arrogante quando se trata de minhas realizações.</option>
+      <option>Tenho gostos sofisticados em arte, comida e vinho.</option>
+      <option>Sou indulgent e acostumado a ter o que desejo.</option>
+    </traits>
+
+    <ideals>
+      <option>Responsabilidade. Meu título vem com responsabilidades com meu povo. (Leal)</option>
+      <option>Honra. Uma nobrepara é só tão boa quanto sua reputação. (Leal)</option>
+      <option>Poder. Busco expandir meu poder e influência. (Qualquer)</option>
+      <option>Benevolência. Devo usar minha posição para ajudar os menos favorecidos. (Bom)</option>
+      <option>Tradição. As antigas maneiras são as melhores. (Leal)</option>
+      <option>Inovação. Devo modernizar a nobreza e seus costumes. (Caótico)</option>
+    </ideals>
+
+    <bonds>
+      <option>Sou completamente leal à minha família acima de tudo.</option>
+      <option>Um rival familiar busca meu título e destruição.</option>
+      <option>Possuo um segredo que poderia arruinar minha reputação nobiliária.</option>
+      <option>Estou em luta política com another família nobre.</option>
+      <option>Sou motivado por um amor impossível em outro título.</option>
+      <option>Possuo um artefato familiar de grande valor histórico.</option>
+    </bonds>
+
+    <flaws>
+      <option>Sou completamente indefeso sem meus privilégios e serventes.</option>
+      <option>Sou arrogante e desprezo aqueles de baixa nascença.</option>
+      <option>Uma dívida de jogo ameaça minha posição social.</option>
+      <option>Sou vítima de manipulação política e não percebo.</option>
+      <option>Sou incapaz de fazer algo para mim mesmo; sempre exijo ajuda.</option>
+      <option>Tenho um vício que ameaça expor meu verdadeiro caráter.</option>
+    </flaws>
+  </personality>
+
+  <notes>
+    O nobre tem privilégio, poder e responsabilidades. Sua posição pode criar interesse em aventureiros, pois sempre têm recursos e contatos.
+  </notes>
+</background>

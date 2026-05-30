@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-sylvan-wine-horned-hunter" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Vinho Sylvano (Caçador da Corneta)</name>
+  <name-en>Effect: Sylvan Wine (Horned Hunter)</name-en>
+  <descricao>
+    <p>O criatura ganha um bônus de item de +3 às defesas da Vontade.</p>
+  </descricao>
+</item>

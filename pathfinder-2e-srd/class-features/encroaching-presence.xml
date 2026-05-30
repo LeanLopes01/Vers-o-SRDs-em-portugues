@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="encroaching-presence" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Encroaching Presence</name>
+  <name-en>Encroaching Presence</name-en>
+  <descricao>
+    <p>Seeing and touching the beyond leaves you open to its alien influence, warping your perceptions and thoughts.</p>
+    <p>Mild Backlash Something inexplicable touches your mind, leaving you with lingering horror. You become Frightened 3.</p>
+    <p>Moderate Backlash Disorienting visions and figments cover your vision, as if you're seeing through another set of alien senses. For 10 minutes, all creatures become  to you as they are covered in visual distortions only you can see.</p>
+    <p>Severe Backlash Your life force is siphoned away as the presence tugs your soul to wherever it resides. You become Doomed 1 and Drained 2 until your next daily preparations.</p>
+  </descricao>
+</item>

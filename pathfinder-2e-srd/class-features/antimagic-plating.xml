@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="antimagic-plating" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Placa Antimagica</name>
+  <name-en>Antimagic Plating</name-en>
+  <descricao>
+    <p>Seja que utilizou uma adaptação astuta do metal skymetal conhecido como noqual, ou criou proteções mágicas de seu próprio design, você fortaleceu seu armadura contra a magia. Enquanto estiver usando o equipamento, você ganha um bônus circunstancial de +1 a todas as tentativas de resistir em relação a feitiços e à AC contra feitiços. Contra feitiços que almejam diretamente o equipamento, em vez disso, você ganha um bônus circunstancial de +4 a todas as tentativas de resistir e à AC.</p>
+  </descricao>
+  <traits>
+    <trait>inventor</trait>
+  </traits>
+</item>

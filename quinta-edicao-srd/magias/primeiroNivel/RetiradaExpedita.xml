@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="expeditious-retreat" source="Player's Handbook">
+  <name>Retirada Expedita</name>
+  <summary>Um feitiço que aumenta a velocidade de movimento do conjurador.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Transmutation</school>
+    <casting-time>1 bonus action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Concentration, up to 10 minutes</duration>
+    <classes>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+      <class>Artificer</class>
+      <class>Warlock</class>
+    </classes>
+  </metadata>
+
+  <description>Sua velocidade de movimento aumenta em 30 pés enquanto a magia perdurar. Como parte da ação de bônus usada para lançar esse feitiço, você também pode fazer um movimento de até sua velocidade.</description>
+
+  <notes>
+    <note>Requer concentração</note>
+    <note>Dura até 10 minutos</note>
+    <note>Aumenta significativamente a mobilidade</note>
+  </notes>
+</spell>

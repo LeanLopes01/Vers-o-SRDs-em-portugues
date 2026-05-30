@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-vulnerable-to-curved-space" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Vulnerável ao Espaço Curvo</name>
+  <name-en>Effect: Vulnerable to Curved Space</name-en>
+  <descricao>
+    <p>Quando um cão de Tindalos não está adjacente a um ângulo estrutural de 90° (ou mais agudo), sua resistência ao dano físico é suprimida e ele fica envenenado 1.</p>
+  </descricao>
+</item>

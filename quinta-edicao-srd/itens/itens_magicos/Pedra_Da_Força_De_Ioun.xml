@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ioun-stone-of-strength" source="Livro do Jogador">
+  <name>Pedra da Força de Ioun</name>
+  <summary>Item maravilhoso, muito raro (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro (solicite sintonização)
+Uma pedra de Ioun tem o nome de Ioun, um deus do conhecimento e da profecia reverenciado em alguns mundos. Existem muitos tipos de pedra Ioun, cada tipo com uma combinação distinta de forma e cor.
+Quando você usa uma ação para lançar uma dessas pedras no ar, a pedra orbita sua cabeça a uma distância de 1d3 pés e confere um benefício a você. Depois disso, outra criatura deve usar uma ação para agarrar ou capturar a pedra para separá-la de você, seja fazendo uma jogada de ataque bem sucedida contra CA 24 ou um teste bem sucedido de Destreza (Acrobacia) CD 24. Você pode usar uma ação para capturar e salvar a pedra, encerrando seu efeito.
+Uma pedra tem CA 24, 10 pontos de vida e resistência a todos os danos. É considerado um objeto que está sendo usado enquanto orbita sua cabeça.
+***Força.*** Seu valor de Força aumenta em 2, até um máximo de 20, enquanto este romboide azul claro orbita sua cabeça.</description>
+</item>

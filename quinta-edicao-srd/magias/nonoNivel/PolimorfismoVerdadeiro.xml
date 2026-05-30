@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="true-polymorph" source="Player's Handbook">
+  <name>Polimorfismo Verdadeiro</name>
+  <summary>Um feitiço que transforma permanentemente uma criatura ou objeto.</summary>
+  
+  <metadata>
+    <level>9</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a drop of mercury, a dollop of gooey mud, and a living caterpillar)</component>
+    </components>
+    <duration>Concentration, up to 1 hour</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Druid</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Escolha uma criatura ou objeto não-mágica que você possa ver dentro do alcance. Você transforma a criatura em uma criatura diferente, a criatura em um objeto, ou um objeto em uma criatura. A transformação dura pela duração, ou até que a criatura seja reduzida a 0 pontos de vida.</description>
+
+  <notes>
+    <note>Feitiço de 9º nível</note>
+    <note>Transformação permanente se a concentração durar uma hora</note>
+    <note>Mais poderoso que Polimorfismo regular</note>
+  </notes>
+</spell>

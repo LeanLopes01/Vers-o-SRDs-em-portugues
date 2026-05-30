@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-forgiven-defaced-naiad-queens-thanks" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Obrigado da Rainha dos Naiades Desfigurada</name>
+  <name-en>Effect: Forgiven Defaced Naiad Queen's Thanks</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status +3 em provas de Perícia e em salvos contra efeitos de medo.</p>
+  </descricao>
+</item>

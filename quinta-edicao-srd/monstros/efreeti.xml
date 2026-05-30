@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="efreeti">
+  <name>Efreeti</name>
+  <meta>Elemental Grande, Leal e Mau</meta>
+  <categories>
+    <category>Grande</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>200 (16d10 + 112)</hit-points>
+    <speed>12 m, voo 18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">22 (+6)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">24 (+7)</attribute>
+    <attribute name="INT">16 (+3)</attribute>
+    <attribute name="WIS">15 (+2)</attribute>
+    <attribute name="CHA">16 (+3)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Int +7, Sab +6, Car +7</saving-throws>
+    <damage-immunities>fogo</damage-immunities>
+    <senses>visão no escuro 36 m, Percepção Passiva 12</senses>
+    <languages>Ígneo</languages>
+    <challenge>11 (7.200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="elemental-demise">
+      <name>Morte Elementar</name>
+      <description> Se o efreeti morre, seu corpo desintegra em um relance de fogo e uma nuvem de fumaça, deixando apenas equipamentos que o efreeti estava usando ou carregando. </description>
+    </trait>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> A habilidade nativa do efreeti para lançar feitiços é Carisma (DC de salvação de feitiço 15, +7 para atingir com ataques de feitiço). Ele pode lançar os seguintes feitiços de forma inata, sem necessidade de componentes materiais: </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O efreeti faz dois ataques com cimitarra ou usa seu Lançar Chama duas vezes. </description>
+    </action>
+    <action id="scimitar">
+      <name>Escudo de Cimitarra</name>
+      <description> Ataque Corpo a Corpo com Arma: +10 para atingir, alcance 1,5 m, um alvo.* Acerto:* 13 (2d6 + 6) de dano cortante mais 7 (2d6) de dano de fogo. </description>
+    </action>
+    <action id="hurl-flame">
+      <name>Lançar Fogo</name>
+      <description> Ataque Mágico a Distância com Feitiço: *+7 para atingir, alcance 36 m, um alvo.* Acerto: *17 (5d6) de dano de fogo.* </description>
+    </action>
+  </actions>
+</monster>

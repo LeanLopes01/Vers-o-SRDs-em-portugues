@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="harpy">
+  <name>Harpia</name>
+  <meta>Monstruosidade Média, Caótico e Mau</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Médio</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>11</armor-class>
+    <hit-points>38 (7d8 + 7)</hit-points>
+    <speed>6 m, voo 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">12 (+1)</attribute>
+    <attribute name="DEX">13 (+1)</attribute>
+    <attribute name="CON">12 (+1)</attribute>
+    <attribute name="INT">7 (-2)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">13 (+1)</attribute>
+  </attributes>
+  <details>
+    <senses>Percepção Passiva 10</senses>
+    <languages>Comum</languages>
+    <challenge>1 (200 XP)</challenge>
+  </details>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O harpia faz dois ataques: um com suas garras e outro com seu clube. </description>
+    </action>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 6 (2d4 + 1) de dano cortante. </description>
+    </action>
+    <action id="club">
+      <name>Clava</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 3 (1d4 + 1) de dano de concussão. </description>
+    </action>
+    <action id="luring-song">
+      <name>Canto de Sedução</name>
+      <description> A harpia canta uma melodia mágica. Todos os humanos e gigantes dentro de 90 metros da harpia que possam ouvir a música devem ter sucesso em um teste de salvação de Sabedoria com DC 11, ou ficar encantados até o fim da música. A harpia deve realizar uma ação bônus em suas subsequentes rodadas para continuar cantando. Ela pode parar de cantar a qualquer momento. A música termina se a harpia for incapacitada. </description>
+    </action>
+  </actions>
+</monster>

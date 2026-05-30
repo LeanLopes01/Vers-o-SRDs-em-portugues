@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-a-thousand-cuts" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Mil Cortes</name>
+  <name-en>Effect: A Thousand Cuts</name-en>
+  <descricao>
+    <p>Você sofre fraqueza 2 em dano cortante enquanto estiver afetado por danos de sangramento persistente.</p>
+  </descricao>
+</item>

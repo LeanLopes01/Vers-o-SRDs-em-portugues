@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-predators-advantage" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desvantagem Predatória</name>
+  <name-en>Effect: Predator's Advantage</name-en>
+  <descricao>
+    <p>Você toma uma penalidade de circunstância de –2 nos Salvamentos por Refexo contra o Jato e Garras de um grupo de deinoníquios.</p>
+  </descricao>
+</item>

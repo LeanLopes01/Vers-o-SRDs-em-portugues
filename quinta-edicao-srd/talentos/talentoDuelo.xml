@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="duelist" source="Player's Handbook">
+  <name>Duelista</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você é um mestre no combate com uma única arma.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>DEX</attribute>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Quando você está usando uma arma de ataque melee e uma mão está livre, você ganha um bônus de +2 para rolos de dano com essa arma.
+    
+    Quando você é alvo de um ataque e está usando uma arma de ataque melee em uma mão e está desamparado na outra mão, você pode usar sua reação para adicionar seu modificador de Destreza ao teste de AC para esse ataque.
+  </description>
+  <benefits>
+    <benefit type="damage">+2 bônus de dano com arma em uma mão</benefit>
+    <benefit type="misc">Possa adicionar DEX ao AC quando desarmado</benefit>
+  </benefits>
+</feat>

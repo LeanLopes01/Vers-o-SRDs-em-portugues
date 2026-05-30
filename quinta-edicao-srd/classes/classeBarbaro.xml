@@ -1,0 +1,238 @@
+<?xml version='1.0' encoding='utf-8'?>
+<class id="barbarian" source="Player's Handbook">
+  <name>Bárbaro</name>
+  <summary>Um guerreiro feroz de origem primitiva que pode entrar em um estado de fúria para ganhar força e resistência sobre-humanas.</summary>
+
+  <metadata>
+    <hit-die>d12</hit-die>
+    <hp>
+      <description>Cálculo de PV da classe: no 1º nível use o valor máximo do dado de vida + modificador de Constituição; do 2º nível em diante use 1 dado de vida da classe (ou valor médio da mesa) + modificador de Constituição por nível.</description>
+      <formula id="1" when="level==1">hitDieMax+CON</formula>
+      <formula id="2" when="level!=1">hitDieRollOrAverage+CON</formula>
+    </hp>
+    <primary-abilities>
+      <ability>STR</ability>
+      <ability>CON</ability>
+    </primary-abilities>
+    <saving-throws>
+      <save>STR</save>
+      <save>CON</save>
+    </saving-throws>
+    <armor-proficiencies>
+      <armor>Light</armor>
+      <armor>Medium</armor>
+      <armor>Shield</armor>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon>Simple weapons</weapon>
+      <weapon>Martial weapons</weapon>
+    </weapon-proficiencies>
+    <tool-proficiencies>
+      <tool>None</tool>
+    </tool-proficiencies>
+    <skill-choices count="2">
+      <option>Animal Handling</option>
+      <option>Athletics</option>
+      <option>Intimidation</option>
+      <option>Nature</option>
+      <option>Perception</option>
+      <option>Survival</option>
+    </skill-choices>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <equipment>
+    <choice text="(a) Um machado grande ou (b) Qualquer arma marcial corpo-a-corpo">
+      <option id="greataxe">Um machado grande</option>
+      <option id="martial-melee-weapon">Qualquer arma marcial corpo-a-corpo</option>
+    </choice>
+    <choice text="(a) Duas machadinhas ou (b) Qualquer arma simples">
+      <option id="handaxe">Duas machadinhas</option>
+      <option id="simple-weapon">Qualquer arma simples</option>
+    </choice>
+    <fixed>
+      <item>Um pacote de explorador e quatro azagaias</item>
+    </fixed>
+  </equipment>
+
+  <features>
+    <feature id="rage">
+      <name>Fúria (Rage)</name>
+      <level>1</level>
+      <description>Em seu turno, você pode entrar em fúria como uma ação bônus. Enquanto estiver em fúria, você tem vantagem em testes e salvaguardas de Força, bônus no dano de ataques baseados em Força e resistência a danos de concussão, cortante e perfurante.</description>
+      <usage>
+        <type>LongRest</type>
+        <limit>Varia por nível</limit>
+      </usage>
+    </feature>
+
+    <feature id="unarmored-defense">
+      <name>Defesa Sem Armadura</name>
+      <level>1</level>
+      <description>Enquanto não estiver usando armadura, sua CA é igual a 10 + mod. de Destreza + mod. de Constituição. Você pode usar um escudo e ainda ganhar esse benefício.</description>
+    </feature>
+
+    <feature id="reckless-attack">
+      <name>Ataque Temerário</name>
+      <level>2</level>
+      <description>Você pode ganhar vantagem em testes de ataque corpo-a-corpo usando Força durante seu turno, mas ataques contra você têm vantagem até o seu próximo turno.</description>
+    </feature>
+
+    <feature id="danger-sense">
+      <name>Sentido de Perigo</name>
+      <level>2</level>
+      <description>Você tem vantagem em testes de resistência de Destreza contra efeitos que possa ver, como armadilhas e magias.</description>
+    </feature>
+
+    <feature id="primal-path">
+      <name>Caminho Primitivo</name>
+      <level>3</level>
+      <description>Escolha um caminho que molda a natureza da sua fúria, como o Caminho do Furioso ou o Caminho do Guerreiro Totêmico.</description>
+    </feature>
+
+    <feature id="extra-attack">
+      <name>Ataque Extra</name>
+      <level>5</level>
+      <description>Você pode atacar duas vezes, em vez de uma, sempre que realizar a ação de Ataque no seu turno.</description>
+    </feature>
+
+    <feature id="fast-movement">
+      <name>Movimento Rápido</name>
+      <level>5</level>
+      <description>Seu deslocamento aumenta em 3 metros enquanto você não estiver usando pesada.</description>
+    </feature>
+
+    <feature id="feral-instinct">
+      <name>Instinto Selvagem</name>
+      <level>7</level>
+      <description>Você tem vantagem em testes de Iniciativa. Além disso, se estiver surpreso no início do combate, pode agir normalmente se entrar em fúria antes de fazer qualquer outra coisa.</description>
+    </feature>
+
+    <feature id="brutal-critical">
+      <name>Crítico Brutal</name>
+      <level>9</level>
+      <description>Você pode rolar um dado de dano de arma adicional ao determinar o dano extra de um acerto crítico. Aumenta para 2 dados no nível 13 e 3 dados no nível 17.</description>
+    </feature>
+
+    <feature id="relentless-rage">
+      <name>Fúria Implacável</name>
+      <level>11</level>
+      <description>Se você cair a 0 PV enquanto estiver em fúria e não morrer instantaneamente, pode fazer uma salvaguarda de CON (CD 10). Se tiver sucesso, cai para 1 PV. A CD aumenta em 5 a cada uso sucessivo.</description>
+    </feature>
+
+    <feature id="persistent-rage">
+      <name>Fúria Persistente</name>
+      <level>15</level>
+      <description>Sua fúria só termina prematuramente se você cair inconsciente ou se você escolher encerrá-la.</description>
+    </feature>
+
+    <feature id="indomitable-might">
+      <name>Poder Indomável</name>
+      <level>18</level>
+      <description>Se o total de um teste de Força for menor que seu valor de Força, você pode usar esse valor no lugar do resultado do dado.</description>
+    </feature>
+
+    <feature id="primal-champion">
+      <name>Campeão Primitivo</name>
+      <level>20</level>
+      <description>Seus valores de Força e Constituição aumentam em 4. Seu máximo para esses valores agora é 24.</description>
+    </feature>
+
+    <feature id="ability-improvement">
+      <name>Melhoria de Atributo</name>
+      <level>4</level>
+      <description>Você pode aumentar um atributo em 2 pontos ou dois atributos em 1 ponto cada, ou escolha um talento. Não pode exceder 20 em nenhum atributo.</description>
+    </feature>
+  </features>
+
+  <spellcasting /><level-progression>
+    <level number="1"><proficiency-bonus>+2</proficiency-bonus><features><feature-ref id="rage" /><feature-ref id="unarmored-defense" /></features></level>
+    <level number="2"><proficiency-bonus>+2</proficiency-bonus><features><feature-ref id="reckless-attack" /><feature-ref id="danger-sense" /></features></level>
+    <level number="3"><proficiency-bonus>+2</proficiency-bonus><features><feature-ref id="primal-path" /></features></level>
+    <level number="4"><proficiency-bonus>+2</proficiency-bonus><features><feature-ref id="ability-improvement" /></features></level>
+    <level number="5"><proficiency-bonus>+3</proficiency-bonus><features><feature-ref id="extra-attack" /><feature-ref id="fast-movement" /></features></level>
+    <level number="6"><proficiency-bonus>+3</proficiency-bonus><features><feature-ref id="primal-path" /></features></level>
+    <level number="7"><proficiency-bonus>+3</proficiency-bonus><features><feature-ref id="feral-instinct" /></features></level>
+    <level number="8"><proficiency-bonus>+3</proficiency-bonus><features><feature-ref id="ability-improvement" /></features></level>
+    <level number="9"><proficiency-bonus>+4</proficiency-bonus><features><feature-ref id="brutal-critical" /></features></level>
+    <level number="10"><proficiency-bonus>+4</proficiency-bonus><features><feature-ref id="primal-path" /></features></level>
+    <level number="11"><proficiency-bonus>+4</proficiency-bonus><features><feature-ref id="relentless-rage" /></features></level>
+    <level number="12"><proficiency-bonus>+4</proficiency-bonus><features><feature-ref id="ability-improvement" /></features></level>
+    <level number="13"><proficiency-bonus>+5</proficiency-bonus><features><feature-ref id="brutal-critical" /></features></level>
+    <level number="14"><proficiency-bonus>+5</proficiency-bonus><features><feature-ref id="primal-path" /></features></level>
+    <level number="15"><proficiency-bonus>+5</proficiency-bonus><features><feature-ref id="persistent-rage" /></features></level>
+    <level number="16"><proficiency-bonus>+5</proficiency-bonus><features><feature-ref id="ability-improvement" /></features></level>
+    <level number="17"><proficiency-bonus>+6</proficiency-bonus><features><feature-ref id="brutal-critical" /></features></level>
+    <level number="18"><proficiency-bonus>+6</proficiency-bonus><features><feature-ref id="indomitable-might" /></features></level>
+    <level number="19"><proficiency-bonus>+6</proficiency-bonus><features><feature-ref id="ability-improvement" /></features></level>
+    <level number="20"><proficiency-bonus>+6</proficiency-bonus><features><feature-ref id="primal-champion" /></features></level>
+  </level-progression>
+
+  <subclasses>
+    <subclass id="berserker">
+      <name>Caminho do Furioso (Berserker)</name>
+      <summary>Foca na fúria pura e na violência desenfreada.</summary>
+      <level-gain>3</level-gain>
+      <features>
+        <feature id="frenzy">
+          <name>Frenesi</name>
+          <level>3</level>
+          <description>Pode fazer um ataque corpo-a-corpo como ação bônus em cada turno de fúria. Ganha um nível de exaustão quando a fúria termina.</description>
+        </feature>
+        <feature id="mindless-rage">
+          <name>Fúria Inconsciente</name>
+          <level>6</level>
+          <description>Não pode ser enfeitiçado ou amedrontado enquanto estiver em fúria.</description>
+        </feature>
+        <feature id="intimidating-presence">
+          <name>Presença Intimidante</name>
+          <level>10</level>
+          <description>Use sua ação para amedrontar uma criatura a até 9 metros com um teste de Sabedoria.</description>
+        </feature>
+        <feature id="retaliation">
+          <name>Retaliação</name>
+          <level>14</level>
+          <description>Quando sofrer dano de uma criatura adjacente, pode usar sua reação para atacá-la.</description>
+        </feature>
+      </features>
+    </subclass>
+
+    <subclass id="totem-warrior">
+      <name>Caminho do Guerreiro Totêmico</name>
+      <summary>Um caminho espiritual que aceita um espírito animal como guia e protetor.</summary>
+      <level-gain>3</level-gain>
+      <features>
+        <feature id="spirit-seeker">
+          <name>Buscador de Espíritos</name>
+          <level>3</level>
+          <description>Pode conjurar Falar com Animais e Sentido Bestial como rituais.</description>
+        </feature>
+        <feature id="totem-spirit">
+          <name>Espírito Totêmico</name>
+          <level>3</level>
+          <description>Escolha um animal (Urso, Águia ou Lobo). O Urso, por exemplo, dá resistência a todos os danos exceto psíquico durante a fúria.</description>
+        </feature>
+        <feature id="aspect-of-the-beast">
+          <name>Aspecto da Besta</name>
+          <level>6</level>
+          <description>Ganha um benefício místico baseado no animal escolhido (ex: visão de águia ou força de urso).</description>
+        </feature>
+        <feature id="spirit-walker">
+          <name>Caminhante Espiritual</name>
+          <level>10</level>
+          <description>Pode conjurar a magia Comunhão com a Natureza como um ritual.</description>
+        </feature>
+        <feature id="totemic-attunement">
+          <name>Sintonia Totêmica</name>
+          <level>14</level>
+          <description>Ganha um poder final baseado no seu totem (ex: voo temporário ou derrubar inimigos).</description>
+        </feature>
+      </features>
+    </subclass>
+  </subclasses>
+
+  <notes>
+    O Bárbaro é o "tanque" supremo do D&amp;D. Sua reserva de Pontos de Vida é a maior do jogo e a habilidade Fúria efetivamente dobra sua sobrevivência contra dano físico. 
+    Diferente do Guerreiro, o Bárbaro depende menos de equipamentos pesados e mais de seus instintos e atributos físicos puros.
+  </notes>
+</class>

@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="glabrezu">
+  <name>Glabrezu</name>
+  <meta>Corruptor (Demon) Grande, Caótico e Mau</meta>
+  <categories>
+    <category>Grande</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>157 (15d10 + 75)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">20 (+5)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">21 (+5)</attribute>
+    <attribute name="INT">19 (+4)</attribute>
+    <attribute name="WIS">17 (+3)</attribute>
+    <attribute name="CHA">16 (+3)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>For +9, Con +9, Sab +7, Car +7</saving-throws>
+    <damage-resistances>frio, fogo, eletricidade; concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão verdadeira 36 m, Percepção Passiva 13</senses>
+    <languages>Abissal, telepatia 36 m</languages>
+    <challenge>9 (5.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> A habilidade de magia do glabrezu é Inteligência (DC de salvação de feitiço 16). O glabrezu pode lançar os seguintes feitos de forma inata, sem componentes materiais: </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O glabrezu tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O glabrezu faz quatro ataques: dois com suas pinças e dois com seus punhos. Alternativamente, ele faz dois ataques com suas pinças e lança um feitiço. </description>
+    </action>
+    <action id="pincer">
+      <name>Pinceira</name>
+      <description> Ataque Corpo a Corpo com Arma:* +9 para atingir, alcance 3 m, um alvo. *Acerto:* 16 (2d10 + 5) de dano de concussão. Se o alvo for uma criatura Média ou menor, é agarrado (DC de escape 15). O glabrezu tem dois pinçadores, cada qual pode agarrar apenas um alvo. </description>
+    </action>
+    <action id="fist">
+      <name>Punho</name>
+      <description> Ataque Corpo a Corpo com Arma: +9 para atingir, alcance 1,5 m, um alvo. Acerto: 7 (2d4 + 2) de dano de concussão. </description>
+    </action>
+  </actions>
+</monster>

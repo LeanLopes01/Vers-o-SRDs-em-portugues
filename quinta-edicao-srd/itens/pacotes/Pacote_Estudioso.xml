@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="scholars-pack" source="Livro do Jogador">
+  <name>Pacote de Estúdio</name>
+  <summary>Equipamento para acadêmicos e pesquisadores.</summary>
+  
+  <metadata>
+    <category>Pacote de equipamentos</category>
+    <weight>19</weight>
+    <cost>40 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <contents>
+    <item>Mochila</item>
+    <item>Livro de Anotações (2)</item>
+    <item>Caneta (10)</item>
+    <item>Tinta (1 frasco)</item>
+    <item>Caixa de Isca</item>
+    <item>Rolo de Dormir</item>
+    <item>Vela (10)</item>
+    <item>Odre de Água</item>
+    <item>Rações (10 dias)</item>
+    <item>Moeda de Bolso (1 gp)</item>
+  </contents>
+
+  <description>Um pacote para estudiosos, magos e pesquisadores com materiais de escrita e pesquisa.</description>
+</item>

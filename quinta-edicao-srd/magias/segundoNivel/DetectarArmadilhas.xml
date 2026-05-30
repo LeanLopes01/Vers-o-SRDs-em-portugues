@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="detect-traps" source="Player's Handbook">
+  <name>Detectar Armadilhas</name>
+  <summary>Um feitiço de 2º nível que detecta armadilhas mágicas.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Divination</school>
+    <casting-time>1 action</casting-time>
+    <range>120 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Cleric</class>
+      <class>Ranger</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você detecta a presença e localização de armadilhas no alcance, quer sejam mecânicas ou mágicas. Você consegue sentir onde estão, mas não como funcionam.</description>
+
+  <notes>
+    <note>Instantâneo - sem duração</note>
+  </notes>
+</spell>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-resistance-lightning" source="Livro do Jogador">
+  <name>Anel de Resistência ao Relâmpago</name>
+  <summary>Anel, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Anel, raro (requer sintonização)
+Você tem resistência a danos causados por raios enquanto usa este anel de citrino.</description>
+</item>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<companion id="boar" source="Player's Handbook" type="animal">
+  <name>Javali</name>
+  <category>Ranger Companion</category>
+  <summary>Um javali resistente e agressivo, oferecendo proteção robusta.</summary>
+
+  <description>
+    Um javali grande e musculoso, treinado para ser um defensor leal e agressivo em combate, especialmente resistente a dano.
+  </description>
+
+  <attributes>
+    <size>Large</size>
+    <type>Beast</type>
+    <armor-class>11</armor-class>
+    <hit-points>11</hit-points>
+    <speed unit="ft">40</speed>
+  </attributes>
+
+  <ability-scores>
+    <str>17</str>
+    <dex>10</dex>
+    <con>13</con>
+    <int>2</int>
+    <wis>9</wis>
+    <cha>5</cha>
+  </ability-scores>
+
+  <special-traits>
+    <trait id="charge">
+      <name>Investida</name>
+      <description>Se o javali se move pelo menos 20 pés em linha reta antes de acertar uma criatura com um ataque de presa, a criatura deve fazer uma salvaguarda de Força (DC 14) ou ser derrubada.</description>
+    </trait>
+    <trait id="tough-skin">
+      <name>Pele Resistente</name>
+      <description>O javali tem resistência a dano perfurante.</description>
+    </trait>
+  </special-traits>
+
+  <actions>
+    <action id="tusk">
+      <name>Presa</name>
+      <attack-bonus>+5</attack-bonus>
+      <damage>1d8+3</damage>
+      <damage-type>Perfurante</damage-type>
+    </action>
+  </actions>
+
+  <uses>
+    <use>Ranger - Companheiro Animal</use>
+    <use>Guerreiro - Montura</use>
+  </uses>
+
+  <notes>
+    Javalis são companheiros robustos e resistentes, oferecem resistência a dano e habilidade de investida. Ideais para defensores resilientes.
+  </notes>
+</companion>

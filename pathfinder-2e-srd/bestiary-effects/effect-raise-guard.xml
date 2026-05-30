@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-raise-guard" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Levanta Guarda</name>
+  <name-en>Effect: Raise Guard</name-en>
+  <descricao>
+    <p>O criatura ganha um bônus circunstancial de +2 para CA.</p>
+  </descricao>
+</item>

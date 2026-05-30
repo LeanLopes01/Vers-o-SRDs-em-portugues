@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="bag-of-beans" source="Livro do Jogador">
+  <name>Saco de Feijão</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Dentro deste saco de pano pesado estão 3d4 feijões secos. O saco pesa 1/2 libra mais 1/4 libra para cada feijão que contém.
+Se você despejar o conteúdo do saco no chão, ele explodirá em um raio de 3 metros, estendendo-se desde os grãos. Cada criatura na área, incluindo você, deve realizar um teste de resistência de Destreza CD 15, sofrendo 5d4 de dano de fogo se falhar na resistência, ou metade desse dano se obtiver sucesso. O fogo acende objetos inflamáveis ​​em áreas que não estão sendo usadas ou carregadas.
+Se você tirar um feijão do saco, plantar na terra ou na areia e depois observar, o feijão produz efeito 1 minuto depois do solo onde foi plantado. O Mestre pode escolher um efeito da tabela a seguir, determiná-lo aleatoriamente ou criar um efeito.
+| d100 | Efeito |
+|---|---|
+| 01 | 5d4 cogumelos venenosos brotam. Se uma criatura comer um cogumelo venenoso, jogue qualquer dado. Em um teste ímpar, o comedor deve ser bem sucedido em um teste de resistência de Constituição CD 15 ou sofrerá 5d6 de dano de veneno e ficará envenenado por 1 hora. Em um resultado equilibrado, o comedor ganha 5d6 pontos de vida temporários por 1 hora. |
+| 02-10 | Um gêiser entra em herança e jorra água, cerveja, suco de frutas vermelhas, chá, vinagre, vinho ou óleo (à escolha do Mestre) a 9 metros de altura por 1d12 rodadas. |
+| 11-20 | Um ente irmão. Há 50 por cento de chance de que o seja um mal caótico e ataque. |
+| 21-30 | Uma estátua de pedra animada e imóvel à sua semelhança surge. Faz ameaças verbais contra você. Se você sair e outros se aproximarem, isso é descrito como o mais hediondo dos vilões e orienta os recém-chegados a encontrá-lo e atacá-lo. Se você estiver no mesmo plano de existência da estátua, ela saberá onde você está. A estátua fica inanimada após 24 horas. |
+| 31-40 | Uma fogueira com chamas azuis surge e queima por 24 horas (ou até ser extinta). |
+| 41-50 | 1d6 + 6 gritos brotam |
+| 51-60 | 1d4 + 8 sapos rosa brilhante rastejam. Sempre que um sapo é tocado, ele se transforma em um monstruoso Grande ou menor, à escolha do Mestre. O monstro permanece por 1 minuto e depois desaparece em uma nuvem de fumaça rosa brilhante. |
+| 61-70 | Um bulette faminto se enterra e ataca. |
+| 71-80 | Uma árvore frutífera cresce. Possui 1d10 + 20 frutas, 1d8 das quais atuam como poções mágicas determinadas aleatoriamente, enquanto uma atua como um veneno ingerido à escolha do Mestre. A árvore desaparece após 1 hora. A fruta colhida permanece, retendo qualquer magia por 30 dias. |
+| 81-90 | Um ninho de 1d4 + 3 ovos surge. Qualquer criatura que coma um ovo deve fazer um teste de resistência de Constituição CD 20. Em um teste bem sucedido, uma criatura aumenta permanentemente seu menor valor de habilidade em 1, escolhida aleatoriamente entre valores igualmente baixos. Se falhar na resistência, uma criatura sofre 10d6 de dano de força de uma explosão mágica interna. |
+| 91-99 | Uma pirâmide com uma base de 60 pés quadrados explode para cima. Dentro há um sarcófago contendo um senhor múmia. A pirâmide é tratada como o covil do senhor múmia e seu sarcófago contém um tesouro à escolha do Mestre. |
+| 100 | Um pé de feijão gigante brota, crescendo até uma altura escolhida pelo Mestre. O topo leva onde o Mestre escolher, como uma bela vista, um castelo de um gigante das nuvens ou um plano de existência diferente. |</description>
+</item>

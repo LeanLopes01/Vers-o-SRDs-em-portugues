@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="withered" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Desfigurado</name>
+  <name-en>Withered</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+    <trait>zombie</trait>
+  </traits>
+</item>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="boon-of-combat-prowess" source="Player's Handbook">
+  <name>Dádiva da Destreza em Combate</name>
+  <prerequisite>Nível 19+</prerequisite>
+  <summary>Uma dádiva épica que torna seus ataques precisos e infalíveis.</summary>
+  <metadata>
+    <category>Epic Boon</category>
+    <level-requirement>19</level-requirement>
+    <affected-attributes />
+    <affected-skills />
+    <modifiers>
+      <modifier type="stat_increase" target="any" value="1"/>
+      <modifier type="special" target="attack_roll" condition="miss" value="auto_hit_once_per_round"/>
+    </modifiers>
+  </metadata>
+  <description>
+    Você ganha os seguintes benefícios:
+    - Aumento de Valor de Habilidade: Aumente um valor de habilidade à sua escolha em 1, até um máximo de 30.
+    - Mira Inigualável: Quando você errar com uma jogada de ataque, pode optar por acertar em vez disso. Depois de usar este benefício, você não pode usá-lo novamente até o início do seu próximo turno.
+  </description>
+  <benefits>
+    <benefit type="stat_increase">+1 em um Atributo (máx 30)</benefit>
+    <benefit type="combat">Transformar um erro de ataque em acerto 1/rodada</benefit>
+  </benefits>
+</feat>

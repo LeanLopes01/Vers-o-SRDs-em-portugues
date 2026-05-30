@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="inspiring-leader" source="Player's Handbook">
+  <name>Líder Inspirador</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você pode inspirar seus aliados com suas palavras e presença.</summary>
+  <metadata>
+    <category>Special</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>CHA</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Quando você terminar um descanso curto, você pode escolher criaturas não hostis (incluindo você mesmo) que você pode ver dentro de 30 pés de você. Para cada criatura que você escolher, ela ganha pontos de vida temporários iguais ao seu nível + seu modificador de Carisma.
+    
+    Você can't use this feature on a creature again until she has finished a short or long rest.
+  </description>
+  <benefits>
+    <benefit type="misc">Confere HP temporários após descanso curto</benefit>
+  </benefits>
+</feat>

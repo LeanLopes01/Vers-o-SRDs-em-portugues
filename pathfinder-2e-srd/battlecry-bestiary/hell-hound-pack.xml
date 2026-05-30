@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="hell-hound-pack" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Pacote de Cadelas do Inferno</name>
+  <name-en>Hell Hound Pack</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>beast</trait>
+    <trait>fiend</trait>
+    <trait>fire</trait>
+    <trait>troop</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

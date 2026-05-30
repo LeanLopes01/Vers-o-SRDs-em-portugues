@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="llorona" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Nome do Lobo de Água</name>
+  <name-en>Llorona</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>incorporeal</trait>
+    <trait>spirit</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

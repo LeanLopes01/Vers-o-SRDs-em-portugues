@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="silent-stalker" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Perseguidor Silencioso</name>
+  <name-en>Silent Stalker</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>lawful</trait>
+    <trait>undead</trait>
+  </traits>
+</item>

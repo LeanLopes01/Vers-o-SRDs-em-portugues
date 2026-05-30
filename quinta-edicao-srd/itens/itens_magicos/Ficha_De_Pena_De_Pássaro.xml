@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="feather-token-bird" source="Livro do Jogador">
+  <name>Ficha de Pena de Pássaro</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Este pequeno objeto parece uma pena.
+Você pode usar uma ação para lançar a ficha a 1,5 metro de altura. A ficha desaparece e um enorme pássaro multicolorido toma o seu lugar. O pássaro tem as estatísticas de uma roca, mas obedece aos seus comandos simples e não pode atacar. Ele pode carregar até 500 libras enquanto voa em sua velocidade máxima (16 milhas por hora para um máximo de 144 milhas por dia, com uma hora de descanso para cada 3 horas de vôo), ou 1.000 libras na metade dessa velocidade. O pássaro desaparece após voar sua distância máxima por um dia ou se cair para 0 pontos de vida. Você pode dispensar o pássaro com uma ação.</description>
+</item>

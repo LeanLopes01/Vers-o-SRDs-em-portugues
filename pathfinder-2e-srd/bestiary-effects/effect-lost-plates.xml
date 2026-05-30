@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-lost-plates" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Pratos Perdidos</name>
+  <name-en>Effect: Lost Plates</name-en>
+  <descricao>
+    <p>O criatura recebe uma penalidade de status ao AC igual ao número de placas perdidas.</p>
+  </descricao>
+</item>

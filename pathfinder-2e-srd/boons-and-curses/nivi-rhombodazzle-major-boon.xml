@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="nivi-rhombodazzle-major-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Nivi RomboDátil - Grande Bônus</name>
+  <name-en>Nivi Rhombodazzle - Major Boon</name-en>
+  <descricao>
+    <p>Quem tem feito muito para agradar Nivi encontra-se escorregando para fora da vista quando necessário. Em qualquer momento em que você tenta um teste de Furtividade (Stealth) ou se esconder (), você também ganha os efeitos dos encantamentos e, com isso, consegue eludir seus inimigos com mais facilidade. Esses efeitos duram até o fim do seu próximo turno ou enquanto você não parar de Furtividade ou Fugir, seja qual for (pode continuar se escondendo ou fugindo, um turno após o outro, para estender esses efeitos).</p>
+  </descricao>
+</item>

@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="behir">
+  <name>Behir</name>
+  <meta>Monstruosidade Enorme, Neutro e Mau</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Enorme</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>168 (16d12 + 64)</hit-points>
+    <speed>15 m, escalada 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">23 (+6)</attribute>
+    <attribute name="DEX">16 (+3)</attribute>
+    <attribute name="CON">18 (+4)</attribute>
+    <attribute name="INT">7 (-2)</attribute>
+    <attribute name="WIS">14 (+2)</attribute>
+    <attribute name="CHA">12 (+1)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +6, Furtividade +7</skills>
+    <damage-immunities>eletricidade</damage-immunities>
+    <senses>visão no escuro 27 m, Percepção Passiva 16</senses>
+    <languages>Dracônico</languages>
+    <challenge>11 (7.200 XP)</challenge>
+  </details>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O behir faz dois ataques: um com sua mordida e outro para apertar. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +10 para atingir, alcance 3 m, um alvo. Acerto: 22 (3d10 + 6) de dano perfurante. </description>
+    </action>
+    <action id="constrict">
+      <name>Constrição</name>
+      <description> Ataque Corpo a Corpo com Arma:* +10 para atingir, alcance 1,5 m, um criatura grande ou menor. *Acerto:* 17 (2d10 + 6) de dano de concussão mais 17 (2d10 + 6) de dano cortante. O alvo é agarrado (DC de escape 16) se o beir não estiver já sufocando uma criatura, e o alvo está restringido até que essa agarrada termine. </description>
+    </action>
+    <action id="lightning-breath-recharge-56">
+      <name>Lightning Breath (Recarregue 5-6)
+
+Nota: A tradução foi feita apenas do texto fornecido, sem consideração adicional. (Lightning Breath (Recharge 5–6))</name>
+      <description> O behir expele uma linha de raio que é 6 metros de comprimento e 1,5 metro de largura. Cada criatura nessa linha deve fazer um teste de salvação de Destreza com DC 16, levando 66 (12d10) de dano de raio em caso de falha ou metade disso em caso de sucesso. </description>
+    </action>
+    <action id="swallow">
+      <name>Engolir</name>
+      <description> O behir faz um ataque de mordida contra um alvo médio ou menor que ele está grudado. Se o ataque acerta, o alvo também é engolido e a gravação termina. Enquanto engolido, o alvo fica cego e restringido, tem total cobertura contra ataques e outros efeitos fora do behir e sofre 21 (6d6) de dano ácido no início de cada uma das voltas do behir. Um behir pode ter apenas um criatura engolido por vez. </description>
+    </action>
+  </actions>
+</monster>

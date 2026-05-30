@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="blade-ward" source="Player's Handbook">
+  <name>Proteção contra Lâminas</name>
+  <summary>Um truque que reduz dano de armas que você consegua ver.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Abjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>1 round</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você pode mover-se até metade de sua velocidade sem provocar ataques de oportunidade. Além disso, até o final do seu turno, você terá meia cobertura contra ataques à distância de criaturas que você conseguir ver.</description>
+
+  <notes>
+    <note>O proteção dura apenas até o final de seu turno</note>
+  </notes>
+</spell>

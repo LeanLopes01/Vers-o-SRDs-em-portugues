@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="advanced-design" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Design Avançado</name>
+  <name-en>Advanced Design</name-en>
+  <descricao>
+    <p>Sua inovação de arma utiliza as estatísticas de uma arma avançada do nível 0 de sua escolha. Ela deve ser comum ou você precisa ter acesso a ela. Você trata isso como uma arma marital para o propósito da habilidade.</p>
+  </descricao>
+  <traits>
+    <trait>inventor</trait>
+  </traits>
+</item>

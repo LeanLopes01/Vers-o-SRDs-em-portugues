@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-drain-luck-critical-failure" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Robar Sorte (Falha Crítica)</name>
+  <name-en>Effect: Drain Luck (Critical Failure)</name-en>
+  <descricao>
+    <p>Concedido por Draining Luck. Você deve rodar duas vezes e levar o pior resultado em todos os controles.</p>
+  </descricao>
+</item>

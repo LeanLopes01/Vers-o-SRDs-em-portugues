@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-rotting-stench" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fedor de Putrefação</name>
+  <name-en>Effect: Rotting Stench</name-en>
+  <descricao>
+    <p>Enquanto estão dentro da aura, criaturas também sofrem uma penalidade de circunstância de -2 nos salvamentos contra medo e para se recuperar do condicional enfermo.</p>
+  </descricao>
+</item>

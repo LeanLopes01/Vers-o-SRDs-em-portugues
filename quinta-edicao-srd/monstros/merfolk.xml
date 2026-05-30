@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="merfolk">
+  <name>Tritão</name>
+  <meta>Humanoide (Merfolk) Médio, Neutro</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Neutro</category>
+  </categories>
+  <stats>
+    <armor-class>11</armor-class>
+    <hit-points>11 (2d8 + 2)</hit-points>
+    <speed>3 m, natação 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">10 (+0)</attribute>
+    <attribute name="DEX">13 (+1)</attribute>
+    <attribute name="CON">12 (+1)</attribute>
+    <attribute name="INT">11 (+0)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">12 (+1)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +2</skills>
+    <senses>Percepção Passiva 12</senses>
+    <languages>Aquático, Comum</languages>
+    <challenge>1/8 (25 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="amphibious">
+      <name>Anfíbio</name>
+      <description> Os seres humanóides aquáticos podem respirar ar e água. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="spear">
+      <name>Lança</name>
+      <description> Ataque com Arma Corpo a Corpo ou de Longo Alcance:* +2 para atingir, alcance 1,5 m ou alcance 6/18 m, um alvo. *Acerto:* 3 (1d6) de dano perfurante, ou 4 (1d8) de dano perfurante se usado com duas mãos para fazer um ataque corpo a corpo. </description>
+    </action>
+  </actions>
+</monster>

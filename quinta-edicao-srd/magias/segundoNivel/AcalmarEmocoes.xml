@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="calm-emotions" source="Player's Handbook">
+  <name>Acalmar Emoções</name>
+  <summary>Um feitiço de 2º nível que acalma os sentimentos das criaturas.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Cleric</class>
+      <class>Sorcerer</class>
+    </classes>
+  </metadata>
+
+  <description>Você tente acalmar os sentimentos violentos que são em um cubo de 20 pés que você consegua ver. Cada criatura hostil deve fazer um teste de Carisma.</description>
+
+  <notes>
+    <note>Requer concentração até 1 minuto</note>
+  </notes>
+</spell>

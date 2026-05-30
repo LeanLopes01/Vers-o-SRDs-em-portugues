@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-troop-harrowing" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aterrorizar o Pelotão</name>
+  <name-en>Effect: Troop Harrowing</name-en>
+  <descricao>
+    <p>Você leva uma penalidade de status em sua jogabilidade de salvação ou AC contra um feitiço.</p>
+  </descricao>
+</item>

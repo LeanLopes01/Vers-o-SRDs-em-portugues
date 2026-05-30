@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="flickering-figure" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Imagem Instável</name>
+  <name-en>Flickering Figure</name-en>
+  <descricao>
+    <p>Frequência: uma vez por dia Você transforma seu corpo para que ele pareça se tornar translúcido, de modo a sua aparência tremeluz e se mistura com o ambiente circundante. Você se torna inconspícuo e pode usar essa vantagem de invisibilidade. Este efeito dura 10 minutos.</p>
+  </descricao>
+  <traits>
+    <trait>illusion</trait>
+    <trait>occult</trait>
+    <trait>visual</trait>
+  </traits>
+</item>

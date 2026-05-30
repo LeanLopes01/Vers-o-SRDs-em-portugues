@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-cloak-of-subversion" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Capa da Subversão</name>
+  <name-en>Effect: Cloak of Subversion</name-en>
+  <descricao>
+    <p>Qualquer criatura que toque nos esporos ou dani-os com um ataque corpo-a-corpo sem a característica alcance é afetada pelo efeito.</p>
+  </descricao>
+</item>

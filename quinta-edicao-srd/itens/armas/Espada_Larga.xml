@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="greatsword" source="Livro do Jogador">
+  <name>Espada Grande</name>
+  <summary>Uma arma marcial de duas mãos com lâmina larga.</summary>
+  
+  <metadata>
+    <category>arma</category>
+    <subcategory>Corpo a Corpo Marcial</subcategory>
+    <weight>6</weight>
+    <cost>50 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <weapon>
+    <type>Melee</type>
+    <damage>2d6</damage>
+    <damage-type>Slashing</damage-type>
+    <properties>
+      <property>Heavy</property>
+      <property>Two-Handed</property>
+    </properties>
+  </weapon>
+
+  <description>Uma lâmina grande e poderosa, requer força para manusear.</description>
+</item>

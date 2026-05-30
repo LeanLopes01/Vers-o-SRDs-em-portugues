@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="zone-of-truth" source="Player's Handbook">
+  <name>Zona da Verdade</name>
+  <summary>Um feitiço de 2º nível que force a verdade em uma área.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Concentration, up to 10 minutes</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Cleric</class>
+      <class>Paladin</class>
+    </classes>
+  </metadata>
+
+  <description>Você conhece um ambiente em um raio de 15 pés. Criaturas nessa área não conseguem mentir deliberadamente enquanto o feitiço durar.</description>
+
+  <notes>
+    <note>Requer concentração até 10 minutos</note>
+  </notes>
+</spell>

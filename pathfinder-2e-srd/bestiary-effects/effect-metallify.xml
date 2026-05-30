@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-metallify" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Metaleticizar</name>
+  <name-en>Effect: Metallify</name-en>
+  <descricao>
+    <p>A massa de matéria ganha resistência física 5 (exceto adamantino), tem uma penalidade de -5 pés para sua velocidade e seus ataques com pseudópodes adquirem o traço de arma versátil ou simples.</p>
+  </descricao>
+</item>

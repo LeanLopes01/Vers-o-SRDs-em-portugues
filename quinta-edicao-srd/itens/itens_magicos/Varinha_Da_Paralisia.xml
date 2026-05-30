@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="wand-of-paralysis" source="Livro do Jogador">
+  <name>Varinha da Paralisia</name>
+  <summary>Varinha, rara (requer sintonização com um conjurador)</summary>
+  <metadata>
+    <category>Varinha (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Varinha, rara (requer sintonização com um conjurador)
+Esta varinha tem 7 cargas. Enquanto estiver segurando-o, você pode usar uma ação para gastar 1 de suas cargas e fazer um fino raio azul ir da ponta em direção a uma criatura que você possa ver a até 18 metros de você. O alvo deve ser bem sucedido em um teste de resistência de Constituição CD 15 ou ficar paralisado por 1 minuto. No final de cada turno do alvo, ele pode repetir o teste de resistência, encerrando o efeito sobre si mesmo em caso de sucesso.
+A varinha recupera 1d6 + 1 carga gasta diariamente ao amanhecer. Se você gastar a última carga da varinha, jogue um d20. Com um 1, a varinha se transforma em cinzas e é destruída.</description>
+</item>

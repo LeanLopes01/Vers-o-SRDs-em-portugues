@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="continual-flame" source="Player's Handbook">
+  <name>Chama Contínua</name>
+  <summary>Um feitiço de 2º nível que cria uma chama permanente.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (ruby dust worth 50 gp)</component>
+    </components>
+    <duration>Permanent</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Cleric</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma chama que não se apaga aparece em um objeto ou ponto de espaço que você consegue tocar. A chama emite luz brilhante até 20 pés e luz fraca por 40 pés adicionais.</description>
+
+  <notes>
+    <note>Permanente até ser dissipada</note>
+  </notes>
+</spell>

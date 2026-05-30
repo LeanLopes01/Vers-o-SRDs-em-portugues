@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ioun-stone-of-absorption" source="Livro do Jogador">
+  <name>Pedra de Absorção de Ioun</name>
+  <summary>Item maravilhoso, muito raro (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro (requer sintonização)
+Uma pedra de Ioun tem o nome de Ioun, um deus do conhecimento e da profecia reverenciado em alguns mundos. Existem muitos tipos de pedra Ioun, cada tipo com uma combinação distinta de forma e cor.
+Quando você usa uma ação para lançar uma dessas pedras no ar, a pedra orbita sua cabeça a uma distância de 1d3 pés e confere um benefício a você. Depois disso, outra criatura deve usar uma ação para agarrar ou capturar a pedra para separá-la de você, seja fazendo uma jogada de ataque bem sucedida contra CA 24 ou um teste bem sucedido de Destreza (Acrobacia) CD 24. Você pode usar uma ação para capturar e guardar a pedra, encerrando seu efeito.
+Uma pedra tem CA 24, 10 pontos de vida e resistência a todos os danos. É considerado um objeto que está sendo usado enquanto orbita sua cabeça.
+***Absorção.*** Enquanto este elipsóide lilás pálido orbita sua cabeça, você pode usar sua reação para cancelar uma magia de 4º nível ou inferior lançada por uma criatura que você pode ver e que tem como alvo apenas você.
+Depois que a pedra cancela 20 níveis de feitiços, ela queima e fica cinza opaca, perdendo sua magia. Se você for alvo de um feitiço cujo nível seja maior que o número de níveis de feitiço que a pedra ainda tem, a pedra não poderá cancelá-lo.</description>
+</item>

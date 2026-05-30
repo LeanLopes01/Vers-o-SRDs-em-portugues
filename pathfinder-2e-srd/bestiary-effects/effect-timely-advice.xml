@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-timely-advice" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Conselho Oportuno</name>
+  <name-en>Effect: Timely Advice</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância (+2) ao rolar que desencadeia o efeito.</p>
+  </descricao>
+</item>

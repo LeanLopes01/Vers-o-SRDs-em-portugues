@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="obscure" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Observação</name>
+  <name-en>Obscure</name-en>
+  <descricao>
+    <p>Sua relíquia absorve luz e envolve você com sombra, escondendo-o na escuridão. Enquanto estiver em luz reduzida num área de sombras, pode tentar um cheque de Furtividade para , mesmo que não esteja contra a criatura, como quando se trata de uma criatura com visão noturna.</p>
+  </descricao>
+  <traits>
+    <trait>illusion</trait>
+    <trait>shadow</trait>
+  </traits>
+</item>

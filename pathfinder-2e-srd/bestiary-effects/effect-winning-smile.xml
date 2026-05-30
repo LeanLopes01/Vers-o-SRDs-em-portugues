@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-winning-smile" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Sorriso Vencedor</name>
+  <name-en>Effect: Winning Smile</name-en>
+  <descricao>
+    <p>Seus ataques contra o alvo se tornam não letais.</p>
+  </descricao>
+</item>

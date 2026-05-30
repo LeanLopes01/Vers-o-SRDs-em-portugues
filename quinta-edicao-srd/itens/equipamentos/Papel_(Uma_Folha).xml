@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="paper-one-sheet" source="Livro do Jogador">
+  <name>Papel (uma folha)</name>
+  <summary>Item importado do SRD.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>0</weight>
+    <cost>2 sp</cost>
+  </metadata>
+  <description>Sem descrição.</description>
+</item>

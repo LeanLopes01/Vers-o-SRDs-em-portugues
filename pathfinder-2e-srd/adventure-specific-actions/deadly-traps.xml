@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="deadly-traps" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Tralhas Mortais</name>
+  <name-en>Deadly Traps</name-en>
+  <descricao>
+    <p>Superar 2 sucessos; ou Os PCs suprimem ou desativam armadilhas perigosas projetadas para matar ladrões e fazem um estrondo explosivo. Especial Se um PC falhar em um teste de superação nessa cena, eles acionam uma armadilha que causa dano a esse PC ( ). Se o PC falhar criticamente, ela causa este dano a todos os PCs da cena.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+  </traits>
+</item>

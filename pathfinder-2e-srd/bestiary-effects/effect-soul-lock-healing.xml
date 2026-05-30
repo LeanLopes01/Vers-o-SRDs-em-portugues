@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-soul-lock-healing" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fechamento da Alma (Cura)</name>
+  <name-en>Effect: Soul Lock (Healing)</name-en>
+  <descricao>
+    <p>O cacodaemon ganha cura rápida de 5 para 1 minuto.</p>
+  </descricao>
+</item>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="shootists-draw" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Desenho de Pistoleiro</name>
+  <name-en>Shootist's Draw</name-en>
+  <descricao>
+    <p>Frequência: Uma vez por turno
+Efeito Você Interaja para desenhar e atacar com ele, ou você ataque com um arcabuz de mão carregado que está segurando e então Interaja para guardá-lo.</p>
+  </descricao>
+</item>

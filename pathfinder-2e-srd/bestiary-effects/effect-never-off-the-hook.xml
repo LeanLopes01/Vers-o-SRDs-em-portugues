@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-never-off-the-hook" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Nunca Desprender</name>
+  <name-en>Effect: Never off the Hook</name-en>
+  <descricao>
+    <p>Você sofre uma penalidade de circunstância de -3 no seu DC contra a Volição, ao se tentar demoralizar ou coagir por parte do ponto de origem.</p>
+  </descricao>
+</item>

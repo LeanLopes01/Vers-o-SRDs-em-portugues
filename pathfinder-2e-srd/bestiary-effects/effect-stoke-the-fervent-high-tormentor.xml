@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-stoke-the-fervent-high-tormentor" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Acesse o Fervoroso (Tormentor Elevado)</name>
+  <name-en>Effect: Stoke the Fervent (High Tormentor)</name-en>
+  <descricao>
+    <p>Cada aliado que ouvir a chamada recebe um bônus de status +4 nas rodadas de ataque e dano, e um bônus de status +2 nas jogadas de salvação, mas passa por uma penalidade de status -2 ao AC. Os aliados afetados devem usar pelo menos uma ação para Atacar cada turno, se puderem (mesmo que atacar um aliado, objeto ou espaço vazio). A duração do efeito foi definida como a duração média de [[/gmr 2d4 #turnos]]{2d4 turnos}. Defina o valor correto da duração quando o efeito for adicionado.</p>
+  </descricao>
+</item>

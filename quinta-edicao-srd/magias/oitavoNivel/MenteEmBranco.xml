@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="mind-blank" source="Player's Handbook">
+  <name>Mente em Branco</name>
+  <summary>Um feitiço que protege a mente do conjurador de intruso.</summary>
+  
+  <metadata>
+    <level>8</level>
+    <school>Abjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>24 hours</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma criatura que você toca tem imunidade a compulsão e magia de adivinhação. A criatura também não pode ser forçada a contar a verdade por magia. Este feitiço não afeta uma criatura já sobre o efeito de tal magia.</description>
+
+  <notes>
+    <note>Feitiço de 8º nível</note>
+    <note>Proteção mental completa</note>
+    <note>Dura 24 horas</note>
+  </notes>
+</spell>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-dirty-bomb-critical-failure" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Bomba Suja (Falha Crítica)</name>
+  <name-en>Effect: Dirty Bomb (Critical Failure)</name-en>
+  <descricao>
+    <p>A criatura tem uma penalidade de circunstância de -3 nos jogos de resistência contra as bombas crua da química.</p>
+  </descricao>
+</item>

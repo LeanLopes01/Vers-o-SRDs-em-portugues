@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="herbalism-kit" source="Livro do Jogador">
+  <name>Kit de Herbalismo</name>
+  <summary>Suprimentos para identificar e preparar ervas medicinais.</summary>
+  
+  <metadata>
+    <category>Ferramenta</category>
+    <weight>3</weight>
+    <cost>15 gp</cost>
+    <rarity>Comum</rarity>
+    <proficiency>Herbalism</proficiency>
+  </metadata>
+
+  <description>Um kit com diferentes ervas secas, medidores de pedra, panos e recipientes para trabalhar com plantas medicinais.</description>
+</item>

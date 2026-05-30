@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-near-death-experience" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Experiência Perto da Morte</name>
+  <name-en>Effect: Near-Death Experience</name-en>
+  <descricao>
+    <p>Reduz o DC de seus controles de recuperação em 2.</p>
+  </descricao>
+</item>

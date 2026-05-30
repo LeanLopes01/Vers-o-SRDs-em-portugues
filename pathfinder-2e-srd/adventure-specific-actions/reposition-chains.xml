@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="reposition-chains" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Cadeias de Reposição</name>
+  <name-en>Reposition Chains</name-en>
+  <descricao>
+    <p>Você puxa nas correntes, movendo um aliado encadeado disposto até 3 metros para um espaço dentro da sua alcance.</p>
+  </descricao>
+</item>

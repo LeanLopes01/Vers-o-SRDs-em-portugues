@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-curse-trespassers" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Maldição dos Invadidos</name>
+  <name-en>Effect: Curse Trespassers</name-en>
+  <descricao>
+    <p>Você sofre um -2 penalidade em Salvos de Vontade.</p>
+  </descricao>
+</item>

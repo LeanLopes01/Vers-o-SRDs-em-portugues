@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="dragonet" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Dragonete</name>
+  <name-en>Dragonet</name-en>
+  <summary>Dragões-etinas são dragões em miniatura, completos com asas, dentes afiados como adagas e respiração mágica. Eles podem ser independentes e orgulhosos, às vezes protetores ou avarentos, e deliciam-se nos prazeres da vida.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">20</speed>
+    <size>tiny</size>
+    <reach unit="pes">0</reach>
+    <vision>Visao no Escuro</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost>CAR</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CON</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>draconic</language>
+    </languages>
+    <traits>
+      <trait>dragon</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Dragões-etinas são dragões em miniatura, completos com asas, dentes afiados como adagas e respiração mágica. Eles podem ser independentes e orgulhosos, às vezes protetores ou avarentos, e deliciam-se nos prazeres da vida.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Big Sharp Teeth">
+      <name>Dentes afiados grandes</name>
+      <name-en>Big Sharp Teeth</name-en>
+    </feature>
+    <feature level="1" uuid="Wings (Dragonet)">
+      <name>Ásas (Dragãozinho)</name>
+      <name-en>Wings (Dragonet)</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens Draconic Codex</publication>
+</ancestry>

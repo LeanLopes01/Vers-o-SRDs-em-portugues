@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="scholar" source="Player's Handbook">
+  <name>Erudito</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você é um estudioso dedicado.</summary>
+  <metadata>
+    <category>Skill</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>INT</attribute>
+    </affected-attributes>
+    <affected-skills>
+      <skill>Nature</skill>
+    </affected-skills>
+  </metadata>
+  <description>
+    Aumentar sua pontuação de Inteligência em 1, até um máximo de 20.
+    
+    Você ganha proficiência em três perícias de sua escolha de: Arcanismo, Histórias, Investigação, Natureza, Religião ou Mineração de Mentes.
+  </description>
+  <benefits>
+    <benefit type="bonus">+1 INT</benefit>
+    <benefit type="misc">Proficiência em 3 perícias de conhecimento</benefit>
+  </benefits>
+</feat>

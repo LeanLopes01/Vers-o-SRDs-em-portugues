@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="anvils-hardness" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Dureza da Bigorna</name>
+  <name-en>Anvil's Hardness</name-en>
+  <descricao>
+    <p>Seu corpo é tão resistente quanto ferro. Sua habilidade de salvar contra ataques (Fortitude) aumenta para mestre. Quando você rolou um sucesso em uma tentativa de salvamento contra ataques (Fortitude), obtém um sucesso crítico em vez disso.</p>
+  </descricao>
+  <traits>
+    <trait>inventor</trait>
+  </traits>
+</item>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="light-orbs" source="Player's Handbook">
+  <name>Globos de Luz</name>
+  <summary>Um truque que cria orbes de luz flutuantes.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>120 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você cria até 4 orbes flutuantes de luz no seu arredores. Cada orbe funciona como se estivesse carregando uma tocha não mágica. Os globos luz se dissolvem se levados além de 20 pés de distância uns dos outros ou se você as comandar a desaparecerem como uma ação bônus.</description>
+
+  <notes>
+    <note>Requer concentração</note>
+  </notes>
+</spell>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language id="goblin" source="Player's Handbook">
+  <name>Goblin</name>
+  <summary>A língua dos goblins, áspera e prática.</summary>
+  
+  <metadata>
+    <type>Standard</type>
+    <speakers>Goblins</speakers>
+    <script>Dwarvish</script>
+    <origin>Goblin</origin>
+  </metadata>
+
+  <description>Goblin é a língua dos goblins, conhecida por seus sons ásperos e pragmáticos. A linguagem reflete a natureza direta e prática dos goblins.</description>
+
+  <cultural-notes>
+    <note>Sons ásperos e guturais</note>
+    <note>Linguagem pragmática e direta</note>
+    <note>Comum em comunidades de goblins subterrâneas</note>
+  </cultural-notes>
+
+  <sample-words>
+    <word translation="Ouro">Gold</word>
+    <word translation="Roubar">Steal</word>
+    <word translation="Guerra">War</word>
+    <word translation="Chefe">Chief</word>
+  </sample-words>
+</language>

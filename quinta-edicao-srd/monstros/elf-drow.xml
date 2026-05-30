@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="elf-drow">
+  <name>Anão, Dreno</name>
+  <meta>Humanoide (Elf) Médio, Neutro e Mau</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>15 (chain shirt)</armor-class>
+    <hit-points>13 (3d8)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">10 (+0)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">10 (+0)</attribute>
+    <attribute name="INT">11 (+0)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">12 (+1)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +2, Furtividade +4</skills>
+    <senses>visão no escuro 36 m, Percepção Passiva 12</senses>
+    <languages>Élfico, Subcomum</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="fey-ancestry">
+      <name>Herança de Fênix</name>
+      <description> O drow tem vantagem em jogos de salvação contra ser encantado, e a magia não pode colocar o drow para dormir. </description>
+    </trait>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> A habilidade de magia da anã negra é Carisma (DC de salvação de feitiço 11). Ela pode lançar os seguintes feitos de forma inata, sem componentes materiais:
+
+* *Bane* (1/short rest)
+* *Charm Person* (1/short rest) </description>
+    </trait>
+    <trait id="sunlight-sensitivity">
+      <name>Sensibilidade à Luz do Sol</name>
+      <description> Enquanto estiver em luz solar, o drow tem desvantagem nos lançamentos de ataque, bem como nas verificacoes da Sabedoria (Percepção) que dependem da visão. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="shortsword">
+      <name>Espada Curta</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (1d6 + 2) de dano perfurante. </description>
+    </action>
+    <action id="hand-crossbow">
+      <name>Arco de Mão</name>
+      <description> Ataque com Arma de Alcance:* +4 para atingir, alcance 9/36 m, um alvo. *Acerto:* 5 (1d6 + 2) de dano perfurante, e o alvo deve ter sucesso em uma jogada de salvação de Constituição com DC 13 ou ficar envenenado por 1 hora. Se a jogada de salvação falhar em 5 ou mais, o alvo também fica inconsciente enquanto está assim envenenado. O alvo acorda se ele tomar dano ou se outra criatura tomar uma ação para sacudi-lo acordado. </description>
+    </action>
+  </actions>
+</monster>

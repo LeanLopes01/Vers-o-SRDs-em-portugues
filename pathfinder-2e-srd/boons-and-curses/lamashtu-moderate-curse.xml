@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="lamashtu-moderate-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Maldição Moderada de Lamashtu</name>
+  <name-en>Lamashtu - Moderate Curse</name-en>
+  <descricao>
+    <p>Lamashtu marca você como presa. Qualquer criatura com odor impreciso ou melhor pode sentir o seu cheiro de 100 × a distância usual do seu odor e não consegue esquecer que você cheira como uma presa, então eles podem atacá-lo mesmo se normalmente evitariam atacar criaturas da sua linhagem. Este cheiro não compelle magicamente à ação delas e o cheiro de uma presa não supera um vínculo mais profundo como aquele com um companheiro animal.</p>
+  </descricao>
+</item>

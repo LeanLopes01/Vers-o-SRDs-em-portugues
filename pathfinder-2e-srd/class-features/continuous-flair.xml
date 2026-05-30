@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="continuous-flair" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Continuous Flair</name>
+  <name-en>Continuous Flair</name-en>
+  <descricao>
+    <p>While not equal to your panache in combat, you have a dramatic flair about you in any situation. The circumstance bonus from Stylish Combatant applies in exploration mode.</p>
+  </descricao>
+  <traits>
+    <trait>swashbuckler</trait>
+  </traits>
+</item>

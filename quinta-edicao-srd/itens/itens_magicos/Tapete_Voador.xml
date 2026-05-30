@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="carpet-of-flying" source="Livro do Jogador">
+  <name>Tapete Voador</name>
+  <summary>Item maravilhoso, muito raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro
+Você pode falar a palavra de comando do tapete como uma ação para fazer o tapete pairar e voar. Ele se move de acordo com suas instruções faladas, desde que você esteja a até 9 metros dele.
+Existem quatro tamanhos de tapete voador. O Mestre escolhe o tamanho de um determinado tapete ou determina-o aleatoriamente.
+| d100 | Tamanho | Capacidade | Velocidade de vôo |
+|---|---|---|---|
+| 01-20 | 3 pés × 5 pés | 200 libras. | 80 pés |
+| 21-55 | 4 pés × 6 pés | 400 libras. | 60 pés |
+| 56-80 | 5 pés × 7 pés | 600 libras. 40 pés |
+| 81-100 | 6 pés × 9 pés | 800 libras. | 30 pés |
+Um tapete pode carregar até o dobro do peso mostrado na mesa, mas voa à metade da velocidade se carregar mais do que sua capacidade normal.</description>
+</item>

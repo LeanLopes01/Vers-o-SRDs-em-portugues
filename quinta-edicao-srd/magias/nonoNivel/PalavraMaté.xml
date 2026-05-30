@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="power-word-kill" source="Player's Handbook">
+  <name>Palavra de Poder: Morte</name>
+  <summary>Um feitiço instantâneo que mata uma criatura fraca.</summary>
+  
+  <metadata>
+    <level>9</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você pronuncia uma palavra de poder que pode fazer morte uma criatura que você possa ver dentro do alcance se ela tiver 100 pontos de vida ou menos. Independentemente de sua quantidade de pontos de vida, uma criatura invulnerável a dano mágico não é afetada por este feitiço.</description>
+
+  <notes>
+    <note>Feitiço de 9º nível instantâneo</note>
+    <note>Requer menos de 100 HP no alvo</note>
+    <note>Sem salvaguarda</note>
+  </notes>
+</spell>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="studded-leather-armor" source="Livro do Jogador">
+  <name>Armadura de couro desejada</name>
+  <summary>Item importado do SRD.</summary>
+  <metadata>
+    <category>armadura</category>
+    <weight>13</weight>
+    <cost>45 gp</cost>
+  </metadata>
+  <description>Sem descrição.</description>
+</item>

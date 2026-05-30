@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="weapon-master" source="Player's Handbook">
+  <name>Mestre de Armas</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você se tornou mestre em lutear com vários tipos de armas.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>DEX</attribute>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Aumentar uma pontuação de atributo de sua escolha em 1, até um máximo de 20.
+    
+    Você ganha proficiência com quatro armas de sua escolha. Cada uma de um duas categorias: simples, marcial, improvisada, ou natural.
+  </description>
+  <benefits>
+    <benefit type="bonus">+1 em um atributo de sua escolha</benefit>
+    <benefit type="misc">Proficiência com 4 armas</benefit>
+  </benefits>
+</feat>

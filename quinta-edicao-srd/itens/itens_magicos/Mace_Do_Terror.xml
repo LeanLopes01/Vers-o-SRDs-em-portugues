@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="mace-of-terror" source="Livro do Jogador">
+  <name>Mace do Terror</name>
+  <summary>Arma (maça), rara (requer sintonização)</summary>
+  <metadata>
+    <category>Weapon (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Arma (maça), rara (requer sintonização)
+Esta arma mágica tem 3 cargas. Enquanto o segura, você pode usar uma ação e gastar 1 carga para liberar uma onda de terror. Cada criatura de sua escolha em um raio de 9 metros estendendo-se de você deve ser bem sucedida em um teste de resistência de Sabedoria CD 15 ou ficará com medo de você por 1 minuto. Enquanto estiver assustada dessa forma, uma criatura deve passar seus turnos tentando se mover o mais longe possível de você e não pode se mover voluntariamente para um espaço a até 9 metros de você. Também não pode reagir. Para sua ação, ele pode utilizar apenas a ação Dash ou tentar escapar de um efeito que o impeça de se mover. Se não tiver para onde se mover, a criatura pode usar a ação Esquivar. No final de cada um de seus turnos, uma criatura pode repetir o teste de resistência, encerrando o efeito sobre si mesma em caso de sucesso.
+A maça recupera 1d3 cargas gastas diariamente ao amanhecer.</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-sight-prey" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Visão de Presa</name>
+  <name-en>Effect: Sight Prey</name-en>
+  <descricao>
+    <p>Os ataques de alcance do guerreiro contra a criatura marcada obtêm um bônus circunstancial de +1 ao lance e causam dano de precisão adicional de 3d6. Cada vez que o guerreiro atinge essa criatura com um ataque de alcance, a criatura sofre uma penalidade de -10 pés em sua Velocidade por 1 minuto e cai 20 metros se estiver voando.</p>
+  </descricao>
+</item>

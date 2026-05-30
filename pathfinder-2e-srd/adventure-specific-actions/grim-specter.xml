@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="grim-specter" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Espírito Macabro</name>
+  <name-en>Grim Specter</name-en>
+  <descricao>
+    <p>Aspecto da morte Ativação: 2 (concentre-se, polimorfismo, vazio) Frequência: uma vez por dia Efeito: Você pode chamar os terríveis poderes que alimentam seu relicário para transformar você em um espectro da morte. Você se torna incorporal, não tendo corpo físico. Você é imune a efeitos que requerem corpo físico, incluindo dano de precisão bem como exposição a maioria das doenças e venenos. Além disso, você tem resistência ao dano igual à metade do nível do relicário; o dano de força, ataques, dano de espírito, dano de vazio e dano vital ignoram essa resistência, e a resistência dobrou contra dano não mágico. Você pode se mover através de objetos sólidos. Quando dentro de um objeto, você não consegue perceber, atacar ou interagir com nada fora dele, e está sempre Lento 1 nas rodadas que você começa em um objeto. Criaturas corpóreas podem passar por você, mas não podem terminar seu movimento no espaço dela. Você não pode tentar verificacoes de força contra criaturas ou objetos corpóreos a menos que esses objetos tenham o sinal rune de toque fantasma. Da mesma forma, criaturas corpóreas não podem tentar verificacoes de força contra você. Você pode Sustentar a ativação por até 1 minuto.</p>
+  </descricao>
+  <traits>
+    <trait>polymorph</trait>
+    <trait>void</trait>
+  </traits>
+</item>

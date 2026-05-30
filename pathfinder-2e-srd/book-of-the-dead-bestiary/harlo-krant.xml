@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="harlo-krant" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Harlo Krant</name>
+  <name-en>Harlo Krant</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+    <trait>zombie</trait>
+  </traits>
+</item>

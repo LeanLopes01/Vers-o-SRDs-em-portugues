@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="ghlaunder-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Ghlaunder - O Bônus Menor</name>
+  <name-en>Ghlaunder - Minor Boon</name-en>
+  <descricao>
+    <p>Seu compromisso com a sujeira atrai uma nuvem pequena de insetos carregados de doenças. Uma vez, você pode chamar uma nuvem de mosquitos-da-praia, mosquitos e moscas para cercar por 1 minuto. As criaturas adjacentes a você em qualquer momento durante esse tempo se tornam Desidratado 1, Enfraquecido 1 e expostas a uma doença transmitida pelo sangue. O Ghlaunder normalmente concede esse benefício quando você pode infectar um número significativo de criaturas.</p>
+  </descricao>
+</item>

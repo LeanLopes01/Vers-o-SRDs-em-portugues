@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-soul-roar-ally" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Ressoar da Alma (Apoio)</name>
+  <name-en>Effect: Soul Roar (Ally)</name-en>
+  <descricao>
+    <p>Você ganha pontos de vida temporários iguais ao nível da origem.</p>
+  </descricao>
+</item>

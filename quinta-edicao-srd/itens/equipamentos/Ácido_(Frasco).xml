@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="acid-vial" source="Livro do Jogador">
+  <name>Ácido (frasco)</name>
+  <summary>Com uma ação, você pode espalhar o conteúdo deste frasco em uma criatura a até 1,5 metro de você ou lançar o frasco a até 6 metros, quebrando-o com o impacto. Em ambos os casos, faz um ataque à distância contra uma criatura ou objeto, tratando o ácido como uma arma improvisada.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>1</weight>
+    <cost>25 gp</cost>
+  </metadata>
+  <description>Com uma ação, você pode espalhar o conteúdo deste frasco em uma criatura a até 1,5 metro de você ou lançar o frasco a até 6 metros, quebrando-o com o impacto. Em ambos os casos, faz um ataque à distância contra uma criatura ou objeto, tratando o ácido como uma arma improvisada.
+Se acertar, o alvo sofre 2d6 de dano ácido.</description>
+</item>

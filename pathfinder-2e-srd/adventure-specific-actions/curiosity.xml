@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="curiosity" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Curiósia</name>
+  <name-en>Curiosity</name-en>
+  <descricao>
+    <p>Um desejo de conhecimento pode ser uma motivação poderosa. Esta Foco também manifesta comumente em jovens ou espíritos de outra forma inocentes, que estão principalmente ligados a um desejo de ver o mundo por mais tempo. Você estende a mão para tocar um alvo vivo adjacente e, por um momento, sua mão se torna incorpórea enquanto passa pelo seu corpo. O alvo deve tentar uma salva, após o qual ele fica imune a esse poder. Sucesso Crítico O alvo não é afetado. Você percebe pensamentos vagos superficiais do alvo e descobre se seu modificador de inteligência é maior que, igual a ou menor que o seu. Falha Como sucesso, mas você pode investigar no espírito do alvo e tentar descobrir a resposta a uma pergunta que lhe faça telepaticamente. O alvo pode tentar um check contra a DC da sua potência de espírito; se o alvo conseguir, você não aprende a resposta, e em um sucesso crítico, o alvo diz para você uma resposta falsa que você acredita ser verdadeira. Falha Crítica Como falha, mas logo após você resolver a pergunta telepática e sua resposta, o alvo perde toda memória deste evento.</p>
+  </descricao>
+  <traits>
+    <trait>linguistic</trait>
+    <trait>mental</trait>
+    <trait>occult</trait>
+  </traits>
+</item>

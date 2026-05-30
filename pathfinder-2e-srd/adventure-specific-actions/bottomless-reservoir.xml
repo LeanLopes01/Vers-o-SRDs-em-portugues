@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bottomless-reservoir" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Reservatório Inesgotável</name>
+  <name-en>Bottomless Reservoir</name-en>
+  <descricao>
+    <p>Aspecto água Ativar 1 (manipular) Efeito Sua reliquia pode absorver e liberar água, armazenando-a em um reservatório infinito. Você toca sua reliquia em uma área adjacente de água e absorve 1 galão dela para o reservatório, ou libera 1 galão de líquido do reservatório. Você pode adicionar outra ação à ativação para absorver água de um creature que foi tocado, feito completamente de água, como um elemento de água. Se você faz isso, ele sofre dano por nível de reliquia (salvar). Ativar r (manipular) Desencadeio Você é alvo de um efeito ácido ou água Efeito Sua reliquia tenta contrariar o efeito, gastando 1 galão de líquido armazenado. À discreção do GM, você pode usar essa habilidade em efeitos feitos de outras substâncias líquidas, como sangue.</p>
+  </descricao>
+  <traits>
+    <trait>water</trait>
+  </traits>
+</item>

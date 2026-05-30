@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-capture-magic" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Capturar Magia</name>
+  <name-en>Effect: Capture Magic</name-en>
+  <descricao>
+    <p>O mago da lâmina ganha um bônus de status de +2 ao dano causado por Cascata Arcana até o fim do seu próximo turno.</p>
+  </descricao>
+</item>

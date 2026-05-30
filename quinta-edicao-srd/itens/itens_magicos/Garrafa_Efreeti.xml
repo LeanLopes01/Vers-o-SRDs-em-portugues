@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="efreeti-bottle" source="Livro do Jogador">
+  <name>Garrafa Efreeti</name>
+  <summary>Item maravilhoso, muito raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro
+Esta garrafa de latão pintada pesa 1 quilo. Quando você usa uma ação para remover a rolha, uma nuvem de fumaça espessa sai da garrafa. No final do seu turno, a fumaça desaparece com um clarão de fogo inofensivo e um efreeti aparece em um espaço desocupado a até 9 metros de você.
+Na primeira vez que a garrafa é aberta, o Mestre faz um teste para determinar o que acontece.
+| d100 | Efeito |
+|---|---|
+| 01-10 | O efreeti ataca você. Depois de lutar por 5 rodadas, o efreeti desaparece e a garrafa perde a magia. |
+| 11-90 | O efreeti atende você por 1 hora, fazendo o que você comanda. Então o efreeti volta para a garrafa e uma nova rolha o contém. A rolha não pode ser removida por 24 horas. Nas próximas duas vezes que o frasco é aberto, ocorre o mesmo efeito. Se a garrafa for aberta pela quarta vez, o efreeti escapa e desaparece, e a garrafa perde a sua magia. |
+| 91-100 | O efreeti pode lançar o feitiço do desejo três vezes para você. Ela desaparece ao realizar o desejo final ou após 1 hora, e a garrafa perde sua magia. |</description>
+</item>

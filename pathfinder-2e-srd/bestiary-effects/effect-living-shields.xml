@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-living-shields" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Escudos Vivos</name>
+  <name-en>Effect: Living Shields</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância de +2 para AC.</p>
+  </descricao>
+</item>

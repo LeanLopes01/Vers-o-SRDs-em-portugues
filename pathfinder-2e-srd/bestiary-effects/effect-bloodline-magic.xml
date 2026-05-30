@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bloodline-magic" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Magia de Linhagem</name>
+  <name-en>Effect: Bloodline Magic</name-en>
+  <descricao>
+    <p>A criatura ganha um bônus de status +1 em verificações de Engano.</p>
+  </descricao>
+</item>

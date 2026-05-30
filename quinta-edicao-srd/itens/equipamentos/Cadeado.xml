@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="lock" source="Livro do Jogador">
+  <name>Cadeado</name>
+  <summary>Um cadeiado simples para proteger pessoas.</summary>
+  
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>1</weight>
+    <cost>10 gp</cost>
+    <rarity>Comum</rarity>
+    <dc>15</dc>
+  </metadata>
+
+  <description>Um cadeado simples com dificuldade DC 15 para abrir sem a chave.</description>
+</item>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="de-animating-gestures-false" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Movimentos Desanimação (Falso)</name>
+  <name-en>De-Animating Gestures (False)</name-en>
+  <descricao>
+    <p>Você designa um único construto dentro de 30 pés que você possa ver ou ouvir. O construto torna-se desanimentado por 1 minuto e fica temporariamente imune a esta habilidade por 24 horas. Pode usar sua ação adicional apenas para Correr ou Atacar.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

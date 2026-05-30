@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="shoony" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Shoony</name>
+  <name-en>Shoony</name-en>
+  <summary>Seres diminutivos que se assemelham a cães quadrúpedes, os Shoonis são às vezes confundidos com pacifistas fracos e isolados. No entanto, sua perseverança inquebrantável, seu incrível trabalho em equipe e uso astuto da diplomacia fazem dos shoonis longe de desamparados.</summary>
+  <metadata>
+    <hp>6</hp>
+    <speed unit="pés">25</speed>
+    <size>Pequeno</size>
+    <reach unit="pés">5</reach>
+    <vision>Visão com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>CAR</boost>
+      <boost>DES</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CON</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>shoony</language>
+    </languages>
+    <additional-languages count="0">
+      <language>dwarven</language>
+      <language>gnomish</language>
+      <language>goblin</language>
+      <language>halfling</language>
+      <language>petran</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>shoony</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Seres diminutivos que se assemelham a cães quadrúpedes, os Shoonis são às vezes confundidos com pacifistas fracos e isolados. No entanto, sua perseverança inquebrantável, seu incrível trabalho em equipe e uso astuto da diplomacia fazem dos shoonis longe de desamparados.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Blunt Snout">
+      <name>Nariz Atofo</name>
+      <name-en>Blunt Snout</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder #153: Life's Long Shadows</publication>
+</ancestry>

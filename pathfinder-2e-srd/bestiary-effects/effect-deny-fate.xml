@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-deny-fate" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Negar o Destino</name>
+  <name-en>Effect: Deny Fate</name-en>
+  <descricao>
+    <p>Quando você rolar iniciativa, você automaticamente rola um 1.</p>
+  </descricao>
+</item>

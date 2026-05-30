@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="horn-of-valhalla" source="Livro do Jogador">
+  <name>Chifre de Valhalla</name>
+  <summary>Item maravilhoso, raro (prata ou latão), muito raro (bronze) ou lendário (ferro)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Varies</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro (prata ou latão), muito raro (bronze) ou lendário (ferro)
+Você pode usar uma ação para tocar esta buzina. Em resposta, espíritos guerreiros do Valhalla aparecem a até 18 metros de você. Eles usam as estatísticas de um berserker. Eles retornam para Valhalla após 1 hora ou quando caem para 0 pontos de vida. Depois de usar a buzina, ela não poderá ser usada novamente antes de 7 dias.
+Sabe-se da existência de quatro tipos de chifre de Valhalla, cada um feito de um metal diferente. O tipo do chifre determina quantos berserkers respondem à sua convocação, bem como os requisitos para seu uso. O Mestre escolhe o tipo de buzina ou determina-o aleatoriamente.
+| d100 | Tipo de buzina | Berserkers convocados | Requisito |
+|---|---|---|---|
+| 01-40 | Prata | 2d4 + 2 | Nenhum |
+| 41-75 | Latão | 3d4 + 3 | Proficiência com todas as armas simples |
+| 76-90 | Bronze | 4d4 + 4 | Proficiência com todas as armaduras médias |
+| 91-00 | Ferro | 5d4 + 5 | Proficiência com todas as armas marciais |
+Se você tocar a buzina sem atender aos requisitos, os furiosos invocados atacarão você. Se você atender aos requisitos, eles serão amigáveis ​​com você e seus companheiros e seguirão seus comandos.</description>
+</item>

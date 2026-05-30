@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="robe-of-the-archmagi" source="Livro do Jogador">
+  <name>Manto dos Arquimagos</name>
+  <summary>Item maravilhoso, lendário (requer iniciação de um feiticeiro, bruxo ou mago)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Legendary</rarity>
+  </metadata>
+  <description>Item maravilhoso, lendário (requer iniciação de um feiticeiro, bruxo ou mago)
+Esta vestimenta elegante é feita de tecido requintado branco, cinza ou preto e adornada com runas prateadas. A cor do manto corresponde ao alinhamento para o qual o item foi criado. Uma túnica branca foi feita para o bem, cinza para o neutro e preta para o mal. Você não pode se sintonizar com um manto de arquimago que não corresponda ao seu alinhamento.
+Você ganha estes benefícios enquanto usa o manto:
+Se você não estiver usando armadura, sua Classe de Armadura básica será 15 + seu modificador de Destreza.
+Você tem vantagem em testes de resistência contra magias e outros efeitos mágicos.
+Sua CD de salvamento de feitiço e bônus de ataque de feitiço aumentam em 2.</description>
+</item>

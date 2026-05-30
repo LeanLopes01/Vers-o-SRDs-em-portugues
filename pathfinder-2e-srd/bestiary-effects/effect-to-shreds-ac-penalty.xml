@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-to-shreds-ac-penalty" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Despedaçado (Penalidade de AC)</name>
+  <name-en>Effect: To Shreds (AC Penalty)</name-en>
+  <descricao>
+    <p>Você leva uma penalidade de circunstância de -2 em seu AC.</p>
+  </descricao>
+</item>

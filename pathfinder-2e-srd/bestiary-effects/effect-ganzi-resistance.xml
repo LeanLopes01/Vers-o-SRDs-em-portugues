@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-ganzi-resistance" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Resistência do Ganzi</name>
+  <name-en>Effect: Ganzi Resistance</name-en>
+  <descricao>
+    <p>A criatura ganha uma quantidade de resistência ao ácido, eletricidade ou som (escolhida aleatoriamente cada dia) com base no tipo específico da criatura.</p>
+  </descricao>
+</item>

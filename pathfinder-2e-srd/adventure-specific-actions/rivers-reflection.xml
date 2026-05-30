@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="rivers-reflection" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Reflexão da Ribeira</name>
+  <name-en>River's Reflection</name-en>
+  <descricao>
+    <p>Existir entre a vida e a morte pode oferecer insights quando se trata de canalizar as energias da vida e da morte. Se o próximo ato que você usar é Lançar um Feitiço com as características vitalidade ou vazio, os efeitos desse feitiço sobre criaturas vivas e não-vivas são invertidos. Todo dano com a característica vazio se torna dano com a característica vitalidade e vice-versa. Qualquer habilidade para curar criaturas vivas ou não-vivas é igualmente trocada.</p>
+  </descricao>
+  <traits>
+    <trait>manipulate</trait>
+    <trait>spellshape</trait>
+  </traits>
+</item>

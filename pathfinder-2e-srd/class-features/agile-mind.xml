@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="agile-mind" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Mente Ágil</name>
+  <name-en>Agile Mind</name-en>
+  <descricao>
+    <p>Você brinca com jogos mentais e usa truques cognitivos para desviar de efeitos alteradores da mente. Sua habilidade em Salvos de Vontade aumenta para Mestre. Quando você rola um sucesso em um Salva de Vontade, ele é considerado um Sucesso Crítico em vez disso.</p>
+  </descricao>
+  <traits>
+    <trait>rogue</trait>
+  </traits>
+</item>

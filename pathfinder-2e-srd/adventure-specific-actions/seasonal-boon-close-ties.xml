@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="seasonal-boon-close-ties" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício sazonal (Vizinhos próximos)</name>
+  <name-en>Seasonal Boon (Close Ties)</name-en>
+  <descricao>
+    <p>Frequência: uma vez por temporada Ativador Alguém na parceria faz um PNJ em Willowshore amigo de si Efeto Sua reputação precede você, mesmo que você não seja o responsável por tentar influenciar o PNJ. O PNJ se torna útil em vez de amigável. Fazer um PNJ útil pode desbloquear apoio adicional de sua localização em Willowshore — seu GM tem mais informações sobre esse mecanismo.</p>
+  </descricao>
+</item>

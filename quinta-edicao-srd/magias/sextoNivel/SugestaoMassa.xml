@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="mass-suggestion" source="Player's Handbook">
+  <name>Sugestão em Massa</name>
+  <summary>Um feitiço de 6º nível que sugere a múltiplas criaturas.</summary>
+  
+  <metadata>
+    <level>6</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a snake tongue and a bit of honeycomb)</component>
+    </components>
+    <duration>Concentration, up to 8 hours</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você sugere um curso razoável de ação em palavras que as criaturas conseguem entender. Você pode sugerir a até 12 criaturas que você consegua ver.</description>
+
+  <notes>
+    <note>Requer concentração até 8 horas</note>
+  </notes>
+</spell>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-gird-in-prayer" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Vestir-se em Oração</name>
+  <name-en>Effect: Gird in Prayer</name-en>
+  <descricao>
+    <p>O criatura ganha um bônus de status +2 para os lançamentos contra efeitos de morte, mentais e de posse.</p>
+  </descricao>
+</item>

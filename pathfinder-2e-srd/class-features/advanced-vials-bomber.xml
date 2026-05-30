@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="advanced-vials-bomber" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Vias Avançadas (Bombista)</name>
+  <name-en>Advanced Vials (Bomber)</name-en>
+  <descricao>
+    <p>Você pode misturar ingredientes especiais em suas ampolas, como poeira mágica ou lascas de minerais preciosos. Quando criar uma ampola versátil, você pode escolher ter ela tratada como um material especial da sua escolha, escolhido entre adamante, ferro frio e dawnsilver. Se estiver usando ou segurando um item de outro material precioso quando fizer a vial, você pode escolher aquele material em vez disso.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

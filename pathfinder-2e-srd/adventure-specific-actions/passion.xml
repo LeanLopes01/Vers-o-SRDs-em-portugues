@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="passion" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Prazer</name>
+  <name-en>Passion</name-en>
+  <descricao>
+    <p>Mesmo na morte, as chamas da excitação ardem fervorosamente. Seja o resultado de entusiasmo incendiário ou raiva ardente inspirada por amor a alguém ou algo mais, o frio do túmulo não pode apagar as emoções do herói. Você inflama sua paixão em chamas reais por 1 minuto. Durante esse tempo, seu corpo está engolfado em fogo de uma cor de sua escolha que lança luz brilhante em um raio de 40 pés (e luz diminuta nos próximos 40 pés). Suas Investidas à Distância em Arma infligem dano adicional de fogo de 1d6, você ganha resistência ao fogo 10 e ganha a reação abaixo.</p>
+  </descricao>
+  <traits>
+    <trait>fire</trait>
+    <trait>occult</trait>
+  </traits>
+</item>

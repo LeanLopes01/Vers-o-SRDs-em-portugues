@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="toque-frio" source="Player's Handbook"><name>Toque Frio</name><summary>Uma onda de energia fria emana de suas mãos. Uma criatura que você toque deve fazer um teste de resi...</summary><metadata><level>0</level><school>Necromancia</school><classes><class>Wizard</class></classes></metadata><description>Uma onda de energia fria emana de suas mãos. Uma criatura que você toque deve fazer um teste de resistência de Resistência. Se falhar, ela recebe 1d8 de dano frio.</description></spell>

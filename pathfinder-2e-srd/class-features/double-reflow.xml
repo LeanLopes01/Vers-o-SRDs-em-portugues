@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="double-reflow" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Double Reflow</name>
+  <name-en>Double Reflow</name-en>
+  <descricao>
+    <p>Your kinetic gate becomes even more adaptable. When you use reflow elements, you can replace two impulse feats instead of one.</p>
+  </descricao>
+  <traits>
+    <trait>kineticist</trait>
+  </traits>
+</item>

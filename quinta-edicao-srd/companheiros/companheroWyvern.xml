@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<companion id="wyvern" source="Player's Handbook" type="animal">
+  <name>Wyvern</name>
+  <category>Rare Mount Companion</category>
+  <summary>Uma criatura dracônica venenosa, montaria rara de paladinos especiais.</summary>
+
+  <description>
+    Uma criatura dracônica bipedal com asas e ferrão venenoso, ocasionalmente conquistada como montaria por paladinos lendários.
+  </description>
+
+  <attributes>
+    <size>Large</size>
+    <type>Dragon</type>
+    <armor-class>13</armor-class>
+    <hit-points>22</hit-points>
+    <speed unit="ft">20</speed>
+    <fly-speed unit="ft">80</fly-speed>
+  </attributes>
+
+  <ability-scores>
+    <str>19</str>
+    <dex>10</dex>
+    <con>13</con>
+    <int>2</int>
+    <wis>12</wis>
+    <cha>6</cha>
+  </ability-scores>
+
+  <special-traits>
+    <trait id="darkvision">
+      <name>Visão Noturna</name>
+      <description>A Wyvern pode enxergar na escuridão total até 60 pés.</description>
+    </trait>
+  </special-traits>
+
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <attack-bonus>+7</attack-bonus>
+      <damage>1d8+4</damage>
+      <damage-type>Perfurante</damage-type>
+    </action>
+    <action id="sting">
+      <name>Ferrão</name>
+      <attack-bonus>+7</attack-bonus>
+      <damage>1d8+4</damage>
+      <damage-type>Perfurante</damage-type>
+      <special>O alvo faz uma salvaguarda de CON contra veneno (DC 14), sofrendo 2d6 dano de veneno em um fracasso, metade em um sucesso.</special>
+    </action>
+  </actions>
+
+  <uses>
+    <use>Paladino - Montaria Lendária</use>
+    <use>Guerreiro - Montaria Épica</use>
+  </uses>
+
+  <notes>
+    Wyverns são companheiros raros e formidáveis, oferecendo mobilidade aérea e combate potente. Seu ferrão venenoso é notavelmente perigoso.
+  </notes>
+</companion>

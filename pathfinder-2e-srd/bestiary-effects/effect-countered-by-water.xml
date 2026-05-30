@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-countered-by-water" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Contado pela Água</name>
+  <name-en>Effect: Countered by Water</name-en>
+  <descricao>
+    <p>O criatura sofre uma penalidade de circunstância -1 nos lançamentos de ataque e seus golpes não causam dano de fogo.</p>
+  </descricao>
+</item>

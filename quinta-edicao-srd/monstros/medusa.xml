@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="medusa">
+  <name>Medusa</name>
+  <meta>Monstruosidade Média, Leal e Mau</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Médio</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura natural)</armor-class>
+    <hit-points>127 (17d8 + 51)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">10 (+0)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">12 (+1)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">15 (+2)</attribute>
+  </attributes>
+  <details>
+    <skills>Enganação +5, Intuição +4, Percepção +4, Furtividade +5</skills>
+    <senses>visão no escuro 18 m, Percepção Passiva 14</senses>
+    <languages>Comum</languages>
+    <challenge>6 (2.300 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="petrifying-gaze">
+      <name>Petrificante Olhar</name>
+      <description> Quando uma criatura que possa ver os olhos da meia-lua começa sua vez dentro de 30 pés da meia-lua, a meia-lua pode forçá-la a fazer um lançamento de salvação de Constituição DC 14 se a meia-lua não estiver incapacitada e puder ver a criatura. Se o lançamento de salvação falhar em 5 ou mais, a criatura é instantaneamente petrificada. Caso contrário, uma criatura que falhe no salva pode começar a se transformar em pedra e está presa. A criatura presa deve repetir o lançamento de salvação ao final da próxima vez dela, tornando-se petrificada em um fracasso ou encerrando o efeito com sucesso. A petrificação dura até que a criatura seja libertada pelo *feitiço de restauração maior* ou outra magia. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> Aqui está a tradução:
+
+The medusa faz três ataques corpo a corpo - um com seu cabelo de cobra e dois com sua espada curta, ou dois ataques à distância com seu arco longo. </description>
+    </action>
+    <action id="snake-hair">
+      <name>Cabelo de Serpente</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um criatura.*Acerto:* 4 (1d4 + 2) de dano perfurante mais 14 (4d6) de dano por veneno. </description>
+    </action>
+    <action id="shortsword">
+      <name>Espada Curta</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (1d6 + 2) de dano perfurante. </description>
+    </action>
+    <action id="longbow">
+      <name>Arco Longo</name>
+      <description> Ataque com Arma de Alcance: +5 para atingir, alcance 45/180 m, um alvo. Acerto: 6 (1d8 + 2) de dano perfurante mais 7 (2d6) de dano por veneno. </description>
+    </action>
+  </actions>
+</monster>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="air-elemental">
+  <name>Elemento de Ar</name>
+  <meta>Elemental Grande, Neutro</meta>
+  <categories>
+    <category>Grande</category>
+    <category>Neutro</category>
+  </categories>
+  <stats>
+    <armor-class>15</armor-class>
+    <hit-points>90 (12d10 + 24)</hit-points>
+    <speed>0 m, voo 27 m (flutuar)</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">14 (+2)</attribute>
+    <attribute name="DEX">20 (+5)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">6 (-2)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <damage-resistances>eletricidade, trovão; concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>exaustão, agarrado, paralisado, petrificado, envenenado, caído, impedido, inconsciente</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 10</senses>
+    <languages>Auran</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="air-form">
+      <name>Forma do Ar</name>
+      <description> O elemento pode entrar no espaço de um criatura hostil e parar ali. Ele pode se mover por um espaço tão estreito quanto 2,5 cm sem precisar se espremer. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O elemento faz dois ataques de pancada. </description>
+    </action>
+    <action id="slam">
+      <name>Pancada</name>
+      <description> Ataque Corpo a Corpo com Arma: +8 para atingir, alcance 1,5 m, um alvo. Acerto: 14 (2d8 + 5) de dano de concussão. </description>
+    </action>
+    <action id="whirlwind-recharge-46">
+      <name>Whirlwind (Recarga 4-6) (Whirlwind (Recharge 4–6))</name>
+      <description> Cada criatura na área do elemento deve fazer uma jogada de resistência de Força com TJM 13. Em um fracasso, o alvo leva 15 (3d8 + 2) de dano de concussão e é arremessado a 6 metros de distância em uma direção aleatória e é derrubado. Se um alvo arremessado atinge um objeto, como uma parede ou chão, o alvo leva 3 (1d6) de dano de concussão por cada 30 pés que foi arremessado. Se o alvo for arremessado em outra criatura, essa criatura deve ter sucesso em uma jogada de resistência de Destreza com TJM 13 ou levar o mesmo dano e ser derrubada. </description>
+    </action>
+  </actions>
+</monster>

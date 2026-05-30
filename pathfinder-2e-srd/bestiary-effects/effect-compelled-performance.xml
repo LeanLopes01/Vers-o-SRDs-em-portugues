@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-compelled-performance" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Execução Contraída</name>
+  <name-en>Effect: Compelled Performance</name-en>
+  <descricao>
+    <p>O alvo tem um bonificador de status de +2 para verificação de desempenho por uma semana.</p>
+  </descricao>
+</item>

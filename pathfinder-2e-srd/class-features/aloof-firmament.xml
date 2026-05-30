@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="aloof-firmament" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Firmamento Desapegado</name>
+  <name-en>Aloof Firmament</name-en>
+  <descricao>
+    <p>Você é um filósofo da espada que codifica sua estudo do qinggong segundo princípios arcanos e marciais. Sua espada ensina moralidade e imortalidade, e você ilustra suas lições com rigor de acadêmico. Durante seu treinamento, você aprendeu a se mover com graça e criar oportunidades para atacar inimigos. Você ganha o feito geral, embora apenas beneficie dele enquanto não usar escudo e estiver usando armadura leve ou nenhuma. Enquanto em posição de guarda, seus passos ficam ainda mais leves, dando-lhe os benefícios do feito geral. Quando voar, correr em queda livre ou estar naquele estado, seu movimento não gera reações. Se você tomar uma dessas ações, o próximo Strike que você fizer antes do final de sua vez com uma arma de mão no grupo da espada tem maior dano do Arco de Cascata Arcana. Aumente o dano extra em 4; aumente-o para 6 se tiver especialização de arma ou para 8 se tiver especialização de arma maior. Você deve ter sua outra mão completamente livre; o dano extra não se aplica se você estiver usando uma arma de mão livre ou outro item nessa mão, mesmo que normalmente possa usar a mão para outras coisas. Conflito Mágico</p>
+  </descricao>
+  <traits>
+    <trait>magus</trait>
+  </traits>
+</item>

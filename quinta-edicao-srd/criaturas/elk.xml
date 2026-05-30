@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="elk">
+  <name>Alce</name>
+  <meta>Fera Grande, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>10</armor-class>
+    <hit-points>13 (2d10 + 2)</hit-points>
+    <speed>15 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">12 (+1)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <senses>Percepção Passiva 10</senses>
+    <languages>—</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="charge">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> Se o alce se mover pelo menos 20 pés em linha reta para um alvo e então atingi-lo com um ataque de chifre na mesma rodada, o alvo leva mais 7 (2d6) de dano. Se o alvo for uma criatura, ela deve fazer um salto de resistência de Força DC 13 ou ser derrubada. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="ram">
+      <name>Ram</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 6 (1d6 + 3) de dano de concussão. </description>
+    </action>
+    <action id="hooves">
+      <name>Cascos</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um criatura imóvel. *Acerto:* 8 (2d4 + 3) de dano de concussão. </description>
+    </action>
+  </actions>
+</creature>

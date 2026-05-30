@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="control-weather" source="Player's Handbook">
+  <name>Controlar o Clima</name>
+  <summary>Um feitiço de 8º nível que controla o clima.</summary>
+  
+  <metadata>
+    <level>8</level>
+    <school>Transmutation</school>
+    <casting-time>10 minutes</casting-time>
+    <range>Self (5-mile radius)</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (incense and bits of earth and wood mixed in water)</component>
+    </components>
+    <duration>Concentration, up to 8 hours</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você controla o clima em um raio de 5 milhas. Você pode trazer chuva, neve, ou limpeza.</description>
+
+  <notes>
+    <note>Uma magia de mudança ambiental importante</note>
+  </notes>
+</spell>

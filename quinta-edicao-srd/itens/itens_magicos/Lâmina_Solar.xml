@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="sun-blade" source="Livro do Jogador">
+  <name>Lâmina Solar</name>
+  <summary>Arma (espada longa), rara (requer sintonização)</summary>
+  <metadata>
+    <category>Arma (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Arma (espada longa), rara (requer sintonização)
+Este item parece ser um cabo de espada longa. Enquanto segura o cabo, você pode usar uma ação bônus para fazer com que uma lâmina de puro brilho surja ou faça a lâmina desaparecer. Enquanto a lâmina existir, esta espada longa mágica tem uma propriedade delicada. Se você é proficiente com espadas curtas ou longas, você é proficiente com lâmina solar.
+Você ganha um bônus de +2 nas jogadas de ataque e dano feitas com esta arma, que causa dano radiante em vez de dano cortante. Quando você atinge um morto-vivo com ele, o alvo sofre 1d8 de dano radiante extra.
+A lâmina luminosa da espada emite luz brilhante em um raio de 4,5 metros e luz fraca por mais 4,5 metros adicionais. A luz é a luz solar. Enquanto a lâmina persiste, você pode usar uma ação para expandir ou reduzir seu raio de luz brilhante e fraca em 1,5 metros cada, até um máximo de 9 metros cada ou um mínimo de 3 metros cada.</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bullys-rage" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fúria de Bully</name>
+  <name-en>Effect: Bully's Rage</name-en>
+  <descricao>
+    <p>O buliça ganha um bônus de estatuto de +2 nos testes de Intimidação e dano até o fim do seu turno.</p>
+  </descricao>
+</item>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="crowbar" source="Livro do Jogador">
+  <name>Pé de Cabra</name>
+  <summary>Uma ferramenta para abrir compartimentos internos.</summary>
+  
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>5</weight>
+    <cost>2 gp</cost>
+    <rarity>Comum</rarity>
+    <bonus>+1 DC on checks to force open</bonus>
+  </metadata>
+
+  <description>Um pé de cabra de ferro que oferece vantagem em testes para forçar portas ou compartimentos fechados.</description>
+</item>

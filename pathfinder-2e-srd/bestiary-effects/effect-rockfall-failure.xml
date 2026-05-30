@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-rockfall-failure" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desmoronamento de Rocha</name>
+  <name-en>Effect: Rockfall Failure</name-en>
+  <descricao>
+    <p>A criatura afetada sofre uma penalidade de circunstância em 10 pés para seus velocidades de movimento por 1 rodada.</p>
+  </descricao>
+</item>

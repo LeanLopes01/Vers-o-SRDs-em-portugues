@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bosuns-command" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Comando do Primeiro-Mordom.</name>
+  <name-en>Effect: Bosun's Command</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status de +2 em suas rodadas de ataque ou um bônus de status de +10 em seus Velocidades.</p>
+  </descricao>
+</item>

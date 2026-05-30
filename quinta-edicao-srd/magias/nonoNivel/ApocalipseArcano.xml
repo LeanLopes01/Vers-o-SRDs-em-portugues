@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="apocalipse-arcano" source="Player's Handbook"><name>Apocalipse Arcano</name><summary>A magia é desencadeada em uma cataclismo. Cada criatura em um raio de 60 pés deve fazer um teste de ...</summary><metadata><level>9</level><school>Evocação</school><classes><class>Wizard</class></classes></metadata><description>A magia é desencadeada em uma cataclismo. Cada criatura em um raio de 60 pés deve fazer um teste de Destreza. Uma criatura que falha recebe 15d10 de dano de energia arcana.</description></spell>

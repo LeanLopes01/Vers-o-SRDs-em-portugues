@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<background id="charlatan" source="Player's Handbook">
+  <name>Charlatão</name>
+  <summary>Você é um mentiroso profissional que ganha a vida enganando os outros. Você dominou a arte da fraude e da manipulação.</summary>
+
+  <metadata>
+    <skill-proficiencies>
+      <skill>Deception</skill>
+      <skill>Sleight of Hand</skill>
+    </skill-proficiencies>
+    <tool-proficiencies>
+      <tool>Disguise kit</tool>
+      <tool>Forgery kit</tool>
+    </tool-proficiencies>
+    <languages>
+    </languages>
+    <starting-wealth>15 gp</starting-wealth>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <equipment>
+    <fixed>
+      <item>Um kit de disfarce</item>
+      <item>Um kit de falsificação</item>
+      <item>Roupas elegantes de um personagem falso</item>
+      <item>Uma muda de roupas comuns</item>
+      <item id="Ouro">15</item>
+    </fixed>
+  </equipment>
+
+  <feature id="false-identity">
+    <name>Identidade Falsa</name>
+    <description>
+      Você tem uma identidade falsa estabelecida. Você pode se estabelecer em uma nova comunidade e criar uma nova vida. Você pode forjar documentos para apoiar sua identidade falsa. Você sabe fazer movimentos que lhe permitem parecer diferente para as pessoas que o conheciam.
+    </description>
+  </feature>
+
+  <personality>
+    <traits>
+      <option>Sou sempre calmo, não importa a situação.</option>
+      <option>Sou um ótimo ator e consigo convencer quem quer que seja.</option>
+      <option>Uso humor para descontrair as pessoas e ganhar sua confiança.</option>
+      <option>Tenho um talento para aprender gestos e maneirismos de outras pessoas.</option>
+      <option>Sou especialista em descobrir o que as pessoas desejam ouvir.</option>
+      <option>Tenho uma paixão por roupas e acessórios de qualidade.</option>
+    </traits>
+
+    <ideals>
+      <option>Independência. Dependo apenas de mim mesmo para sobreviver. (Caótico)</option>
+      <option>Prazer. A vida é curta; devo desfrutar de seus prazeres. (Caótico)</option>
+      <option>Honestidade. Evito enganar aqueles que confiam em mim (Bom)</option>
+      <option>Prudência. Sempre faço o plano perfeito antes de agir. (Leal)</option>
+      <option>Riqueza. Meu objetivo é ganhar dinheiro suficiente para viver bem. (Neutro)</option>
+      <option>Poder. O conhecimento é poder; devo aprender tudo. (Qualquer)</option>
+    </ideals>
+
+    <bonds>
+      <option>Devo minha lealdade a um criminoso que me treinou.</option>
+      <option>Matei alguém importante e agora me escondem do rosto daquele.</option>
+      <option>Enganei alguém crucial e agora ele me procura; devo repor o que fiz.</option>
+      <option>Uma pessoa acreditou em mim quando ninguém mais faria; protegei-a com minha vida.</option>
+      <option>Possuo um segredo que poderia destruir uma pessoa influente.</option>
+      <option>Um patrão antigo me mostrou como prosperar; devo retribuir a gentileza.</option>
+    </bonds>
+
+    <flaws>
+      <option>Sou inseguro e preciso me convencer de meu próprio valor.</option>
+      <option>Confio demais em minha capacidade de enganar e subestimo os riscos.</option>
+      <option>Sou incapaz de empatizar genuinamente com quem enganei.</option>
+      <option>Não consigo deixar um bom plano de fraude passar, mesmo quando perigoso.</option>
+      <option>Tenho dificuldade em confiar em qualquer pessoa, pois sei como todos mentem.</option>
+      <option>Uma vez alguém me descobrir, fujo imediatamente da cidade.</option>
+    </flaws>
+  </personality>
+
+  <notes>
+    O charlatão vive uma vida de mentiras e é especialista em se adaptar. Seu passado pode ter deixado inimigos poderosos.
+  </notes>
+</background>

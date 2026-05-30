@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="word-of-faith" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Palavra da Fé</name>
+  <name-en>Word of Faith</name-en>
+  <descricao>
+    <p>Palavra de Fé (ação) Ativação Celestial 2 comando, Interagir Frequência uma vez por hora Efeito Colocando sua mão em si mesmo ou em um aliado, você cura suas feridas e fortalece seu espírito. O alvo recupera ] HP por nível do item e reduz seu valor por 1.</p>
+  </descricao>
+  <traits>
+    <trait>healing</trait>
+    <trait>vitality</trait>
+  </traits>
+</item>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="promote-the-circus" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Promover o Circo</name>
+  <name-en>Promote the Circus</name-en>
+  <descricao>
+    <p>Você passa 2 dias consecutivos na cidade gerando Antecipação para seu próximo espetáculo circense. Tente um verificação. A DC desse verificação é igual à DC apropriada para o nível da parte do grupo. Outro PC pode passar 2 dias de tempo livre para ajudá-lo, fornecendo uma bonus ao acaso de +2 à sua verificação Social se eles conseguirem em uma verificação. Sucesso Crítico Você gera Antecipação igual a dois vezes o som da sua nível mais seu Modificador de Carisma (mínimo 2). Sucesso Gera Antecipação igual ao seu nível mais seu Modificador de Carisma (mínimo 1). Falha Gera 1 Antecipação. Falha Crítica Você gera nenhuma Antecipação.</p>
+  </descricao>
+  <traits>
+    <trait>circus</trait>
+    <trait>downtime</trait>
+  </traits>
+</item>

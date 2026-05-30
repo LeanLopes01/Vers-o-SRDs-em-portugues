@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-grandmother-spiders-underdog" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: A Aranha-Vó de Subornado</name>
+  <name-en>Effect: Grandmother Spider's Underdog</name-en>
+  <descricao>
+    <p>Concedido por Qualquer vez que uma criatura com nível menor que o seu obtém um sucesso em um verificação contra você, ela obtém um sucesso crítico em vez disso.</p>
+  </descricao>
+</item>

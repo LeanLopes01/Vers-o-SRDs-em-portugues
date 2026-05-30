@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="reactive-scorch" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Queima Reativa</name>
+  <name-en>Reactive Scorch</name-en>
+  <descricao>
+    <p>Ocorrência Quando um criatura ataca você Efeito A criatura sofre dano {DANO} (salva).</p>
+  </descricao>
+</item>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="dust-of-sneezing-and-choking" source="Livro do Jogador">
+  <name>Poeira de espirros e asfixia</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Encontrado em um pequeno recipiente, esse pó lembra areia muito fina. Parece ser poeira do desaparecimento, e um feitiço de identificação revela que é assim. Há o suficiente para um uso.
+Quando você usa uma ação para jogar um punhado de poeira no ar, você e cada criatura que precisa respirar a até 9 metros de você devem ser bem sucedidos em um teste de resistência de Constituição CD 15 ou ficarão incapazes de respirar, enquanto espirram incontrolavelmente. Uma criatura afetada desta forma fica incapacitada e sufocante. Enquanto estiver consciente, uma criatura pode repetir o teste de resistência no final de cada um de seus turnos, encerrando o efeito sobre ela em caso de sucesso. O feitiço de restauração menor também pode encerrar o efeito em uma criatura.</description>
+</item>

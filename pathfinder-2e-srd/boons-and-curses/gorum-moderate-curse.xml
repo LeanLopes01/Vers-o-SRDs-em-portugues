@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="gorum-moderate-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Cura Má de Nível Médio</name>
+  <name-en>Gorum - Moderate Curse</name-en>
+  <descricao>
+    <p>Você perdeu o brilho de abater um inimigo digno de respeito. Todos os seus ataques com armas e desarmados reduzem seu dado de dano em uma faixa, e todos os seus ataques são não letais.</p>
+  </descricao>
+</item>

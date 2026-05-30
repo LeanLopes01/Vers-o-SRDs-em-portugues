@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="purify-food-and-drink" source="Player's Handbook">
+  <name>Purificar Alimentos e Bebidas</name>
+  <summary>Um feitiço de 1º nível que purifica comida e bebida.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>10 feet</range>
+    <components>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+      <class>Paladin</class>
+      <class>Ranger</class>
+    </classes>
+  </metadata>
+
+  <description>Até 5 pés cúbicos de não-mágico alimento e bebida no alcance é purificado e livre de veneno e doenças.</description>
+
+  <notes>
+    <note>Instantâneo - sem duração</note>
+  </notes>
+</spell>

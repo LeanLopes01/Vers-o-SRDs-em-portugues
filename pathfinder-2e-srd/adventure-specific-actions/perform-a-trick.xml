@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="perform-a-trick" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Executar uma Arremetida Mágica</name>
+  <name-en>Perform a Trick</name-en>
+  <descricao>
+    <p>Execute um número de truques associado à sua habilidade. O DC da verificação é determinado pelo seu nível. O resultado de cada tentativa define se você gera Excitação, gera Excitação e Antecipação ou perde Excitação.</p>
+    <p>Sucesso Crítico: Gera Excitação igual ao número do truque; esta Excitação é adicionada ao total de Excitação da companhia para o show. Você também gera Antecipação igual à metade do nível do truque (arredondado); essa Antecipação é adicionada ao total de Antecipação da companhia para o show.</p>
+    <p>Sucesso: Gera Excitação igual ao número do truque; esta Excitação é adicionada ao total de Excitação da companhia para o show.</p>
+    <p>Falha: Sem efeito.</p>
+    <p>Falha Crítica: O valor de Excitação da companhia diminui em um valor igual à metade do número do truque (arredondado). Você pode executar um truque várias vezes por ato, escolhendo uma verificação diferente para cada tentativa. Se você executar o mesmo truque duas vezes no mesmo ato, você leva uma penalidade de -5 na sua segunda verificação. Se você executar três truques, a penalidade da terceira é -10. Apenas com esse atributo. Em nível 1, você pode escolher um outro número de traços que você tem acesso para seu número de habilidades e aplicá-lo a essa ação também. Você pode adicionar mais traços à medida que o seu nível aumenta.</p>
+  </descricao>
+  <traits>
+    <trait>circus</trait>
+  </traits>
+</item>

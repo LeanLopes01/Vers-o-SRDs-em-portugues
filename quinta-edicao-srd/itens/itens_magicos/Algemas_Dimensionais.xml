@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="dimensional-shackles" source="Livro do Jogador">
+  <name>Algemas Dimensionais</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Você pode usar uma ação para colocar essas algemas em uma criatura incapacitada. As algemas se ajustam para caber em uma criatura de tamanho Pequeno a Grande. Além de servirem como algemas mundanas, as algemas impedem que uma criatura presa a elas use qualquer método de movimento extradimensional, incluindo teletransporte ou viagem para um plano de existência diferente. Eles não impedem que a criatura passe por um portal interdimensional.
+Você e qualquer criatura que você designar ao usar as algemas podem usar uma ação para removê-las. Uma vez a cada 30 dias, a criatura presa pode fazer um teste de Força (Atletismo) CD 30. Se obtiver sucesso, a criatura se liberta e destrói as algemas.</description>
+</item>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="talisman-of-ultimate-evil" source="Livro do Jogador">
+  <name>Talismã do Mal Supremo</name>
+  <summary>Item maravilhoso, lendário (requer sintonização com uma criatura de tendência maligna)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Lendário</rarity>
+  </metadata>
+  <description>Item maravilhoso, lendário (requer sintonização com uma criatura de tendência maligna)
+Este item simboliza o mal impenitente. Uma criatura que não seja nem boa nem má em alinhamento sofre 6d6 de dano necrótico ao tocar o talismã. Uma criatura boa sofre 8d6 de dano necrótico ao tocar o talismã. Qualquer tipo de criatura sofre o dano novamente toda vez que termina seu turno segurando ou carregando o talismã.
+Se você for um clérigo ou paladino maligno, você pode usar o talismã como um símbolo sagrado e ganhar +2 de bônus nas jogadas de ataque mágico enquanto usa ou segura.
+O talismã tem 6 cargas. Se você estiver usando ou segurando-o, você pode usar uma ação para gastar 1 carga do talismã e escolher uma criatura que você possa ver no chão a até 36 metros de você. Se o alvo estiver bem alinhado, uma fissura flamejante se abrirá abaixo dele. O alvo deve ser bem sucedido em um teste de resistência de Destreza CD 20 ou cairá na fissura e será destruído, sem deixar restos mortais. A fissura então se fecha, não deixando vestígios de sua existência. Quando você gasta a última carga, o talismã se dissolve em uma gosma fétida e é destruído.</description>
+</item>

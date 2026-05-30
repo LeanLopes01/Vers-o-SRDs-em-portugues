@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-banner-bearer" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Carregador de Estandarte</name>
+  <name-en>Effect: Banner Bearer</name-en>
+  <descricao>
+    <p>Todas as aliadas na área ganham um bônus de status +1 nos salvos e DCs contra demônios e Cavaleiros do Inferno.</p>
+  </descricao>
+</item>

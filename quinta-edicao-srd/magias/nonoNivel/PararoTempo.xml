@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="time-stop" source="Player's Handbook">
+  <name>Parar o Tempo</name>
+  <summary>Um feitiço de 9º nível que para o tempo.</summary>
+  
+  <metadata>
+    <level>9</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>O tempo congela para todos, menos você. Você consegue tomar vários turnos de ação durante esse período.</description>
+
+  <notes>
+    <note>Um dos feitiços mais poderosos / controversos</note>
+  </notes>
+</spell>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-liberating-step" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Passo Libertador</name>
+  <name-en>Effect: Liberating Step</name-en>
+  <descricao>
+    <p>Você ganha resistência 10 em todos os danos contra o dano que desencadeou essa efeito.</p>
+  </descricao>
+</item>

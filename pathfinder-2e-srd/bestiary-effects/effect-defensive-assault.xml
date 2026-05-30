@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-defensive-assault" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Assalto Defensivo</name>
+  <name-en>Effect: Defensive Assault</name-en>
+  <descricao>
+    <p>A criatura ganha um bônus de circunstância para a AC com base nos armas utilizadas para defesa.</p>
+  </descricao>
+</item>

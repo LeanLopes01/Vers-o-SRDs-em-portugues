@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="staff-of-charming" source="Livro do Jogador">
+  <name>Pessoal de Charmoso</name>
+  <summary>Cajado, raro (requer iniciação de um bardo, clérigo, druida, feiticeiro, feiticeiro ou mago)</summary>
+  <metadata>
+    <category>Staff (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Cajado, raro (requer iniciação de um bardo, clérigo, druida, feiticeiro, feiticeiro ou mago)
+Enquanto segura este cajado, você pode usar uma ação para gastar 1 de suas 10 cargas para conjurar enfeitiçar pessoa, comandar ou compreender idiomas usando seu CD de salvamento de feitiço. O cajado também pode ser usado como bastão mágico.
+Se você estiver segurando o cajado e falhar em um teste de resistência contra uma magia de encantamento que tem como alvo apenas você, você pode transformar sua falha no teste de resistência em um sucesso. Você não poderá usar esta propriedade do cajado novamente até o próximo amanhecer. Se você tiver sucesso em um teste de resistência contra uma magia de encantamento que tenha como alvo apenas você, com ou sem a intervenção do cajado, você pode usar sua reação para gastar 1 carga do cajado e devolver a magia ao seu conjurador como se você a tivesse lançado.
+O cajado recupera 1d8 + 2 cargas gastas diariamente ao amanhecer. Se você gastar a última carga, jogue um d20. Com 1, o cajado se torna um bordão não mágico.</description>
+</item>

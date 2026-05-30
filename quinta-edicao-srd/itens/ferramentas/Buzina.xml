@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="horn" source="Livro do Jogador">
+  <name>Buzina</name>
+  <summary>Vários dos tipos mais comuns de instrumentos musicais são mostrados na mesa como exemplos. Se você tiver proficiência com um determinado instrumento musical, você pode adicionar seu bônus de proficiência a qualquer teste de habilidade que fizer para tocar música com o instrumento. Um bardo pode usar um instrumento musical como foco para lançar magias. Cada tipo de instrumento musical requer uma proficiência separada.</summary>
+  <metadata>
+    <category>Ferramenta</category>
+    <weight>2</weight>
+    <cost>3 gp</cost>
+  </metadata>
+  <description>Vários dos tipos mais comuns de instrumentos musicais são mostrados na mesa como exemplos. Se você tiver proficiência com um determinado instrumento musical, você pode adicionar seu bônus de proficiência a qualquer teste de habilidade que fizer para tocar música com o instrumento. Um bardo pode usar um instrumento musical como foco para lançar magias. Cada tipo de instrumento musical requer uma proficiência separada.</description>
+</item>

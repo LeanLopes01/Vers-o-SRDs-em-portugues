@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="scale-mail" source="Livro do Jogador">
+  <name>Armadura de Escamas</name>
+  <summary>Armadura média feita de escamas metálicas sobrepostas.</summary>
+  
+  <metadata>
+    <category>armadura</category>
+    <subcategory>Armadura Média</subcategory>
+    <weight>45</weight>
+    <cost>50 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <armor>
+    <armor-class>14</armor-class>
+    <armor-class-formula>14 + DEX modifier (máx +2)</armor-class-formula>
+    <dex-bonus>true</dex-bonus>
+    <dex-max>2</dex-max>
+    <strength-requirement>None</strength-requirement>
+    <stealth-disadvantage>true</stealth-disadvantage>
+    <armor-type>Medium</armor-type>
+  </armor>
+
+  <description>Escamas metálicas sobrepostas que oferecem boa proteção, mas causam desvantagens em testes de Furtividade.</description>
+</item>

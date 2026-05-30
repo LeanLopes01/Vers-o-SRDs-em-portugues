@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="gorum-minor-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Cura Menor</name>
+  <name-en>Gorum - Minor Curse</name-en>
+  <descricao>
+    <p>O Gorum recompensa a covardia com fraqueza. Qualquer armadura que você use e escudo que você brande reduz seu bônus de item ao AC por 2 (mínimo 0) e sua Dureza, Pontos de Vida e Limiar de Ruptura pela metade.</p>
+  </descricao>
+</item>

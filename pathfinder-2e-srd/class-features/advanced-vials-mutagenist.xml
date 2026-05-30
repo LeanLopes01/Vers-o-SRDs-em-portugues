@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="advanced-vials-mutagenist" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Vasilhas Avançadas (Mutagenista)</name>
+  <name-en>Advanced Vials (Mutagenist)</name-en>
+  <descricao>
+    <p>Quando você beber um de seus frascos de campo, você também ganha resistência a danos físicos por igual período. A resistência é igual à metade do seu nível.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="smiths-tools" source="Livro do Jogador">
+  <name>Ferramentas de Ferreiro</name>
+  <summary>Equipamento para trabalhar metais e criar armas.</summary>
+  
+  <metadata>
+    <category>Ferramenta</category>
+    <weight>8</weight>
+    <cost>20 gp</cost>
+    <rarity>Comum</rarity>
+    <proficiency>Smith's Tools</proficiency>
+  </metadata>
+
+  <description>Martelos, tenazes, bigornas e outras ferramentas para trabalhar metais e criar itens de ferro.</description>
+</item>

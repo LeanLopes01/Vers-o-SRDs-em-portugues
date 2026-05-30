@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-telekinesis" source="Livro do Jogador">
+  <name>Anel de Telecinese</name>
+  <summary>Anel, muito raro (requer sintonização)</summary>
+  <metadata>
+    <category>Anel (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Anel, muito raro (requer sintonização)
+Enquanto estiver usando este anel, você pode lançar o feitiço telecinese à vontade, mas só poderá mirar em objetos que não estejam sendo usados ou carregados.</description>
+</item>

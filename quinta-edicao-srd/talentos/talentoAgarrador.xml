@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feat id="grappler" source="Player's Handbook">
+  <name>Agarrador</name>
+  <prerequisite>Força 13 ou superior</prerequisite>
+  <summary>Você é exceptionally skilled em combate de agarramento.</summary>
+
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills>
+      <skill>Athletics</skill>
+    </affected-skills>
+  </metadata>
+
+  <description>
+    Você tem vantagem em testes de ataque para agarrar uma criatura. Quando você agarra um alvo, se você tiver um atacado com uma arma corpo-a-corpo que não tem a propriedade two-handed, você pode usar uma ação adicional para fazer uma ataque corpo-a-corpo contra o alvo do qual você foi agarrado.
+    
+    Quando você agarra um alvo, se você tiver uma segunda arma disponível, você pode usar sua ação adicional para atacar.
+  </description>
+
+  <benefits>
+    <benefit type="advantage">Vantagem em testes de agarramento</benefit>
+    <benefit type="action">Ataque adicional contra alvo agarrado</benefit>
+  </benefits>
+</feat>

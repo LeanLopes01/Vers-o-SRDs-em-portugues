@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="zon-kuthon-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício de Zon-Kuthon, Pequeno</name>
+  <name-en>Zon-Kuthon - Minor Boon</name-en>
+  <descricao>
+    <p>O Senhor da Meia-Noite transforma seu sangue e dor em correntes de escuridão de meia-noite para destruir seus inimigos. Uma vez, por 1 minuto, sempre que você sofrer dano cortante, perfurante ou esmagador, ou quando sofrer danos por perda de sangue, correntes se estendem desde seu corpo, afetando criaturas em linha de sua posição na direção do ataque (ou da escolha dela) com o efeito de um feitiço cujo nível é igual à metade do seu nível arredondado para cima, e cujo DC é o seu maior DC de magia (ou 10 + seu nível + sua modificador de Sabedoria se você não tiver DC de magia).</p>
+  </descricao>
+</item>

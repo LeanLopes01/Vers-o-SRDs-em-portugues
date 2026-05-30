@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-interest-is-due" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: O Interesse é Devido!</name>
+  <name-en>Effect: Interest is Due!</name-en>
+  <descricao>
+    <p>Sua Ação causa um dano psicológico adicional de 1d6.</p>
+  </descricao>
+</item>

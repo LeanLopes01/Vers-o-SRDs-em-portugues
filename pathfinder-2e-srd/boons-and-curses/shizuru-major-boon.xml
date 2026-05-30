@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="shizuru-major-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Prêmio Máximo de Shizuru</name>
+  <name-en>Shizuru - Major Boon</name-en>
+  <descricao>
+    <p>A Shizuru concede-lhe um conjunto de armadura feito de luz solar dourada ou transforma sua armadura favorita em ter esse aspecto. Uma vez por hora enquanto estiver usando a armadura, se um ataque reduzir seus Pontos de Vida a 0, o ataque é anulado completamente.</p>
+  </descricao>
+</item>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="invoke-shrine-blessing" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Bendita Porção do Santuário</name>
+  <name-en>Invoke Shrine Blessing</name-en>
+  <descricao>
+    <p>Requisitos Você está segurando uma moeda de cobre não abençoadora e está adjacentado a um dos santuários da Willowshore. Ofereça preces ao santuário e implorar que seu deus associado abençoe uma moeda de cobre. Coloque a moeda de cobre diante do santuário, então gaste 10 minutos em oração diante do santuário. Tente um teste de Conhecimento ou Fama da divindade (conhecimento) com DC 17 associado às ensinamentos da divindade - são oferecidas duas habilidades alternativas para cada santuário, conforme detalhado em Willowshore's Shrines. Se você adora a divindade em questão, aumente o resultado do seu teste em um grau de sucesso. Sucesso Crítico A divindade abençoa a moeda de cobre e também lhe imbuí com energia e insights adicionais divinas. Você cura + Hit Points e pode lançar uma vez, no prazo de 24 horas, um feitiço divino. Trate todos os sucessos críticos subsequentes em Invocação de Bênção de Santuário como sucesso regular ao invés. Sucesso A divindade abençoa a moeda de cobre. Falha Você falhou e não pode tentar invocar uma bênção nesse santuário novamente por 24 horas. Falha Crítica Você enfurece a divindade. A moeda de cobre desaparece, você não pode tentar invocar uma bênção a esse santuário novamente por 1 semana e você fica Estúpido 1 por 1 hora.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>exploration</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="rod-of-rulership" source="Livro do Jogador">
+  <name>Bastão do Governo</name>
+  <summary>Bastão, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Vara (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Bastão, raro (requer sintonização)
+Você pode usar uma ação para apresentar o básico e ordenar a conformidade de cada criatura de sua escolha que você possa ver até 36 metros de você. Cada alvo deve ser bem sucedido em um teste de resistência de Sabedoria CD 15 ou ficará encantado por você por 8 horas. Embora encantada desta forma, a criatura considera você seu líder de confiança. Se for ferido por você ou por seus companheiros, ou for ordenado a fazer algo contrário à sua natureza, o alvo deixa de ser feitiçado desta forma. A vara não poderá ser usada novamente até o próximo amanhecer.</description>
+</item>

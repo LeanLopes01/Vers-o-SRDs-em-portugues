@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="sprite">
+  <name>Sprite</name>
+  <meta>Fada Miúda, Neutro e Bom</meta>
+  <categories>
+    <category>Miúdo</category>
+    <category>Neutro e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura de couro)</armor-class>
+    <hit-points>2 (1d4)</hit-points>
+    <speed>3 m, voo 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">3 (-4)</attribute>
+    <attribute name="DEX">18 (+4)</attribute>
+    <attribute name="CON">10 (+0)</attribute>
+    <attribute name="INT">14 (+2)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">11 (+0)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +3, Furtividade +8</skills>
+    <senses>Percepção Passiva 13</senses>
+    <languages>Comum, Élfico, Silvestre</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <actions>
+    <action id="longsword">
+      <name>Espada Longa</name>
+      <description> Ataque Corpo a Corpo com Arma: +2 para atingir, alcance 1,5 m, um alvo. Acerto: 1 de dano cortante. </description>
+    </action>
+    <action id="shortbow">
+      <name>Arco Curto</name>
+      <description> Ataque com Arma de Alcance:* +6 para atingir, alcance 12/48 m, um alvo. *Acerto:* 1 dano perfurante, e o alvo deve ter sucesso em uma jogada de salvação de Constituição DC 10 ou ficar envenenado por 1 minuto. Se o resultado da sua jogada de salvação for 5 ou menor, o alvo envenenado fica inconsciente pelo mesmo período, ou até que ele tome dano ou outra criatura faça uma ação para acordá-lo. </description>
+    </action>
+    <action id="heart-sight">
+      <name>Visão do Coração</name>
+      <description> O espírito toca uma criatura e magicamente sabe o estado emocional atual da criatura. Se o alvo falhar em um jogar de salvação DC 10 de Carisma, o espírito também sabe a alinhamento da criatura. Celestiais, fiéis e mortos-vivos automaticamente falham no jogar de salvação. </description>
+    </action>
+    <action id="invisibility">
+      <name>Invisibilidade</name>
+      <description> O espírito mágicamente se torna invisível até que ele ataque ou lance um feitiço, ou até que sua concentração termine (como se estivesse concentrando em um feitiço). Qualquer equipamento que o espírito use ou carregue fica invisível com ele. </description>
+    </action>
+  </actions>
+</monster>

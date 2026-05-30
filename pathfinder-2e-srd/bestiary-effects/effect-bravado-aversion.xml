@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bravado-aversion" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Repulsa ao Exibicionismo Bravado</name>
+  <name-en>Effect: Bravado Aversion</name-en>
+  <descricao>
+    <p>Uma Gargarthezul não suporta ser superada. A primeira vez cada rodada que um criatura conseguia Desmoralizar, Empurrar ou Derrubar uma Gargarthezul, ela toma dano igual ao seu nível de resistência.</p>
+  </descricao>
+</item>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="rope-silk-50-feet" source="Livro do Jogador">
+  <name>Corda, seda (50 pés)</name>
+  <summary>A corda, seja feita de cânhamo ou seda, tem 2 pontos de vida e pode ser estourada com um teste de Força CD 17.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>5</weight>
+    <cost>10 gp</cost>
+  </metadata>
+  <description>A corda, seja feita de cânhamo ou seda, tem 2 pontos de vida e pode ser estourada com um teste de Força CD 17.</description>
+</item>

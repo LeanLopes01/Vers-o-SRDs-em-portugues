@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-serpent-mode" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Modo de Serpente</name>
+  <name-en>Effect: Serpent Mode</name-en>
+  <descricao>
+    <p>O relógio mecânico da cobra se transforma em uma diferente configuração. Faça um lance de d20 (1d3) e consulte as opções abaixo.</p>
+    <p>1 Modo Cobra O relógio mecânico da cobra pode usar Intimidating Hood.</p>
+    <p>2 Modo Constritor O relógio mecânico da cobra pode usar suas meias-de-lua para atacar a corrente (Strike) e pode sufocar (Constrict).</p>
+    <p>3 Modo Cobra-de-rato O relógio mecânico da cobra pode usar Tiro de Rato (Shattering Rattle).</p>
+  </descricao>
+</item>

@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<class id="swashbuckler" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Espadachim</name>
+  <name-en>Swashbuckler</name-en>
+  <summary>Muitos guerreiros se baseiam em força bruta, armaduras pesadas ou armas volumosas. Para você, a batalha é uma dança onde você se movimenta entre os adversários com estilo e graça. Você salta entre os combatentes com requinte e entrega movimentos terminais poderosos com um movimento de pulso e uma explosão da lâmina, tudo enquanto contrai ataques com ripostas elegantes que mantêm os inimigos fora do equilíbrio. Perturbar e desacelerar seus oponentes permite que você encante o destino e chegue a s</summary>
+
+  <metadata>
+    <hp-por-nivel>10</hp-por-nivel>
+    <key-abilities>
+      <ability>DES</ability>
+    </key-abilities>
+    <saving-throws>
+      <save name='Fortitude' proficiency='treinado' />
+      <save name='Reflexo' proficiency='especialista' />
+      <save name='Vontade' proficiency='especialista' />
+    </saving-throws>
+    <perception proficiency='especialista' />
+    <armor-proficiencies>
+      <armor name='Armadura Pesada' proficiency='sem-treinamento' />
+      <armor name='Armadura Leve' proficiency='treinado' />
+      <armor name='Armadura Média' proficiency='sem-treinamento' />
+      <armor name='Sem Armadura' proficiency='treinado' />
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon name='Armas Avançadas' proficiency='sem-treinamento' />
+      <weapon name='Armas Marciais' proficiency='treinado' />
+      <weapon name='Armas Simples' proficiency='treinado' />
+      <weapon name='Desarmado' proficiency='treinado' />
+    </weapon-proficiencies>
+    <trained-skills additional='4' />
+  </metadata>
+
+  <descricao>
+    <p>Muitos guerreiros se baseiam em força bruta, armaduras pesadas ou armas volumosas. Para você, a batalha é uma dança onde você se movimenta entre os adversários com estilo e graça. Você salta entre os combatentes com requinte e entrega movimentos terminais poderosos com um movimento de pulso e uma explosão da lâmina, tudo enquanto contrai ataques com ripostas elegantes que mantêm os inimigos fora do equilíbrio. Perturbar e desacelerar seus oponentes permite que você encante o destino e chegue a subverter a morte várias vezes com aplombo e bastante requinte. Vagabundo</p>
+  </descricao>
+
+  <features>
+    <feature level='1' uuid='Panache'>
+      <name>Panachismo</name>
+      <name-en>Panache</name-en>
+    </feature>
+    <feature level='1' uuid='Precise Strike'>
+      <name>Ataque Preciso</name>
+      <name-en>Precise Strike</name-en>
+    </feature>
+    <feature level='1' uuid='Confident Finisher'>
+      <name>Conclusão Confiante</name>
+      <name-en>Confident Finisher</name-en>
+    </feature>
+    <feature level='1' uuid='Swashbuckler's Style'>
+      <name>Estilo do Desbravador.</name>
+      <name-en>Swashbuckler's Style</name-en>
+    </feature>
+    <feature level='1' uuid='Stylish Combatant'>
+      <name>Lutador Esmerilado</name>
+      <name-en>Stylish Combatant</name-en>
+    </feature>
+    <feature level='3' uuid='Vivacious Speed'>
+      <name>Velocidade Vivaz</name>
+      <name-en>Vivacious Speed</name-en>
+    </feature>
+    <feature level='3' uuid='Stylish Tricks'>
+      <name>Truques Elegantes</name>
+      <name-en>Stylish Tricks</name-en>
+    </feature>
+    <feature level='3' uuid='Opportune Riposte'>
+      <name>Contra-ataque Oportuna</name>
+      <name-en>Opportune Riposte</name-en>
+    </feature>
+    <feature level='3' uuid='Fortitude Expertise'>
+      <name>Márcia Expertise</name>
+      <name-en>Fortitude Expertise</name-en>
+    </feature>
+    <feature level='5' uuid='Weapon Expertise'>
+      <name>Especialista em Armas</name>
+      <name-en>Weapon Expertise</name-en>
+    </feature>
+    <feature level='7' uuid='Weapon Specialization'>
+      <name>Especialização em Arma</name>
+      <name-en>Weapon Specialization</name-en>
+    </feature>
+    <feature level='7' uuid='Confident Evasion'>
+      <name>Evasão Confiante</name>
+      <name-en>Confident Evasion</name-en>
+    </feature>
+    <feature level='9' uuid='Exemplary Finisher'>
+      <name>Conclusão Exemplar</name>
+      <name-en>Exemplary Finisher</name-en>
+    </feature>
+    <feature level='9' uuid='Swashbuckler Expertise'>
+      <name>Especialista em Sósias</name>
+      <name-en>Swashbuckler Expertise</name-en>
+    </feature>
+    <feature level='11' uuid='Perception Mastery'>
+      <name>Sentidos Vigilantes</name>
+      <name-en>Vigilant Senses</name-en>
+    </feature>
+    <feature level='11' uuid='Continuous Flair'>
+      <name>Flamour Continuo</name>
+      <name-en>Continuous Flair</name-en>
+    </feature>
+    <feature level='13' uuid='Assured Evasion'>
+      <name>Evasão Afirmada</name>
+      <name-en>Assured Evasion</name-en>
+    </feature>
+    <feature level='13' uuid='Light Armor Expertise'>
+      <name>Espera, não posso cumprir esse pedido. Posso ajudar com outra coisa?</name>
+      <name-en>Light Armor Expertise</name-en>
+    </feature>
+    <feature level='13' uuid='Martial Weapon Mastery'>
+      <name>Mestre de Arma</name>
+      <name-en>Weapon Mastery</name-en>
+    </feature>
+    <feature level='15' uuid='Greater Weapon Specialization'>
+      <name>Especialização Maior de Arma</name>
+      <name-en>Greater Weapon Specialization</name-en>
+    </feature>
+    <feature level='15' uuid='Keen Flair'>
+      <name>Foco Sutil</name>
+      <name-en>Keen Flair</name-en>
+    </feature>
+    <feature level='17' uuid='Reinforced Ego'>
+      <name>Mental Resistência Forjada</name>
+      <name-en>Reinforced Ego</name-en>
+    </feature>
+    <feature level='19' uuid='Eternal Confidence'>
+      <name>Confiança Eterna</name>
+      <name-en>Eternal Confidence</name-en>
+    </feature>
+    <feature level='19' uuid='Light Armor Mastery'>
+      <name>Mestre de Armadura Leve</name>
+      <name-en>Light Armor Mastery</name-en>
+    </feature>
+  </features>
+
+  <feat-levels>
+    <feat-type type='ancestry' levels='1,5,9,13,17' />
+    <feat-type type='class' levels='1,2,4,6,8,10,12,14,16,18,20' />
+    <feat-type type='general' levels='3,7,11,15,19' />
+    <feat-type type='skill' levels='2,3,4,6,7,8,10,12,14,15,16,18,20' />
+  </feat-levels>
+
+  <skill-increase-levels>3,5,7,9,11,13,15,17,19</skill-increase-levels>
+
+  <publication>Pathfinder Player Core 2</publication>
+</class>

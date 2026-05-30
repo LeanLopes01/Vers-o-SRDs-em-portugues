@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language id="abyssal" source="Player's Handbook">
+  <name>Abissal</name>
+  <summary>A língua dos demônios e habitantes do Abismo, desagradável e discordante.</summary>
+  
+  <metadata>
+    <type>Exotic</type>
+    <speakers>Demônios</speakers>
+    <script>Infernal</script>
+    <origin>Abismo</origin>
+  </metadata>
+
+  <description>Abissal é a língua do caos e da destruição, falada pelos demônios e outros seres do Abismo. Sua natureza é discordante e perturbadora para as raças humanoides.</description>
+
+  <cultural-notes>
+    <note>Linguagem do caos e destruição</note>
+    <note>Sons desagradáveis e perturbadores</note>
+    <note>Associada à magia maldita</note>
+  </cultural-notes>
+
+  <sample-words>
+    <word translation="Caos">Chaos</word>
+    <word translation="Destruição">Destruction</word>
+    <word translation="Demônio">Demon</word>
+    <word translation="Maldição">Curse</word>
+  </sample-words>
+</language>

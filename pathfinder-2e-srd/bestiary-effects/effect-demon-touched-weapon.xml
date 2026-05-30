@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-demon-touched-weapon" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Arma Tocada pelo Demônio</name>
+  <name-en>Effect: Demon-Touched Weapon</name-en>
+  <descricao>
+    <p>Shenga inflige um dano de sangramento adicional de 1d6 em suas Strike de combate corpo-a-corpo.</p>
+  </descricao>
+</item>

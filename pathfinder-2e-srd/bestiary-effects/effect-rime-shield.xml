@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-rime-shield" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Escudo de Gelo</name>
+  <name-en>Effect: Rime Shield</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância de +2 ao AC e HP temporários.</p>
+  </descricao>
+</item>

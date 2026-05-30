@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="raise-ramparts" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Erguer Muralhas</name>
+  <name-en>Raise Ramparts</name-en>
+  <descricao>
+    <p>Ação de Terra Activa 2 comandos, Frequência uma vez por dia Efeito: Seu artefato transforma a terra ao seu redor. Você lança um feitiço do 5o grau.</p>
+  </descricao>
+  <traits>
+    <trait>earth</trait>
+  </traits>
+</item>

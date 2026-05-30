@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-war-cry" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Guerra ao Uivo</name>
+  <name-en>Effect: War Cry</name-en>
+  <descricao>
+    <p>Você causa um dano adicional de 1d6 com seus Golpes.</p>
+  </descricao>
+</item>

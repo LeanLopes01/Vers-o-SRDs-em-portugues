@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="healing-word" source="Player's Handbook">
+  <name>Palavra Curativa</name>
+  <summary>Um feitiço de 1º nível que cura uma criatura à distância.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Evocation</school>
+    <casting-time>1 bonus action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+    </classes>
+  </metadata>
+
+  <description>Uma criatura que você consegue ver no alcance recupera pontos de vida iguais a 1d4 + seu modificador de habilidade de conjuração.</description>
+
+  <notes>
+    <note>Este feitiço não afeta criaturas mortas-vivas ou construtos</note>
+  </notes>
+</spell>

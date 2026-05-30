@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-vent-energy" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Energiá ventosa</name>
+  <name-en>Effect: Vent Energy</name-en>
+  <descricao>
+    <p>O braço com arma do hadrinnex inflige um dano adicional de energia equivalente a 2d6, dependendo do tipo de dano previsto na glândula de energia.</p>
+  </descricao>
+</item>

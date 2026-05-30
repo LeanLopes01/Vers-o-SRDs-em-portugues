@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-vitality-of-hell" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Vitalidade do Inferno</name>
+  <name-en>Effect: Vitality of Hell</name-en>
+  <descricao>
+    <p>Você ganha d6 de pontos temporários de Vida que duram por um turno.</p>
+  </descricao>
+</item>

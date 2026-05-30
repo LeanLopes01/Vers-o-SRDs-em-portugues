@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="cloak-of-displacement" source="Livro do Jogador">
+  <name>Manto do Deslocamento</name>
+  <summary>Item maravilhoso, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro (requer sintonização)
+Enquanto você usa este manto, ele projeta uma ilusão que faz você parecer estar em um lugar próximo à sua localização real, fazendo com que qualquer criatura tenha desvantagem nas jogadas de ataque contra você. Se você sofrer dano, a propriedade deixa de funcionar até o início do seu próximo turno. Esta propriedade é suprimida enquanto você está incapacitado, restringido ou de outra forma incapaz de se mover.</description>
+</item>

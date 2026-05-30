@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="irori-minor-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Maldição de Irori - Mínima</name>
+  <name-en>Irori - Minor Curse</name-en>
+  <descricao>
+    <p>Irori desafia você a procurar outra rota, em vez de tratar cada problema como um prego apenas porque você tem um martelo. Se você seleciona uma verificação para qual você tem um bonus maior quando outro método seria mais adequado à situação, como usar Enganação para resolver uma questão por meio de persuasão, mesmo que seria melhor tentar um acordo através da Diplomacia, você deve rodar duas vezes e considerar o resultado menor.</p>
+  </descricao>
+</item>

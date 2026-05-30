@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-subservience-kill" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Submissão à Morte</name>
+  <name-en>Effect: Subservience Kill</name-en>
+  <descricao>
+    <p>Você leva uma penalidade de circunstância -1 para seu Salto Refletido contra Garras Agarradoras.</p>
+  </descricao>
+</item>

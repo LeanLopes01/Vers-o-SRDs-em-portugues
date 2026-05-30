@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="levitate" source="Player's Handbook">
+  <name>Levitar</name>
+  <summary>Um feitiço de 2º nível que faz uma criatura levitar.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (either a small leather loop or a piece of golden wire bent in a loop)</component>
+    </components>
+    <duration>Concentration, up to 10 minutes</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma criatura ou objeto que você escolher no alcance levita por até 10 minutos. A criatura levita até 20 pés do chão e você pode movê-la verticalmente até 20 pés a cada turno.</description>
+
+  <notes>
+    <note>Requer concentração até 10 minutos</note>
+  </notes>
+</spell>

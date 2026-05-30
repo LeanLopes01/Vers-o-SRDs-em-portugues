@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="roc">
+  <name>Roc</name>
+  <meta>Monstruosidade Imensa, imparcial</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura natural)</armor-class>
+    <hit-points>248 (16d20 + 80)</hit-points>
+    <speed>6 m, voo 36 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">28 (+9)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">20 (+5)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">9 (-1)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +4, Con +9, Sab +4, Car +3</saving-throws>
+    <skills>Percepção +4</skills>
+    <senses>Percepção Passiva 14</senses>
+    <languages>—</languages>
+    <challenge>11 (7.200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-sight">
+      <name>Visão Aguçada</name>
+      <description> O falcão-roc tem vantagem em verificação de Percepção (Sabedoria) que dependem da visão. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O falcão-falcoeiro faz dois ataques: um com seu bico e outro com suas garras. </description>
+    </action>
+    <action id="beak">
+      <name>Bico</name>
+      <description> Ataque Corpo a Corpo com Arma: +13 para atingir, alcance 3 m, um alvo. Acerto: 27 (4d8 + 9) de dano perfurante. </description>
+    </action>
+    <action id="talons">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma:* +13 para atingir, alcance 1,5 m, um alvo. Acerto: 23 (4d6 + 9) de dano cortante, e o alvo é agarrado (DC de escape 19). Até que essa agarrada acabe, o alvo está restringido, e o falcão não pode usar suas garras em outro alvo. </description>
+    </action>
+  </actions>
+</monster>

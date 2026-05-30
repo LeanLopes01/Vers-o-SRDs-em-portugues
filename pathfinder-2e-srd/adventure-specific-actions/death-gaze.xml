@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="death-gaze" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Olhar da Morte</name>
+  <name-en>Death Gaze</name-en>
+  <descricao>
+    <p>Aspecto da morte Ativação 2 (concentrar, manipular) Efeito Sua estampa causa a carne do alvo a se corromper e apodrecer. Alveje um criatura que você possa ver dentro de 30 pés. Seu olhar inflige dano ] por cada 2 níveis do relicário (mínimo 1d6; salva). Uma criatura undead ou outro criatura com cura de vácuo atingida desta forma é, em vez disso, curada ] HP por nível do relicário e fica temporariamente imune a esse efeito por 10 minutos.</p>
+  </descricao>
+  <traits>
+    <trait>void</trait>
+  </traits>
+</item>

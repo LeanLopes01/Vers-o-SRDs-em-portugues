@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="erect-barricades" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Erigir Barreiras</name>
+  <name-en>Erect Barricades</name-en>
+  <descricao>
+    <p>Abra os buracos nas paredes, nos becos ou até em ruas para evitar que as pessoas entrem facilmente na cidade, usando madeira, árvores, barris, carros de bois, lixo e até mesmo estacas afiadas. Levantar uma Barreira Externa requer um teste de Criação. Essa atividade pode ser realizada por mais de um PC para criar mais de uma barreira. Sucesso Crítico A barreira é um sucesso. Quando a tropa defensora leva a ação Guarda, ela ganha um bônus de item +2 em seu teste de Manobra. Uma barreira pode conceder esse bônus apenas duas vezes antes que seja arruinada pelos ataques inimigos. Sucesso Como o sucesso crítico, mas a barreira funciona apenas por uma ação de Guarda. Falha Crítica Um acidente catastrófico ocorre! Não apenas é arruinada a barreira, mas o PC tentando construí-la leva ] dano ( ).</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

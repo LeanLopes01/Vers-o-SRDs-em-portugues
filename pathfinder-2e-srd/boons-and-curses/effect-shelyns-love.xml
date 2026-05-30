@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-shelyns-love" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Amor de Shelyn</name>
+  <name-en>Effect: Shelyn's Love</name-en>
+  <descricao>
+    <p>Concedido pelos: Você e seus aliados ganham um bônus de estado (+3) para lanterna e verificação de habilidade enquanto vocês puderem se ver um ao outro.</p>
+  </descricao>
+</item>

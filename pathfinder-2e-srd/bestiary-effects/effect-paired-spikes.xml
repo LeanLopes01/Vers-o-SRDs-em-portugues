@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-paired-spikes" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Espigões Duplos</name>
+  <name-en>Effect: Paired Spikes</name-en>
+  <descricao>
+    <p>O criatura ganha fraqueza 15 em dano elétrico.</p>
+  </descricao>
+</item>

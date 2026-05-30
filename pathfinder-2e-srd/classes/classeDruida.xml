@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="druid" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Druida</name>
+  <name-en>Druid</name-en>
+  <summary>A força da natureza é impossível de resistir. Ela pode trazer ruína ao mais forte baluarte em minutos, reduzindo até mesmo os trabalhos mais formidáveis a escombros, queimando-os a cinzas, enterrando-os sob uma avalanche de neve ou afogá-los sob as ondas. Pode proporcionar abundância sem fim e majestade deslumbrante aos que o respeitam – e uma morte agonizante para aqueles que a subestimam. Você é um desses que ouvem o chamado da natureza. Fica em admiração pela majestade de sua força e entrega-</summary>
+  <metadata>
+    <hp-por-nivel>8</hp-por-nivel>
+    <key-abilities>
+      <ability>SAB</ability>
+    </key-abilities>
+    <saving-throws>
+      <save name="Fortitude" proficiency="treinado"/>
+      <save name="Reflexo" proficiency="treinado"/>
+      <save name="Vontade" proficiency="especialista"/>
+    </saving-throws>
+    <perception proficiency="treinado"/>
+    <armor-proficiencies>
+      <armor name="Armadura Pesada" proficiency="sem-treinamento"/>
+      <armor name="Armadura Leve" proficiency="treinado"/>
+      <armor name="Armadura Média" proficiency="treinado"/>
+      <armor name="Sem Armadura" proficiency="treinado"/>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon name="Armas Avançadas" proficiency="sem-treinamento"/>
+      <weapon name="Armas Marciais" proficiency="sem-treinamento"/>
+      <weapon name="Armas Simples" proficiency="treinado"/>
+      <weapon name="Desarmado" proficiency="treinado"/>
+    </weapon-proficiencies>
+    <trained-skills additional="2"/>
+    <spellcasting proficiency="treinado"/>
+  </metadata>
+  <descricao>
+    <p>A força da natureza é impossível de resistir. Ela pode trazer ruína ao mais forte baluarte em minutos, reduzindo até mesmo os trabalhos mais formidáveis a escombros, queimando-os a cinzas, enterrando-os sob uma avalanche de neve ou afogá-los sob as ondas. Pode proporcionar abundância sem fim e majestade deslumbrante aos que o respeitam – e uma morte agonizante para aqueles que a subestimam. Você é um desses que ouvem o chamado da natureza. Fica em admiração pela majestade de sua força e entrega-se ao seu serviço. Druid</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Anathema (Druid)">
+      <name>Anátema</name>
+      <name-en>Anathema (Druid)</name-en>
+    </feature>
+    <feature level="1" uuid="Druid Spellcasting">
+      <name>Casting de Feitiço Druida</name>
+      <name-en>Druid Spellcasting</name-en>
+    </feature>
+    <feature level="1" uuid="Druidic Order">
+      <name>Ordem Druida</name>
+      <name-en>Druidic Order</name-en>
+    </feature>
+    <feature level="1" uuid="Wildsong">
+      <name>Canto Selvagem</name>
+      <name-en>Wildsong</name-en>
+    </feature>
+    <feature level="1" uuid="Shield Block">
+      <name>Bloqueio com Escudo</name>
+      <name-en>Shield Block</name-en>
+    </feature>
+    <feature level="1" uuid="Voice of Nature">
+      <name>Voz da Natureza</name>
+      <name-en>Voice of Nature</name-en>
+    </feature>
+    <feature level="3" uuid="Perception Expertise">
+      <name>Especialista em Percepção</name>
+      <name-en>Perception Expertise</name-en>
+    </feature>
+    <feature level="3" uuid="Fortitude Expertise">
+      <name>Habilidade: Resistência (Força)</name>
+      <name-en>Fortitude Expertise</name-en>
+    </feature>
+    <feature level="5" uuid="Reflex Expertise">
+      <name>Máximo Esforço</name>
+      <name-en>Reflex Expertise</name-en>
+    </feature>
+    <feature level="7" uuid="Expert Spellcaster">
+      <name>Feiticeiro Experto</name>
+      <name-en>Expert Spellcaster</name-en>
+    </feature>
+    <feature level="11" uuid="Wild Willpower">
+      <name>Poder Silvestre</name>
+      <name-en>Wild Willpower</name-en>
+    </feature>
+    <feature level="11" uuid="Weapon Expertise">
+      <name>Especialista em Armas (ou Habilidades do Armeiro)</name>
+      <name-en>Weapon Expertise</name-en>
+    </feature>
+    <feature level="13" uuid="Medium Armor Expertise">
+      <name>Domínio de Armadura Média</name>
+      <name-en>Medium Armor Expertise</name-en>
+    </feature>
+    <feature level="13" uuid="Weapon Specialization">
+      <name>Especialização em Armas</name>
+      <name-en>Weapon Specialization</name-en>
+    </feature>
+    <feature level="15" uuid="Master Spellcaster">
+      <name>Mestre Invocador</name>
+      <name-en>Master Spellcaster</name-en>
+    </feature>
+    <feature level="19" uuid="Legendary Spellcaster">
+      <name>Feiticeiro Lendário</name>
+      <name-en>Legendary Spellcaster</name-en>
+    </feature>
+    <feature level="19" uuid="Primal Hierophant">
+      <name>Hierofante Primal</name>
+      <name-en>Primal Hierophant</name-en>
+    </feature>
+  </features>
+  <feat-levels>
+    <feat-type type="ancestry" levels="1,5,9,13,17"/>
+    <feat-type type="class" levels="2,4,6,8,10,12,14,16,18,20"/>
+    <feat-type type="general" levels="3,7,11,15,19"/>
+    <feat-type type="skill" levels="2,4,6,8,10,12,14,16,18,20"/>
+  </feat-levels>
+  <skill-increase-levels>3,5,7,9,11,13,15,17,19</skill-increase-levels>
+  <publication>Pathfinder Player Core</publication>
+</class>

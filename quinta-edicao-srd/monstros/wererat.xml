@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="wererat">
+  <name>Rato Selvagem</name>
+  <meta>Humanoide (Human Médio, shapechanger)</meta>
+  <categories>
+    <category>Médio</category>
+    <category>shapechanger)</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>33 (6d8 + 6)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">10 (+0)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">12 (+1)</attribute>
+    <attribute name="INT">11 (+0)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">8 (-1)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +2, Furtividade +4</skills>
+    <damage-immunities>concussão, perfuração, e corte de ataques não-mágicos not made com de prata weapons</damage-immunities>
+    <senses>visão no escuro 18 m (rat form only), Percepção Passiva 12</senses>
+    <languages>Comum (can’t speak in rat form)</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="shapechanger">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O lobisomem-rato pode usar sua ação para polimorfizar em um híbrido de rato-antropoide ou em um rato-gigante, ou voltar à sua forma verdadeira, que é antropóide. Suas estatísticas, exceto seu tamanho, são as mesmas em cada forma. Qualquer equipamento que esteja usando ou carregando não é transformado. Ele reverterá à sua forma verdadeira se morrer. </description>
+    </trait>
+    <trait id="keen-smell">
+      <name>Olfato Aguçada</name>
+      <description> O ratão lobisomem tem vantagem em verificações de Sabedoria (Percepção) que dependam do cheiro. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack-humanoid-or-hybrid-form-only">
+      <name>Multiataque (Só em Forma Humanoide ou Híbrida)
+
+Nota: A tradução foi feita estritamente do texto fornecido, mantendo as tags originais. (Multiattack (Humanoid or Hybrid Form Only))</name>
+      <description> O lobisomem-rato faz dois ataques, apenas um dos quais pode ser uma mordida. </description>
+    </action>
+    <action id="bite-rat-or-hybrid-form-only">
+      <name>Mordida (Só em Forma de Rato ou Híbrido) (Bite (Rat or Hybrid Form Only))</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. *Acerto:* 4 (1d4 + 2) de dano perfurante. Se o alvo for um humanoide, ele deve ter sucesso em uma jogada de salvação de Constituição com DC 11 ou ser maldito com licantrópia de rata lobisomem. </description>
+    </action>
+    <action id="shortsword-humanoid-or-hybrid-form-only">
+      <name>Espada Curta (Somente em Forma Humanoide ou Hibrida) (Shortsword (Humanoid or Hybrid Form Only))</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (1d6 + 2) de dano perfurante. </description>
+    </action>
+    <action id="hand-crossbow-humanoid-or-hybrid-form-only">
+      <name>Hand Crossbow (Só em Forma Humanoide ou Híbrida)
+
+Nota: Por favor, forneça o texto original para que eu possa traduzir corretamente. Estou pronto para ajudar! (Hand Crossbow (Humanoid or Hybrid Form Only))</name>
+      <description> Ataque com Arma a Distância: +4 para atingir, alcance 9 m / 36 m, um alvo. Acerto: 5 (1d6 + 2) de dano perfurante. </description>
+    </action>
+  </actions>
+</monster>

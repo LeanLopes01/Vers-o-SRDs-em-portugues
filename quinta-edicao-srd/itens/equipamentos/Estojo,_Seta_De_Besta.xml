@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="case-crossbow-bolt" source="Livro do Jogador">
+  <name>Estojo, seta de besta</name>
+  <summary>Esta caixa de madeira pode conter até vinte virotes de besta.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>1</weight>
+    <cost>1 gp</cost>
+  </metadata>
+  <description>Esta caixa de madeira pode conter até vinte virotes de besta.</description>
+</item>

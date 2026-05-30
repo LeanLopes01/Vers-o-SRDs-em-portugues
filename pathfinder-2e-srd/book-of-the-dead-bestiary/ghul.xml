@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="ghul" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>O nome "Ghul" já está em português no texto.</name>
+  <name-en>Ghul</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>chaotic</trait>
+    <trait>evil</trait>
+    <trait>genie</trait>
+    <trait>ghul</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

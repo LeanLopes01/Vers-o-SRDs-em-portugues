@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="spiritual-weapon" source="Player's Handbook">
+  <name>Arma Espiritual</name>
+  <summary>Um feitiço de 2º nível que cria uma arma levitante.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Evocation</school>
+    <casting-time>1 bonus action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>1 minute</duration>
+    <classes>
+      <class>Cleric</class>
+    </classes>
+  </metadata>
+
+  <description>Uma arma espectral flutuante aparece no espaço de sua escolha no alcance. Você pode usar sua ação bônus para atacar com a arma. Faça um ataque corpo a corpo de feitiço contra uma criatura no espaço da arma.</description>
+
+  <notes>
+    <note>A arma dura até 1 minuto</note>
+  </notes>
+</spell>

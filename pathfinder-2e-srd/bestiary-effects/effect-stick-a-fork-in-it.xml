@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-stick-a-fork-in-it" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Pique uma Furada com um Garfo</name>
+  <name-en>Effect: Stick a Fork in It</name-en>
+  <descricao>
+    <p>A criatura sofre uma penalidade circunstancial de –10 pés em suas Velocidades.</p>
+  </descricao>
+</item>

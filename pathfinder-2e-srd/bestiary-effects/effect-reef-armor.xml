@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-reef-armor" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Armadura de Coral</name>
+  <name-en>Effect: Reef Armor</name-en>
+  <descricao>
+    <p>Ganha 50 pontos de vida temporários e resistência 10 a danos perfurantes e cortantes.</p>
+  </descricao>
+</item>

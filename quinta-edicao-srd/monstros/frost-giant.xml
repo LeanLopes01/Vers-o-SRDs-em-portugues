@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="frost-giant">
+  <name>Gigante do Gelo</name>
+  <meta>Gigante Enorme, Neutro e Mau</meta>
+  <categories>
+    <category>Gigante</category>
+    <category>Enorme</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>15 (patchwork armor)</armor-class>
+    <hit-points>138 (12d12 + 60)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">23 (+6)</attribute>
+    <attribute name="DEX">9 (-1)</attribute>
+    <attribute name="CON">21 (+5)</attribute>
+    <attribute name="INT">9 (-1)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">12 (+1)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Con +8, Sab +3, Car +4</saving-throws>
+    <skills>Atletismo +9, Percepção +3</skills>
+    <damage-immunities>frio</damage-immunities>
+    <senses>Percepção Passiva 13</senses>
+    <languages>Gigante</languages>
+    <challenge>8 (3.900 XP)</challenge>
+  </details>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O gigante faz dois ataques com grande machado. </description>
+    </action>
+    <action id="greataxe">
+      <name>Hacha Grande</name>
+      <description> Ataque Corpo a Corpo com Arma: +9 para atingir, alcance 3 m, um alvo. Acerto: 25 (3d12 + 6) de dano cortante. </description>
+    </action>
+    <action id="rock">
+      <name>Pedra</name>
+      <description> Ataque com Arma a Distância: *+9 para atingir, alcance 18 m / 73 m, um alvo.* Acerto: 28 (4d10 + 6) de dano de concussão. </description>
+    </action>
+  </actions>
+</monster>

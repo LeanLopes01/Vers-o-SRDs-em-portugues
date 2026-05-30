@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="fetchling" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Sombrieiro</name>
+  <name-en>Fetchling</name-en>
+  <summary>Já humano e agora algo apartado, os fetchlings mostram a influência antiga do Plano das Sombras através de compleções monocromáticas, olhos que brilham e o lançamento de sombras sobrenaturais.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao no Escuro</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>shadowtongue</language>
+    </languages>
+    <additional-languages count="0">
+      <language>aklo</language>
+      <language>draconic</language>
+      <language>dziriak</language>
+      <language>necril</language>
+      <language>sakvroth</language>
+    </additional-languages>
+    <traits>
+      <trait>fetchling</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Já humano e agora algo apartado, os fetchlings mostram a influência antiga do Plano das Sombras através de compleções monocromáticas, olhos que brilham e o lançamento de sombras sobrenaturais.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Lost Omens Ancestry Guide</publication>
+</ancestry>

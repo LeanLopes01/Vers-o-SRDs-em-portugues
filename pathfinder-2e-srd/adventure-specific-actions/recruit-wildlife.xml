@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="recruit-wildlife" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Recrutar Vida Selvagem</name>
+  <name-en>Recruit Wildlife</name-en>
+  <descricao>
+    <p>Uma quantidade razoável de vida selvagem habita na floresta ao redor de Tatzlford. Embora os animais não possam ser organizados em um exército real, os PCs podem ainda tentar usar suas habilidades para convencer a fauna local a se alinhar com eles. Recrutar Vida Selvagem exige uma verificação de Natureza (especialista). Se um PC tem Empatia Silvestre ou pode lançar feitiços como falar com animais, eles podem optar por tentar essa verificação usando Diplomacia (treinado) em vez disso.</p>
+    <p>Sucesso Crítico: Os PCs interpretam as reações dos animais à aproximação das armadas inimigas, dando às suas armadas um +3 bônus de circunstância nas verificações de iniciativa realizadas durante a Batalha por Tatzlford. Além disso, em algum momento durante a batalha, uma pack de thylacines famintos ataca uma armada inimiga. Esse ataque ocorre no final de um turno escolhido pelo partido, altura em que os PCs podem tentar uma [[/r {1d20+20} #ataque corpo a corpo]]{+20} de ataque corpo a corpo contra qualquer armada não engajada. Os thylacines causam 1 ponto de dano àquela armada em um sucesso (ou 2 pontos em um sucesso crítico) antes que os animais fugam para as florestas novamente.</p>
+    <p>Sucesso: Como o sucesso (incluso o ataque dos thylacines), mas o bônus de circunstância nas verificações de iniciativa é apenas +1.</p>
+    <p>Falha Crítica: Não apenas os animais locais se recusam a ajudar, como as ações dos PCs acidentalmente mandam uma pack de thylacines loucas para atacar a cidade. A Guarda da Cidade de Tatzlford consegue derrotar o ataque, mas eles iniciam a batalha com 1 ponto de dano.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

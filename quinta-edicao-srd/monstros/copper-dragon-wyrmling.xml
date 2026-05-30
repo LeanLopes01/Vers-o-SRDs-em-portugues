@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="copper-dragon-wyrmling">
+  <name>Copper Dragon Wyrmling</name>
+  <meta>Dragão Médio, Caótico e Bom</meta>
+  <categories>
+    <category>Dragão</category>
+    <category>Médio</category>
+    <category>Caótico e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>16 (armadura natural)</armor-class>
+    <hit-points>22 (4d8 + 4)</hit-points>
+    <speed>9 m, escalada 9 m, voo 18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">15 (+2)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">14 (+2)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">13 (+1)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +3, Con +3, Sab +2, Car +3</saving-throws>
+    <skills>Percepção +4, Furtividade +3</skills>
+    <damage-immunities>ácido</damage-immunities>
+    <senses>percepção cega 3 m, visão no escuro 18 m, Percepção Passiva 14</senses>
+    <languages>Dracônico</languages>
+    <challenge>1 (200 XP)</challenge>
+  </details>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 7 (1d10 + 2) de dano perfurante. </description>
+    </action>
+    <action id="breath-weapons-recharge-56">
+      <name>Breath Weapons (Recarregar 5-6) (Breath Weapons (Recharge 5–6))</name>
+      <description> O dragão usa uma das seguintes armas de respiração. </description>
+    </action>
+  </actions>
+</monster>

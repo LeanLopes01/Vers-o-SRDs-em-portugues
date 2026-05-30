@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="search-the-laughing-jungle" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Pesquise o Jardim da Risada</name>
+  <name-en>Search the Laughing Jungle</name-en>
+  <descricao>
+    <p>Enquanto viaja ao longo de uma bacia do rio Korir, na Floresta Zombadora, você utiliza seu conhecimento da área ou do território natural para navegar, encontrar o melhor possível roteiro e buscar sinais de habitantes. Faça um teste de DC 18 em Natureza, Sabedoria da Caça, Sociedade ou outra relevante Lore (DC 20 para níveis 5-6). Técnica de Nível 3-4 5-6 Natureza Sociedade Sabedoria da Caça Floresta Zombadora Lore da Bacia do Rio Critical Success Você faz progressos significativos na sua busca. Ganhe 2 Pontos de Exploração. Sucesso Você faz alguns progressos na sua busca. Ganhe 1 Ponto de Exploração. Falha Crítica Você comete um erro e perde tempo. Perca 1 Ponto de Exploração.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>exploration</trait>
+    <trait>move</trait>
+  </traits>
+</item>

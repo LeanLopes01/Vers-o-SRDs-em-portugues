@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="ability-boosts" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Aumentos de Habilidade</name>
+  <name-en>Ability Boosts</name-en>
+  <descricao>
+    <p>Ao atingir o nível 5 e a cada 5 níveis subsequentes, aumente quatro diferentes escores de habilidade. Você pode usar essas melhorias para aumentar os escores de habilidade acima de 18. Aumentar um escore de habilidade aumenta-o em 1 se já estiver em 18 ou mais, ou por 2 se iniciar abaixo de 18. Seu eidolão também recebe quatro melhorias de habilidade nestes níveis. As melhorias de habilidade do eidolão seguem as mesmas regras que as suas.</p>
+  </descricao>
+  <traits>
+    <trait>summoner</trait>
+  </traits>
+</item>

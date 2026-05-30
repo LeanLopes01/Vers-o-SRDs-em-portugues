@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="double-brew" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Double Brew</name>
+  <name-en>Double Brew</name-en>
+  <descricao>
+    <p>You know your formulas so well that you can concoct two items at once.</p>
+    <p>When using the  action, you can create two items. These items don't have to be the same. If you create two consumables, you have to expend a versatile vial for each one.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

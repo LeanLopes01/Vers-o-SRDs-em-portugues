@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="scamp-avalanche" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Bicho Selvagem Escancarado</name>
+  <name-en>Scamp Avalanche</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>earth</trait>
+    <trait>elemental</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

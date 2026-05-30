@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="kobold" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Kobold</name>
+  <name-en>Kobold</name-en>
+  <summary>Todas as cobrões instintivamente entendem a importância do poder e muitos são inclinados a venerar aqueles que o detêm, seja em dragões poderosos, feiticeiros cruéis, seres fée imperiosos ou até mesmo artefatos antigos. As cobrões buscam essas alianças por pragmatismo — afinal, quem ousaria bullear uma cobrão que serve a um dragão antigo?—mas também porque os ovos das cobrões incubados nas proximi</summary>
+  <metadata>
+    <hp>6</hp>
+    <speed unit="pés">25</speed>
+    <size>Pequeno</size>
+    <reach unit="pés">5</reach>
+    <vision>Visão no Escuro</vision>
+    <attribute-boosts>
+      <boost>CAR</boost>
+      <boost>DES</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CON</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>sakvroth</language>
+    </languages>
+    <additional-languages count="0">
+      <language>aklo</language>
+      <language>diabolic</language>
+      <language>draconic</language>
+      <language>dwarven</language>
+      <language>empyrean</language>
+      <language>fey</language>
+      <language>gnomish</language>
+      <language>petran</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>kobold</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Todas as cobrões instintivamente entendem a importância do poder e muitos são inclinados a venerar aqueles que o detêm, seja em dragões poderosos, feiticeiros cruéis, seres fée imperiosos ou até mesmo artefatos antigos. As cobrões buscam essas alianças por pragmatismo — afinal, quem ousaria bullear uma cobrão que serve a um dragão antigo?—mas também porque os ovos das cobrões incubados nas proximidades desses locais de poder adquirem características físicas (e às vezes habilidades) semelhantes às do benfeitor do clã. Por conta própria, as cobrões são inventivas em sua artefaria e fiéis aliadas, mas os intrusos que invadem seu território encontram-nas como habilidosos escaramuçadores e ágeis emboscadores. No entanto, esses oportunistas répteis ficam felizes em cooperar com outros humanóides quando é em seu benefício, combinando cautela e astúcia para fazerem fortuna no mundo mais amplo.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Player Core 2</publication>
+</ancestry>

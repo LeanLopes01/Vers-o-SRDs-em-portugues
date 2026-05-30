@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="plate-armor-of-etherealness" source="Livro do Jogador">
+  <name>Armadura de Placas do Etéreo</name>
+  <summary>Armadura (placa), lendária (solicitação de sintonização)</summary>
+  <metadata>
+    <category>Armadura (Item Mágico)</category>
+    <rarity>Lendário</rarity>
+  </metadata>
+  <description>Armadura (placa), lendária (solicitação de sintonização)
+Enquanto estiver usando esta armadura, você pode falar sua palavra de comando como uma ação para ganhar o efeito da magia etéreo, que dura 10 minutos ou até você remover a armadura ou usar uma ação para falar a palavra de comando novamente. Esta propriedade da armadura não pode ser usada novamente até o próximo amanhecer.</description>
+</item>

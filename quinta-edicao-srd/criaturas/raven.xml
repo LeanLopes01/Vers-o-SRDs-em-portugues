@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="raven">
+  <name>Corvo</name>
+  <meta>Fera Miúda, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Miúdo</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>1 (1d4 − 1)</hit-points>
+    <speed>3 m, voo 15 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">2 (-4)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">8 (-1)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +3</skills>
+    <senses>Percepção Passiva 13</senses>
+    <languages>—</languages>
+    <challenge>0 (10 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="mimicry">
+      <name>Mimetismo</name>
+      <description> O corvo pode imitar sons simples que ele ouviu, como uma pessoa sussurrando, um bebê chorando ou um animal chiando. Uma criatura que ouve os sons pode determinar que eles são imitações com um teste de sucesso em DC 10 (Sabedoria - Percepção). </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="beak">
+      <name>Bico</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 1 de dano perfurante. </description>
+    </action>
+  </actions>
+</creature>

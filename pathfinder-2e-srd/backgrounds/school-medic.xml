@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="school-medic" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Médico da Escola</name>
+  <name-en>School Medic</name-en>
+  <descricao>
+    <p>Seja você estudante de sua escola ou membro do corpo docente, foi solicitado para ajudar uma escola que teme que as lições de Sarkoris possam ser demais para os alunos visitantes. Embora a cidade de Nerosyan esteja bem protegida dos demônios restantes da Faixa de Sarkoris, o grande número de estudantes desejosos de ajudar nessa terra perigosa garante que você tenha muitas oportunidades de praticar suas artes médicas.</p>
+    <p>Escolha dois aumentos em atributos. Um deve ser para Destreza ou Sabedoria, e um é um aumento livre em atributo. Você está treinado na habilidade Medicação. Além disso, você está também treinado nas habilidades Academia Lore ou uma habilidade de Lore associada a sua escola.</p>
+  </descricao>
+</item>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="skeletal-mage" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Mago Esqueleto</name>
+  <name-en>Skeletal Mage</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>skeleton</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

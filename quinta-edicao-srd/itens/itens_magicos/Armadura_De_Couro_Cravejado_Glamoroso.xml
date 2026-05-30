@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="glamoured-studded-leather-armor" source="Livro do Jogador">
+  <name>Armadura de couro cravejado glamoroso</name>
+  <summary>Armadura (couro cravejado), rara</summary>
+  <metadata>
+    <category>Armor (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Armadura (couro cravejado), rara
+Enquanto estiver usando esta armadura, você ganha um bônus de +1 na CA. Você também pode usar uma ação bônus para falar a palavra de comando da armadura e fazer com que a armadura assuma a aparência de um conjunto normal de roupas ou algum outro tipo de armadura. Você decide sua aparência, incluindo cor, estilo e acessórios, mas a armadura mantém seu volume e peso normais. A aparência ilusória dura até você usar esta propriedade novamente ou remover a armadura.</description>
+</item>

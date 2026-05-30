@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-ill-omen" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Mal Significado</name>
+  <name-en>Effect: Ill Omen</name-en>
+  <descricao>
+    <p>A criatura sofre uma penalidade de -1 em jogos de ataque, testes de habilidades e jogos de resistência enquanto estiver dentro do raio da maldição e se torna imune a efeitos de boa sorte por um dia.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-soul-siphon" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fôlego de Alma</name>
+  <name-en>Effect: Soul Siphon</name-en>
+  <descricao>
+    <p>A criatura ganha 5 pontos de vida temporários e um bônus estático de +1 em rolos de ataque e dano.</p>
+  </descricao>
+</item>

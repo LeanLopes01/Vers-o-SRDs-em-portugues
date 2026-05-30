@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="conjure-elemental" source="Player's Handbook">
+  <name>Conjurar Elemental</name>
+  <summary>Um feitiço de 5º nível que convoca um elemental.</summary>
+  
+  <metadata>
+    <level>5</level>
+    <school>Conjuration</school>
+    <casting-time>1 minute</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (burning incense for air, soft clay for earth, salt water for water, sulfur for fire)</component>
+    </components>
+    <duration>Concentration, up to 1 hour</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Druid</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você convoca um elemental do tipo que você escolher no alcance. O elemental segue suas comandos.</description>
+
+  <notes>
+    <note>Requer concentração até 1 hora</note>
+  </notes>
+</spell>

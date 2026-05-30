@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-viscous-breath" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Inspiração Viscosa</name>
+  <name-en>Effect: Viscous Breath</name-en>
+  <descricao>
+    <p>Criaturas na área de influência tomam uma penalidade de status -2 em qualquer ataque físico não mágico que tentem realizar.</p>
+  </descricao>
+</item>

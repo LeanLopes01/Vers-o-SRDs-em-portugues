@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="jotunborn" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Jotunato</name>
+  <name-en>Jotunborn</name-en>
+  <summary>De acordo com suas histórias mais antigas, os primeiros jotunborn foram as criações diretas dos deuses mais antigos. Com a maioria da criação de Golarion concluída, esses deuses criaram vários grupos de seres humanos para servir como guardiões desse novo mundo. Entre estes grupos estavam os jotunborn, seres formados das cinzas dos titãs que ousaram se rebelar contra os deuses nos primeiros dias da</summary>
+  <metadata>
+    <hp>10</hp>
+    <speed unit="pés">25</speed>
+    <size>Grande</size>
+    <reach unit="pés">5</reach>
+    <vision>Visão com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>FOR</boost>
+      <boost>SAB</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CAR</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>jotun</language>
+    </languages>
+    <additional-languages count="0">
+      <language>cyclops</language>
+      <language>dwarven</language>
+      <language>empyrean</language>
+      <language>fey</language>
+      <language>orcish</language>
+      <language>petran</language>
+      <language>shadowtongue</language>
+    </additional-languages>
+    <traits>
+      <trait>giant</trait>
+      <trait>humanoid</trait>
+      <trait>jotunborn</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>De acordo com suas histórias mais antigas, os primeiros jotunborn foram as criações diretas dos deuses mais antigos. Com a maioria da criação de Golarion concluída, esses deuses criaram vários grupos de seres humanos para servir como guardiões desse novo mundo. Entre estes grupos estavam os jotunborn, seres formados das cinzas dos titãs que ousaram se rebelar contra os deuses nos primeiros dias da existência. Em vez de dar aos jotunborn o poder pleno dado aos titãs, os deuses instilaram nos jotunborn a fagulha mais tênue da criação e lhes deram formas leves. Esses novos servidores seriam tão capazes em ajudar a moldar o resto de Golarion, mas também seriam mais fracos e mais fáceis de abater caso eles se rebelassem como seus antepassados.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Iivlar Weaving">
+      <name>Ivirar Tecelagem</name>
+      <name-en>Iivlar Weaving</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Battlecry!</publication>
+</ancestry>

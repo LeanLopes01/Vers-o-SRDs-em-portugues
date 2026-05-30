@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="dragon-eidolon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Dragon Eidolon</name>
+  <name-en>Dragon Eidolon</name-en>
+  <descricao>
+    <p>Because dragons have a strong connection to magic, their minds can often leave an echo floating in the Astral Plane. Such an entity is extremely powerful but unable to interact with the outside world on its own. Dragon eidolons manifest in the powerful, scaled forms they had in life; most take the form of true dragons (albeit smaller), but some manifest as drakes or other draconic beings. You have forged a connection with such a dragon eidolon and together, you seek to grow as powerful as an ancient wyrm.</p>
+    <p>Tradition arcane</p>
+    <p>Traits astral, dragon, eidolon, and one more (see Breath Weapon below)</p>
+    <p>Home Plane Astral Plane
+Size Medium</p>
+    <p>Suggested Attacks claw (slashing), jaws (piercing), horn (piercing), tail (bludgeoning), wing (bludgeoning)</p>
+    <p>Marauding Dragon Str 18, Dex 14, Con 16, Int 10, Wis 10, Cha 10; +2 AC (+3 Dex cap)</p>
+    <p>Cunning Dragon Str 12, Dex 18, Con 12, Int 14, Wis 10, Cha 12; +1 AC (+4 Dex cap)</p>
+    <p>Skills Arcana, Intimidation</p>
+    <p>Senses darkvision</p>
+    <p>Language Draconic</p>
+    <p>Speed 25 feet
+Eidolon Abilities Initial breath weapon; Symbiosis draconic frenzy; Transcendence wyrm's breathBreath Weapon
+Your eidolon has a powerful breath weapon, which they are able to use regularly to wreak havoc upon your foes. They gain the  activity. Choose a damage type from among acid, cold, electricity, fire, negative, piercing, or poison, and choose whether the area is a 60-foot line or a 30-foot cone. Unless you chose piercing damage, both Breath Weapon and your eidolon gain the trait matching the damage type.Draconic Frenzy7th
+Your eidolon can make a furious assault, potentially recovering the use of their Breath Weapon. They gain the  activity.Wyrm's Breath17th
+Your eidolon can draw upon the power of wyrms to enhance the eidolon's Breath Weapon. Your eidolon gains the  free action.</p>
+  </descricao>
+  <traits>
+    <trait>summoner</trait>
+  </traits>
+</item>

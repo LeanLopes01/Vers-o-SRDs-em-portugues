@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="magmin">
+  <name>Magmin</name>
+  <meta>Elemental Pequeno, chaotic neutral</meta>
+  <categories>
+    <category>Pequeno</category>
+    <category>chaotic neutral</category>
+  </categories>
+  <stats>
+    <armor-class>14 (armadura natural)</armor-class>
+    <hit-points>9 (2d6 + 2)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">7 (-2)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">12 (+1)</attribute>
+    <attribute name="INT">8 (-1)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">10 (+0)</attribute>
+  </attributes>
+  <details>
+    <damage-resistances>concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <damage-immunities>fogo</damage-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 10</senses>
+    <languages>Ígneo</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="death-burst">
+      <name>Explosão da Morte</name>
+      <description> Quando o magmin morre, ele explode em uma explosão de fogo e magma. Cada criatura dentro de 3 metros dele deve fazer um teste de salvação de Destreza com DC 11, levando 7 (2d6) de dano de fogo em caso de falha, ou metade do dano em caso de sucesso. Objetos inflamáveis que não estão sendo usados ou transportados naquela área são acesos. </description>
+    </trait>
+    <trait id="ignited-illumination">
+      <name>Iluminação Acesa</name>
+      <description> Como ação bônus, o magmin pode se inflamar ou apagar suas chamas. Enquanto está em chamas, o magmin lança luz brilhante em um raio de 3 metros e luz difusa para mais 3 metros. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="touch">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> Ataque Corpo a Corpo com Arma:* +4 para atingir, alcance 1,5 m, um alvo. *Acerto:* 7 (2d6) de dano de fogo. Se o alvo for uma criatura ou objeto inflamável, ele se incendeia. Até que uma criatura tome uma ação para apagar o fogo, o alvo leva 3 (1d6) de dano de fogo no final de cada um de suas turnos. </description>
+    </action>
+  </actions>
+</monster>

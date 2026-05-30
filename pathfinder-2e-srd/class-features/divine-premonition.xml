@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="divine-premonition" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Divine Premonition</name>
+  <name-en>Divine Premonition</name-en>
+  <descricao>
+    <p>A sense of the flow of fate allows you to respond to danger with uncanny alacrity. Your proficiency rank for Reflex saves increases to expert.</p>
+  </descricao>
+  <traits>
+    <trait>exemplar</trait>
+  </traits>
+</item>

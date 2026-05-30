@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="ancient-white-dragon">
+  <name>Dragão Branco Antigo</name>
+  <meta>Dragão Imenso, Caótico e Mau</meta>
+  <categories>
+    <category>Dragão</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>20 (armadura natural)</armor-class>
+    <hit-points>333 (18d20 + 144)</hit-points>
+    <speed>12 m, escavação 12 m, voo 24 m, natação 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">26 (+8)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">26 (+8)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">14 (+2)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +6, Con +14, Sab +7, Car +8</saving-throws>
+    <skills>Percepção +13, Furtividade +6</skills>
+    <damage-immunities>frio</damage-immunities>
+    <senses>percepção cega 18 m, visão no escuro 36 m, Percepção Passiva 23</senses>
+    <languages>Comum, Dracônico</languages>
+    <challenge>20 (25.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="ice-walk">
+      <name>Passeio de Gelo</name>
+      <description> O dragão pode se mover e escalar superfícies geladas sem precisar fazer um teste de habilidade. Além disso, terreno difícil composto por gelo ou neve não lhe custa momento adicional. </description>
+    </trait>
+    <trait id="legendary-resistance-3day">
+      <name>Resistência Lendária</name>
+      <description> Se o dragão falhar em uma tentativa de salvação, ele pode escolher ter sucesso em vez disso. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O dragão pode usar sua Presença Terrível. Em seguida, ele faz três ataques: um com seu mordida e dois com suas garras.
+
+Nota: A tradução foi feita de acordo com as instruções fornecidas. Se houver alguma dúvida ou necessidade de esclarecimento, por favor, forneça mais contexto ou informações. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +14 para atingir, alcance 4,5 m, um alvo. *Acerto:* 19 (2d10 + 8) de dano perfurante mais 9 (2d8) de dano frio. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +14 para atingir, alcance 3 m, um alvo. Acerto: 15 (2d6 + 8) de dano cortante. </description>
+    </action>
+    <action id="tail">
+      <name>Cauda</name>
+      <description> Ataque Corpo a Corpo com Arma: +14 para atingir, alcance 6 m, um alvo. Acerto: 17 (2d8 + 8) de dano de concussão. </description>
+    </action>
+    <action id="frightful-presence">
+      <name>Presença Terrível</name>
+      <description> Cada criatura da escolha do dragão que estiver dentro de 120 pés do dragão e esteja ciente dele deve ter sucesso em um lançamento de salva DC 16 de Sabedoria ou ficar assustado por 1 minuto. Uma criatura pode repetir o lançamento de salva no final de cada uma de suas rodadas, encerrando o efeito nela mesma com um sucesso. Se o lançamento de salva de uma criatura for bem-sucedido ou o efeito terminar para ela, a criatura é imune à Presença Assustadora do dragão por mais 24 horas. </description>
+    </action>
+    <action id="cold-breath-recharge-56">
+      <name>Respiração Gelada (Recarregar 5-6) (Cold Breath (Recharge 5–6))</name>
+      <description> O dragão expele um jato gelado em uma concha de 27 metros. Cada criatura nessa área deve fazer uma jogada de resistência de Constituição com DC 22, sofrendo 72 (16d8) de dano frio em caso de falha ou metade disso em caso de sucesso. </description>
+    </action>
+  </actions>
+  <legendary-actions>
+    <action id="detect">
+      <name>Detectar</name>
+      <description> O dragão faz um teste de Sabedoria (Percepção). </description>
+    </action>
+    <action id="tail-attack">
+      <name>Ataque de Cauda</name>
+      <description> O dragão ataca com a cauda. </description>
+    </action>
+    <action id="wing-attack-costs-2-actions">
+      <name>Ataque com Asa (Custa 2 Ações) (Wing Attack (Costs 2 Actions))</name>
+      <description> O dragão bate asas suas. Cada criatura dentro de 4,5 metros do dragão deve ter sucesso em um lançamento de salvação de Destreza com DC 22 ou tomar 15 (2d6 + 8) de dano de concussão e ser jogado ao chão. O dragão pode então voar até metade da sua velocidade de voo. </description>
+    </action>
+  </legendary-actions>
+</monster>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="feather-token-swan-boat" source="Livro do Jogador">
+  <name>Ficha de Pena do Barco Cisne</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Este pequeno objeto parece uma pena.
+Você pode usar uma ação para tocar a ficha em um corpo de água com pelo menos 18 metros de diâmetro. A ficha desaparece e um barco de 15 metros de comprimento e 6 metros de largura em forma de cisne toma seu lugar. O barco é automotor e se move pela água a uma velocidade de 6 milhas por hora. Você pode usar uma ação enquanto estiver no barco para ordenar que ele se mova ou gire até 90 graus. O barco pode transportar até trinta e duas criaturas médias ou menores. Uma criatura Grande conta como quatro criaturas Médias, enquanto uma criatura Enorme conta como nove. O barco permanece 24 horas e depois desaparece. Você pode dispensar o barco com uma ação.</description>
+</item>

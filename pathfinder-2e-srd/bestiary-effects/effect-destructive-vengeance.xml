@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-destructive-vengeance" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Vingança destrutiva</name>
+  <name-en>Effect: Destructive Vengeance</name-en>
+  <descricao>
+    <p>O campeão inflige 2 destruidores danos de espírito ou vazio com seus Strike contra a criatura que desatou o efeito.</p>
+  </descricao>
+</item>

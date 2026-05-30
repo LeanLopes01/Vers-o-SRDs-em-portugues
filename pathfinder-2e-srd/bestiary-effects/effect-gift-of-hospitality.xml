@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-gift-of-hospitality" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Dono da Hospitalidade</name>
+  <name-en>Effect: Gift of Hospitality</name-en>
+  <descricao>
+    <p>O criado ganha um bônus de status de +2 em Veredictos e Cheques de Diplomacia. O presente termina se o objetivo agir de forma hostil ou se o Faydhaan rejeitar o destinatário.</p>
+  </descricao>
+</item>

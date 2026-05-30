@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="cosmos" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Cosmos</name>
+  <name-en>Cosmos</name-en>
+  <descricao>
+    <p>Celestial bodies great and small exert influence on you, giving you sublime cosmic power. Perhaps you see the glittering stars as a divine blessing, or perhaps you feel drawn to the infinitely dark spaces between. You might uphold deities like Desna, Sarenrae, or the deific lovers Shizuru and Tsukiyo who represent the sun and the moon—or you might draw power from dark entities from beyond the stars, like certain Outer Gods, or destructive gods of the night like Zon-Kuthon or the rat goddess Lao Shu Po.</p>
+    <p>Granted Spellscantrip: 1st: 2nd: 5th: 
+Revelation Spellsinitial: advanced: greater: 
+Related Domains darkness, moon, nothingness, star</p>
+    <p>Mystery Skill Nature</p>
+    <p>Oracle Feat</p>
+  </descricao>
+  <traits>
+    <trait>oracle</trait>
+  </traits>
+</item>

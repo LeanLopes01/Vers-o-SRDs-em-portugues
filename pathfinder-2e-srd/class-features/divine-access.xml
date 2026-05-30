@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="divine-access" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Divine Access</name>
+  <name-en>Divine Access</name-en>
+  <descricao>
+    <p>Your mystery offers you strange access to spells typically reserved for more conventional worshippers. Choose one deity who grants one of your mystery's granted domains. Add up to three cleric spells of your choice granted by that deity to your spell list, and to your spell repertoire as soon as you can cast spells of the appropriate rank.</p>
+  </descricao>
+  <traits>
+    <trait>oracle</trait>
+  </traits>
+</item>

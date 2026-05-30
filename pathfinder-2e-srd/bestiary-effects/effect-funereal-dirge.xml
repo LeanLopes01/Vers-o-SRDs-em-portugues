@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-funereal-dirge" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Dirge Fúnebre</name>
+  <name-en>Effect: Funereal Dirge</name-en>
+  <descricao>
+    <p>O criatura recebe uma penalidade de estatuto de –2 em lançamentos de guarda contra drenar vida.</p>
+  </descricao>
+</item>

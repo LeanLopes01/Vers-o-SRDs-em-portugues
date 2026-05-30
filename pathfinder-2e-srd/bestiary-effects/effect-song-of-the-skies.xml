@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-song-of-the-skies" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Canção dos Céus</name>
+  <name-en>Effect: Song of the Skies</name-en>
+  <descricao>
+    <p>Você ganha uma velocidade de voo de 18,3 metros.</p>
+  </descricao>
+</item>

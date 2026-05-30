@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-soul-anchor" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Ancla para a Alma</name>
+  <name-en>Effect: Soul Anchor</name-en>
+  <descricao>
+    <p>Você ganha cura rápida igual ao nível da origem.</p>
+  </descricao>
+</item>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="lightning-bolt" source="Player's Handbook">
+  <name>Raio</name>
+  <summary>Um feitiço que cria um raio de eletricidade.</summary>
+  
+  <metadata>
+    <level>3</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>Self (100 foot line)</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a bit of fur and a rod of amber, crystal, or glass)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Um relâmpago na forma de uma linha reta de 100 pés de comprimento surge de suas mãos. Cada criatura em uma linha deve fazer uma salvaguarda de Destreza. Uma criatura sofre 8d6 de dano de eletricidade se falhar na salvaguarda, ou metade se tiver sucesso.</description>
+
+  <notes>
+    <note>Linha reta de 100 pés</note>
+    <note>Dano de eletricidade</note>
+    <note>Dano aumenta com slot de magia mais alto</note>
+  </notes>
+</spell>

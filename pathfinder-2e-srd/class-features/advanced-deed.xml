@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="advanced-deed" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Feito Avançado</name>
+  <name-en>Advanced Deed</name-en>
+  <descricao>
+    <p>Você aprendeu uma nova técnica poderosa de sua forma escolhida. Você ganha a habilidade Advanced Deed da sua forma escolhida no nível 1.</p>
+  </descricao>
+  <traits>
+    <trait>gunslinger</trait>
+  </traits>
+</item>

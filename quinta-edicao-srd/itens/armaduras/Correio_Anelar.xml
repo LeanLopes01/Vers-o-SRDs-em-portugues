@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-mail" source="Livro do Jogador">
+  <name>Correio Anelar</name>
+  <summary>Item importado do SRD.</summary>
+  <metadata>
+    <category>armadura</category>
+    <weight>40</weight>
+    <cost>30 gp</cost>
+  </metadata>
+  <description>Sem descrição.</description>
+</item>

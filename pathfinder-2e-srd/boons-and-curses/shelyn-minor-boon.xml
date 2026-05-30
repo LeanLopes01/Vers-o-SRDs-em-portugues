@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="shelyn-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção de Shelyn - Pequeno Privilegio</name>
+  <name-en>Shelyn - Minor Boon</name-en>
+  <descricao>
+    <p>Uma vez que você rolou um fracasso em uma verificação de Diplomacia, você recebe um sucesso crítico em vez disso. A Shelyn geralmente concede essa bênção apenas quando o teste de Diplomacia servir para aumentar o amor ou oferecer a chance da redenção.</p>
+  </descricao>
+</item>

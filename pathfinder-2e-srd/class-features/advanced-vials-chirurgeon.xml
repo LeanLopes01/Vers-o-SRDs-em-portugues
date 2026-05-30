@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="advanced-vials-chirurgeon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Vasilhas Avançadas (Cirurgião)</name>
+  <name-en>Advanced Vials (Chirurgeon)</name-en>
+  <descricao>
+    <p>Quando você usa um frasco de campo para curar uma criatura que tem metade ou menos de seus Pontos de Vida máximos, a característica "coagulante" não se aplica àquela cura.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

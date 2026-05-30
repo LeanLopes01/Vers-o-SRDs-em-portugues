@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="angelic-chorus" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Canto Angelical</name>
+  <name-en>Angelic Chorus</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>angel</trait>
+    <trait>celestial</trait>
+    <trait>holy</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

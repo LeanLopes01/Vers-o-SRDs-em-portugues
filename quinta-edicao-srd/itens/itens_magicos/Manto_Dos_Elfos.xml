@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="cloak-of-elvenkind" source="Livro do Jogador">
+  <name>Manto dos Elfos</name>
+  <summary>Item maravilhoso, incomum (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (solicite sintonização)
+Enquanto você usa esta capa com o capuz levantado, os testes de Sabedoria (Percepção) são feitos para ver que você tem desvantagens, e você tem vantagem em testes de Destreza (Furtividade) feitos para se esconder, já que a cor da capa muda para camuflar você. Puxar o capô para cima ou para baixo requer uma ação.</description>
+</item>

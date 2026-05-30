@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="academy-dropout" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Excluído da Academia</name>
+  <name-en>Academy Dropout</name-en>
+  <descricao>
+    <p>Você foi matriculado em uma prestigiada academia mágica, mas abandonou-a desde então. Talvez haja um incidente marcante, talvez tenha sido necessário retornar a outras responsabilidades ou simplesmente não era para você. Qualquer que seja o caso, sua saída da academia moldou sua vida tanto quanto sua entrada e levou-o a uma vida de aventuras.</p>
+    <p>Escolha dois aumentos de atributo. Um deve ser para Inteligência ou Carisma, e outro é um aumento de atributo livre. Você está treinado em Arcana e Lore Acadêmica. Você ganha o feito de habilidade.</p>
+  </descricao>
+</item>

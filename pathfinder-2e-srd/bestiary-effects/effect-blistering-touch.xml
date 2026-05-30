@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-blistering-touch" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Toque de Bolhas Chumbo.</name>
+  <name-en>Effect: Blistering Touch</name-en>
+  <descricao>
+    <p>O auroque direciona parte do vapor que o impulsiona para seu corpo, aquecendo sua estrutura metálica. Por um minuto subsequente, seus golpes em combate corpo-a-corpo causam um dano adicional de fogo 1d6.</p>
+  </descricao>
+</item>

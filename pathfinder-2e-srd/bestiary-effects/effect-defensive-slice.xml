@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-defensive-slice" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Corte Defensivo</name>
+  <name-en>Effect: Defensive Slice</name-en>
+  <descricao>
+    <p>O Barão Drelev assume uma posição defensiva com suas armas desembainhadas, então tenta um Ataque ao Mato. Ele recebe penalidade de status -2 em todos os Golpes (inclusive esse) e ganha um bônus de status +2 em seu AC até o início da sua próxima vez.</p>
+  </descricao>
+</item>

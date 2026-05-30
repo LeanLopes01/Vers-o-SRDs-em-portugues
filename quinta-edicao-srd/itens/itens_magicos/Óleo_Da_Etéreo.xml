@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="oil-of-etherealness" source="Livro do Jogador">
+  <name>Óleo da Etéreo</name>
+  <summary>Poção, rara</summary>
+  <metadata>
+    <category>Potion (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Poção, rara
+Grânulos deste óleo cinza turvo se formam na parte externa do recipiente e evaporam rapidamente. O óleo pode cobrir uma criatura Média ou menor, junto com o equipamento que ela está vestindo e carregando (um frasco adicional é necessário para cada categoria de tamanho acima do Médio). A aplicação do óleo leva 10 minutos. A criatura afetada então ganha o efeito da magia etéreo por 1 hora.</description>
+</item>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="horseshoes-of-speed" source="Livro do Jogador">
+  <name>Ferraduras da Velocidade</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Estas ferraduras de ferro vêm em um conjunto de quatro. Embora todas as quatro ferraduras estejam fixadas nos cascos de um cavalo ou criatura semelhante, elas aumentam a velocidade de caminhada da criatura em 9 metros.</description>
+</item>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<companion id="raven" source="Player's Handbook" type="animal">
+  <name>Corvo</name>
+  <category>Familiar Companion</category>
+  <summary>Um corvo inteligente que pode falar algumas palavras simples.</summary>
+
+  <description>
+    Um corvo negro inteligente, escolhido por magos por sua capacidade de falar e memorizar palavras, além de sua agilidade aérea.
+  </description>
+
+  <attributes>
+    <size>Small</size>
+    <type>Beast</type>
+    <armor-class>12</armor-class>
+    <hit-points>1</hit-points>
+    <speed unit="ft">10</speed>
+    <fly-speed unit="ft">60</fly-speed>
+  </attributes>
+
+  <ability-scores>
+    <str>2</str>
+    <dex>14</dex>
+    <con>8</con>
+    <int>2</int>
+    <wis>12</wis>
+    <cha>6</cha>
+  </ability-scores>
+
+  <skills>
+    <skill name="Percepção">+4</skill>
+  </skills>
+
+  <special-traits>
+    <trait id="mimicry">
+      <name>Mimetismo</name>
+      <description>O corvo pode imitar sons humanos e palavras simples.</description>
+    </trait>
+    <trait id="keen-sight">
+      <name>Visão Aguçada</name>
+      <description>O corvo tem vantagem em testes de Percepção que dependem de visão.</description>
+    </trait>
+  </special-traits>
+
+  <actions>
+    <action id="peck">
+      <name>Bico</name>
+      <attack-bonus>+4</attack-bonus>
+      <damage>1d4+2</damage>
+      <damage-type>Perfurante</damage-type>
+    </action>
+  </actions>
+
+  <uses>
+    <use>Mago - Familiar</use>
+    <use>Bruxo - Companheiro</use>
+    <use>Bardo - Assistente</use>
+  </uses>
+
+  <notes>
+    Corvos são companheiros inteligentes que podem repetir palavras e frases. Sua capacidade de voo e inteligência os tornam excelentes espiões.
+  </notes>
+</companion>

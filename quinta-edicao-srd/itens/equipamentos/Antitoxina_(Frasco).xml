@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="antitoxin-vial" source="Livro do Jogador">
+  <name>Antitoxina (frasco)</name>
+  <summary>Uma criatura que bebe este frasco de líquido ganha vantagem em testes de resistência contra veneno por 1 hora. Não confira nenhum benefício a mortos-vivos ou construtos.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>0</weight>
+    <cost>50 gp</cost>
+  </metadata>
+  <description>Uma criatura que bebe este frasco de líquido ganha vantagem em testes de resistência contra veneno por 1 hora. Não confira nenhum benefício a mortos-vivos ou construtos.</description>
+</item>

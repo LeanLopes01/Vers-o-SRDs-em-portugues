@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="achaekek-major-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Principal de Achaekek</name>
+  <name-en>Achaekek - Major Boon</name-en>
+  <descricao>
+    <p>Você ganha a característica de classe do arqueiro, causando dano de precisão 3d6. Se já tiver essa característica de classe, aumente o seu dano de surpresa em 3d6.</p>
+  </descricao>
+</item>

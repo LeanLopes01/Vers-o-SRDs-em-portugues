@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-imbue-righteousness" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Inclui Justiça Divina</name>
+  <name-en>Effect: Imbue Righteousness</name-en>
+  <descricao>
+    <p>Seus golpes com essa arma ganham o traço sagrado e causam um dano adicional de 1d6 de espírito a criaturas impiedosas.</p>
+  </descricao>
+</item>

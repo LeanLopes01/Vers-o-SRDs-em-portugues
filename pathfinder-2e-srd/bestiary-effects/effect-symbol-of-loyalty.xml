@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-symbol-of-loyalty" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Símbolo da Lealdade</name>
+  <name-en>Effect: Symbol of Loyalty</name-en>
+  <descricao>
+    <p>Todos os aliados dentro da aura que forem de nível 14 ou menor e estiverem leais à causa do grande inquisidor obtêm um bônus de status de +3 nas jogadas de Vontade.</p>
+  </descricao>
+</item>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<race id="TEMPLATE-RACE-ID" source="SOURCE_NAME">
+  <name>TEMPLATE NAME</name>
+  <summary>Breve resumo/versão curta da raça.</summary>
+
+  <metadata>
+    <size>Medium</size>
+    <speed unit="ft">30</speed>
+    <alignment>Any</alignment>
+    <age>Adult at X, lifespan ~Y years</age>
+    <average-height>VALOR</average-height>
+    <average-weight>VALOR</average-weight>
+    <origem>Origem</origem>
+  </metadata>
+
+  <appearance>
+    <description>Descrição física detalhada, cores típicas, traços notáveis.</description>
+    <notable-features>
+      <feature>Olhos brilhantes</feature>
+      <feature>Orelhas pontiagudas</feature>
+    </notable-features>
+  </appearance>
+
+  <languages>
+    <language>Common</language>
+    <language>Elvish</language>
+  </languages>
+
+  <ability_scores>
+    <!-- Cada alteração como um elemento separado -->
+    <ability name="STR" mod="0"/>
+    <ability name="DEX" mod="2"/>
+    <ability name="CON" mod="0"/>
+    <ability name="INT" mod="0"/>
+    <ability name="WIS" mod="0"/>
+    <ability name="CHA" mod="0"/>
+    <!-- se houver escolha, use choice -->
+    <ability_choice count="1" amount="1">
+      <option>STR</option>
+      <option>DEX</option>
+      <option>CON</option>
+      <option>INT</option>
+      <option>WIS</option>
+      <option>CHA</option>
+    </ability_choice>
+  </ability_scores>
+
+  <proficiencies>
+    <skill>Perception</skill>
+    <tool>Artisan's tools (smith's tools)</tool>
+    <weapon>Longsword</weapon>
+    <armor>Light armor</armor>
+  </proficiencies>
+
+  <traits>
+    <trait id="darkvision">
+      <name>Darkvision</name>
+      <description>Você enxerga na penumbra até X pés como se fosse luz fraca, e na escuridão como se fosse escuridão.</description>
+      <mechanics>
+        <range unit="ft">60</range>
+      </mechanics>
+    </trait>
+
+    <trait id="fey-ancestry">
+      <name>Fey Ancestry</name>
+      <description>Resistência a sono mágico e vantagem em testes contra ser enfeitiçado.</description>
+    </trait>
+  </traits>
+
+  <features>
+    <feature id="feature-1">
+      <name>Nome do Poder</name>
+      <description>Descrição longa do poder/feature.</description>
+      <usage>
+        <type>At-will</type> <!-- At-will, Rest, ShortRest, LongRest, Recharge -->
+        <limit></limit>
+      </usage>
+      <effects>
+        <effect type="damage">1d6</effect>
+        <effect type="condition">Frightened</effect>
+      </effects>
+      <source>Player's Handbook p.xx</source>
+    </feature>
+  </features>
+
+  <notes>
+    Texto livre para dicas de roleplay, variações regionais, e conversões casa.
+  </notes>
+
+  <subraces>
+    <!-- opcional: sub-raças -->
+    <subrace id="TEMPLATE-SUBRACE">
+      <name>Nome Sub-raça</name>
+      <summary>Breve</summary>
+      <ability_scores>
+        <ability name="CHA" mod="1"/>
+      </ability_scores>
+      <features>
+        <feature id="subfeature-1">
+          <name>Sub-feature</name>
+          <description>Detalhes.</description>
+        </feature>
+      </features>
+    </subrace>
+  </subraces>
+</race>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="illusory-script" source="Player's Handbook">
+  <name>Escrita Ilusória</name>
+  <summary>Um feitiço de 1º nível que cria mensagens ilusórias.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Illusion / Transmutation</school>
+    <casting-time>1 minute</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (lead-based ink)</component>
+    </components>
+    <duration>10 days</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você escreve em uma superfície que você consegue tocar. A escrita aparece como um texto normal, mas é mágica. Você decide quem pode ler a escrita e ela não deixa traços de ilusão para aqueles que a leem.</description>
+
+  <notes>
+    <note>A escrita dura até 10 dias</note>
+    <note>Você pode criptografar a mensagem</note>
+  </notes>
+</spell>

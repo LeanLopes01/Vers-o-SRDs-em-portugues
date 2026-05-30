@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-swig-clumsy" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Beber (Atrapalhado)</name>
+  <name-en>Effect: Swig (Clumsy)</name-en>
+  <descricao>
+    <p>Você ganha um bônus de item de +2 em rolos de dano de combate corpo-a-corpo e em lançamentos de salvação contra medo, mas é torpe 1.</p>
+  </descricao>
+</item>

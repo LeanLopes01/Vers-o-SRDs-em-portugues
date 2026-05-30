@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="alert" source="Player's Handbook">
+  <name>Alerta</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Melhora sua prontidão, concedendo proficiência e flexibilidade na iniciativa.</summary>
+  <metadata>
+    <category>Origin</category>
+    <level-requirement>1</level-requirement>
+    <affected-attributes />
+    <affected-skills />
+    <modifiers>
+      <modifier type="proficiency" target="initiative" value="1"/>
+    </modifiers>
+  </metadata>
+  <description>
+    Você ganha os seguintes benefícios:
+    - Proficiência em Iniciativa: Quando você rola Iniciativa, pode adicionar seu Bônus de Proficiência à rolagem.
+    - Troca de Iniciativa: Imediatamente após você rolar Iniciativa, você pode trocar a sua Iniciativa com a Iniciativa de um aliado disposto no mesmo combate. Você não pode fazer essa troca se você ou o aliado estiver com a condição Incapacitado.
+  </description>
+  <benefits>
+    <benefit type="misc">Proficiência em rolagem de Iniciativa</benefit>
+    <benefit type="misc">Trocar iniciativa com aliado disposto</benefit>
+  </benefits>
+</feat>

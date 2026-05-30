@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="deific-weapon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Deific Weapon</name>
+  <name-en>Deific Weapon</name-en>
+  <descricao>
+    <p>You zealously bear your deity's favored weapon. If it's an unarmed attack with a d4 damage die or a simple weapon, increase the damage die by one step (d4 to d6, d6 to d8, d8 to d10, d10 to d12). If the weapon is uncommon, you gain access to it, and if it's an advanced weapon, you treat it as a martial weapon for the purposes of proficiency</p>
+  </descricao>
+  <traits>
+    <trait>champion</trait>
+  </traits>
+</item>

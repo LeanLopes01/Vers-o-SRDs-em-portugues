@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bound-in-death" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Vencido pela Morte</name>
+  <name-en>Effect: Bound in Death</name-en>
+  <descricao>
+    <p>Seus golpes corpo-a-corpo causam dano persistente de vazio de 1d6.</p>
+  </descricao>
+</item>

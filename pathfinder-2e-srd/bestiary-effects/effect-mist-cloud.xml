@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-mist-cloud" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Nebulosa de Morte</name>
+  <name-en>Effect: Mist Cloud</name-en>
+  <descricao>
+    <p>Criaturas na aura estão ocultas.</p>
+  </descricao>
+</item>

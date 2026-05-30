@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-sanguine-rain" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Chuva de Sangue</name>
+  <name-en>Effect: Sanguine Rain</name-en>
+  <descricao>
+    <p>Um criatura que se beneficia de consumir sangue (como os caçadores de sangue ou vampiros) ganha regeneração rápida de 10 enquanto estiver na área.</p>
+  </descricao>
+</item>

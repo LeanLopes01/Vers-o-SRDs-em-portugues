@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-x-ray-vision" source="Livro do Jogador">
+  <name>Anel de Visão de Raios X</name>
+  <summary>Anel, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Anel (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Anel, raro (requer sintonização)
+Enquanto estiver usando este anel, você pode usar uma ação para falar sua palavra de comando. Ao fazer isso, você pode ver dentro e através da matéria sólida por 1 minuto. Esta visão tem um raio de 30 pés. Para você, os objetos sólidos dentro desse raio parecem transparentes e não impedem que a luz passe por eles. A visão pode penetrar 30 centímetros de pedra, 2,5 centímetros de metal ou comum até 90 centímetros de madeira ou terra. Substâncias mais espessas bloqueiam a visão, assim como uma folha fina de chumbo.
+Sempre que você usar o anel novamente antes de um descanso longo, você deverá ter sucesso em um teste de resistência de Constituição CD 15 ou ganhará um nível de exaustão.</description>
+</item>

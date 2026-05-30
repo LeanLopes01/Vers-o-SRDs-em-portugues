@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="grudge" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Rancor</name>
+  <name-en>Grudge</name-en>
+  <descricao>
+    <p>Seu ódio é tão poderoso que pode sobrepujar a mente de outro. Escolha um criatura dentro de 30 pés da você que esteja ciente de sua presença. A criatura vê seu rosto se transformar repentinamente em uma expressão supernaturalmente distorcida do ódio e deve tentar fazer um teste de resistência. Uma vez que essa percepção do seu ódio é toda percebida diretamente na mente do alvo, ela não tem a característica visual - se o alvo não conseguir ver você, sua raiva manifesta-se em outras maneiras pelas quais o alvo terá dificuldade para observar. Talvez sua voz se manifeste como um sussurro sinistro nos ouvidos deles ou talvez você inunde-os com um cheiro que invoca uma memória horrível. A criatura então é imune ao Grudge por 24 horas.</p>
+    <p>**Sucesso Crítico**: A criatura não fica afetada.
+**Sucesso**: A criatura se torna Temerosa.</p>
+    <p>**Falha**: A criatura se torna Temorosa 2, cai do choque e permanece temerosa enquanto isso persistir.</p>
+    <p>**Falha Crítica**: A criatura desmaia de medo, tornando-se . Assim que ela não estiver mais inconsciente ela se tornará temorosa 2 e fugirá por tanto tempo quanto durar a sua fraqueza.</p>
+  </descricao>
+  <traits>
+    <trait>emotion</trait>
+    <trait>fear</trait>
+    <trait>incapacitation</trait>
+    <trait>mental</trait>
+    <trait>occult</trait>
+  </traits>
+</item>

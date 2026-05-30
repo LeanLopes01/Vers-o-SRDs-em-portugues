@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="influence-regent" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Influência Regente</name>
+  <name-en>Influence Regent</name-en>
+  <descricao>
+    <p>Você tenta ganhar o favor de um dos regentes de Kovlar, seja respondendo à sua pergunta com tática e respeito e fazendo uma verificação de Diplomacia, ou por recorrer ao seu acumen em outra habilidade. A segunda tática geralmente não pode ter sucesso a menos que essa habilidade seja favorita da guilda do regente em questão. Ao critério do GM, você pode substituir um teste de Habilidades da Lore relevante pelo teste de Diplomacia. Se tentar um teste de Diplomacia ou da Lore, é um  or  para sucesso; se tentar um teste de habilidade favorita, é um  or  para sucesso. Ao critério do GM, o jogador que trazer um ponto convincente ou interpretar particularmente bem seu esforço para Influenciar um Regente pode ganhar um bônus circunstancial +2 no teste. Sucesso Crítico Você reduz a Escepticismo do regente em 2. Sucesso Você reduz a Escepticismo do regente em 1. Falha Não ajusta o Escepticismo do regente. Falha Crítica Você aumenta o Escepticismo do regente em 1.</p>
+  </descricao>
+  <traits>
+    <trait>auditory</trait>
+    <trait>concentrate</trait>
+    <trait>linguistic</trait>
+    <trait>mental</trait>
+    <trait>secret</trait>
+  </traits>
+</item>

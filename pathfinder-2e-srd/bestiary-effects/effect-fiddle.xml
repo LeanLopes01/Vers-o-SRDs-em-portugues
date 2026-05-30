@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-fiddle" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fadigar</name>
+  <name-en>Effect: Fiddle</name-en>
+  <descricao>
+    <p>Um ritmo de dança atraente ao violino obriga o criatura a dançar em torno. Falha Desprotegido e -10 pés de penalidade à velocidade Falha Crítica Como falha, além disso, lento 1</p>
+  </descricao>
+</item>

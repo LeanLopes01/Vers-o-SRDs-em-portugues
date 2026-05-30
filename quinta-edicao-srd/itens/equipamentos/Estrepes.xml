@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="caltrops" source="Livro do Jogador">
+  <name>Estrepes</name>
+  <summary>Como uma ação, você pode espalhar um saco de estrepes para cobrir uma área quadrada de 1,5 metro de lado.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>2</weight>
+    <cost>5 cp</cost>
+  </metadata>
+  <description>Como uma ação, você pode espalhar um saco de estrepes para cobrir uma área quadrada de 1,5 metro de lado.
+Qualquer criatura que entrar na área deve ser bem sucedida em um teste de resistência de Destreza CD 15 ou parar de se mover neste turno e sofrer 1 dano perfurante.
+Receber esse dano reduz a velocidade de caminhada da criatura em 3 metros até que a criatura recupere pelo menos 1 ponto de vida.
+Uma criatura se movendo pela área com metade do deslocamento não precisa fazer o teste de resistência.</description>
+</item>

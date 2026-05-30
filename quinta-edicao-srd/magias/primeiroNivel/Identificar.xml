@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="identify" source="Player's Handbook">
+  <name>Identificar</name>
+  <summary>Um feitiço que identifica a natureza e propriedades de um objeto mágico.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Divination</school>
+    <casting-time>1 minute</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="somatic">S</component>
+      <component type="material">M (a pearl worth at least 100 gp and an owl feather)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Cleric</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você escolhe um objeto que você pode tocar. Se ele for mágico, aprenderá sua função, como ele é ativado (se necessário), quantas cargas ele possui (se houver) e como muitas cargas ele recupera diariamente.</description>
+
+  <notes>
+    <note>Requer componentes materiais caros</note>
+    <note>Leva 1 minuto para cast</note>
+    <note>Revela informações sobre o item</note>
+  </notes>
+</spell>

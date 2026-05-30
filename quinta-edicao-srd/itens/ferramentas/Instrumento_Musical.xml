@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="musical-instrument" source="Livro do Jogador">
+  <name>Instrumento musical</name>
+  <summary>Um instrumento musical para tocar e cantar.</summary>
+  
+  <metadata>
+    <category>Ferramenta</category>
+    <weight>2</weight>
+    <cost>25 gp</cost>
+    <rarity>Comum</rarity>
+    <proficiency>Musical Instrument</proficiency>
+  </metadata>
+
+  <description>Um instrumento musical como lira, flauta, tambor ou outro instrumento de sua escolha.</description>
+</item>

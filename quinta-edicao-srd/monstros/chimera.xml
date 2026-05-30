@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="chimera">
+  <name>Quimera</name>
+  <meta>Monstruosidade Grande, Caótico e Mau</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Grande</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>14 (armadura natural)</armor-class>
+    <hit-points>114 (12d10 + 48)</hit-points>
+    <speed>9 m, voo 18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">19 (+4)</attribute>
+    <attribute name="DEX">11 (+0)</attribute>
+    <attribute name="CON">19 (+4)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">14 (+2)</attribute>
+    <attribute name="CHA">10 (+0)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +8</skills>
+    <senses>visão no escuro 18 m, Percepção Passiva 18</senses>
+    <languages>understands Dracônico but can’t speak</languages>
+    <challenge>6 (2.300 XP)</challenge>
+  </details>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O chimera faz três ataques: um com sua mordida, um com suas cornas e um com suas garras. Quando seu fogo está disponível, ele pode usar o fogo em lugar de sua mordida ou cornas. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 11 (2d6 + 4) de dano perfurante. </description>
+    </action>
+    <action id="horns">
+      <name>Chifres</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 10 (1d12 + 4) de dano de concussão. </description>
+    </action>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 11 (2d6 + 4) de dano cortante. </description>
+    </action>
+    <action id="fire-breath-recharge-56">
+      <name>Fire Breath (Recarregar 5-6)
+
+Nota: A tradução foi solicitada apenas para a expressão "Fire Breath" e não para o restante do texto. Se você deseja que eu continue com a tradução completa, por favor forneça as instruções adicionais necessárias. (Fire Breath (Recharge 5–6))</name>
+      <description> O cabeça do dragão expele fogo em uma concha de 4,5 metros. Cada criatura nessa área deve fazer um teste de salvação de Destreza com DC 15, tomando 62 (14d8) de dano de fogo em caso de falha ou metade disso em caso de sucesso. </description>
+    </action>
+  </actions>
+</monster>

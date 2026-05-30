@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="stance-bite-of-the-asp-stance" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Posição: Mordida da Víbora Posição</name>
+  <name-en>Stance: Bite of the Asp Stance</name-en>
+  <descricao>
+    <p>Sua serpente asp perde a propriedade de arma de alcance, mas você pode fazer ataques de fúria com seu asp em vez de punho ao usar Flurry of Blows. A mordida da dor também se aplica a esses ataques do asp em condição de esteite.</p>
+  </descricao>
+</item>

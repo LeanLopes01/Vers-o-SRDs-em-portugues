@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-rockfall-critical-failure" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desencadeamento de Rocha</name>
+  <name-en>Effect: Rockfall Critical Failure</name-en>
+  <descricao>
+    <p>O criatura afetada sofre uma penalidade de -20 pés no movimento para os próximos 2 arredos.</p>
+  </descricao>
+</item>

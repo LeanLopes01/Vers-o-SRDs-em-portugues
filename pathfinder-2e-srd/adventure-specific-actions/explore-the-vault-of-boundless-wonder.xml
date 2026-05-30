@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="explore-the-vault-of-boundless-wonder" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Explorar o Tesouro da Admiração Ilimitada</name>
+  <name-en>Explore the Vault of Boundless Wonder</name-en>
+  <descricao>
+    <p>Explorar o Tesouro sem Fim (ação) do Pathfinder 2e:</p>
+    <p>Pesquisar uma área do tesouro leva cerca de 10 minutos. Ao explorar o Tesouro sem Fim, tente um cheque de habilidade, escolhendo entre as habilidades indicadas na área que você está procurando. Outros cheques de Conhecimento podem ser apropriados à critério do GM. O DC da maioria dos cheques de habilidade é 15 (DC 18 para níveis 3-4); para os cheques usando uma habilidade de Conhecimento apropriada, reduza o DC a 12 (DC 15 para níveis 3-4). A presença sobrepujante da magia no tesouro torna detectar magia e feitiços semelhantes menos precisos do que o habitual, mas se você usá-los, ganhe um bônus de status +1 em seu cheque. Com base nos resultados do seu cheque, você pode descobrir algo útil.</p>
+    <p>Sucesso Crítico: Faz uma descoberta significativa na área que está procurando.</p>
+    <p>Sucesso: Faz uma descoberta na área que está procurando.</p>
+    <p>Falha Crítica: Faz uma descoberta enganosa na área que está procurando.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+    <trait>secret</trait>
+  </traits>
+</item>

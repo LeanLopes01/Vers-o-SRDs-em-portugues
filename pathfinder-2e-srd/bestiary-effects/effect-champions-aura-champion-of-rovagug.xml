@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-champions-aura-champion-of-rovagug" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura do Campeão (Campeão de Rovagug)</name>
+  <name-en>Effect: Champion's Aura (Champion of Rovagug)</name-en>
+  <descricao>
+    <p>Você leva um -1 de penalidade circunstancial às salvaguardas contra o medo.</p>
+  </descricao>
+</item>

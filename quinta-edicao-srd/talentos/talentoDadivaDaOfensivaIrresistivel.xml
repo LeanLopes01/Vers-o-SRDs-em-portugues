@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="boon-of-irresistible-offense" source="Player's Handbook">
+  <name>Dádiva da Ofensiva Irresistível</name>
+  <prerequisite>Nível 19+</prerequisite>
+  <summary>Dádiva épica para esmagar até a defesa mais resistente.</summary>
+  <metadata>
+    <category>Epic Boon</category>
+    <level-requirement>19</level-requirement>
+    <affected-attributes>
+      <attribute>STR</attribute>
+      <attribute>DEX</attribute>
+    </affected-attributes>
+    <affected-skills />
+    <modifiers>
+      <modifier type="stat_increase" target="STR_or_DEX" value="1"/>
+      <modifier type="combat" target="damage" condition="bludgeoning_piercing_slashing" value="ignore_resistance"/>
+      <modifier type="combat" target="critical_hit" value="add_ability_score"/>
+    </modifiers>
+  </metadata>
+  <description>
+    Você ganha os seguintes benefícios:
+    - Aumento de Valor de Habilidade: Aumente seu valor de Força ou Destreza em 1, até um máximo de 30.
+    - Superar Defesas: O dano Concussivo, Perfurante e Cortante que você causa sempre ignora Resistências.
+    - Ataque Esmagador: Quando você rola um 20 natural no d20 para uma jogada de ataque, pode causar dano extra ao alvo igual ao valor da habilidade aumentada por este talento. O tipo de dano extra é o mesmo do tipo do ataque.
+  </description>
+  <benefits>
+    <benefit type="stat_increase">+1 Força ou Destreza (máx 30)</benefit>
+    <benefit type="combat">Dano Concussivo, Perfurante e Cortante ignora Resistências</benefit>
+    <benefit type="combat">20 natural no ataque causa dano extra igual ao seu valor de Atributo</benefit>
+  </benefits>
+</feat>

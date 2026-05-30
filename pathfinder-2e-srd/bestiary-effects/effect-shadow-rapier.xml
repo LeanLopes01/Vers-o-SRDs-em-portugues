@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-shadow-rapier" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Espada Sombria</name>
+  <name-en>Effect: Shadow Rapier</name-en>
+  <descricao>
+    <p>O gume esconde sua espada em energia de sombra, alterando o tipo de dano para sombra.</p>
+  </descricao>
+</item>

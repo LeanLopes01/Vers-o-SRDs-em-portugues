@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="oil-flask" source="Livro do Jogador">
+  <name>Óleo (frasco)</name>
+  <summary>O óleo geralmente vem em um frasco de argila com capacidade para 1 litro.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>1</weight>
+    <cost>1 sp</cost>
+  </metadata>
+  <description>O óleo geralmente vem em um frasco de argila com capacidade para 1 litro.
+Com uma ação, você pode espirrar o óleo deste frasco em uma criatura a até 1,5 metro de você ou jogá-lo até 6 metros, quebrando-o com o impacto. Faça um ataque à distância contra uma criatura ou objeto alvo, tratando o óleo como uma arma improvisada.
+Ao acertar, o alvo fica coberto de óleo. Se o alvo sofrer algum dano de fogo antes do óleo secar (após 1 minuto), o alvo sofrerá 5 danos de fogo adicionais devido à queima do óleo.
+Você também pode derramar um frasco de óleo no chão para cobrir uma área de 1,5 metro quadrado, desde que a superfície esteja nivelada.
+Se assim for, o óleo queima por 2 rodadas e causa 5 de dano de fogo a qualquer criatura que entre na área ou termine seu turno na área. Uma criatura pode sofrer esse dano apenas uma vez por vez.</description>
+</item>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-resistance-psychic" source="Livro do Jogador">
+  <name>Anel de Resistência Psíquica</name>
+  <summary>Anel, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Anel, raro (requer sintonização)
+Você tem resistência a danos psíquicos enquanto usa este anel de jade.</description>
+</item>

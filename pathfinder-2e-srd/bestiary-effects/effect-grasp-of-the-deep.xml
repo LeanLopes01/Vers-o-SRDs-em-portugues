@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-grasp-of-the-deep" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Agarrar o Profundo</name>
+  <name-en>Effect: Grasp of the Deep</name-en>
+  <descricao>
+    <p>O criatura adquire fraqueza ao frio de 10 e sofre uma penalidade no salvamento da Fortitudo de -2.</p>
+  </descricao>
+</item>

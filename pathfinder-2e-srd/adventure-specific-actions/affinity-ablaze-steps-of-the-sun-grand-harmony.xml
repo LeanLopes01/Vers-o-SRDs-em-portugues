@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="affinity-ablaze-steps-of-the-sun-grand-harmony" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Passos do Sol: Grande Harmonia</name>
+  <name-en>(Affinity Ablaze) Steps of the Sun: Grand Harmony</name-en>
+  <descricao>
+    <p>Frequência: uma vez por dia Existem poucas ligações como as que existem entre lutadores que compartilharam golpes em um arena e, ao fazer isso, chegaram a entender um ao outro. Você se concentra na sua conexão emocional com uma das outras equipes de torneio, e seu poder rugir ao longo dela para você, como um fio aceso. Você usa a habilidade seguinte, que você deve ter obtido acesso a partir da equipe original. Seu coração harmoniza-se com os dos seus companheiros antes de esmagar uma onda de choque devastadora. Você causa dano no inimigo. Os inimigos podem tentar um salva-vel com um DC igual ao seu valor de DC da classe ou DC do feitiço, o que for maior. Se você estiver próximo a pelo menos 1 aliado, este ataque causa . Se você estiver próximo a pelo menos 2 aliados, este ataque causa</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>emotion</trait>
+    <trait>magical</trait>
+  </traits>
+</item>

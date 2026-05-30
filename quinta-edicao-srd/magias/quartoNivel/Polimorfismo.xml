@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="polymorph" source="Player's Handbook">
+  <name>Polimorfismo</name>
+  <summary>Um feitiço que transforma uma criatura em outro animal.</summary>
+  
+  <metadata>
+    <level>4</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a caterpillar cocoon)</component>
+    </components>
+    <duration>Concentration, up to 1 hour</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Druid</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Esta magia transforma uma criatura que você possa ver dentro do alcance em uma besta que você tenha visto antes. A criatura permanece transformada pela duração, ou até que seja reduzida a 0 pontos de vida ou morrer.</description>
+
+  <notes>
+    <note>Requer concentração</note>
+    <note>Transforma em animais conhecidos</note>
+    <note>Pode ser ofensivo ou defensivo</note>
+  </notes>
+</spell>

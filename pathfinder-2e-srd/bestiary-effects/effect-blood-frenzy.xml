@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-blood-frenzy" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Loucura de Sangue</name>
+  <name-en>Effect: Blood Frenzy</name-en>
+  <descricao>
+    <p>O criatura ganha pontos de vida temporários e outros efeitos com base na criatura específica.</p>
+  </descricao>
+</item>

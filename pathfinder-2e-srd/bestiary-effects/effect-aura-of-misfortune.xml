@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-aura-of-misfortune" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura de Desgraça</name>
+  <name-en>Effect: Aura of Misfortune</name-en>
+  <descricao>
+    <p>Criações vivas devem rolar duas vezes em todos os lances de dado d20 e usar o resultado menor.</p>
+  </descricao>
+</item>

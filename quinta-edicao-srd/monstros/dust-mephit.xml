@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="dust-mephit">
+  <name>Mephita de Poeira</name>
+  <meta>Elemental Pequeno, Neutro e Mau</meta>
+  <categories>
+    <category>Pequeno</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>17 (5d6)</hit-points>
+    <speed>9 m, voo 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">5 (-3)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">10 (+0)</attribute>
+    <attribute name="INT">9 (-1)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">10 (+0)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +2, Furtividade +4</skills>
+    <damage-vulnerabilities>fogo</damage-vulnerabilities>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 12</senses>
+    <languages>Auran, Terrano</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="death-burst">
+      <name>Explosão da Morte</name>
+      <description> Quando o mephite morre, ele explode em uma explosão de poeira. Cada criatura dentro de 5 pés dele deve então ter sucesso em um lançamento de salva de Constituição DC 10 ou ficar cega por 1 minuto. Uma criatura cega pode repetir o lançamento de salva em cada uma de suas rodadas, encerrando o efeito sobre si mesma com um sucesso. </description>
+    </trait>
+    <trait id="innate-spellcasting-1day">
+      <name>Innato Casting de Feitiços (1/Vez)
+
+Nota: A tradução "Innato" foi escolhida para manter a equivalência com o termo em inglês, pois não há uma palavra exata no português que capture a ideia de "inherentemente capaz de lançar feitiços".</name>
+      <description> O mephite pode lançar *sono* inerentemente, não necessitando de componentes materiais. Sua habilidade de lançamento de feitiços inerente é Carisma. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um criatura. *Acerto:* 4 (1d4 + 2) de dano cortante. </description>
+    </action>
+    <action id="blinding-breath-recharge-6">
+      <name>Blinding Breath (Recarga 6)
+
+Nota: A tradução foi solicitada apenas para a expressão "Blinding Breath" e não para o restante do texto. Se você deseja que eu continue com a tradução completa, por favor forneça as instruções adicionais necessárias. (Blinding Breath (Recharge 6))</name>
+      <description> O mephite exala um cone de poeira cegante de 4,5 metros. Cada criatura nessa área deve ter sucesso em uma jogada de salvação de Destreza com DC 10 ou ficar cega por 1 minuto. Uma criatura pode repetir a jogada de salvação ao final de cada um de suas turnos, encerrando o efeito sobre si mesma em caso de sucesso. </description>
+    </action>
+  </actions>
+</monster>

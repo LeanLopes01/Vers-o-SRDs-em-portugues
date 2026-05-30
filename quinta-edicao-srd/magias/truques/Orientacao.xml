@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="guidance" source="Player's Handbook">
+  <name>Orientação</name>
+  <summary>Um truque que ajuda um aliado a ter sucesso em um teste.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Divination</school>
+    <casting-time>1 action</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Clerist</class>
+      <class>Druid</class>
+    </classes>
+  </metadata>
+
+  <description>Uma criatura que você toca no próximo minuto terá pode lançar um d4 à um teste de habilidade que ela fizer dentro do prazo. O truque termina quando a criatura terminar seu próximo turno.</description>
+
+  <notes>
+    <note>Requer concentração</note>
+    <note>Uma criatura só pode ter o benefício de uma orientação ao mesmo tempo</note>
+  </notes>
+</spell>

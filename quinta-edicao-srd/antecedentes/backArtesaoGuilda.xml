@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<background id="guild-artisan" source="Player's Handbook">
+  <name>Artesão da Guilda</name>
+  <summary>Você passou os últimos anos aprimorando suas habilidades como artesão registrado em uma guilda. Você sabe como fazer coisas de qualidade e tiene uma rede de contatos comerciais.</summary>
+
+  <metadata>
+    <skill-proficiencies>
+      <skill>Insight</skill>
+      <skill>Persuasion</skill>
+    </skill-proficiencies>
+    <tool-proficiencies>
+      <tool>One type of artisan's tools</tool>
+    </tool-proficiencies>
+    <languages>
+      <language>One of your choice</language>
+    </languages>
+    <starting-wealth>15 gp</starting-wealth>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <equipment>
+    <fixed>
+      <item>Ferramentas de ofício de sua guilda</item>
+      <item>Uma boina de mestre artesão</item>
+      <item>Um uniforme de guilda</item>
+      <item>Uma muda de roupas comuns</item>
+      <item id="Ouro">15</item>
+    </fixed>
+  </equipment>
+
+  <feature id="guild-membership">
+    <name>Membro da Guilda</name>
+    <description>
+      Como membro estabelecido de uma guilda, você está bem conectado nela. Você pode entrar em contato com outros membros para obter suporte profissional. Você tem acesso às facilidades da guilda e pode obter comissões de trabalho. A guilda pode oferecer proteção legal em troca de respeitar seus códigos.
+    </description>
+  </feature>
+
+  <personality>
+    <traits>
+      <option>Sou honesto em meu trabalho e entrego qualidade sempre.</option>
+      <option>Odeio desperdício e desperdiçadores.</option>
+      <option>Gosto de trabalho manual e sou bom em consertar coisas.</option>
+      <option>Respeito a tradição e as práticas antigas de meu ofício.</option>
+      <option>Sou amigável com outros artesãos e compartilho conhecimentos.</option>
+      <option>Tenho um senso exagerado de etiqueta e protocolo da guilda.</option>
+    </traits>
+
+    <ideals>
+      <option>Mestria. Desejo melhorar constantemente minhas habilidades. (Qualquer)</option>
+      <option>Comunidade. Apoio os outros artesãos de minha guilda sempre. (Leal)</option>
+      <option>Honestidade. Entrego sempre exatamente o que prometo. (Leal)</option>
+      <option>Inovação. Busco desenvolver novas técnicas em meu ofício. (Caótico)</option>
+      <option>Riqueza. Desejo ganhar o máximo possível com deu talento. (Qualquer)</option>
+      <option>Poder. A guilda deve ser o poder de controle na cidade. (Leal)</option>
+    </ideals>
+
+    <bonds>
+      <option>A guilda é minha família; a protegerei acima de tudo.</option>
+      <option>Um mestre artesão me treinou; devo honrar seu legado.</option>
+      <option>Possuo um projeto especial que é minha obra-prima.</option>
+      <option>Um rival da guilda me desafia; preciso provar minha superioridade.</option>
+      <option>Cometi um erro profissional que danificou minha reputação.</option>
+      <option>Um cliente importante confiou em mim um projeto crucial.</option>
+    </bonds>
+
+    <flaws>
+      <option>Sou muito crítico com o trabalho dos outros artesãos.</option>
+      <option>Não consigo trabalhar bem em equipe; prefiro trabalhar sozinho.</option>
+      <option>Sobreestimento meu talento e subestimo a habilidade de outros.</option>
+      <option>Sou leal demais à guilda, mesmo quando ela está errada.</option>
+      <option>Sou incapaz de aceitar inovação se conflita com tradição.</option>
+      <option>Tenho um vício que afeta meu trabalho: bebida, jogos, etc.</option>
+    </flaws>
+  </personality>
+
+  <notes>
+    O artesão da guilda é um profissional estabelecido com rede comercial e responsabilidades com a guilda. Suas lealdades podem criar conflitos interessantes.
+  </notes>
+</background>

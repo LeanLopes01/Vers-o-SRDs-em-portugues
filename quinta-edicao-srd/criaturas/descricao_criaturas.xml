@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<document id="descricao-criaturas">
+  <title><![CDATA[ <color=#890502><size=24>Criaturas Diversas</size></color> ]]></title>
+  
+  <section id="introducao">
+    <description>
+      <![CDATA[
+        Este apêndice contém estatísticas para vários animais, insetos gigantes e outras pragas. Os blocos de estatísticas (stat blocks) destas criaturas geralmente são mais simples que os de monstros maiores e estão organizados alfabeticamente.
+      ]]>
+    </description>
+  </section>
+</document>

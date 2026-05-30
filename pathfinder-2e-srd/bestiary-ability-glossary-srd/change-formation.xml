@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="change-formation" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Formação mudada</name>
+  <name-en>Change Formation</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>move</trait>
+  </traits>
+</item>

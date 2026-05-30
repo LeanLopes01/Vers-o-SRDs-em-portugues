@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="broom-of-flying" source="Livro do Jogador">
+  <name>Vassoura Voadora</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Esta vassoura de madeira, que pesa 3 quilos, funciona como uma vassoura comum até que você monte nela e diga sua palavra de comando. Em seguida, ele paira abaixo de você e pode ser montado no ar. Tem uma velocidade de vôo de 50 pés. Ele pode carregar até 400 libras, mas sua velocidade de vôo chega a 30 pés enquanto carrega mais de 200 libras. A vassoura para de pairar quando você pousa.
+Você pode enviar a vassoura para viajar sozinha para um destino a até 1,6 km de você se falar a palavra de comando, nomear o local e estiver familiarizado com esse local. A vassoura volta para você quando você fala outra palavra de comando, desde que a vassoura ainda esteja a 1,6 km de você.</description>
+</item>

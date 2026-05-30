@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="tengu" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Tengu</name>
+  <name-en>Tengu</name-en>
+  <summary>Os Tengu são sobreviventes e conversadores, igualmente à vontade vivendo no meio do mato e encontrando um nicho nas densas cidades. Eles acumulam conhecimentos, ferramentas e companheiros, adicionando-os ao seu acervo enquanto viajam.</summary>
+  <metadata>
+    <hp>6</hp>
+    <speed unit="pes">25</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>tengu</language>
+    </languages>
+    <additional-languages count="0">
+      <language>dwarven</language>
+      <language>elven</language>
+      <language>fey</language>
+      <language>gnomish</language>
+      <language>goblin</language>
+      <language>halfling</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>tengu</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os Tengu são sobreviventes e conversadores, igualmente à vontade vivendo no meio do mato e encontrando um nicho nas densas cidades. Eles acumulam conhecimentos, ferramentas e companheiros, adicionando-os ao seu acervo enquanto viajam.</p>
+  </descricao>
+  <features>
+    <feature level="0" uuid="Sharp Beak">
+      <name>Bico Afiado</name>
+      <name-en>Sharp Beak</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Player Core 2</publication>
+</ancestry>

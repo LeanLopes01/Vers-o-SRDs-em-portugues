@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<companion id="snake" source="Player's Handbook" type="animal">
+  <name>Cobra</name>
+  <category>Familiar Companion</category>
+  <summary>Uma cobra astuta e venenosa, oferecendo furtividade e ataque surpresa.</summary>
+
+  <description>
+    Uma cobra grande e treinada, escolhida frequentemente por bruxos e magos por sua natureza letal e capacidade de furtividade.
+  </description>
+
+  <attributes>
+    <size>Small</size>
+    <type>Beast</type>
+    <armor-class>11</armor-class>
+    <hit-points>2</hit-points>
+    <speed unit="ft">30</speed>
+    <swim-speed unit="ft">30</swim-speed>
+  </attributes>
+
+  <ability-scores>
+    <str>4</str>
+    <dex>12</dex>
+    <con>11</con>
+    <int>1</int>
+    <wis>10</wis>
+    <cha>3</cha>
+  </ability-scores>
+
+  <special-traits>
+    <trait id="blindsight">
+      <name>Visão de Calor</name>
+      <description>A cobra pode detectar calor até 30 pés quando não consegue ver claramente.</description>
+    </trait>
+  </special-traits>
+
+  <actions>
+    <action id="bite">
+      <name>Mordida Venenosa</name>
+      <attack-bonus>+3</attack-bonus>
+      <damage>1d4+1</damage>
+      <damage-type>Perfurante</damage-type>
+      <special>O alvo faz uma salvaguarda de CON contra veneno (DC 10), sofrendo 1d4 dano de veneno em um fracasso.</special>
+    </action>
+  </actions>
+
+  <uses>
+    <use>Bruxo - Familiar</use>
+    <use>Mago - Familiar Especial</use>
+    <use>Combate - Veneno</use>
+  </uses>
+
+  <notes>
+    Cobras são companheiros letais e furtivos, oferecendo ataques venenosos. Sua pequenez as torna adequadas para infiltração.
+  </notes>
+</companion>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-blood-wake" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Sangrenta Alvorada</name>
+  <name-en>Effect: Blood Wake</name-en>
+  <descricao>
+    <p>O criatura recebe uma penalidade de status de –4 em verificações de Atletismo para Nadar.</p>
+  </descricao>
+</item>

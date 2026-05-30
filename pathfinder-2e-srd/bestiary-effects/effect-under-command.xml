@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-under-command" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Sob Comando</name>
+  <name-en>Effect: Under Command</name-en>
+  <descricao>
+    <p>Você está sob o comando de um capitão da guarda.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-noxious-smog" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Neblina Tóxica</name>
+  <name-en>Effect: Noxious Smog</name-en>
+  <descricao>
+    <p>Criaturas dentro da aura estão ocultas.</p>
+  </descricao>
+</item>

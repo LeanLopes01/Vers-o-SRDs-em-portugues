@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-droning-wings" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Asas Zumbindo</name>
+  <name-en>Effect: Droning Wings</name-en>
+  <descricao>
+    <p>O Colossos ganha imunidade a danos sonoros.</p>
+  </descricao>
+</item>

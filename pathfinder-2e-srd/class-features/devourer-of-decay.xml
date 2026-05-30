@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="devourer-of-decay" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Devourer of Decay</name>
+  <name-en>Devourer of Decay</name-en>
+  <descricao>
+    <p>Your patron appeared at the end or near the end of a life, flickering in feverish visions or glinting mysteriously in the eyes of waiting scavengers. Although horrifying to many, decay creates the resources needed for new life. This fate awaits you and possibly even your patron, whether they're a towering arboreal, a subterranean fungus creature, or one of the psychopomps that shepherds the entire process along.</p>
+    <p>Spell List primal</p>
+    <p>Patron Skill Nature</p>
+    <p>Lesson of the Hungry Scavenger Your patron teaches ways to convert death into new life. You gain the  hex cantrip, and your familiar learns .</p>
+    <p>Familiar of Parasitic Might Your familiar appears gaunt and malnourished or otherwise on the brink of death, even though it's quite healthy. When you Cast or Sustain a hex, your familiar can draw on the waning strength of another to sustain itself. One creature within 15 feet of your familiar with less than half of its maximum Hit Points becomes Sickened 1 unless it succeeds at a Fortitude saving throw against your spell DC.</p>
+  </descricao>
+  <traits>
+    <trait>witch</trait>
+  </traits>
+</item>

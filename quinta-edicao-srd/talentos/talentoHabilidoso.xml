@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="skilled" source="Player's Handbook">
+  <name>Habilidoso</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você aprendeu um conjunto diverso de habilidades.</summary>
+  <metadata>
+    <category>Origin</category>
+    <level-requirement>1</level-requirement>
+    <affected-attributes />
+    <affected-skills />
+    <modifiers>
+      <modifier type="proficiency" target="any_skill_or_tool" value="3"/>
+    </modifiers>
+  </metadata>
+  <description>
+    Você ganha proficiência em qualquer combinação de três perícias ou ferramentas à sua escolha.
+    Repetível: Você pode pegar este talento mais de uma vez.
+  </description>
+  <benefits>
+    <benefit type="misc">Proficiência em três perícias ou ferramentas</benefit>
+  </benefits>
+</feat>

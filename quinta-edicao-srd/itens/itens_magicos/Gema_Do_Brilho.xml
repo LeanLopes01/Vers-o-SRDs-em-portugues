@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="gem-of-brightness" source="Livro do Jogador">
+  <name>Gema do Brilho</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Este prisma tem 50 cargas. Enquanto estiver seguro, você pode usar uma ação para falar uma das três palavras de comando para causar um dos seguintes efeitos:
+A primeira palavra de comando faz com que a gema emita luz brilhante em um raio de 9 metros e penumbra por mais 9 metros adicionais. Este efeito não gasta carga. Ela dura até você usar uma ação bônus para repetir a palavra de comando ou até você usar outra função da gema.
+A segunda palavra de comando gasta 1 carga e faz com que a gema dispare um feixe de luz brilhante em uma criatura que você possa ver a até 18 metros de você. A criatura deve ser bem sucedida em um teste de resistência de Constituição CD 15 ou ficará cega por 1 minuto. A criatura pode repetir o teste de resistência no final de cada um de seus turnos, encerrando o efeito sobre si mesma e obtendo sucesso.
+A terceira palavra de comando gasta 5 cargas e faz com que a gema brilhe com uma luz ofuscante em um cone de 9 metros originado dela. Cada criatura no cone deve fazer um teste de resistência como se tivesse sido atingida pelo raio criado com a segunda palavra de comando.
+Quando todas as cargas da gema forem gastas, a gema se tornará uma joia não-mágica valendo 50 PO.</description>
+</item>

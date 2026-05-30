@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="exhale-poison" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Espirrar Veneno</name>
+  <name-en>Exhale Poison</name-en>
+  <descricao>
+    <p>Frequência: uma vez por hora 
+Requisitos:
+Você estava dentro da área de um veneno inalado nos últimos 1 minuto;
+Expulsem o veneno que anteriormente cercava você em um .</p>
+  </descricao>
+</item>

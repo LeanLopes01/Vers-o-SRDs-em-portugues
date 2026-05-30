@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<companion id="cat" source="Player's Handbook" type="animal">
+  <name>Gato</name>
+  <category>Familiar Companion</category>
+  <summary>Um gato astuto e independente, ideal como familiar para magos.</summary>
+
+  <description>
+    Um gato ágil e inteligente, frequentemente escolhido como familiar por magos e bruxos por suas capacidades de furtividade e natureza independente.
+  </description>
+
+  <attributes>
+    <size>Small</size>
+    <type>Beast</type>
+    <armor-class>12</armor-class>
+    <hit-points>1</hit-points>
+    <speed unit="ft">40</speed>
+  </attributes>
+
+  <ability-scores>
+    <str>3</str>
+    <dex>14</dex>
+    <con>10</con>
+    <int>3</int>
+    <wis>12</wis>
+    <cha>7</cha>
+  </ability-scores>
+
+  <skills>
+    <skill name="Furtividade">+4</skill>
+    <skill name="Percepção">+3</skill>
+  </skills>
+
+  <special-traits>
+    <trait id="keen-smell">
+      <name>Olfato Aguçado</name>
+      <description>O gato tem vantagem em testes de Percepção que dependem de olfato.</description>
+    </trait>
+    <trait id="darkvision">
+      <name>Visão Noturna</name>
+      <description>O gato tem visão noturna até 60 pés.</description>
+    </trait>
+  </special-traits>
+
+  <actions>
+    <action id="claws">
+      <name>Garras</name>
+      <attack-bonus>+4</attack-bonus>
+      <damage>1d4+2</damage>
+      <damage-type>Cortante</damage-type>
+    </action>
+  </actions>
+
+  <uses>
+    <use>Mago - Familiar</use>
+    <use>Bruxo - Familiar</use>
+    <use>Feiticeiro - Companheiro</use>
+  </uses>
+
+  <notes>
+    Gatos são companheiros independentes e furtivos, excelentes para exploração discreta. Sua natureza independente os torna menos confiáveis em combate direto.
+  </notes>
+</companion>

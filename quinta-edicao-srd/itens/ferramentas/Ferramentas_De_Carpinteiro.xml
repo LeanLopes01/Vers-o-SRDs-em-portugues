@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="carpenters-tools" source="Livro do Jogador">
+  <name>Ferramentas de carpinteiro</name>
+  <summary>Essas ferramentas especiais incluem os itens necessários para exercer um ofício ou comércio. A tabela mostra exemplos dos tipos mais comuns de ferramentas, cada um dos itens fornecidos relacionados a um único ofício. Uma proficiência com um conjunto de ferramentas de artesanato permite que você adicione seus bônus de proficiência a quaisquer testes de habilidade que você faça usando as ferramentas de seu ofício. Cada tipo de ferramenta artesanal requer uma proficiência separada.</summary>
+  <metadata>
+    <category>Ferramenta</category>
+    <weight>6</weight>
+    <cost>8 gp</cost>
+  </metadata>
+  <description>Essas ferramentas especiais incluem os itens necessários para exercer um ofício ou comércio. A tabela mostra exemplos dos tipos mais comuns de ferramentas, cada um dos itens fornecidos relacionados a um único ofício. Uma proficiência com um conjunto de ferramentas de artesanato permite que você adicione seus bônus de proficiência a quaisquer testes de habilidade que você faça usando as ferramentas de seu ofício. Cada tipo de ferramenta artesanal requer uma proficiência separada.</description>
+</item>

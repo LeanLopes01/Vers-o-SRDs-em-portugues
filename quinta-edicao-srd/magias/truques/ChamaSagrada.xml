@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="sacred-flame" source="Player's Handbook">
+  <name>Chama Sagrada</name>
+  <summary>Um truque que inflige dano radiante em um alvo.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Cleric</class>
+    </classes>
+  </metadata>
+
+  <description>Um alvo que você consegue ver no alcance deve fazer um teste de Destreza. O alvo recebe 1d8 de dano radiante em uma falha ou nenhum em um sucesso.</description>
+
+  <notes>
+    <note>O dano aumenta para 2d8 no 5º nível, 3d8 no 11º e 4d8 no 17º</note>
+    <note>Não pode ser blindado por couro ou armadura maior</note>
+  </notes>
+</spell>

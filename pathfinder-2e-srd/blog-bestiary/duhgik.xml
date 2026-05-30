@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="duhgik" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Duhgik</name>
+  <name-en>Duhgik</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>good</trait>
+    <trait>humanoid</trait>
+    <trait>kobold</trait>
+  </traits>
+</item>

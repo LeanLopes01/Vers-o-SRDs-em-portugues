@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-lantern-of-hope-gestalt" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Lâmpada da Esperança (Gestalt)</name>
+  <name-en>Effect: Lantern of Hope (Gestalt)</name-en>
+  <descricao>
+    <p>A criatura ganha um bônus de status de +3 em rolos de dano e em tentativas de salvação contra.</p>
+  </descricao>
+</item>

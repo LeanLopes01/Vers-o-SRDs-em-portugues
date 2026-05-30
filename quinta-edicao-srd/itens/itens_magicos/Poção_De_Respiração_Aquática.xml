@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-water-breathing" source="Livro do Jogador">
+  <name>Poção de respiração aquática</name>
+  <summary>Poção, incomum</summary>
+  <metadata>
+    <category>Potion (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Poção, incomum
+Você pode respirar debaixo d’água por 1 hora depois de beber esta poção. Seu fluido verde turvo tem cheiro de mar e tem uma bolha semelhante a uma água-viva flutuando nele.</description>
+</item>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="flame-tongue" source="Livro do Jogador">
+  <name>Língua Flamejante</name>
+  <summary>Arma (qualquer espada), rara (requer sintonização)</summary>
+  <metadata>
+    <category>Weapon (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Arma (qualquer espada), rara (requer sintonização)
+Você pode usar uma ação bônus para falar a palavra de comando desta espada mágica, fazendo com que chamas irrompam da lâmina. Essas chamas emitem luz brilhante em um raio de 12 metros e luz fraca por mais 12 metros. Enquanto a espada estiver em chamas, ela causa 2d6 de dano de fogo extra a qualquer alvo que atingir. As chamas duram até você usar uma ação bônus para falar a palavra de comando novamente ou até você largar ou embainhar a espada.</description>
+</item>

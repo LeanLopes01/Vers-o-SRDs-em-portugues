@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="deduce-traditions" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Traduzindo para português do Brasil:
+Deduzir tradições</name>
+  <name-en>Deduce Traditions</name-en>
+  <descricao>
+    <p>Interpretando a personalidade de um regente, recorrendo às tradições conhecidas dos anões e fazendo conjecturas informadas, você supõe quais habilidades são mais valorizadas pelo clã do regente anão - e assim infere quais tipos de habilidades seriam mais prováveis de agradar ao regente. Deduce Traditions requer um check bem-sucedido ou um check bem-sucedido para obter resultados precisos.</p>
+    <p>Sucesso Crítico Você aprende uma das habilidades favoritas do clã e descobre qual é o valor da Ceticismo desse regente.</p>
+    <p>Sucesso Você aprende uma das habilidades favoritas do clã.</p>
+    <p>Fracasso Você não aprende nenhuma das habilidades favoritas do clã.</p>
+    <p>Falha Crítica Você aprende uma habilidade favorita incorreta.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>linguistic</trait>
+    <trait>secret</trait>
+  </traits>
+</item>

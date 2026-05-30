@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-jury-rig" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Arranjo de Emergência</name>
+  <name-en>Effect: Jury-Rig</name-en>
+  <descricao>
+    <p>O alvo ganha 10 pontos de dano temporários.</p>
+  </descricao>
+</item>

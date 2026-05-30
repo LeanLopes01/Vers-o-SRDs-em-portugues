@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-evasion" source="Livro do Jogador">
+  <name>Anel de Evasão</name>
+  <summary>Anel, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Anel, raro (requer sintonização)
+Este anel tem 3 cargas e recupera 1d3 cargas gastas diariamente ao amanhecer. Quando você falha em um teste de resistência de Destreza enquanto o usa, você pode usar sua reação para gastar 1 de suas cargas para ter sucesso naquele teste de resistência.</description>
+</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="seek-the-animals" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Busque os Animais</name>
+  <name-en>Seek the Animals</name-en>
+  <descricao>
+    <p>Ajuda os caçadores elveiros em busca de sinais de animais. Tente um teste ou . Sucesso Crítico Você faz uma descoberta impressionante e potencialmente perigosa, como um grande grupo de javalis do rio vermelho particularmente saudáveis (e por isso carrancudos) ou um veludo-de-agua com chifres afiados. Você também encontra sinais de animais que são mais fáceis de caçar do que sua descoberta impressionante e deliciosa. Sucesso Você descobre sinais de animais seguros para caçar. Falha Seus esforços espantaram os melhores cachorros, e a tropa de caça precisa se concentrar em tartarugas de rio e morcegos. Sucesso Crítico Seus esforços espantaram muito animais, deixando a tropa de caça com uma quantidade escassa de presas para pegar. A tropa perde 2 IP.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+  </traits>
+</item>

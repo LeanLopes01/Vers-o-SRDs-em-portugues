@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-the-ram" source="Livro do Jogador">
+  <name>Anel do Carneiro</name>
+  <summary>Anel, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Anel (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Anel, raro (requer sintonização)
+Este anel tem 3 cargas e recupera 1d3 cargas gastas diariamente ao amanhecer. Enquanto estiver usando o anel, você pode usar uma ação para gastar de 1 a 3 de suas cargas para atacar uma criatura que você possa ver a até 18 metros de você. O anel produz uma cabeça de carneiro espectral e faz seu jogo de ataque com um bônus de +7. Se acertar, para cada carga que você gasta, o alvo sofre 2d10 de dano de força e é empurrado 1,5 metro para longe de você.
+Alternativamente, você pode gastar 1 a 3 das cargas do anel como uma ação para tentar quebrar um objeto que você possa ver a até 18 metros de você e que não esteja sendo usado ou carregado. O anel faz um teste de Força com um bônus de +5 para cada carga gasta.</description>
+</item>

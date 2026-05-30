@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-infectious-aura" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Radiação Contagiosa</name>
+  <name-en>Effect: Infectious Aura</name-en>
+  <descricao>
+    <p>Você leva uma penalidade de status de -2 nos salvamentos contra doenças.</p>
+  </descricao>
+</item>

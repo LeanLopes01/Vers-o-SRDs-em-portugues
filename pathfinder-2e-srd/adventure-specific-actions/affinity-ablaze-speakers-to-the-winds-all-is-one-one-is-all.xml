@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="affinity-ablaze-speakers-to-the-winds-all-is-one-one-is-all" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>(Padronização em Fogo) Oradores ao Vento: Tudo é Um, Um é Todo</name>
+  <name-en>(Affinity Ablaze) Speakers to the Winds: All is One, One is All</name-en>
+  <descricao>
+    <p>Frequência: uma vez por dia Há poucas ligações como aquelas entre lutadores que compartilharam golpes em um arena, e ao fazê-lo, vieram a entender um ao outro. Você se concentra na sua conexão emocional com uma das outras equipes do torneio, e seu poder ressoa por ela até você, como uma corda setada aceso. Você usa o seguinte talento, que você deve ter ganhado acesso através da equipe original. Emprestando a magia dos Magaambya, você usa um feitiço lendário do Velho Mago Jatembe ele mesmo. Você lança como um feitiço arcano ou primal inerente de 9ª rango.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>emotion</trait>
+    <trait>magical</trait>
+  </traits>
+</item>

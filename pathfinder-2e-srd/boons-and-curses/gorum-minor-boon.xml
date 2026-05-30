@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="gorum-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção de Gorum - Favor menor.</name>
+  <name-en>Gorum - Minor Boon</name-en>
+  <descricao>
+    <p>O Gorum lhe concede uma arma sempre que você precisar dela. Você pode usar uma ação de Interagir para desenhar uma arma de ferro não mágica de nível 0, mesmo que você não tenha armas consigo. Uma tal arma dura apenas enquanto você continuar usando-a para atacar e ela não pode ser vendida, doada, derretida em ferro de escória ou o que mais for igual.</p>
+  </descricao>
+</item>

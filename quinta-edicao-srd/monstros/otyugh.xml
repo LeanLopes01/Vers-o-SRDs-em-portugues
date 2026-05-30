@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="otyugh">
+  <name>Otyugh</name>
+  <meta>Aberração Grande, Neutro</meta>
+  <categories>
+    <category>Aberração</category>
+    <category>Grande</category>
+    <category>Neutro</category>
+  </categories>
+  <stats>
+    <armor-class>14 (armadura natural)</armor-class>
+    <hit-points>114 (12d10 + 48)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">11 (+0)</attribute>
+    <attribute name="CON">19 (+4)</attribute>
+    <attribute name="INT">6 (-2)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Con +7</saving-throws>
+    <senses>visão no escuro 36 m, Percepção Passiva 11</senses>
+    <languages>Otyugh</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="limited-telepathy">
+      <name>Telepatia Limitada</name>
+      <description> O tóuge pode transmitir magicamente mensagens e imagens simples para qualquer criatura dentro de 36 metros dele que possa entender uma língua. Esta forma de telepatia não permite que a criatura receptora responda telepaticamente. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O tóuge faz três ataques: um com sua mordida e dois com suas tenazes. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +6 para atingir, alcance 1,5 m, um alvo. *Acerto:* 12 (2d8 + 3) de dano perfurante. Se o alvo for uma criatura, ela deve ter sucesso em um lançamento de salva de Constituição com DC 15 contra doença ou ficar envenenada até que a doença seja curada. A cada 24 horas que passam, o alvo deve repetir o lançamento de salva, reduzindo seu máximo de pontos de vida em 5 (1d10) em um fracasso. A doença é curada em um sucesso. O alvo morre se a doença reduz seu máximo de pontos de vida a 0. Essa redução no máximo de pontos de vida do alvo dura até que a doença seja curada. </description>
+    </action>
+    <action id="tentacle">
+      <name>Tentáculo</name>
+      <description> Ataque Corpo a Corpo com Arma:* +6 para atingir, alcance 3 m, um alvo. *Acerto:* 7 (1d8 + 3) de dano de concussão mais 4 (1d8) de dano perfurante. Se o alvo for Médio ou menor, é agarrado (DC de escape 13) e restringido até que a agarrada acabe. O otyugh tem duas tenazes, cada uma das quais pode agarrar um alvo. </description>
+    </action>
+    <action id="tentacle-slam">
+      <name>Ataque de Tentáculo</name>
+      <description> O tóuge destrói criaturas agarradas por ele umas nas outras ou em uma superfície sólida. Cada criatura deve fazer um salto de Constituição DC 14 para não sofrer dano, ou leva 10 (2d6 + 3) de dano de concussão e fica atordoado até o final da próxima vez que o tóuge agir. Em caso de sucesso no salto, a vítima leva metade do dano de concussão e não fica atordoada. </description>
+    </action>
+  </actions>
+</monster>

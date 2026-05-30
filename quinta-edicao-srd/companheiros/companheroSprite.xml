@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<companion id="sprite" source="Player's Handbook" type="animal">
+  <name>Sprite</name>
+  <category>Magical Familiar</category>
+  <summary>Uma criatura feérica pequena e alada, escolhida como familiar por magos.</summary>
+
+  <description>
+    Uma criatura feérica pequena e alada, frequentemente escolhida por magos que praticam magia feérica ou que têm conexão com o plano feérico.
+  </description>
+
+  <attributes>
+    <size>Tiny</size>
+    <type>Fey</type>
+    <armor-class>15</armor-class>
+    <hit-points>2</hit-points>
+    <speed unit="ft">10</speed>
+    <fly-speed unit="ft">40</fly-speed>
+  </attributes>
+
+  <ability-scores>
+    <str>3</str>
+    <dex>16</dex>
+    <con>10</con>
+    <int>14</int>
+    <wis>11</wis>
+    <cha>11</cha>
+  </ability-scores>
+
+  <special-traits>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description>O Sprite tem vantagem em testes de salvaguarda contra feitiços e efeitos mágicos.</description>
+    </trait>
+  </special-traits>
+
+  <actions>
+    <action id="shortsword">
+      <name>Espada Curta Mágica</name>
+      <attack-bonus>+5</attack-bonus>
+      <damage>1d4+3</damage>
+      <damage-type>Perfurante</damage-type>
+    </action>
+    <action id="longbow">
+      <name>Arco Longo</name>
+      <attack-bonus>+5</attack-bonus>
+      <damage>1d4+3</damage>
+      <damage-type>Perfurante</damage-type>
+      <range>150</range>
+    </action>
+  </actions>
+
+  <uses>
+    <use>Mago - Familiar Feérico</use>
+    <use>Bruxo - Familiar</use>
+    <use>Druida - Companheiro</use>
+  </uses>
+
+  <notes>
+    Sprites são companheiros mágicos únicos com resistência à magia e capacidades de combate. Sua natureza feérica oferece conexão ao plano feérico.
+  </notes>
+</companion>

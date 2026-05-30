@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="athamaru" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Athamaru</name>
+  <name-en>Athamaru</name-en>
+  <summary>Os Atamárus são humanóides semelhantes a peixes que formam comunidades subaquáticas apertadas. Em pequenas aldeias, eles se dedicam à agricultura de subsistência de algas do mar, treinam enguias para servir como montarias e criam obras elaboradas de arte em corais. Suas interações com outras ancestrais aquáticas são tensas, pois os Atamárus sofreram tratamento injusto por suas mãos. No entanto, el</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">20</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>FOR</boost>
+      <boost>SAB</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>INT</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>thalassic</language>
+    </languages>
+    <additional-languages count="0">
+      <language>alghollthu</language>
+      <language>azlanti</language>
+      <language>fey</language>
+      <language>tien</language>
+    </additional-languages>
+    <traits>
+      <trait>amphibious</trait>
+      <trait>athamaru</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os Atamárus são humanóides semelhantes a peixes que formam comunidades subaquáticas apertadas. Em pequenas aldeias, eles se dedicam à agricultura de subsistência de algas do mar, treinam enguias para servir como montarias e criam obras elaboradas de arte em corais. Suas interações com outras ancestrais aquáticas são tensas, pois os Atamárus sofreram tratamento injusto por suas mãos. No entanto, eles permanecem curiosos sobre possíveis conexões e quais novas oportunidades podem oferecer.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Howl of the Wild</publication>
+</ancestry>

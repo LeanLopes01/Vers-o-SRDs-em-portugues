@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-create-opening" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Abre Racha</name>
+  <name-en>Effect: Create Opening</name-en>
+  <descricao>
+    <p>Você leva uma penalidade de status de -2 em AC contra o próximo Ataque feito sobre você.</p>
+  </descricao>
+</item>

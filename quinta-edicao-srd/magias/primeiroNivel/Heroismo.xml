@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="heroism" source="Player's Handbook">
+  <name>Heroísmo</name>
+  <summary>Um feitiço de 1º nível que torna uma criatura corajosa.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Paladin</class>
+      <class>Sorcerer</class>
+    </classes>
+  </metadata>
+
+  <description>Uma criatura que você toca torna-se corajosa. Pela duração, a criatura tem vantagem em testes de resistência contra estar assustado. Ela também ganha pontos de vida temporários iguais a seu nível de feiticeiro + seu modificador de habilidade de conjuração no início de cada novo turno.</description>
+
+  <notes>
+    <note>Requer concentração até 1 minuto</note>
+  </notes>
+</spell>

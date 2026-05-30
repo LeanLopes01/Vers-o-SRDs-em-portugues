@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="robe-of-eyes" source="Livro do Jogador">
+  <name>Manto dos Olhos</name>
+  <summary>Item maravilhoso, raro (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro (solicite sintonização)
+Este manto é adornado com padrões semelhantes aos olhos. Enquanto você usa o manto, você obtém os seguintes benefícios:
+O manto permite que você veja em todas as direções e você tenha vantagem em testes de Sabedoria (Percepção) que dependem da visão.
+Você tem visão no escuro até um alcance de 36 metros.
+Você pode ver criaturas e objetos invisíveis, bem como ver o Plano Etéreo, a um alcance de 36 metros.
+Os olhos no manto não podem ser fechados ou desviados. Embora você possa fechar ou desviar seus próprios olhos, nunca considere que você está fazendo isso enquanto usa este manto.
+Um feitiço de luz lançado no manto ou um feitiço de luz do dia lançado a até 1,5 metro do manto faz com que você fique cego por 1 minuto. No final de cada um de seus turnos, você pode fazer um teste de resistência de Constituição (CD 11 para luz ou CD 15 para luz do dia), encerrando a cegueira com sucesso.</description>
+</item>

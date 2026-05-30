@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-transfer-protection" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Proteção de Transferência</name>
+  <name-en>Effect: Transfer Protection</name-en>
+  <descricao>
+    <p>Uma criatura pode usar uma cassiniana querente como capacete. Enquanto ela o fizer, a cassiniana não pode agir, mas ela estende sua vantagem de status +1 em AC e salva contra criaturas malignas ao seu usador. A qualquer momento, a cassiniana pode se soltar do seu usuário como uma ação única.</p>
+  </descricao>
+</item>

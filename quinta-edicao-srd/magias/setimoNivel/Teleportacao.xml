@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="teleport" source="Player's Handbook">
+  <name>Teleportação</name>
+  <summary>Um feitiço que teleporta o conjurador e possíveis aliados a distâncias muito maiores.</summary>
+  
+  <metadata>
+    <level>7</level>
+    <school>Conjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>10 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você e até oito criaturas dispostas que você possa ver dentro do alcance aparecem instantaneamente em um local designado também dentro do alcance. Você e qualquer criatura que você teleportou aparece em um espaço não-ocupado que você possa ver dentro de 10 pés do local designado.</description>
+
+  <notes>
+    <note>Feitiço de 7º nível</note>
+    <note>Teleporta múltiplas criaturas</note>
+    <note>Requer disponibilidade dos alvos</note>
+  </notes>
+</spell>

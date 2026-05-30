@@ -1,0 +1,154 @@
+<?xml version='1.0' encoding='utf-8'?>
+<class id="inventor" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Inventor</name>
+  <name-en>Inventor</name-en>
+  <summary>Qualquer tinkerer pode seguir um diagrama para fazer um dispositivo, mas você inventa o impossível! Cada estranha engrenagem que você imagina é um experimento único empurrando a fronteira da possibilidade, uma máquina misteriosa que parece funcionar apenas para você. Você está sempre na beira do próximo grande avanço e cada trialério é outra oportunidade de testar e afinar. Se você pode sonhar, você pode construir. Inventor</summary>
+
+  <metadata>
+    <hp-por-nivel>8</hp-por-nivel>
+    <key-abilities>
+      <ability>INT</ability>
+    </key-abilities>
+    <saving-throws>
+      <save name='Fortitude' proficiency='especialista' />
+      <save name='Reflexo' proficiency='treinado' />
+      <save name='Vontade' proficiency='especialista' />
+    </saving-throws>
+    <perception proficiency='treinado' />
+    <armor-proficiencies>
+      <armor name='Armadura Pesada' proficiency='sem-treinamento' />
+      <armor name='Armadura Leve' proficiency='treinado' />
+      <armor name='Armadura Média' proficiency='treinado' />
+      <armor name='Sem Armadura' proficiency='treinado' />
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon name='Armas Avançadas' proficiency='sem-treinamento' />
+      <weapon name='Armas Marciais' proficiency='treinado' />
+      <weapon name='Armas Simples' proficiency='treinado' />
+      <weapon name='Desarmado' proficiency='treinado' />
+    </weapon-proficiencies>
+    <trained-skills additional='3' />
+  </metadata>
+
+  <descricao>
+    <p>Qualquer tinkerer pode seguir um diagrama para fazer um dispositivo, mas você inventa o impossível! Cada estranha engrenagem que você imagina é um experimento único empurrando a fronteira da possibilidade, uma máquina misteriosa que parece funcionar apenas para você. Você está sempre na beira do próximo grande avanço e cada trialério é outra oportunidade de testar e afinar. Se você pode sonhar, você pode construir. Inventor</p>
+  </descricao>
+
+  <features>
+    <feature level='1' uuid='Peerless Inventor'>
+      <name>Inventor Perfeito</name>
+      <name-en>Peerless Inventor</name-en>
+    </feature>
+    <feature level='1' uuid='Shield Block'>
+      <name>Bloqueio de Escudo</name>
+      <name-en>Shield Block</name-en>
+    </feature>
+    <feature level='1' uuid='Explode'>
+      <name>Explosão</name>
+      <name-en>Explode</name-en>
+    </feature>
+    <feature level='1' uuid='Overdrive'>
+      <name>Aceleração</name>
+      <name-en>Overdrive</name-en>
+    </feature>
+    <feature level='1' uuid='Innovation'>
+      <name>Inovação</name>
+      <name-en>Innovation</name-en>
+    </feature>
+    <feature level='3' uuid='Reconfigure'>
+      <name>Reorganizar</name>
+      <name-en>Reconfigure</name-en>
+    </feature>
+    <feature level='3' uuid='Expert Overdrive'>
+      <name>Desperte ao Expertise</name>
+      <name-en>Expert Overdrive</name-en>
+    </feature>
+    <feature level='5' uuid='Inventor Weapon Expertise'>
+      <name>Experto em Armas do Inventor</name>
+      <name-en>Inventor Weapon Expertise</name-en>
+    </feature>
+    <feature level='7' uuid='Master Overdrive'>
+      <name>Aceleração Mestra</name>
+      <name-en>Master Overdrive</name-en>
+    </feature>
+    <feature level='7' uuid='Reflex Expertise'>
+      <name>Pertinência</name>
+      <name-en>Reflex Expertise</name-en>
+    </feature>
+    <feature level='7' uuid='Weapon Specialization'>
+      <name>Especialização Arma</name>
+      <name-en>Weapon Specialization</name-en>
+    </feature>
+    <feature level='7' uuid='Breakthrough Innovation'>
+      <name>Inovação Revolucionária</name>
+      <name-en>Breakthrough Innovation</name-en>
+    </feature>
+    <feature level='9' uuid='Offensive Boost'>
+      <name>Aceleramento Ofensivo</name>
+      <name-en>Offensive Boost</name-en>
+    </feature>
+    <feature level='9' uuid='Inventive Expertise'>
+      <name>Excelência Inovadora</name>
+      <name-en>Inventive Expertise</name-en>
+    </feature>
+    <feature level='11' uuid='Medium Armor Expertise (Inventor)'>
+      <name>Especialista em Armadura Média (Inventor)</name>
+      <name-en>Medium Armor Expertise (Inventor)</name-en>
+    </feature>
+    <feature level='11' uuid='Churning Mind'>
+      <name>Mente Turbina</name>
+      <name-en>Churning Mind</name-en>
+    </feature>
+    <feature level='13' uuid='Perception Expertise'>
+      <name>Especialização de Percepção</name>
+      <name-en>Perception Expertise</name-en>
+    </feature>
+    <feature level='13' uuid='Complete Reconfiguration'>
+      <name>Reconfiguração Completa</name>
+      <name-en>Complete Reconfiguration</name-en>
+    </feature>
+    <feature level='13' uuid='Inventor Weapon Mastery'>
+      <name>Mestre de Armas</name>
+      <name-en>Inventor Weapon Mastery</name-en>
+    </feature>
+    <feature level='15' uuid='Greater Weapon Specialization'>
+      <name>Especialização Maior em Armas</name>
+      <name-en>Greater Weapon Specialization (Level 15)</name-en>
+    </feature>
+    <feature level='15' uuid='Revolutionary Innovation'>
+      <name>Inovação Revolucionária</name>
+      <name-en>Revolutionary Innovation</name-en>
+    </feature>
+    <feature level='15' uuid='Legendary Overdrive'>
+      <name>Velocidade Lendária de Ondulação</name>
+      <name-en>Legendary Overdrive</name-en>
+    </feature>
+    <feature level='17' uuid='Anvil's Hardness'>
+      <name>Dureza do Martelo-Fundição</name>
+      <name-en>Anvil's Hardness</name-en>
+    </feature>
+    <feature level='17' uuid='Inventive Mastery'>
+      <name>Mestrado Inovador</name>
+      <name-en>Inventive Mastery</name-en>
+    </feature>
+    <feature level='19' uuid='Medium Armor Mastery'>
+      <name>Mestre de Armaduras Médias</name>
+      <name-en>Medium Armor Mastery</name-en>
+    </feature>
+    <feature level='19' uuid='Infinite Invention'>
+      <name>Invenção Infinita</name>
+      <name-en>Infinite Invention</name-en>
+    </feature>
+  </features>
+
+  <feat-levels>
+    <feat-type type='ancestry' levels='1,5,9,13,17' />
+    <feat-type type='class' levels='1,2,4,6,8,10,12,14,16,18,20' />
+    <feat-type type='general' levels='3,7,11,15,19' />
+    <feat-type type='skill' levels='2,4,6,8,10,12,14,16,18,20' />
+  </feat-levels>
+
+  <skill-increase-levels>3,5,7,9,11,13,15,17,19</skill-increase-levels>
+
+  <publication>Pathfinder Guns & Gears</publication>
+</class>

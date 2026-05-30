@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="shadern-immolator" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Shadern Imolador</name>
+  <name-en>Shadern Immolator</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>chaotic</trait>
+    <trait>evil</trait>
+    <trait>fire</trait>
+    <trait>goblin</trait>
+    <trait>humanoid</trait>
+    <trait>mortic</trait>
+  </traits>
+</item>

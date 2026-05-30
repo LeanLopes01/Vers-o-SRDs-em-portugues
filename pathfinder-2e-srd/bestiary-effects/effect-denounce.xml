@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-denounce" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Acusar</name>
+  <name-en>Effect: Denounce</name-en>
+  <descricao>
+    <p>Até o início da próxima jogada de Lefranek, qualquer Strike que ela ou seus aliados façam contra a criatura causará mais 1d4 dano preciso adicional.</p>
+  </descricao>
+</item>

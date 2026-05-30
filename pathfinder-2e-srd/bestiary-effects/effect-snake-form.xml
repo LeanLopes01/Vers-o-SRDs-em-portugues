@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-snake-form" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Forma de Serpente</name>
+  <name-en>Effect: Snake Form</name-en>
+  <descricao>
+    <p>A cauda do ataque de picada do bunyip ganha alcance 10 e, mas o seu Ataque com a Má Fera perde o dano persistente de sangramento.</p>
+  </descricao>
+</item>

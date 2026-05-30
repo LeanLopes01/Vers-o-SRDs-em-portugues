@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-mind-reading" source="Livro do Jogador">
+  <name>Poção da Leitura da Mente</name>
+  <summary>Poção, rara</summary>
+  <metadata>
+    <category>Poção (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Poção, rara
+Quando você bebe esta poção, você ganha o efeito da magia detectar pensamentos (CD de resistência 13). O líquido denso e roxo da poção tem uma nuvem ovóide rosa flutuando nele.</description>
+</item>

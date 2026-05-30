@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="divine-warden-of-brigh" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Guardião Divino de Brigh</name>
+  <name-en>Divine Warden of Brigh</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>clockwork</trait>
+    <trait>construct</trait>
+    <trait>divine</trait>
+    <trait>mindless</trait>
+  </traits>
+</item>

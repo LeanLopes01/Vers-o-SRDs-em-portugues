@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="flying-snake">
+  <name>Serpente Voadora</name>
+  <meta>Fera Miúda, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Miúdo</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>14</armor-class>
+    <hit-points>5 (2d4)</hit-points>
+    <speed>9 m, voo 18 m, natação 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">4 (-3)</attribute>
+    <attribute name="DEX">18 (+4)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">5 (-3)</attribute>
+  </attributes>
+  <details>
+    <senses>percepção cega 3 m, Percepção Passiva 11</senses>
+    <languages>—</languages>
+    <challenge>1/8 (25 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="flyby">
+      <name>Passeia</name>
+      <description> O cobra não provoca ataques de oportunidade quando ela voa para fora do alcance de um inimigo. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. *Acerto:* 1 de dano perfurante mais 7 (3d4) de dano de veneno. </description>
+    </action>
+  </actions>
+</creature>

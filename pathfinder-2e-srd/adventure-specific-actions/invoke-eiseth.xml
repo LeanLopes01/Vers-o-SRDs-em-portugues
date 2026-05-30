@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="invoke-eiseth" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Invocar Eiseth</name>
+  <name-en>Invoke Eiseth</name-en>
+  <descricao>
+    <p>Frequência: uma vez por rodada Efeito Você tenta desmoralizar o Lorthact invocando seu inimigo. Faça um exame, , ou . Independentemente do resultado, o Lorthact fica temporariamente imune às suas futuras tentativas de Invocar Eiseth durante 10 minutos, embora não as tentativas dos outros. Sucesso Crítico Lorthact se torna Aterrorizado 2 e Lentificado 1. Sucesso Lorthact se torna aterrorizado 2. Falha Lorthact se torna Aterrorizado 1. Falha crítica Seu fracassado intento volta-se em seu contra e, em vez disso, diverte o Lorthact; ele fica temporariamente imune a todas as tentativas de Invocar Eiseth até o fim do seu próximo turno.</p>
+  </descricao>
+  <traits>
+    <trait>auditory</trait>
+    <trait>concentrate</trait>
+    <trait>emotion</trait>
+    <trait>linguistic</trait>
+    <trait>mental</trait>
+  </traits>
+</item>

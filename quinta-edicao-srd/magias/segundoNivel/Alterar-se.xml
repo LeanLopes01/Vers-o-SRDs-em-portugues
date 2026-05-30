@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="alter-self" source="Player's Handbook">
+  <name>Alterar-se</name>
+  <summary>Um feitiço de 2º nível que altera sua aparência.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Concentration, up to 1 hour</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você assume uma forma diferente. Você decide o que você, incluindo características simples, como cicatrizes, marcas nascença, cabelo colorido, etc. Você ganha ou perder aparência física.</description>
+
+  <notes>
+    <note>Requer concentração até 1 hora</note>
+  </notes>
+</spell>

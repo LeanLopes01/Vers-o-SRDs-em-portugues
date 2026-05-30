@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="creative-spark" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Chama da Criatividade</name>
+  <name-en>Creative Spark</name-en>
+  <descricao>
+    <p>Aspecto forja Ativar 2 Comando, Interagir Frequência uma vez por dia Efeito Você bate o relicário contra um pedaço de fósforo e chama um toque para ajudá-lo, que aparece em uma grade vazia ao lado dele. O toque de fogo não age na batalha, mas pode ajudar enquanto você elabora itens. Você ganha uma bonus de +1 em verificações de elaboração envolvendo ferramentaria e trabalhos em metal em geral, aumentando para +2 no 9º nível e +3 no 17º nível. Uma vez por dia, quando você rolou um fracasso crítico em uma verificação de elaboração relacionada a ferreiros, você obtém um fracasso em vez disso. O toque substitui a necessidade de uma forja enquanto trabalha com ferro, mas ainda precisa de outras ferramentas e equipamentos. A fagulha permanece por até 10 minutos ou até você o desfazer. Você pode estender esse tempo adicionando mais 10 minutos se alimentar a fagulha com um peso leve de carvão ou madeira inflamável, ou uma xícara de óleo.</p>
+  </descricao>
+  <traits>
+    <trait>fire</trait>
+  </traits>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-inspiring-aura" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: aura de inspiração</name>
+  <name-en>Effect: Inspiring Aura</name-en>
+  <descricao>
+    <p>Você ganha um bônus de estatuto (+) de 1 em rolos de iniciativa e salvamentos contra efeitos de medo.</p>
+  </descricao>
+</item>

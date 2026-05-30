@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-hellfire" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fogo da Alma Infernal</name>
+  <name-en>Effect: Hellfire</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status +1 ao atingir e causa 1d4 de dano de fogo adicional em um ataque que acerta.</p>
+  </descricao>
+</item>

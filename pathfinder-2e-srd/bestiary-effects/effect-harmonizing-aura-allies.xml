@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-harmonizing-aura-allies" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura de Harmonização (Aliados)</name>
+  <name-en>Effect: Harmonizing Aura (Allies)</name-en>
+  <descricao>
+    <p>O criado ganha um bônus de status de +2 nas jogadas de dano sonoro e um bônus de status de +1 à CA e em todas as economias contra efeitos sonoros e auditivos.</p>
+  </descricao>
+</item>

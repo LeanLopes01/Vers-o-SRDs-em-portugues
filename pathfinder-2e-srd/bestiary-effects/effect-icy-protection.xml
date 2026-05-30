@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-icy-protection" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Proteção Gelada</name>
+  <name-en>Effect: Icy Protection</name-en>
+  <descricao>
+    <p>Você ganha resistência ao frio.</p>
+  </descricao>
+</item>

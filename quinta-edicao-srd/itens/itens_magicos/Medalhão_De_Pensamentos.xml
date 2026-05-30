@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="medallion-of-thoughts" source="Livro do Jogador">
+  <name>Medalhão de Pensamentos</name>
+  <summary>Item maravilhoso, incomum (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (requer sintonização)
+O medalhão tem 3 cargas. Enquanto estiver usando-o, você pode usar uma ação e gastar 1 carga para conjurar a magia detectar pensamentos (CD de resistência 13) a partir dele. O medalhão recupera 1d3 cargas gastas diariamente ao amanhecer.</description>
+</item>

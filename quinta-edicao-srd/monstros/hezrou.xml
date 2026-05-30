@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="hezrou">
+  <name>Hezru</name>
+  <meta>Corruptor (Demon) Grande, Caótico e Mau</meta>
+  <categories>
+    <category>Grande</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>16 (armadura natural)</armor-class>
+    <hit-points>136 (13d10 + 65)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">19 (+4)</attribute>
+    <attribute name="DEX">17 (+3)</attribute>
+    <attribute name="CON">20 (+5)</attribute>
+    <attribute name="INT">5 (-3)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">13 (+1)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>For +7, Con +8, Sab +4</saving-throws>
+    <damage-resistances>frio, fogo, eletricidade; concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão no escuro 36 m, Percepção Passiva 11</senses>
+    <languages>Abissal, telepatia 36 m</languages>
+    <challenge>8 (3.900 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O hezrou tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+    <trait id="stench">
+      <name>Fedorento</name>
+      <description> Qualquer criatura que comece sua vez dentro de 3 metros do hezrou deve ter sucesso em um lançamento de salvação de Constituição DC 14 ou ficar envenenada até o início da próxima vez. Em um lançamento de salvação bem-sucedido, a criatura é imune à pestilência do hezrou por 24 horas. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O hezrou faz três ataques: um com sua mordida e dois com suas garras. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 15 (2d10 + 4) de dano perfurante. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 11 (2d6 + 4) de dano cortante. </description>
+    </action>
+  </actions>
+</monster>

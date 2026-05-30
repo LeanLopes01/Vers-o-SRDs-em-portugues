@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="influence-guild" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Aliança da Influência</name>
+  <name-en>Influence Guild</name-en>
+  <descricao>
+    <p>Dedique um dia a se aproximar de membros de uma determinada guilda, ajudar a organização e convencer os membros da guilda não a apoiarem a Tribo Escarlate. Faça um teste com DC 34 para uma habilidade favorita da organização. Sucesso Crítico Reduza os Pontos de Apoio dessa organização em 3. Sucesso Reduza os Pontos de Apoio dessa organização em 1. Falha Crítica Aumente os Pontos de Apoio dessa organização em 1.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+  </traits>
+</item>

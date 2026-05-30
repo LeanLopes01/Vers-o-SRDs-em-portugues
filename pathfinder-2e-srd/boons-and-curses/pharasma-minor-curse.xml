@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="pharasma-minor-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Afastamento Mínimo de Pharasma</name>
+  <name-en>Pharasma - Minor Curse</name-en>
+  <descricao>
+    <p>Visões horrorosas ou tentadoras de seu julgamento final o distraem da tarefa à mão. Você tem uma penalidade de estatuto em -2 para rolagens de iniciativa.</p>
+  </descricao>
+</item>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="cloak-of-the-bat" source="Livro do Jogador">
+  <name>Manto do Morcego</name>
+  <summary>Item maravilhoso, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro (requer sintonização)
+Enquanto estiver usando esta capa, você tem vantagem em testes de Destreza (Furtividade). Em uma área de penumbra ou escuridão, você pode segurar as bordas da capa com ambas as mãos e usá-la para voar a uma velocidade de 12 metros. Se você não conseguir segurar as bordas da capa enquanto voa dessa maneira, ou se não estiver mais na penumbra ou na escuridão, você perderá essa velocidade de vôo.
+Enquanto estiver usando a capa em uma área com pouca luz ou escuridão, você pode usar sua ação para lançar metamorfose em si mesmo, transformando-se em um morcego. Enquanto estiver na forma de morcego, você mantém seus valores de Inteligência, Sabedoria e Carisma. A capa não poderá ser usada desta forma novamente até o próximo amanhecer.</description>
+</item>

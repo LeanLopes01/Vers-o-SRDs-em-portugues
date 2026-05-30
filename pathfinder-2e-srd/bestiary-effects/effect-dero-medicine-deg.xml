@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-dero-medicine-deg" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Medicina dos Derro (Deg)</name>
+  <name-en>Effect: Dero Medicine (Deg)</name-en>
+  <descricao>
+    <p>Ganhe fraqueza 5 contra cortes afiados.</p>
+  </descricao>
+</item>

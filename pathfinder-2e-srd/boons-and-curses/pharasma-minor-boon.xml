@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="pharasma-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção de Pharasma - Bônus Menor</name>
+  <name-en>Pharasma - Minor Boon</name-en>
+  <descricao>
+    <p>Você vê uma visão profética de seu destino por um momento. Uma vez, você ganha um bônus de status de +2 em uma única verificação; pode aplicar esse bônus após determinar o resultado e ele pode potencialmente mudar a grau de sucesso.</p>
+  </descricao>
+</item>

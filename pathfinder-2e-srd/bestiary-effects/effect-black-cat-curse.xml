@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-black-cat-curse" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Maldição do Gato Preto</name>
+  <name-en>Effect: Black Cat Curse</name-en>
+  <descricao>
+    <p>Quando tentar um ataque ou uma jogada de salvação, você deve rodar o dado duas vezes e usar o resultado menor.</p>
+  </descricao>
+</item>

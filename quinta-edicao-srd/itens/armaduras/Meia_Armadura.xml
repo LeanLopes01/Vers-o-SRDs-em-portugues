@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="half-plate" source="Livro do Jogador">
+  <name>Meia Armadura</name>
+  <summary>Armadura pesada com placas de metal e anéis entrelaçados.</summary>
+  
+  <metadata>
+    <category>armadura</category>
+    <subcategory>Armadura Pesada</subcategory>
+    <weight>40</weight>
+    <cost>750 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <armor>
+    <armor-class>17</armor-class>
+    <armor-class-formula>17</armor-class-formula>
+    <dex-bonus>false</dex-bonus>
+    <strength-requirement>15</strength-requirement>
+    <stealth-disadvantage>true</stealth-disadvantage>
+    <armor-type>Heavy</armor-type>
+  </armor>
+
+  <description>Uma combinação de placas e malha que oferece proteção entre a cota de malha e a armadura de placas.</description>
+</item>

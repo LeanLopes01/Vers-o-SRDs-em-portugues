@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-gruhasthas-inspiration" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Inspiração de Gruhastha</name>
+  <name-en>Effect: Gruhastha's Inspiration</name-en>
+  <descricao>
+    <p>O efeito Gruhastha's Inspiração concedido por aliados dentro de 18 metros concede um bônus status +2 às salvaguardas da Vontade.</p>
+  </descricao>
+</item>

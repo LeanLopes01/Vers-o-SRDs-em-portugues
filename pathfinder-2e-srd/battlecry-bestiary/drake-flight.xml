@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="drake-flight" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Voo do Dragão</name>
+  <name-en>Drake Flight</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>dragon</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

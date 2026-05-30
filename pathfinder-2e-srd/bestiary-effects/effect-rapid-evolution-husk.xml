@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-rapid-evolution-husk" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Evolução Rápida - Casca</name>
+  <name-en>Effect: Rapid Evolution - Husk</name-en>
+  <descricao>
+    <p>A criatura ganha resistência ao dano físico semelhante ao tipo que desencadeou o efeito.</p>
+  </descricao>
+</item>

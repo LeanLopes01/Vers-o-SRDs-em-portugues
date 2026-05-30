@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<background id="acolyte" source="Player's Handbook">
+  <name>Acólito</name>
+  <summary>Você passou sua vida ao serviço de um templo de uma divindade ou panteão. Você trabalha como intermediário entre o mundo material e o reino divino.</summary>
+
+  <metadata>
+    <skill-proficiencies>
+      <skill>Insight</skill>
+      <skill>Religion</skill>
+    </skill-proficiencies>
+    <tool-proficiencies>
+      <tool>Calligrapher's supplies</tool>
+    </tool-proficiencies>
+    <languages>
+      <language>One of your choice</language>
+    </languages>
+    <starting-wealth>15 gp</starting-wealth>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <equipment>
+    <choice text="Uma sagrao sagrada ou símbolo religioso">
+      <option id="Sagrao Sagrada">Uma sagrao sagrada</option>
+      <option id="Símbolo Religioso">Símbolo religioso</option>
+    </choice>
+    <fixed>
+      <item>Uma veste religiosa</item>
+      <item>Um pergaminho contendo um texto sagrado</item>
+      <item>Uma muda de roupas comuns</item>
+      <item id="Ouro">15</item>
+    </fixed>
+  </equipment>
+
+  <feature id="shelter-of-the-faithful">
+    <name>Abrigo dos Fiéis</name>
+    <description>
+      Como acólito, você é bem-vindo em templos e comunidades religiosas de sua fé. Os religiosos compartilham suas crenças e lhe oferecem comida, um lugar para repousar e outras necessidades simples. Se houver risco de perseguição, os religiosos podem escondê-lo.
+    </description>
+  </feature>
+
+  <personality>
+    <traits>
+      <option>Eu sou devoto e reverencio minha divindade acima de tudo.</option>
+      <option>Sou sempre paciente com as pessoas, mesmo que elas cometam erros.</option>
+      <option>Ofereço conselhos sábios e consolo aos que sofrem.</option>
+      <option>Sou cético quanto aos milagres e procuro explicações naturais.</option>
+      <option>Repito citações sagradas em momentos apropriados e inapropriados.</option>
+      <option>Sou impaciente e crítico com aqueles que não compartilham minha fé.</option>
+    </traits>
+
+    <ideals>
+      <option>Tradição. As virtudes do templo me guiam e me protegem. (Leal)</option>
+      <option>Caridadde. Devo sempre ajudar os que sofrem. (Bom)</option>
+      <option>Poder. Busco ser um arauto de meu deus. (Qualquer)</option>
+      <option>Sinceridade. Não devo mentir nem enganar. (Leal)</option>
+      <option>Conhecimento. Desejo compreender os mistérios de meu deus. (Neutro)</option>
+      <option>Ambição. Tornarei meu templo o mais importante da região. (Qualquer)</option>
+    </ideals>
+
+    <bonds>
+      <option>Devotei minha vida a um templo específico que ainda considero meu lar.</option>
+      <option>Meu mentor me acolheu quando eu não tinha nada; o protejarei com minha vida.</option>
+      <option>Busco responder a uma chamada divina que recebi há anos.</option>
+      <option>Sou motivado por um erro que cometi e devo redimir-me aos olhos de meu deus.</option>
+      <option>Possuo um artefato sagrado que devo proteger a qualquer custo.</option>
+      <option>Protejo aqueles que sofreram nas mãos daqueles que negam meu deus.</option>
+    </bonds>
+
+    <flaws>
+      <option>Sou arrogante em relação aos meus conhecimentos religiosos.</option>
+      <option>Julgo severamente aqueles que não seguem meus ensinamentos.</option>
+      <option>Sou ingênuo e fácil de enganar sobre questões de fé.</option>
+      <option>Posso ser intolerante com outras religiões e crenças.</option>
+      <option>Sou viciado em rituais e promessas, mesmo quando inconveniente.</option>
+      <option>Desisto facilmente quando minha realidade não corresponde ao que acreditava.</option>
+    </flaws>
+  </personality>
+
+  <notes>
+    O acólito é conectado a uma vida de fé e comunidade religiosa. Sua relação com a divindade específica pode ser crucial para a campanha.
+  </notes>
+</background>

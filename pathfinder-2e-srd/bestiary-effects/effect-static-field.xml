@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-static-field" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Campo Estático</name>
+  <name-en>Effect: Static Field</name-en>
+  <descricao>
+    <p>Os seres vegetais ganham 5 pontos de força temporários.</p>
+  </descricao>
+</item>

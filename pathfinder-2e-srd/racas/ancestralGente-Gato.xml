@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="catfolk" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Gente-Gato</name>
+  <name-en>Catfolk</name-en>
+  <summary>Incrédulos e curiosos viajantes solitários, os catfolk combinam as características de félidos e humanoides em ambas a aparência e o temperamento. Eles gostam de aprender coisas novas, coletar histórias e tralhas novas, e garantir que seus entes queridos estejam seguros e felizes. Os catfolk veem a si mesmos como os guardiões escolhidos dos lugares naturais do mundo e muitas vezes são corajosos ao </summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>CAR</boost>
+      <boost>DES</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>SAB</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>amurrun</language>
+      <language>common</language>
+    </languages>
+    <additional-languages count="0">
+      <language>draconic</language>
+      <language>elven</language>
+      <language>fey</language>
+      <language>gnomish</language>
+      <language>goblin</language>
+      <language>halfling</language>
+      <language>iruxi</language>
+      <language>jotun</language>
+    </additional-languages>
+    <traits>
+      <trait>catfolk</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Incrédulos e curiosos viajantes solitários, os catfolk combinam as características de félidos e humanoides em ambas a aparência e o temperamento. Eles gostam de aprender coisas novas, coletar histórias e tralhas novas, e garantir que seus entes queridos estejam seguros e felizes. Os catfolk veem a si mesmos como os guardiões escolhidos dos lugares naturais do mundo e muitas vezes são corajosos ao ponto de serem imprudentes, mesmo diante da oposição intransigente. Eles acreditam que fortes comunidades, amplitude de experiência e autoaperfeiçoamento contínuo os ajudam nessa luta.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Land on Your Feet">
+      <name>Pousar nos Pés</name>
+      <name-en>Land on Your Feet</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Player Core 2</publication>
+</ancestry>

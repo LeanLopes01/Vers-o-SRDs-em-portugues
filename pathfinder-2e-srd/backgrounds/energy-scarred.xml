@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="energy-scarred" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Carrasco Energético</name>
+  <name-en>Energy Scarred</name-en>
+  <descricao>
+    <p>Você foi exposto a um evento mágico significativo e carregado de energia mágica. Talvez tenha sido deixado próximo da morte por níveis perigosos de energia mágica, ou a energia se acumulou ao longo de uma exposição prolongada a uma fonte poderosa de magia. Escolha dois aumentos de atributos. Um deve ser Constituição e o outro é um aumento de atributo livre. Seu traço mágico inato é primal. Escolha ácido, frio, eletricidade, fogo, força, som, vitalidade ou vazio. Você está treinado em uma habilidade de Lore associada à energia escolhida (como Fogo). Você ganha resistência àquela energia igual a metade do seu nível (mínimo 1).</p>
+  </descricao>
+</item>

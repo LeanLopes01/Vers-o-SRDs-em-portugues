@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="gashadokuro" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>O Nome do item no contexto é um NPC da cultura japonesa.
+"Um fantasma faminto com uma grande estatura, representado por um boneco de madeira."
+Nota: Tradução oficial para o sistema Pathfinder 2e.</name>
+  <name-en>Gashadokuro</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

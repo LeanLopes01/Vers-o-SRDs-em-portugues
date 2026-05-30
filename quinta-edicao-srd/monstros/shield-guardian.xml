@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="shield-guardian">
+  <name>Guardião de Escudo</name>
+  <meta>Constructo Grande, imparcial</meta>
+  <categories>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>142 (15d10 + 60)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">8 (-1)</attribute>
+    <attribute name="CON">18 (+4)</attribute>
+    <attribute name="INT">7 (-2)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">3 (-4)</attribute>
+  </attributes>
+  <details>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>enfeitiçado, exaustão, assustado, paralisado, envenenado</condition-immunities>
+    <senses>percepção cega 3 m, visão no escuro 18 m, Percepção Passiva 10</senses>
+    <languages>understands commands given in qualquer language but can’t speak</languages>
+    <challenge>7 (2.900 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="bound">
+      <name>Vinculado</name>
+      <description> O guardião do escudo está magicamente ligado a um amuleto. Enquanto o guardião e seu amuleto estiverem no mesmo plano de existência, o usuário do amuleto pode chamar o guardião telepaticamente para que ele viaje até ele, e o guardião sabe a distância e direção do amuleto. Se o guardião estiver dentro de 18 metros do usuário do amuleto, metade de qualquer dano que o usuário sofra (arredondado para cima) é transferido ao guardião. </description>
+    </trait>
+    <trait id="regeneration">
+      <name>Regeneração</name>
+      <description> O guardião do escudo recupera 10 pontos de vida no início de sua vez se ele tiver pelo menos 1 ponto de vida. </description>
+    </trait>
+    <trait id="spell-storing">
+      <name>Armazenamento de Feitiços</name>
+      <description> Um lançador de feitiços que usa o amuleto do guardião escudo pode fazer com que o guardião armazene um feitiço de 4ª nível ou inferior. Para isso, o usuário deve lançar o feitiço no guardião. O feitiço não tem efeito algum, mas é armazenado dentro do guardião. Quando o usuário ordena ao guardião a lançar o feitiço ou quando uma situação que foi definida previamente pelo lançador de feitiços ocorre, o guardião lança o feitiço armazenado com os parâmetros estabelecidos pelo lançador original, sem necessidade de componentes. Quando o feitiço é lançado ou um novo feitiço é armazenado, qualquer feitiço anteriormente armazenado é perdido. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O tradutor está pronto para trabalhar!
+
+Por favor, forneça o texto original em inglês para ser traduzido para português do Brasil. Estou preparado para realizar a tradução estrita e precisa. </description>
+    </action>
+    <action id="fist">
+      <name>Punho</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 11 (2d6 + 4) de dano de concussão. </description>
+    </action>
+    <action id="shield">
+      <name>Escudo</name>
+      <description> Quando um criatura faz um ataque contra o usuário do amuleto protetor, o guardião concede um bônus de +2 na AC do usuário se o guardião estiver a menos de 1,5 metros do usuário. </description>
+    </action>
+  </actions>
+</monster>

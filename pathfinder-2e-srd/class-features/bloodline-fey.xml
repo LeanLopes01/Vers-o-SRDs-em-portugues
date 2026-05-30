@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bloodline-fey" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bloodline: Fey</name>
+  <name-en>Bloodline: Fey</name-en>
+  <descricao>
+    <p>Fey whimsy or a tryst in a moonlit grove put the bewitching magic of the First World into your family's bloodline.</p>
+    <p>Tradition primal</p>
+    <p>Bloodline Skills Deception, Nature</p>
+    <p>Sorcerous Gifts cantrip , 1st: , 2nd: , 3rd: , 4th: , 5th: , 6th: , 7th: , 8th: , 9th:</p>
+    <p>Bloodline Spells initial: , advanced: , greater:</p>
+    <p>Blood Magic—Cloak of Ribbons Colorful fey ribbons dance around you. Either you gain a +2 status bonus to Performance checks for 1 round, or you can become  for 1 round. Such obvious concealment can't be used to</p>
+  </descricao>
+  <traits>
+    <trait>sorcerer</trait>
+  </traits>
+</item>

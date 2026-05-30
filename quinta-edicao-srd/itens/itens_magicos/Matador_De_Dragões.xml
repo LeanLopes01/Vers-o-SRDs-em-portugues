@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="dragon-slayer" source="Livro do Jogador">
+  <name>Matador de Dragões</name>
+  <summary>Arma (qualquer espada), rara</summary>
+  <metadata>
+    <category>Weapon (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Arma (qualquer espada), rara
+Você ganha um bônus de +1 nas jogadas de ataque e dano feitas com esta arma mágica.
+Quando você atinge um dragão com esta arma, o dragão sofre 3d6 de dano extra do tipo da arma. Para o propósito desta arma, "dragão" refere-se a qualquer criatura do tipo dragão, incluindo tartarugas dragão e wyverns.</description>
+</item>

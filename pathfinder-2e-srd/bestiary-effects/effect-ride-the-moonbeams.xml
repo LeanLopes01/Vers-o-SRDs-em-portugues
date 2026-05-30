@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-ride-the-moonbeams" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Andar nas Estrelas da Lua</name>
+  <name-en>Effect: Ride the Moonbeams</name-en>
+  <descricao>
+    <p>Ganhe uma Velocidade de Voo de 7,62 metros.</p>
+  </descricao>
+</item>

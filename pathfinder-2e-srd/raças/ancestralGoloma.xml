@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="goloma" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Goloma</name>
+  <name-en>Goloma</name-en>
+  <summary>Os Golomas temem a maioria das outras pessoas e deliberadamente usam sua biologia anormal para assustar aqueles que consideram serem predadores perigosos. Raramente vistos e mal compreendidos, os muitos olhos e as faces de madeira dos golomas instalam terror na maioria das pessoas que encontram.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pés">30</speed>
+    <size>Médio</size>
+    <reach unit="pés">5</reach>
+    <vision>normal</vision>
+    <attribute-boosts>
+      <boost>SAB</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+    </attribute-flaws>
+    <languages>
+      <language>goloma</language>
+      <language>mwangi</language>
+    </languages>
+    <additional-languages count="0">
+      <language>aklo</language>
+      <language>chthonian</language>
+      <language>draconic</language>
+      <language>elven</language>
+      <language>fey</language>
+      <language>halfling</language>
+      <language>necril</language>
+      <language>orcish</language>
+    </additional-languages>
+    <traits>
+      <trait>goloma</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os Golomas temem a maioria das outras pessoas e deliberadamente usam sua biologia anormal para assustar aqueles que consideram serem predadores perigosos. Raramente vistos e mal compreendidos, os muitos olhos e as faces de madeira dos golomas instalam terror na maioria das pessoas que encontram.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Eyes in Back">
+      <name>Olhos no Pé</name>
+      <name-en>Eyes in Back</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens The Mwangi Expanse</publication>
+</ancestry>

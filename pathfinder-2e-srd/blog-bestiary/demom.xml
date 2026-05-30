@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="demom" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Desmond</name>
+  <name-en>Demom</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>chaotic</trait>
+    <trait>demon</trait>
+    <trait>evil</trait>
+    <trait>fiend</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

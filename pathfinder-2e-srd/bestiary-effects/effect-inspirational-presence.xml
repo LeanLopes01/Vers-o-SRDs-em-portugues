@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-inspirational-presence" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Presença Inspiradora</name>
+  <name-en>Effect: Inspirational Presence</name-en>
+  <descricao>
+    <p>Qualquer um dos alunos da mestre que esteja no raio de influência ganha uma recompensa circunstancial de +1 ao Recuar do Conhecimento.</p>
+  </descricao>
+</item>

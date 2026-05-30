@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-owe-money" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Devedor Financeiro</name>
+  <name-en>Effect: Owe Money</name-en>
+  <descricao>
+    <p>Você tem dívidas financeiras.</p>
+  </descricao>
+</item>

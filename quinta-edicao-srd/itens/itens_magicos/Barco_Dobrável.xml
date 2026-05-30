@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="folding-boat" source="Livro do Jogador">
+  <name>Barco dobrável</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Este objeto aparece como uma caixa de madeira que mede 30 centímetros de comprimento, 15 centímetros de largura e 15 centímetros de profundidade. Ele pesa 4 libras e flutua. Pode ser aberto para guardar itens em seu interior. Este item também possui três palavras de comando, cada uma exigindo que você use uma ação para pronunciá-la.
+Uma palavra de comando faz com que a caixa se desdobre em um barco de 3 metros de comprimento, 1,2 metro de largura e 60 centímetros de profundidade. O barco tem um par de remos, uma âncora, um mastro e uma vela latina. O barco pode acomodar confortavelmente até quatro criaturas Médias.
+A segunda palavra de comando faz com que a caixa se desdobre em um navio de 24 pés de comprimento, 8 pés de largura e 6 pés de profundidade. O navio possui convés, assentos a remo, cinco pares de remos, remo de direção, âncora, cabine de convés e mastro com vela quadrada. A nave pode acomodar confortavelmente quinze criaturas Médias.
+Quando a caixa se torna uma embarcação, seu peso se torna o de uma embarcação normal do seu tamanho, e tudo o que estava armazenado na caixa permanece no barco.
+A terceira palavra de comando faz com que o barco dobrável se dobre novamente em uma caixa, desde que não haja criaturas a bordo. Quaisquer objetos no recipiente que não caibam dentro da caixa permanecem fora da caixa enquanto ela é dobrada. Quaisquer objetos no recipiente que caibam dentro da caixa o fazem.</description>
+</item>

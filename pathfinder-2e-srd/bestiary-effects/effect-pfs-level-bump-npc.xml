@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-pfs-level-bump-npc" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Empurrão de Nível da PFS para NPC</name>
+  <name-en>Effect: PFS Level Bump (NPC)</name-en>
+  <descricao>
+    <p>Cenários e missões são projetados para desafiar os PCs cujo nível médio é o menor dos dois níveis em uma dada faixa de nível (ou seja, a faixa de nível 1–2 está projetada para desafiar PCs de nível 1 e a faixa de nível 3–4 está projetada para desafiar PCs de nível 3). Normalmente, quando o total de pontos de desafio determina que o poder geral do grupo é equivalente ao nível mais alto em uma faixa de nível (por exemplo, 2º nível na faixa de nível 1–2), a escalabilidade da cena ajustará para isso. No entanto, às vezes é necessário adicionar um bônus de nível, como quando a escalabilidade da cena está baseada no número de jogadores ou se a cena carece de uma baixa escala de 16-18. Aumente os modificadores de ataque, o dano de ataque, o dano de feitiço, os modificadores de salvação, os modificadores de habilidade, os modificadores de percepção e as ACs em 1. Aumentar o total de pontos de vida em 10 ou porcentagem de 10%, o que for maior.</p>
+  </descricao>
+</item>

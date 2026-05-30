@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-healing" source="Livro do Jogador">
+  <name>Poção de Cura</name>
+  <summary>Uma poção mágica que restaura saúde.</summary>
+  
+  <metadata>
+    <category>Wondrous Item (Item Mágico)</category>
+    <type>Potion</type>
+    <weight>0.5</weight>
+    <cost>50 gp</cost>
+    <rarity>Common</rarity>
+  </metadata>
+
+  <properties>
+    <effect>Restore 2d4+2 hit points</effect>
+    <action>Action</action>
+    <range>Self</range>
+  </properties>
+
+  <description>Uma poção cintilante de cor vermelha que restaura 2d4+2 pontos de vida quando consumida.</description>
+</item>

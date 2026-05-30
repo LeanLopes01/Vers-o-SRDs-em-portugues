@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="repository-of-knowledge" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Arquivo de Conhecimento</name>
+  <name-en>Repository of Knowledge</name-en>
+  <descricao>
+    <p>Aspecto mental Sua reliquia está impregnada das impressões psíquicas de eras passadas. Enquanto a reliquia estiver em seu poder, você está treinado em 3 habilidades Lore adicionais escolhidas pelo GM que se encaixam na história da reliquia, decidida no momento em que ganhou esse dom. Se a reliquia for do nível 9º, você tem habilidade perita nestas habilidades de Lore, e se a reliquia for do nível 17º, você tem habilidade mestra nestas habilidades de Lore.</p>
+  </descricao>
+  <traits>
+    <trait>mental</trait>
+  </traits>
+</item>

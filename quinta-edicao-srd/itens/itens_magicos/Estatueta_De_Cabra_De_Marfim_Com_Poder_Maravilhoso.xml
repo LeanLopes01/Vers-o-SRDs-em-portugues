@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="figurine-of-wondrous-power-ivory-goats" source="Livro do Jogador">
+  <name>Estatueta de cabra de marfim com poder maravilhoso</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Uma estatueta de poder maravilhosa é uma estatueta de uma fera pequena o suficiente para caber no bolso. Se você usar uma ação para falar a palavra de comando e jogar uma estatueta em um ponto no chão a até 18 metros de você, a estatueta se tornará uma criatura viva. Se o espaço onde uma criatura aparecer estará ocupado por outras criaturas ou objetos, ou se não houver espaço suficiente para uma criatura, a estatueta não se tornará uma criatura.
+A criatura é amigável com você e seus companheiros. Ele entende seus idiomas e obedece aos seus comandos falados. Se você não emitir nenhum comando, uma criatura se defenderá, mas não realizará outras ações.
+A criatura existe por um período específico para cada estatueta. Ao final da duração, a criatura volta à sua forma de estatueta. Ele reverte para uma estatueta mais cedo se cair para 0 pontos de vida ou se você usar uma ação para falar a palavra de comando novamente enquanto toca nele. Quando uma criatura se torna uma estatueta novamente, sua propriedade não pode ser usada novamente até que um certo tempo tenha passado, conforme especificado na descrição da estatueta.
+***Cabras de marfim.*** Essas estatuetas de cabras de marfim são sempre criadas em conjuntos de três. Cada cabra parece única e funciona de maneira diferente das outras. Suas propriedades são as seguintes:
+A cabra da viagem pode se tornar uma cabra grande com as mesmas estatísticas de um cavalo de montaria. Ele tem 24 cargas, e cada hora ou parte dela gasta na forma de melhor custa 1 carga. Embora tenha cobranças, você pode usá-lo quantas vezes desejar. Quando fica sem carga, ele volta a ser uma estatueta e não pode ser usado novamente até que se passem 7 dias, quando recupera todas as suas cargas.
+A cabra do parto se torna uma cabra gigante por até 3 horas. Depois de usado, não poderá ser usado novamente antes de corridos 30 dias.
+A cabra do terror se transforma em uma cabra gigante por até 3 horas. A cabra não pode atacar, mas você pode remover seus chifres e usá-los como armas. Um chifre se torna uma lança +1 e o outro se torna uma espada longa +2. Remove um chifre requer uma ação, e as armas desaparecem e os chifres retornam quando a cabra volta à forma de estatueta. Além disso, a cabra irradia uma aura de terror com um raio de 9 metros enquanto você a monta. Qualquer criatura hostil a você que inicia seu turno na aura deve ser bem sucedida em um teste de resistência de Sabedoria CD 15 ou ficará assustada com a cabra por 1 minuto, ou até que a cabra volte à forma de estatueta. Uma criatura assustada pode repetir o teste de resistência no final de cada um de seus turnos, encerrando o efeito sobre si mesma e obtendo sucesso. Depois de resistir com sucesso ao efeito, a criatura fica imune à aura da cabra pelas próximas 24 horas. Depois de usada, a estatueta não poderá ser usada novamente antes de corridos 15 dias.</description>
+</item>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="crystal-ball-of-true-seeing" source="Livro do Jogador">
+  <name>Bola de Cristal da Verdadeira Visão</name>
+  <summary>Item maravilhoso, lendário (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Lendário</rarity>
+  </metadata>
+  <description>Item maravilhoso, lendário (solicite sintonização)
+Uma bola de cristal tem cerca de 15 centímetros de diâmetro. Ao tocá-lo, você pode lançar a magia vidência (CD de resistência 17) com ele.
+***Bola de Cristal da Visão Verdadeira.*** Enquanto usa a vidência com a bola de cristal, você tem visão verdadeira com um raio de 36 metros centrado no sensor do feitiço.</description>
+</item>

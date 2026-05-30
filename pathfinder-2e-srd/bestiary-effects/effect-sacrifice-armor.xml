@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-sacrifice-armor" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Comprometa-se com Armadura</name>
+  <name-en>Effect: Sacrifice Armor</name-en>
+  <descricao>
+    <p>A AC do scrapborn é reduzida por 24 horas. A AC do scrapborn não pode ser reduzida abaixo de 16 desta forma.</p>
+  </descricao>
+</item>

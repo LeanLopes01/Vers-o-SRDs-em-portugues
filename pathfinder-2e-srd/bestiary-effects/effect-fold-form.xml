@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-fold-form" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Forma Enrolada</name>
+  <name-en>Effect: Fold Form</name-en>
+  <descricao>
+    <p>O kinzaruk desdobrou e reenformou seu corpo em uma nova forma escolhida entre as opções de forma animal. Isso lhe concede a Velocidade de Movimento e os Ataques da forma escolhida, mas nenhum dos outros benefícios. Seu bônus ao ataque permanece inalterado, e seu bônus de dano é +3.</p>
+  </descricao>
+</item>

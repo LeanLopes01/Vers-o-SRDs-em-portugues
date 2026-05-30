@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="anger-phantom-eidolon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Eidolo Fantasma de Raiva</name>
+  <name-en>Anger Phantom Eidolon</name-en>
+  <descricao>
+    <p>Seu Eidolão é uma alma perdida, ligada ao mundo mortal por uma raiva insaciável ou um ressentimento amargo. A maioria dos eidolões fantasma são humanoides com aparência espectral ou ectoplasmática, embora alguns assumam formas muito mais estranhas. Sua conexão com o Eidolão impede que ele sucumba à corrupção e à morte. Juntos, vocês precisarão decidir se trabalhar para controlar a raiva do eidolão ou canalizar sua fúria em poder.</p>
+    <p>Características de Tradition occult</p>
+    <p>Eidolão: Sim
+Etéreo: Sim
+Fantasma: Sim
+Plano da Casa: Plano Etéreo
+Tamanho: Pequeno ou Médio</p>
+    <p>Recomendadas Ataques:
+- Punho (impacto): 
+- Tendril (impacto)
+- Ataques desarmados com forma de arma</p>
+    <p>Berserker Irritado:</p>
+    <p>Força 18, Destreza 14, Constituição 16, Inteligência 8, Sabedoria 10, Carisma 12; +2 AC (+3 cap. Dex)</p>
+    <p>Assassino Enraivecado:
+- Força 14
+- Destreza 18
+- Constituição 16
+- Inteligência 10
+- Sabedoria 8
+- Carisma 12
++1 AC (+4 cap. Dex)
+Habilidades: Intimidação, Ocultismo
+Sentidos: Visão noturna
+Linguagem: Uma língua comum falada pelo eidolão em vida</p>
+    <p>Velocidade: 25 pés</p>
+    <p>Eidolon Abilidades:</p>
+    <p>- Strike Fúrio (atividade): Sua Eidolão pode infundir um ataque com raiva insaciável. Gana o atividade.
+- Seething Frenzy (ação, 7ª): Sua Eidolão se inflama em uma fúria. Gana a ação.
+- Anger Aura (20º): Sua Eidolão exala raiva em um aura ao seu redor, despertando a ira de criaturas próximas e fazendo com que suas defesas se fracassem enquanto elas se debatem em raiva. Seu eidolão ganha uma aura de raiva de 20 pés, que tem as características de aura, emoção, encantamento, mental e oculto. As resistências de qualquer criatura na aura, incluindo você, seus aliados, inimigos e seu Eidolão, são reduzidas em um valor igual a 3 + o modificador da Constituição do seu eidolão. Sua eidolão pode conter sua raiva gastando uma única ação, que tem a característica de concentração. Isso reduz o efeito da aura para afetar apenas o seu Eidolão. Ele pode realizar essa ação novamente para reinstaurar o efeito completo de sua aura. As criaturas em um Rabeugo Bárbaro, Fúria Enraivecada ou habilidade similar que permite canalizar sua raiva não são afetadas pela aura de raiva.</p>
+  </descricao>
+  <traits>
+    <trait>summoner</trait>
+  </traits>
+</item>

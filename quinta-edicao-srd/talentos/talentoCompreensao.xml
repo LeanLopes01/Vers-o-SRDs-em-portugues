@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="observant" source="Player's Handbook">
+  <name>Compreensão Arguta</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você é exceptionally observant.</summary>
+  <metadata>
+    <category>Skill</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>CON</attribute>
+      <attribute>WIS</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Se você tiver uma pontuação de Sabedoria de 13 ou superior, você ganha esses benefícios:
+    
+    - Você ganha +1 na sua pontuação de Sabedoria, até um máximo de 20.
+    - Se você conseguir ouvir uma criatura falar por pelo menos 1 minuto, você pode ler seus lábios enquanto a criatura fala.
+    - Você tem vantagem em testes de Percepção para verificar um alvo oculto.
+    
+    Se sua pontuação de Sabedoria não for 13 ou superior, aumentar sua Sabedoria em 1.
+  </description>
+  <benefits>
+    <benefit type="bonus">+1 WIS (até máximo = 20)</benefit>
+    <benefit type="misc">Leitura de lábios</benefit>
+    <benefit type="misc">Vantagem em encontrar alvos ocultos</benefit>
+  </benefits>
+</feat>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="awaken" source="Player's Handbook">
+  <name>Despertar</name>
+  <summary>Um feitiço de 5º nível que desperta a fala em um animal.</summary>
+  
+  <metadata>
+    <level>5</level>
+    <school>Transmutation</school>
+    <casting-time>8 hours</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (an agate worth at least 1,000 gp, which the spell consumes)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+      <class>Ranger</class>
+    </classes>
+  </metadata>
+
+  <description>Após 8 horas de lançamento, uma criatura se desperta para consciência e ganha inteligência. You can attempt this on beasts or plants.</description>
+
+  <notes>
+    <note>O animal ganha consciência e falar</note>
+  </notes>
+</spell>

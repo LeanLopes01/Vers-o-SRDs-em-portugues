@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="orb-of-dragonkind" source="Livro do Jogador">
+  <name>Orbe da Dragonidade</name>
+  <summary>Item maravilhoso, artistas (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Artefato</rarity>
+  </metadata>
+  <description>Item maravilhoso, artistas (solicite sintonização)
+Nas últimas eras, elfos e humanos travaram uma guerra terrível contra dragões malignos. Quando o mundo parecia condenado, magos poderosos se uniram e trabalharam sua maior magia, forjando cinco Orbs of Dragonkind (ou Dragon Orbs) para ajudá-los a derrotar os dragões. Um orbe foi levado para cada uma das cinco torres dos magos, e lá eles foram usados ​​para acelerar a guerra em direção a um fim vitorioso. Os magos ganharam os orbes para atrair dragões até eles e depois destruíram os dragões com magia poderosa.
+À medida que as torres dos magos caíram em eras posteriores, os orbes foram destruídos ou viraram lendas, e acredita-se que apenas três sobreviveram. Sua magia foi distorcida e distorcida ao longo dos séculos, portanto, embora seu propósito principal de chamar dragões ainda funcione, eles também permitem alguma medida de controle sobre os dragões.
+Cada orbe contém a essência de um dragão maligno, uma presença que se ressente de qualquer tentativa de extrair magia dele. Aqueles que não têm força de personalidade podem acabar escravizados por um orbe.
+Um orbe é um globo de cristal gravado com cerca de 25 centímetros de diâmetro. Quando usado, ele cresce até cerca de 50 centímetros de diâmetro e uma névoa gira dentro dele.
+Enquanto estiver sintonizado com um orbe, você pode usar uma ação para perscrutar as profundezas do orbe e pronunciar sua palavra de comando. Você deve então fazer um teste de Carisma CD 15. Se obtiver sucesso no teste, você controla o orbe enquanto permanece sintonizado com ele. Se falhar no teste, você ficará encantado pelo orbe enquanto permanecer sintonizado com ele.
+Enquanto você estiver encantado pelo orbe, você não pode encerrar voluntariamente sua sintonização com ele, e o orbe lança sugestões sobre você à vontade (CD de resistência 18), incitando você a trabalhar em direção aos fins malignos que desejam. A essência do dragão dentro do orbe pode querer muitas coisas: a aniquilação de um povo em particular, a libertação do orbe, expandir sofrimento no mundo, promover o entusiasmo de Tiamat ou qualquer outra coisa que o Mestre decida.
+***Propriedades consultadas.*** Um Orbe de Dragonkind tem as seguintes propriedades consultadas:
+2 benefícios menores
+1 propriedade prejudicial menor
+1 propriedade principal prejudicial
+***Feitiço.*** O orbe tem 7 cargas e recupera 1d4 + 3 cargas gastas diariamente ao amanhecer. Se você controla o orbe, você pode usar uma ação e gastar 1 ou mais cargas para conjurar uma das seguintes magias (CD de resistência 18) dele: curar ferimentos (versão de 5º nível, 3 cargas), luz do dia (1 carga), proteção contra a morte (2 cargas) ou vidência (3 cargas).
+Você também pode usar uma ação para lançar a magia detectar magia do orbe sem usar nenhuma carga.
+***Chamar Dragões.*** Enquanto você controla o orbe, você pode usar uma ação para fazer com que os artistas emitam um chamado telepático que se estende em todas as direções por 40 milhas. Os dragões malignos ao alcance se sentem compelidos a chegar ao orbe o mais rápido possível pela rota mais direta. Divindades dragões como Tiamat não são afetadas por este chamado. Dragões atraídos pelo orbe podem ser hostis com você para compeli-los contra sua vontade. Depois de usar esta propriedade, ela não poderá ser usada novamente por 1 hora.
+***Destruindo um Orbe.*** Um Orbe de Dragonkind parece frágil, mas é imune à maioria dos danos, incluindo ataques e sopros de dragões. Entretanto, um feitiço de desintegração ou um bom golpe de uma arma mágica +3 é suficiente para destruir um orbe.</description>
+</item>

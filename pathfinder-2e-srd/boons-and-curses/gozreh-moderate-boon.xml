@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="gozreh-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Moderado de Gozreh</name>
+  <name-en>Gozreh - Moderate Boon</name-en>
+  <descricao>
+    <p>Você ganha o toque da mar. Você pode respirar sob água e ganhar um Velocidade Nado igual à sua Velocidade Terrestre.</p>
+  </descricao>
+</item>

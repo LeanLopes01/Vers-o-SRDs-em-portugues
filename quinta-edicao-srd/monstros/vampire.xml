@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="vampire">
+  <name>Vampiro</name>
+  <meta>Morto-Vivo (Shapechanger) Médio, Leal e Mau</meta>
+  <categories>
+    <category>Morto-vivo</category>
+    <category>Médio</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>16 (armadura natural)</armor-class>
+    <hit-points>144 (17d8 + 68)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">18 (+4)</attribute>
+    <attribute name="CON">18 (+4)</attribute>
+    <attribute name="INT">17 (+3)</attribute>
+    <attribute name="WIS">15 (+2)</attribute>
+    <attribute name="CHA">18 (+4)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +9, Sab +7, Car +9</saving-throws>
+    <skills>Percepção +7, Furtividade +9</skills>
+    <damage-resistances>necrótico; concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <senses>visão no escuro 36 m, Percepção Passiva 17</senses>
+    <languages>the idiomas it knew in life</languages>
+    <challenge>13 (10.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="shapechanger">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> Se o vampiro não estiver em luz do sol ou em água corrente, ele pode usar sua ação para polimorfizar em um morcego pequeno ou uma nuvem de névoa média, ou voltar à sua forma verdadeira. </description>
+    </trait>
+    <trait id="legendary-resistance-3day">
+      <name>Resistência Lendária</name>
+      <description> Se o vampiro falhar em uma tentativa de salvação, ele pode escolher ter sucesso em vez disso. </description>
+    </trait>
+    <trait id="misty-escape">
+      <name>Fuga Mística</name>
+      <description> Quando cai para 0 pontos de dano fora do seu local de repouso, o vampiro se transforma em uma nuvem de névoa (como na característica Transformador) em vez de ficar inconsciente, desde que não esteja sob a luz solar ou em água corrente. Se ele não puder se transformar, é destruído. </description>
+    </trait>
+    <trait id="regeneration">
+      <name>Regeneração</name>
+      <description> O vampiro recupera 20 pontos de dano ao iniciar sua vez se tiver pelo menos 1 ponto de dano e não estiver em luz solar ou água corrente. Se o vampiro sofrer dano radiante ou dano causado por água benta, esse traço não funciona no início da próxima vez do vampiro. </description>
+    </trait>
+    <trait id="spider-climb">
+      <name>Escalada de Aranha</name>
+      <description> O vampiro pode escalar superfícies difíceis, incluindo para cima em teto, sem precisar fazer um teste de habilidade. </description>
+    </trait>
+    <trait id="vampire-weaknesses">
+      <name>Fraquezas do Vampiro</name>
+      <description> O vampiro tem as seguintes falhas:
+
+* O vampiro é vulnerável ao fogo.
+* O vampiro não pode se recuperar por meio de magia ou feitiçaria. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack-vampire-form-only">
+      <name>Multiataque (Só na forma Vampírica)
+
+Nota: O texto fornecido parece ser incompleto. Se você puder fornecer o restante do texto, eu posso ajudar com a tradução completa. (Multiattack (Vampire Form Only))</name>
+      <description> O vampiro faz dois ataques, apenas um dos quais pode ser um ataque de mordida. </description>
+    </action>
+    <action id="unarmed-strike-vampire-form-only">
+      <name>Ataque sem Arma (Só em Forma de Vampiro) (Unarmed Strike (Vampire Form Only))</name>
+      <description> Ataque Corpo a Corpo com Arma:* +9 para atingir, alcance 1,5 m, um criatura.* Acerto:* 8 (1d8 + 4) de dano de concussão. Em vez de causar dano, o vampiro pode agarrar o alvo (DC de escape 18). </description>
+    </action>
+    <action id="bite-bat-or-vampire-form-only">
+      <name>Mordida (Somente forma de Morcego ou Vampiro) (Bite (Bat or Vampire Form Only))</name>
+      <description> Ataque Corpo a Corpo com Arma:* +9 para atingir, alcance 1,5 m, um criatura disposta ou uma criatura que está agarrada pelo vampiro, incapacitada ou restringida. *Acerto:* 7 (1d6 + 4) de dano perfurante mais 10 (3d6) de dano necrótico. O máximo de pontos de vida do alvo é reduzido em um valor igual ao dano necrótico sofrido, e o vampiro recupera pontos de vida iguais a esse valor. A redução persiste até que o alvo finalize uma longa descanso. O alvo morre se essa efeito reduzir seu máximo de pontos de vida a 0. Uma criatura humana morta dessa forma e enterrada no solo revive na noite seguinte como um vampiro spawn sob o controle do vampiro. </description>
+    </action>
+    <action id="charm">
+      <name>Encantamento</name>
+      <description> O vampiro alvo um humanoide que possa ver dentro de 9 metros dele. Se o alvo puder ver o vampiro, o alvo deve ter sucesso em uma jogada de salvação de Sabedoria contra essa magia com DC 17 ou ficar encantado pelo vampiro. O alvo encantado considera o vampiro como um amigo confiável a ser atendido e protegido. Embora o alvo não esteja sob o controle do vampiro, ele interpreta as solicitações ou ações do vampiro da maneira mais favorável possível, e é um alvo disposto para o ataque de mordida do vampiro. </description>
+    </action>
+    <action id="children-of-the-night-1day">
+      <name>Filhos da Noite (1/Dia) (Children of the Night (1/Day))</name>
+      <description> O vampiro chama magicamente 2d4 enxames de morcegos ou ratos, desde que o sol não esteja alto. Enquanto estiver ao ar livre, o vampiro pode chamar 3d6 lobos em vez disso. As criaturas chamadas chegam em 1d4 rodadas, agindo como aliados do vampiro e obedecendo às suas ordens faladas. Os animais permanecem por 1 hora, até que o vampiro morra ou até que o vampiro os desfaça como uma ação de bônus. </description>
+    </action>
+  </actions>
+  <legendary-actions>
+    <action id="move">
+      <name>Mover</name>
+      <description> O vampiro se move até sua velocidade sem provocar ataques de oportunidade. </description>
+    </action>
+    <action id="unarmed-strike">
+      <name>Ataque Desarmado</name>
+      <description> O vampiro faz um golpe desarmado. </description>
+    </action>
+    <action id="bite-costs-2-actions">
+      <name>Mordida (Custa 2 Ações) (Bite (Costs 2 Actions))</name>
+      <description> O vampiro faz um ataque de mordida. </description>
+    </action>
+  </legendary-actions>
+</monster>

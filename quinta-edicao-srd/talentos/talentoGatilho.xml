@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="hair-trigger" source="Player's Handbook">
+  <name>Gatilho Rápido</name>
+  <prerequisite>Destreza 13 ou superior</prerequisite>
+  <summary>Você tem reflexos de combate extraordinários.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>CON</attribute>
+      <attribute>DEX</attribute>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Você pode adicionar seu modificador de Destreza para sua Iniciativa.
+    
+    Você tem vantagem em testes de ataque contra criaturas que não podem ver você.
+  </description>
+  <benefits>
+    <benefit type="misc">+DEX para Iniciativa</benefit>
+    <benefit type="misc">Vantagem contra inimigos cegos</benefit>
+  </benefits>
+</feat>

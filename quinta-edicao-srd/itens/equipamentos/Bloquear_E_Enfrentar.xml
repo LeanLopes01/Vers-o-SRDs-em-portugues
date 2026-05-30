@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="block-and-tackle" source="Livro do Jogador">
+  <name>Bloquear e enfrentar</name>
+  <summary>Um conjunto de polias com um cabo passado por elas e um gancho para prender em objetos, um bloco e talha permite içar até quatro vezes o peso que você normalmente pode levantar.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>5</weight>
+    <cost>1 gp</cost>
+  </metadata>
+  <description>Um conjunto de polias com um cabo passado por elas e um gancho para prender em objetos, um bloco e talha permite içar até quatro vezes o peso que você normalmente pode levantar.</description>
+</item>

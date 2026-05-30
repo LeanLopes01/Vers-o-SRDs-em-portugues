@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="falsa-vida" source="Player's Handbook"><name>Falsa Vida</name><summary>Você ganham de forma mágica 1d4 + 4 pontos de vida temporários pela duração. Quando o feitiço termin...</summary><metadata><level>1</level><school>Necromancia</school><classes><class>Sorcerer</class><class>Wizard</class></classes></metadata><description>Você ganham de forma mágica 1d4 + 4 pontos de vida temporários pela duração. Quando o feitiço termina, qualquer dano excedente é levado como dano normal para você.</description></spell>

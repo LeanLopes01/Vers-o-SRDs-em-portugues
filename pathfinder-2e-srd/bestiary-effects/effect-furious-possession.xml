@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-furious-possession" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Posse Furiosa</name>
+  <name-en>Effect: Furious Possession</name-en>
+  <descricao>
+    <p>O criatura ganha 12 pontos de vida temporários que são perdidos quando o possesso termina. Durante o possesso, a criatura tem o aura do pulso da fúria. Cada vez que a criatura possessa faz um golpe corpo-a-corpo, o espírito pode substituir seu modificador de ataque de garras efêmero, o montante de dano ou ambos em lugar das estatísticas da própria criatura.</p>
+  </descricao>
+</item>

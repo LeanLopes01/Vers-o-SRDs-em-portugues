@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="surki" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Surki</name>
+  <name-en>Surki</name-en>
+  <summary>Os surkis são uma espécie insectídea que subsiste do magia latente no mundo ao seu redor. Como uma espécie subterrânea nativa dos Darklands, os surkis raramente foram vistos na superfície e sempre com longas pausas entre os registros históricos. Isso se deve ao ciclo de vida dos surkis - períodos prolongados de hibernação seguidos pelos famosos "escavações de geração", pois eles migram grandes dis</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pés">25</speed>
+    <size>Médio</size>
+    <reach unit="pés">5</reach>
+    <vision>Visão no Escuro</vision>
+    <attribute-boosts>
+      <boost>CON</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>surki</language>
+    </languages>
+    <additional-languages count="0">
+      <language>elven</language>
+      <language>fey</language>
+      <language>sakvroth</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>surki</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os surkis são uma espécie insectídea que subsiste do magia latente no mundo ao seu redor. Como uma espécie subterrânea nativa dos Darklands, os surkis raramente foram vistos na superfície e sempre com longas pausas entre os registros históricos. Isso se deve ao ciclo de vida dos surkis - períodos prolongados de hibernação seguidos pelos famosos "escavações de geração", pois eles migram grandes distâncias em resposta a eventos subterrâneos. O cura da ferida no mundo iniciou uma das maiores escavações de geração na sua história, levando surkis para as cavernas e passagens do Sarkoris Scar e emergindo à superfície pela primeira vez em muitos anos. Desde que emergiram, vários pequenos assentamentos surkis foram estabelecidos em recantos isolados de Sarkoris, catalogando vorazmente a vida selvagem, mágicas e outros habitantes do local enquanto exploram o ambiente alienígena da superfície.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Magiphage">
+      <name>Surkiano</name>
+      <name-en>Magiphage</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Howl of the Wild</publication>
+</ancestry>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="floolf" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Não há texto para traduzir. O nome "Floolf" já está em português.</name>
+  <name-en>Floolf</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>animal</trait>
+  </traits>
+</item>

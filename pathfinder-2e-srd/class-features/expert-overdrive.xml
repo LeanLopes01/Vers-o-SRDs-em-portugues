@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="expert-overdrive" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Expert Overdrive</name>
+  <name-en>Expert Overdrive</name-en>
+  <descricao>
+    <p>You've increased your skill in crafting, and you can put your devices into a more powerful state of overdrive. You become an expert in Crafting, and on a successful use of Overdrive, you increase the additional damage by 1.</p>
+  </descricao>
+  <traits>
+    <trait>inventor</trait>
+  </traits>
+</item>

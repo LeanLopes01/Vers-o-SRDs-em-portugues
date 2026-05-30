@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-activate-defenses" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Ativa Defesas</name>
+  <name-en>Effect: Activate Defenses</name-en>
+  <descricao>
+    <p>A criatura ganha um bônus de circunstância de +2 ao CA.</p>
+  </descricao>
+</item>

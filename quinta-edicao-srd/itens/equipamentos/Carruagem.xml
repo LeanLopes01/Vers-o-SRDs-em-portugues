@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="chariot" source="Livro do Jogador">
+  <name>Carruagem</name>
+  <summary>Item importado do SRD.</summary>
+  <metadata>
+    <category>Montaria ou Veículo</category>
+    <weight>100</weight>
+    <cost>250 gp</cost>
+  </metadata>
+  <description>Sem descrição.</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-musk" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Muskagem</name>
+  <name-en>Effect: Musk</name-en>
+  <descricao>
+    <p>O criatura sofre uma penalidade de –2 em checagens de Furtividade.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-abadars-warning" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aviso de Abadar</name>
+  <name-en>Effect: Abadar's Warning</name-en>
+  <descricao>
+    <p>Concedido por Abençoado pelo Deus de Toda a Coisa, uma vez que alguém obtém sucesso em um veredicto de Engano para prejudicar você e apenas você, eles obtem falha crítica em vez disso.</p>
+  </descricao>
+</item>

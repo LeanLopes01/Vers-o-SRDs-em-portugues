@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language id="celestial" source="Player's Handbook">
+  <name>Celestial</name>
+  <summary>A língua dos anjos e seres celestiais, melódica e harmoniosa.</summary>
+  
+  <metadata>
+    <type>Exotic</type>
+    <speakers>Anjos, Seres Celestiais</speakers>
+    <script>Celestial</script>
+    <origin>Reino Celestial</origin>
+  </metadata>
+
+  <description>Celestial é a língua do bem e da ordem, falada pelos anjos e seres celestiais. Sua natureza é harmoniosa e inspiradora.</description>
+
+  <cultural-notes>
+    <note>Linguagem do bem e ordem</note>
+    <note>Sons melódicos e harmoniosos</note>
+    <note>Associada à magia sagrada</note>
+  </cultural-notes>
+
+  <sample-words>
+    <word translation="Bem">Good</word>
+    <word translation="Ordem">Order</word>
+    <word translation="Anjo">Angel</word>
+    <word translation="Luz">Light</word>
+  </sample-words>
+</language>

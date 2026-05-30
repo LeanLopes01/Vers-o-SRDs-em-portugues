@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="ape">
+  <name>Macaco</name>
+  <meta>Fera Média, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>19 (3d8 + 6)</hit-points>
+    <speed>9 m, escalada 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">6 (-2)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Atletismo +5, Percepção +3</skills>
+    <senses>Percepção Passiva 13</senses>
+    <languages>—</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O macaco faz dois ataques de punho. </description>
+    </action>
+    <action id="fist">
+      <name>Punho</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 6 (1d6 + 3) de dano de concussão. </description>
+    </action>
+    <action id="rock">
+      <name>Pedra</name>
+      <description> Ataque com Arma a Distância: +5 para atingir, alcance 7,6/15 m, um alvo. Acerto: 6 (1d6 + 3) de dano de concussão. </description>
+    </action>
+  </actions>
+</creature>

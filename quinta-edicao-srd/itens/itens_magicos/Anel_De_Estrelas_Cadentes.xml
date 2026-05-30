@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-shooting-stars" source="Livro do Jogador">
+  <name>Anel de estrelas cadentes</name>
+  <summary>Anel, muito raro (requer sintonização ao ar livre à noite)</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Anel, muito raro (requer sintonização ao ar livre à noite)
+Ao usar este anel com pouca luz ou escuridão, você pode lançar luzes dançantes e luz do anel à vontade. Lançar qualquer magia do anel requer uma ação.
+O anel tem 6 cargas para as seguintes propriedades. O anel recupera 1d6 cargas gastas diariamente ao amanhecer.
+***Fogo das Fadas.*** Você pode gastar 1 carga como uma ação para lançar fogo das fadas do anel.
+***Bola de Relâmpago.*** Você pode gastar 2 cargas como uma ação para criar de uma a quatro esferas de relâmpago de 90 centímetros de diâmetro. Quanto mais esferas você criar, menos poderosa será cada esfera individualmente.
+Cada esfera aparece em um espaço desocupado que você pode ver a até 36 metros de você. As esferas duram enquanto você se concentra (como se estivesse se concentrando em um feitiço), até 1 minuto. Cada esfera emite luz fraca em um raio de 9 metros.
+Como uma ação bônus, você pode mover cada esfera até 9 metros, mas não mais do que 36 metros de você. Quando uma criatura que não seja você chega a até 1,5 metro de uma esfera, a esfera descarrega raios naquela criatura e desaparece. Aquela criatura deve realizar um teste de resistência de Destreza CD 15. Se falhar na resistência, a criatura sofre dano elétrico com base no número de esferas que você criou.
+| Esferas | Dano Relâmpago |
+|---|---|
+| 4 | 2d4 |
+| 3 | 2d6 |
+| 2 | 5d4 |
+| 1 | 4d12 |
+***Estrelas Cadentes.*** Você pode gastar de 1 a 3 cargas como uma ação. Para cada carga gasta, você lança um ponto de luz brilhante do anel em um ponto que você pode ver a até 18 metros de você. Cada criatura dentro de um cubo de 4,5 metros originado daquele ponto é banhada em faíscas e deve realizar um teste de resistência de Destreza CD 15, sofrendo 5d4 de dano de fogo se falhar na resistência, ou metade desse dano se obtiver sucesso.</description>
+</item>

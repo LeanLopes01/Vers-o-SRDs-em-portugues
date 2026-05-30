@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="poison-spray" source="Player's Handbook">
+  <name>Rajada de Veneno</name>
+  <summary>Um truque que inflige dano de veneno em uma criatura.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Conjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>10 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Druid</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Um alvo que você consegue ver no alcance deve fazer um teste de Constituição. Se falhar, ele recebe 1d12 de dano de veneno. Se passar, recebe metade do dano.</description>
+
+  <notes>
+    <note>O dano aumenta para 2d12 no 5º nível, 3d12 no 11º e 4d12 no 17º</note>
+  </notes>
+</spell>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="tiger">
+  <name>Tigre</name>
+  <meta>Fera Grande, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>37 (5d10 + 10)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">17 (+3)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">8 (-1)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +3, Furtividade +6</skills>
+    <senses>visão no escuro 18 m, Percepção Passiva 13</senses>
+    <languages>—</languages>
+    <challenge>1 (200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-smell">
+      <name>Olfato Aguçada</name>
+      <description> O tigre tem vantagem em verificação de Percepção (Sabedoria) que dependem do cheiro. </description>
+    </trait>
+    <trait id="pounce">
+      <name>Saltar sobre</name>
+      <description> Se o tigre se mover pelo menos 6 metros retos em direção a uma criatura e, em seguida, atingi-la com um ataque de garras na mesma rodada, esse alvo deve ter sucesso em uma jogada de salva de Força DC 13 ou ficar caído. Se o alvo estiver caído, o tigre pode fazer um ataque de mordida contra ele como ação bônus. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 8 (1d10 + 3) de dano perfurante. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 7 (1d8 + 3) de dano cortante. </description>
+    </action>
+  </actions>
+</creature>

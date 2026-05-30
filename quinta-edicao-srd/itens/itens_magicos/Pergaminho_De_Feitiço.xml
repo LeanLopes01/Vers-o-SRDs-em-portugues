@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="spell-scroll" source="Livro do Jogador">
+  <name>Pergaminho de feitiço</name>
+  <summary>Rolar, varia</summary>
+  <metadata>
+    <category>Pergaminho (Item Mágico)</category>
+    <rarity>Varia</rarity>
+  </metadata>
+  <description>Rolar, varia
+Um pergaminho de feitiço contém palavras de um único feitiço, escritas em uma cifra mística. Se a magia estiver na lista de magias da sua aula, você poderá ler o pergaminho e lançar sua magia sem fornecer todos os componentes materiais. Caso contrário, o pergaminho será ininteligível. Lançar o feitiço o pergaminho lendo requer o tempo normal de lançamento do feitiço. Depois que o feitiço é lançado, as palavras no pergaminho desaparecem e ele se transforma em pó. Se uma conjuração for ininterrupta, o pergaminho não será perdido.
+Se a magia estiver na lista de magias de sua classe, mas para um nível mais alto do que você normalmente pode conjurar, você deve fazer um teste de habilidade usando sua habilidade de conjuração para determinar se você conjurou com sucesso. Um CD é igual a 10 + o nível da magia. Se falhar no teste, a magia desaparece do pergaminho sem nenhum outro efeito.
+O nível da magia no pergaminho determina o CD do teste de resistência e o bônus de ataque da magia, bem como a raridade do pergaminho, conforme mostrado na tabela Pergaminho de Feitiço.
+Pergaminho de feitiço (tabela)
+| Nível de Feitiço | Raridade | CD Salvar | Bônus de Ataque |
+|---|---|---|---|
+| Cantrip | Comum | 13 | +5 |
+| 1º | Comum | 13 | +5 |
+| 2º | Incômodo | 13 | +5 |
+| 3º | Incômodo | 15 | +7 |
+| 4º | Raro | 15 | +7 |
+| 5º | Raro | 17 | +9 |
+| 6º | Muito raro | 17 | +9 |
+| 7º | Muito raro | 18 | +10 |
+| 8º | Muito raro | 18 | +10 |
+| 9º | Lendário | 19 | +11 |
+Uma magia de mago em um pergaminho de magia pode ser copiada da mesma forma que as magias em grimórios podem ser copiadas. Quando uma magia é copiada de um pergaminho de magia, o copiador deve ter sucesso em um teste de Inteligência (Arcano) com CD igual a 10 + o nível da magia. Se o teste para bem-sucedido, a magia foi copiada com sucesso. Quer o teste seja bem sucedido ou falhe, o pergaminho mágico é destruído.</description>
+</item>

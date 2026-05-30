@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="perception-filter" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Filtro de Percepção</name>
+  <name-en>Perception Filter</name-en>
+  <descricao>
+    <p>Aspecto da mente Ativar 2 Frequência Uma vez por dia Efeito Seu relicário se estende até os pensamentos dos seres próximos e bloqueia sua presença de suas percepções. Durante os próximos 10 minutos, um criatura que entra em , centrado ao seu redor, deve tentar um salto secreto, após o qual a criatura é então temporariamente imune por 1 dia. Sucesso Crítico A criatura não fica afetada. Sucesso A criatura sofre uma penalidade de status –2 nos testes de Percepção para ou detectá-lo de outra forma. Falha Você filtra todos os sentidos da criatura, tornando difícil para ela notar você. Quando você está ou indetectado pela criatura, ela não o observa assim que você faz qualquer coisa além de , atacar, Step. Se ela rolar um teste de Percepção para buscar ou detectá-lo por outra forma, ela obtém o resultado uma unidade de sucesso pior do que a que ela rolou, e se você rolar um teste de Esconder, Furtivo ou escapar de sua atenção de outra forma, você obtém o resultado uma unidade de sucesso melhor do que a que você obteve contra a criatura. Se você usar uma ação hostil contra a criatura, o efeito termina para aquela criatura após completada sua ação hostil. Falha Crítica Como falha, mas o efeito não termina para a criatura se você usar uma ação hostil contra ela.</p>
+  </descricao>
+  <traits>
+    <trait>mental</trait>
+  </traits>
+</item>

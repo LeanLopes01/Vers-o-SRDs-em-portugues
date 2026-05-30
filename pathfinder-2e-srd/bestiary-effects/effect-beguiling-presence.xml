@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-beguiling-presence" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Presença Sedutora (Beguiling Presence)</name>
+  <name-en>Effect: Beguiling Presence</name-en>
+  <descricao>
+    <p>Criaturas na área que puderem observar a cortesã incorrem em uma penalidade de estatuto de –2 no seu DC contra a vontade contra as tentativas da cortesã de fazer um pedido delas.</p>
+  </descricao>
+</item>

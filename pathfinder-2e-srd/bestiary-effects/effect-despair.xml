@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-despair" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desespero</name>
+  <name-en>Effect: Despair</name-en>
+  <descricao>
+    <p>Criações vivas estão apavoradas enquanto estiverem em um campo de desespero. Elas não podem recuperar naturalmente desta medo enquanto estiverem na área, mas recuperam instantaneamente assim que deixarem a área.</p>
+  </descricao>
+</item>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="appeal-to-shadowy-intruders" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Aplique-se aos Invasores Sombras</name>
+  <name-en>Appeal to Shadowy Intruders</name-en>
+  <descricao>
+    <p>Requisitos Você é um anjo da sombra e pode ver outro anjo da sombra chocado, como se estivesse reduzido à metade de seus pontos de vida máximos ou menos. Você chama para o inimigo visivelmente abalado e tenta convencê-lo a render-se. Dependendo da sua estratégia, tente um teste de Intuição, Sabedoria ou Charisma contra o DC de Vontade do inimigo para fazer seu caso pela rendição do inimigo.</p>
+    <p>Sucesso Crítico O inimigo se rende rapidamente e tenta convencer seus aliados a se renderem também. Você e seus aliados ganham um bônus circunstancial +1 a testes de Apelar a Intrusos Sombrios por 1 minuto.</p>
+    <p>Sucesso O inimigo leva suas palavras ao coração e se rende imediatamente a você.</p>
+    <p>Falha O inimigo empurra seu esforço e continua a lutar.</p>
+    <p>Falha Crítica Suas palavras são profundamente falhas ou risíveis. O inimigo ignora suas palavras e continua a lutar. Você sofre um bônus circunstancial -1 a testes de Apelar a Intrusos Sombrios por 1 minuto.</p>
+  </descricao>
+  <traits>
+    <trait>auditory</trait>
+    <trait>concentrate</trait>
+    <trait>linguistic</trait>
+    <trait>mental</trait>
+  </traits>
+</item>

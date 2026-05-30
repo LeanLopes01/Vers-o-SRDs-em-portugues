@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="cacaodaemon" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Caça-da-morte</name>
+  <name-en>Cacaodaemon</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>daemon</trait>
+    <trait>evil</trait>
+    <trait>fiend</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-giant-strength-hill" source="Livro do Jogador">
+  <name>Poção de Força do Gigante da Colina</name>
+  <summary>Poção, incomum</summary>
+  <metadata>
+    <category>Poção (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Poção, incomum
+Quando você bebe esta poção, seu valor de Força muda para 21 por 1 hora. A poção não tem efeito sobre você se sua Força for igual ou maior que esse valor.
+O líquido transparente desta poção contém flutuando um pedaço de unha de um gigante da colina.</description>
+</item>

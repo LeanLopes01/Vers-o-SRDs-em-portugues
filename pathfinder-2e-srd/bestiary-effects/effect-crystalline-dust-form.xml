@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-crystalline-dust-form" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Pó de Cristal Forma</name>
+  <name-en>Effect: Crystalline Dust Form</name-en>
+  <descricao>
+    <p>A criatura ganha velocidade de voo de 12 metros.</p>
+  </descricao>
+</item>

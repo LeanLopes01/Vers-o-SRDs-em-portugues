@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="investigator" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Investigador</name>
+  <name-en>Investigator</name-en>
+  <summary>Você busca descobrir a verdade, perseguindo tenazmente pistas para revelar os planos de vilões ardilosos, descobrir segredos antigos ou desvendar outros mistérios. Suas faculdades analíticas elaboram soluções rápidas para problemas complicados e seus sentidos afinados identificam até as mais obscúras pistas. Em armas com conhecimento, você estuda os seres e perigos que encontra para explorar suas fraquezas. Investigador</summary>
+  <metadata>
+    <hp-por-nivel>8</hp-por-nivel>
+    <key-abilities>
+      <ability>INT</ability>
+    </key-abilities>
+    <saving-throws>
+      <save name="Fortitude" proficiency="treinado"/>
+      <save name="Reflexo" proficiency="especialista"/>
+      <save name="Vontade" proficiency="especialista"/>
+    </saving-throws>
+    <perception proficiency="especialista"/>
+    <armor-proficiencies>
+      <armor name="Armadura Pesada" proficiency="sem-treinamento"/>
+      <armor name="Armadura Leve" proficiency="treinado"/>
+      <armor name="Armadura Média" proficiency="sem-treinamento"/>
+      <armor name="Sem Armadura" proficiency="treinado"/>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon name="Armas Avançadas" proficiency="sem-treinamento"/>
+      <weapon name="Armas Marciais" proficiency="treinado"/>
+      <weapon name="Armas Simples" proficiency="treinado"/>
+      <weapon name="Desarmado" proficiency="treinado"/>
+    </weapon-proficiencies>
+    <trained-skills additional="4"/>
+  </metadata>
+  <descricao>
+    <p>Você busca descobrir a verdade, perseguindo tenazmente pistas para revelar os planos de vilões ardilosos, descobrir segredos antigos ou desvendar outros mistérios. Suas faculdades analíticas elaboram soluções rápidas para problemas complicados e seus sentidos afinados identificam até as mais obscúras pistas. Em armas com conhecimento, você estuda os seres e perigos que encontra para explorar suas fraquezas. Investigador</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="On the Case">
+      <name>Em Caça</name>
+      <name-en>On the Case</name-en>
+    </feature>
+    <feature level="1" uuid="Methodology">
+      <name>Método</name>
+      <name-en>Methodology</name-en>
+    </feature>
+    <feature level="1" uuid="Devise a Stratagem">
+      <name>Desviar das Ameaças</name>
+      <name-en>Devise a Stratagem</name-en>
+    </feature>
+    <feature level="1" uuid="Strategic Strike">
+      <name>Ataque Estratégico</name>
+      <name-en>Strategic Strike</name-en>
+    </feature>
+    <feature level="3" uuid="Keen Recollection">
+      <name>Memória Perspicaz</name>
+      <name-en>Keen Recollection</name-en>
+    </feature>
+    <feature level="3" uuid="Skillful Lessons">
+      <name>Aulas Sábias</name>
+      <name-en>Skillful Lessons</name-en>
+    </feature>
+    <feature level="5" uuid="Weapon Expertise">
+      <name>Pericia com Armas</name>
+      <name-en>Weapon Expertise</name-en>
+    </feature>
+    <feature level="7" uuid="Perception Mastery">
+      <name>Senso Vigilante</name>
+      <name-en>Vigilant Senses</name-en>
+    </feature>
+    <feature level="7" uuid="Weapon Specialization">
+      <name>Especialização em Armas</name>
+      <name-en>Weapon Specialization</name-en>
+    </feature>
+    <feature level="9" uuid="Fortitude Expertise">
+      <name>Especialista em Resistência</name>
+      <name-en>Fortitude Expertise</name-en>
+    </feature>
+    <feature level="9" uuid="Investigator Expertise">
+      <name>Especialista Investigador</name>
+      <name-en>Investigator Expertise</name-en>
+    </feature>
+    <feature level="11" uuid="Deductive Improvisation">
+      <name>Improvisação Dedutiva</name>
+      <name-en>Deductive Improvisation</name-en>
+    </feature>
+    <feature level="11" uuid="Dogged Will">
+      <name>Voluntária Persistente</name>
+      <name-en>Dogged Will</name-en>
+    </feature>
+    <feature level="13" uuid="Perception Legend">
+      <name>Sentidos incríveis</name>
+      <name-en>Incredible Senses</name-en>
+    </feature>
+    <feature level="13" uuid="Martial Weapon Mastery">
+      <name>Mestre de Armas</name>
+      <name-en>Weapon Mastery</name-en>
+    </feature>
+    <feature level="13" uuid="Light Armor Expertise">
+      <name>Especialização em Armadura Leve</name>
+      <name-en>Light Armor Expertise</name-en>
+    </feature>
+    <feature level="15" uuid="Savvy Reflexes">
+      <name>Instinto Refletido</name>
+      <name-en>Savvy Reflexes</name-en>
+    </feature>
+    <feature level="15" uuid="Greater Weapon Specialization">
+      <name>Especialização com Arma Mais Elevada (Nível 15)</name>
+      <name-en>Greater Weapon Specialization (Level 15)</name-en>
+    </feature>
+    <feature level="17" uuid="Greater Dogged Will">
+      <name>Vontade Indomável Suprema</name>
+      <name-en>Greater Dogged Will</name-en>
+    </feature>
+    <feature level="19" uuid="Light Armor Mastery">
+      <name>Mestria de Armadura Leve (Nível 19)</name>
+      <name-en>Light Armor Mastery (Level 19)</name-en>
+    </feature>
+    <feature level="19" uuid="Master Detective">
+      <name>Detetive Mestre</name>
+      <name-en>Master Detective</name-en>
+    </feature>
+  </features>
+  <feat-levels>
+    <feat-type type="ancestry" levels="1,5,9,13,17"/>
+    <feat-type type="class" levels="1,2,4,6,8,10,12,14,16,18,20"/>
+    <feat-type type="general" levels="3,7,11,15,19"/>
+    <feat-type type="skill" levels="2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20"/>
+  </feat-levels>
+  <skill-increase-levels>2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20</skill-increase-levels>
+  <publication>Pathfinder Player Core 2</publication>
+</class>

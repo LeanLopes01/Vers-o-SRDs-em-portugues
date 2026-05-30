@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-kingpins-presence" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Presença do Patrão</name>
+  <name-en>Effect: Kingpin's Presence</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status +2 às jogadas para resistir contra efeitos mentais.</p>
+  </descricao>
+</item>

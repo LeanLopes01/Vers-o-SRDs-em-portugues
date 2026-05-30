@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="fey-luck" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Felicidade dos Fadas (ação)</name>
+  <name-en>Fey Luck</name-en>
+  <descricao>
+    <p>Você falha ou falha críticamente em um lançamento de D20 para Salvar ou Resistir. Frequência: uma vez A sorte que lhe foi concedida após libertar os espíritos das suas gaiolas cruéis salva-o da sua desafortunada sina. Regule um lançamento de Dado falho em um sucesso, ou um lançamento crítico falho em um lançamento falho.</p>
+  </descricao>
+  <traits>
+    <trait>fortune</trait>
+    <trait>primal</trait>
+  </traits>
+</item>

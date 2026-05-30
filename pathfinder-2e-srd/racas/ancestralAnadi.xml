@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="anadi" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Anadi</name>
+  <name-en>Anadi</name-en>
+  <summary>Povo Anadi é composto por anfíbios sábios e reclusos que se originam nas selvas do sul de Gárundo. Embora atuem de forma semelhante a seres nascidos para transformar-se, suas duas formas são de fato o resultado de magia cuidadosamente desenvolvida.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>normal</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost>SAB</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CON</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>anadi</language>
+      <language>mwangi</language>
+    </languages>
+    <additional-languages count="0">
+      <language>draconic</language>
+      <language>elven</language>
+      <language>fey</language>
+      <language>iruxi</language>
+      <language>kholo</language>
+      <language>orcish</language>
+    </additional-languages>
+    <traits>
+      <trait>anadi</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Povo Anadi é composto por anfíbios sábios e reclusos que se originam nas selvas do sul de Gárundo. Embora atuem de forma semelhante a seres nascidos para transformar-se, suas duas formas são de fato o resultado de magia cuidadosamente desenvolvida.</p>
+  </descricao>
+  <features>
+    <feature level="0" uuid="Fangs">
+      <name>Mordedor</name>
+      <name-en>Fangs</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens The Mwangi Expanse</publication>
+</ancestry>

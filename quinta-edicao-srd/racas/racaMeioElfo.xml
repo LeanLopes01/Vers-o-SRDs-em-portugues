@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<race id="half-elf" source="Player's Handbook">
+  <name>Meio-Elfo</name>
+  <summary>Descendentes de humanos e elfos, os meio-elfos combinam aspectos de ambas as raças.</summary>
+
+  <metadata>
+    <size>Medium</size>
+    <speed unit="ft">30</speed>
+    <alignment>Tende a ser caótico neutro</alignment>
+    <age>Adulto aos 20, lifespan ~180 anos</age>
+    <average-height>5'0"-6'0"</average-height>
+    <average-weight>100-180 lbs</average-weight>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <appearance>
+    <description>Meio-elfos têm algumas características élficas, como orelhas levemente pontiagudas, mas são geralmente mais parecidos com humanos do que elfos.</description>
+    <notable-features>
+      <feature>Orelhas levemente pontiagudas</feature>
+      <feature>Traços faciais mistos</feature>
+      <feature>Altura média entre humanos e elfos</feature>
+    </notable-features>
+  </appearance>
+
+  <languages>
+    <language>Comum</language>
+    <language>Élfico</language>
+    <language>Uma língua adicional à escolha</language>
+  </languages>
+
+  <ability_scores>
+    <ability name="CHA" mod="2"/>
+    <ability_choice count="2" amount="1">
+      <option>STR</option>
+      <option>DEX</option>
+      <option>CON</option>
+      <option>INT</option>
+      <option>WIS</option>
+    </ability_choice>
+  </ability_scores>
+
+  <traits>
+    <trait id="darkvision">
+      <name>Visão Noturna</name>
+      <description>Você consegue enxergar na penumbra até 60 pés como se fosse luz fraca, e na escuridão como se fosse penumbra.</description>
+      <mechanics>
+        <range unit="ft">60</range>
+      </mechanics>
+    </trait>
+
+    <trait id="fey-ancestry">
+      <name>Ascendência Feérica</name>
+      <description>Você tem vantagem em testes de salvaguarda contra ser enfeitiçado e magia não pode colocá-lo em sono.</description>
+    </trait>
+
+    <trait id="skill-versatility">
+      <name>Versatilidade em Perícias</name>
+      <description>Você ganha proficiência em duas perícias de sua escolha.</description>
+    </trait>
+  </traits>
+
+  <notes>
+    Meio-elfos frequentemente se encontram em conflito entre seus heranças humana e élfica. Apesar disso, eles frequentemente desenvolvem uma versatilidade única que os torna naturalmente adáveis. Muitos se tornam aventureiros buscando seu lugar no mundo.
+  </notes>
+</race>

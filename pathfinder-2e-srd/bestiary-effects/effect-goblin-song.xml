@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-goblin-song" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Canção dos Goblins</name>
+  <name-en>Effect: Goblin Song</name-en>
+  <descricao>
+    <p>O criatura recebe uma penalidade de estatuto de -1 para verificações de Percepção e salvações de Volição.</p>
+  </descricao>
+</item>

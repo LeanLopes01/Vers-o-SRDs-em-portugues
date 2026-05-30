@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-aura-of-sophistry-holy" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura da Sofisticação (Sagrada)</name>
+  <name-en>Effect: Aura of Sophistry (Holy)</name-en>
+  <descricao>
+    <p>Você ganha um bônus de estado de +1 para verificar e resistência 4 a dano mental para a habilidade Lembre-se da Informação.</p>
+  </descricao>
+</item>

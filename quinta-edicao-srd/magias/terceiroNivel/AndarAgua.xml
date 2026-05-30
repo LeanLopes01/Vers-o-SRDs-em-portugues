@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="walk-on-water" source="Player's Handbook">
+  <name>Andar na Água</name>
+  <summary>Um feitiço de 3º nível que permite caminhar na água.</summary>
+  
+  <metadata>
+    <level>3</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a piece of cork)</component>
+    </components>
+    <duration>1 hour</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+      <class>Ranger</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Esta magia permite que uma criatura que você escolha caminhe sobre qualquer superfície líquida como se fosse sólida. A criatura pode mover-se normalmente sobre a água.</description>
+
+  <notes>
+    <note>Duração: 1 hora</note>
+  </notes>
+</spell>

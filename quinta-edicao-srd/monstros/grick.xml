@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="grick">
+  <name>Grick</name>
+  <meta>Monstruosidade Média, Neutro</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Médio</category>
+    <category>Neutro</category>
+  </categories>
+  <stats>
+    <armor-class>14 (armadura natural)</armor-class>
+    <hit-points>27 (6d8)</hit-points>
+    <speed>9 m, escalada 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">14 (+2)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">14 (+2)</attribute>
+    <attribute name="CHA">5 (-3)</attribute>
+  </attributes>
+  <details>
+    <damage-resistances>concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <senses>visão no escuro 18 m, Percepção Passiva 12</senses>
+    <languages>—</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="stone-camouflage">
+      <name>Camuflagem de Pedra</name>
+      <description> O grick tem vantagem em verificações de Destreza (Furtividade) feitas para se esconder em terreno rochoso. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O grick faz um ataque com suas antenas. Se esse ataque acerta, o grick pode fazer um ataque de bico contra o mesmo alvo.
+
+Nota: A tradução "tentáculos" foi substituída por "antenas", pois a palavra "grick" é associada a criaturas que têm características semelhantes às de insetos. </description>
+    </action>
+    <action id="tentacles">
+      <name>Tentáculos</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 9 (2d6 + 2) de dano cortante. </description>
+    </action>
+    <action id="beak">
+      <name>Bico</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (1d6 + 2) de dano perfurante. </description>
+    </action>
+  </actions>
+</monster>

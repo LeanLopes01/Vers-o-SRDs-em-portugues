@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="martial-adept" source="Player's Handbook">
+  <name>Adepto Marcial</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você aprendeu técnicas de combate de guerreiros experientes.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>DEX</attribute>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Você aprende dois manobras de sua escolha da lista de Battle Master. Se uma manobra que você aprendeu requer seu alvo fazer um teste de salvaguarda para resistir aos efeitos da manobra, a CD é 8 + seu bônus de proficiência + seu modificador de Força ou Destreza.
+    
+    Você ganha um dado de manobra (um d6) que você pode usar para uma manobra. Uma vez que você gastar esse dado, você o recupera quando termina um descanso curto ou longo.
+  </description>
+  <benefits>
+    <benefit type="misc">2 manobras do Battle Master</benefit>
+    <benefit type="misc">1 dado de manobra (d6)</benefit>
+  </benefits>
+</feat>

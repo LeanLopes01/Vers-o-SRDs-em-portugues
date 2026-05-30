@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="chill-touch" source="Player's Handbook">
+  <name>Toque Arrepiante</name>
+  <summary>Um truque que causa dano de frio e pode afetar espectros.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Necromancy</school>
+    <casting-time>1 action</casting-time>
+    <range>Self (5-foot radius)</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma criatura próxima a você que você consegue ver deve fazer um teste de Constituição. Se falhar, ela recebe 1d8 de dano de frio. Se ela for um espectro incorporal, ela tem desvantagem no teste.</description>
+
+  <notes>
+    <note>O dano aumenta para 2d8 no 5º nível, 3d8 no 11º e 4d8 no 17º</note>
+  </notes>
+</spell>

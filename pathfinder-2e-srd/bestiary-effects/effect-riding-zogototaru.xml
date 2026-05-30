@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-riding-zogototaru" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Cavaleiro de Zogototaru</name>
+  <name-en>Effect: Riding Zogototaru</name-en>
+  <descricao>
+    <p>Você sofre uma penalidade de circunstância de –2 em seus salvamentos de Reflexo contra as Investidas da Zogototaru.</p>
+  </descricao>
+</item>

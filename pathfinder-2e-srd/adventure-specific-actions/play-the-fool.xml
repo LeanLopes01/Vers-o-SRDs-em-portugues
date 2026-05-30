@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="play-the-fool" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Fazer o Bobo</name>
+  <name-en>Play the Fool</name-en>
+  <descricao>
+    <p>Jogue uma carta no jogo mágico do bobo da corte com Ded Bolota e Ded Bereza, conferindo habilidade ao seu ataque com base nos seus próprios atributos, de acordo com o naipe escolhido. Escolha o naipe da primavera, verão, outono ou inverno. Para a primavera, tente um teste de Acrobacia, Natureza ou Performance. Para o verão, tente um teste de Arcana, Diplomacia ou Sociedade. Para o outono, tente um teste de Atletismo, Engano ou Religião. Para o inverno, tente um teste de Intimidação, Occultismo ou Sobrevivência. O resultado depende do seu teste. Um PC treinado em Conhecimentos sobre Jogos pode fazer um teste usando Conhecimentos sobre Jogos para qualquer dos nipes ao invés de usar uma das habilidades listadas. A primeira vez que um dado PC faz isso, o DC é 5 menor. O GM poderá permitir que habilidades de Lore similares funcionem da mesma forma. Sucesso Crítico Ganha 2 Pontos de Vitória. Sucesso Ganha 1 Ponto de Vitória. Falha Os feys ganham 1 Ponto de Vitória. Falha Crítica Os feys ganham 2 Pontos de Vitória.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

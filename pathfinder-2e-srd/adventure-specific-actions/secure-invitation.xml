@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="secure-invitation" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Convite Seguro</name>
+  <name-en>Secure Invitation</name-en>
+  <descricao>
+    <p>Superar:
+O PC procura alguém com uma convite que eles estão dispostos a vender.
+Sucesso Crítico 
+O PC encontra alguém com um convite e consegue convencê-los a dar o convite de graça. Os PCs ganham 1 Ponto de Vantagem.
+Sucesso
+O PC encontra alguém que está disposto a vender seu convite por 250 gp. Se eles pagarem, o grupo ganhará 1 Ponto de Vantagem. Eles podem tentar roubar em vez disso (), mas se fizerem isso, aumente Conscientização no início da Fase 2: Infiltração em 2.
+Falha 
+O PC não é capaz de encontrar um convite.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+  </traits>
+</item>

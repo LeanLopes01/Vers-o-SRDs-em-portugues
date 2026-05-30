@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="vishkanya" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Vishkanya</name>
+  <name-en>Vishkanya</name-en>
+  <summary>As vishkanyas são humanoides de serpente que carregam veneno potente em seu sangue e saliva. Em grande parte mal compreendidas devido a velhas histórias sobre sua toxicidade e natural destreza, as vishkanyas trabalham para crescerem além do que as histórias pintam nelas.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>vishkanyan</language>
+    </languages>
+    <additional-languages count="0">
+      <language>aklo</language>
+      <language>draconic</language>
+      <language>elven</language>
+      <language>goblin</language>
+      <language>thalassic</language>
+      <language>sakvroth</language>
+      <language>vanara</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>vishkanya</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>As vishkanyas são humanoides de serpente que carregam veneno potente em seu sangue e saliva. Em grande parte mal compreendidas devido a velhas histórias sobre sua toxicidade e natural destreza, as vishkanyas trabalham para crescerem além do que as histórias pintam nelas.</p>
+  </descricao>
+  <features>
+    <feature level="0" uuid="Innate Venom">
+      <name>Veneno Inato</name>
+      <name-en>Innate Venom</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens Impossible Lands</publication>
+</ancestry>

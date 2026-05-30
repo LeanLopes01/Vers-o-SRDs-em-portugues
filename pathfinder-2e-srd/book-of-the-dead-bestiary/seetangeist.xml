@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="seetangeist" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Não encontrei um texto para ser traduzido. O termo "Seetangeist" já está em português.</name>
+  <name-en>Seetangeist</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>aquatic</trait>
+    <trait>evil</trait>
+    <trait>mindless</trait>
+    <trait>swarm</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

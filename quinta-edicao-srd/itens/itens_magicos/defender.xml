@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="defender" source="Guia do Mestre">
+  <name>Defensor</name>
+  <summary>Arma (qualquer espada), lendária (requer sintonização)</summary>
+  <metadata>
+    <category>Arma (Item Mágico)</category>
+    <rarity>Lendário</rarity>
+  </metadata>
+  <description>Arma (qualquer espada), lendária (requer sintonização)
+Você recebe um bônus de +3 nas jogadas de ataque e dano feitas com esta arma mágica.
+Na primeira vez em que você atacar com a espada em cada um dos seus turnos, você pode transferir parte ou todo o bônus da espada para sua Classe de Armadura, em vez de usar o bônus nos ataques naquele turno. Por exemplo, você pode reduzir o bônus nas jogadas de ataque e dano para +1 e ganhar +2 de bônus na CA. Os bônus ajustados permanecem em efeito até o início do seu próximo turno, embora você precise segurar a espada para ganhar bônus na CA proveniente dela.</description>
+</item>

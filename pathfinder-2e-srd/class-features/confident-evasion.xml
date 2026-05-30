@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="confident-evasion" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Confident Evasion</name>
+  <name-en>Confident Evasion</name-en>
+  <descricao>
+    <p>You've learned to move quickly to avoid explosions, a dragon's breath, and worse. Your proficiency rank for Reflex saves increases to master. When you roll a success on a Reflex save, you get a critical success instead.</p>
+  </descricao>
+  <traits>
+    <trait>swashbuckler</trait>
+  </traits>
+</item>

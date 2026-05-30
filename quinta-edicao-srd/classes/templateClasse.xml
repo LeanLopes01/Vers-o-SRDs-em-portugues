@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="TEMPLATE-CLASS-ID" source="SOURCE_NAME">
+  <name>TEMPLATE CLASS NAME</name>
+  <summary>Breve resumo da classe, descrevendo seu papel e estilo de jogo.</summary>
+
+  <metadata>
+    <hit-die>dX</hit-die> <!-- Exemplo: d10 -->
+    <hp>
+      <description>Cálculo de PV da classe: no 1º nível use o valor máximo do dado de vida + modificador de Constituição; do 2º nível em diante use 1 dado de vida da classe (ou valor médio da mesa) + modificador de Constituição por nível.</description>
+      <formula id="1" when="level==1">hitDieMax+CON</formula>
+      <formula id="2" when="level!=1">hitDieRollOrAverage+CON</formula>
+    </hp>
+    <primary-abilities>
+      <ability>STR</ability>
+      <ability>CON</ability>
+    </primary-abilities>
+    <saving-throws>
+      <save>STR</save>
+      <save>CON</save>
+    </saving-throws>
+    <armor-proficiencies>
+      <armor>Light</armor>
+      <armor>Medium</armor>
+      <armor>Shield</armor>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon>Simple weapons</weapon>
+      <weapon>Martial weapons</weapon>
+    </weapon-proficiencies>
+    <tool-proficiencies>
+      <tool>None</tool>
+    </tool-proficiencies>
+    <skill-choices count="2">
+      <option>Athletics</option>
+      <option>Intimidation</option>
+      <option>Survival</option>
+    </skill-choices>
+  </metadata>
+
+  <equipment>
+    <option>Um escudo e uma arma marcial</option>
+    <option>Duas armas simples</option>
+    <option>Um pacote de aventureiro</option>
+    <option>Cota de malha</option>
+  </equipment>
+
+  <features>
+    <!-- Recursos que a classe ganha ao longo dos níveis -->
+    <feature id="feature-1" level="1">
+      <name>Nome da Habilidade</name>
+      <description>Descrição completa da habilidade.</description>
+      <usage>
+        <type>At-will</type> <!-- At-will, ShortRest, LongRest, Limited, etc -->
+        <limit></limit>
+      </usage>
+      <effects>
+        <effect type="damage">1d8</effect>
+        <effect type="condition">Knocked Prone</effect>
+      </effects>
+      <source>Player's Handbook p.xx</source>
+    </feature>
+
+    <feature id="feature-2" level="2">
+      <name>Action Surge</name>
+      <description>Você pode realizar uma ação adicional no seu turno.</description>
+      <usage>
+        <type>ShortRest</type>
+        <limit>1</limit>
+      </usage>
+    </feature>
+  </features>
+
+  <level-progression>
+    <!-- Tabela de progressão da classe -->
+    <level number="1">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="feature-1"/>
+      </features>
+      <spell-slots>
+        <slot level="1">0</slot>
+        <slot level="2">0</slot>
+        <slot level="3">0</slot>
+        <slot level="4">0</slot>
+      </spell-slots>
+    </level>
+
+    <level number="2">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="feature-2"/>
+      </features>
+      <spell-slots>
+        <slot level="1">2</slot>
+        <slot level="2">0</slot>
+        <slot level="3">0</slot>
+        <slot level="4">0</slot>
+      </spell-slots>
+    </level>
+  </level-progression>
+
+  <subclasses>
+    <!-- Cada arquétipo ou subclasse -->
+    <subclass id="TEMPLATE-SUBCLASS-ID">
+      <name>Nome da Subclasse</name>
+      <summary>Descrição curta da subclasse.</summary>
+      <level-gain>3</level-gain> <!-- Nível em que o jogador escolhe a subclasse -->
+
+      <features>
+        <feature id="subclass-feature-1" level="3">
+          <name>Nome da Habilidade da Subclasse</name>
+          <description>Descrição detalhada.</description>
+        </feature>
+      </features>
+    </subclass>
+  </subclasses>
+
+  <spellcasting>
+    <!-- Opcional, se a classe tiver magia -->
+    <spell-ability>WIS</spell-ability>
+    <spell-save>8 + prof + WIS</spell-save>
+    <spell-attack>prof + WIS</spell-attack>
+    <preparation-type>Prepared</preparation-type>
+    <known-spells count="3"/>
+    <spell-slots>
+      <slot level="1">2</slot>
+      <slot level="2">0</slot>
+      <slot level="3">0</slot>
+      <slot level="4">0</slot>
+    </spell-slots>
+  </spellcasting>
+
+  <notes>
+    Dicas de roleplay, sugestões de subclasses caseiras, variações e observações de uso.
+  </notes>
+</class>

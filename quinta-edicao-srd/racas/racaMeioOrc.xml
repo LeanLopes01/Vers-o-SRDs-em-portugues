@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<race id="half-orc" source="Player's Handbook">
+  <name>Meio-Orc</name>
+  <summary>Descendentes de humanos e orcs, os meio-orcs são fortes e frequentemente incompreendidos.</summary>
+
+  <metadata>
+    <size>Medium</size>
+    <speed unit="ft">30</speed>
+    <alignment>Tende a ser caótico neutro</alignment>
+    <age>Adulto aos 14, lifespan ~75 anos</age>
+    <average-height>5'4"-6'6"</average-height>
+    <average-weight>150-280 lbs</average-weight>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <appearance>
+    <description>Meio-orcs têm características órcas, como dentes proeminentes e narinas largas, mas construção mais próxima à dos humanos.</description>
+    <notable-features>
+      <feature>Pele verde ou cinzenta</feature>
+      <feature>Mandíbula proeminente</feature>
+      <feature>Construção musculosa</feature>
+    </notable-features>
+  </appearance>
+
+  <languages>
+    <language>Comum</language>
+    <language>Orc</language>
+  </languages>
+
+  <ability_scores>
+    <ability name="STR" mod="2"/>
+    <ability name="CON" mod="1"/>
+    <ability name="INT" mod="-1"/>
+  </ability_scores>
+
+  <traits>
+    <trait id="darkvision">
+      <name>Visão Noturna</name>
+      <description>Você consegue enxergar na penumbra até 60 pés como se fosse luz fraca, e na escuridão como se fosse penumbra.</description>
+      <mechanics>
+        <range unit="ft">60</range>
+      </mechanics>
+    </trait>
+
+    <trait id="menacing">
+      <name>Ameaçador</name>
+      <description>Você tem proficiência na perícia Intimidação.</description>
+    </trait>
+
+    <trait id="relentless-endurance">
+      <name>Resistência Implacável</name>
+      <description>Quando você é reduzido a 0 HP, mas não morrer por completo, você pode usar uma reação para ficar em 1 HP. Uma vez que você usa este traço, você não pode usá-lo novamente até terminar um descanso longo.</description>
+      <usage>
+        <type>LongRest</type>
+        <limit>1</limit>
+      </usage>
+    </trait>
+
+    <trait id="savage-attacks">
+      <name>Ataques Selvagens</name>
+      <description>Quando você acerta com um ataque de arma usando Força, seu crítico é contra um ataque com arma ou ataque mágico. Quando isso acontece, você pode fazer um ataque adicional de arma como parte da mesma reação.</description>
+    </trait>
+  </traits>
+
+  <notes>
+    Meio-orcs frequentemente sofrem preconceito devido à sua herança. Apesar disso, muitos se tornam guerreiros e bárboros formidáveis. Sua natureza agressiva pode ser canalizados em coragem e honra.
+  </notes>
+</race>

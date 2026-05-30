@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="eleukas" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Não foi fornecido texto para tradução. Por favor forneça o texto no inglês que deseja ser traduzido para português.</name>
+  <name-en>Eleukas</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>good</trait>
+    <trait>human</trait>
+    <trait>humanoid</trait>
+    <trait>lawful</trait>
+  </traits>
+</item>

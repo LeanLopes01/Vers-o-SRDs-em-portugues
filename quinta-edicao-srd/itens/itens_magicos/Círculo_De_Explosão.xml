@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="circlet-of-blasting" source="Livro do Jogador">
+  <name>Círculo de Explosão</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Enquanto estiver usando esta tiara, você pode usar uma ação para lançar um raio mágico abrasador com ela. Quando você realiza ataques de magia, você recebe um bônus de ataque de +5. A tiara não poderá ser usada desta forma novamente até o próximo amanhecer.</description>
+</item>

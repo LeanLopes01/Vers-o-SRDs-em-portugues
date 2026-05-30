@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-moon-frenzy" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Loucura Lunar</name>
+  <name-en>Effect: Moon Frenzy</name-en>
+  <descricao>
+    <p>A criatura torna-se um tamanho maior, aumenta sua alcance em 1,52 metros e aumenta o dano do seu golpe de Mordida (ou um golpe semelhante) em 2.</p>
+  </descricao>
+</item>

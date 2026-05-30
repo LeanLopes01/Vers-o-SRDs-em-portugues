@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="dwarf" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Anão</name>
+  <name-en>Dwarf</name-en>
+  <summary>Ancestrais da raça Anão têm uma reputação merecida como pessoas estoicas e sérias, que habitam fortalezas e cidades esculpidas na rocha sólida. Embora alguns os vejam como duros e sem humor criadores de pedra e metal, anões e aqueles que tiveram tempo entre eles entendem seu zelo inabalável pelo trabalho, se importando muito mais com a qualidade do que com a quantidade. Para um estranho, eles pode</summary>
+  <metadata>
+    <hp>10</hp>
+    <speed unit="pés">20</speed>
+    <size>Médio</size>
+    <reach unit="pés">5</reach>
+    <vision>Visão no Escuro</vision>
+    <attribute-boosts>
+      <boost>CON</boost>
+      <boost>SAB</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CAR</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>dwarven</language>
+    </languages>
+    <additional-languages count="0">
+      <language>gnomish</language>
+      <language>goblin</language>
+      <language>jotun</language>
+      <language>orcish</language>
+      <language>petran</language>
+      <language>sakvroth</language>
+    </additional-languages>
+    <traits>
+      <trait>dwarf</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Ancestrais da raça Anão têm uma reputação merecida como pessoas estoicas e sérias, que habitam fortalezas e cidades esculpidas na rocha sólida. Embora alguns os vejam como duros e sem humor criadores de pedra e metal, anões e aqueles que tiveram tempo entre eles entendem seu zelo inabalável pelo trabalho, se importando muito mais com a qualidade do que com a quantidade. Para um estranho, eles podem parecer desconfiados e clãnicos, mas para seus amigos e familiares, são quentes e cuidadosos, suas salas repletas de risadas e martelos batendo em alavancas.</p>
+  </descricao>
+  <features>
+    <feature level="0" uuid="Clan Dagger">
+      <name>Tribu Cunha</name>
+      <name-en>Clan Dagger</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Player Core</publication>
+</ancestry>

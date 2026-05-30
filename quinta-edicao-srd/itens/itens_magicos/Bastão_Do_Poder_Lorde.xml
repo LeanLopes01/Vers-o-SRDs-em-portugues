@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="rod-of-lordly-might" source="Livro do Jogador">
+  <name>Bastão do Poder Lorde</name>
+  <summary>Rod, lendário (requer sintonização)</summary>
+  <metadata>
+    <category>Rod (Item Mágico)</category>
+    <rarity>Legendary</rarity>
+  </metadata>
+  <description>Rod, lendário (requer sintonização)
+Esta vara tem uma cabeça flangeada e funciona como uma maça mágica que concede um bônus de +3 nas jogadas de ataque e dano feitas com ela. A haste possui propriedades associadas a seis botões diferentes que são colocados em uma fileira ao longo do cabo. Possui também três outras propriedades, detalhadas a seguir.
+***Seis Botões.*** Você pode pressionar um dos seis botões da vara como uma ação bônus. O efeito de um botão dura até você apertar um botão diferente ou até você apertar o mesmo botão novamente, o que faz com que a haste volte à sua forma normal.
+Se você pressionar o **botão 1**, a haste se tornará uma língua de fogo, enquanto uma lâmina de fogo brota da extremidade oposta à cabeça flangeada da haste.
+Se você pressionar o **botão 2**, a cabeça flangeada da vara se dobra e duas lâminas em forma de meia-lua saltam, transformando a vara em um machado de batalha mágico que concede um bônus de +3 nas jogadas de ataque e dano feitas com ela.
+Se você pressionar o **botão 3**, a cabeça flangeada da vara se dobra para baixo, uma ponta de lança surge da ponta da vara e o cabo da vara se alonga em um cabo de 1,80 m, transformando a vara em uma lança mágica que concede um bônus de +3 nas jogadas de ataque e dano feitas com ela.
+Se você pressionar o **botão 4**, a haste se transformará em uma vara de escalada de até 15 metros de comprimento, conforme você especificar. Em superfícies tão duras como o granito, um espigão na parte inferior e três ganchos na parte superior ancoram o mastro. Barras horizontais de 7 centímetros de comprimento dobram-se nas laterais, com 30 centímetros de distância, formando uma escada. O mastro pode suportar até 4.000 libras. Mais peso ou falta de ancoragem sólida faz com que a haste volte à sua forma normal.
+Se você pressionar o **botão 5**, a vara se transforma em um aríete portátil e concede ao usuário um bônus de +10 em testes de Força feitos para romper portas, barricadas e outras barreiras.
+Se você pressionar o **botão 6**, a haste assume ou permanece em sua forma normal e indica o norte magnético. (Nada acontece se esta função da barra for usada em um local que não tenha norte magnético.) A barra também fornece conhecimento da profundidade aproximada abaixo do solo ou da altura acima dele.
+***Drenar Vida.*** Quando você atinge uma criatura com um ataque corpo a corpo usando a vara, você pode forçar o alvo a fazer um teste de resistência de Constituição CD 17. Em caso de falha, o alvo sofre 4d6 de dano necrótico extra e você recupera um número de pontos de vida igual à metade desse dano necrótico. Esta propriedade não pode ser usada novamente até o próximo amanhecer.
+***Paralisar.*** Quando você atinge uma criatura com um ataque corpo a corpo usando a vara, você pode forçar o alvo a fazer um teste de resistência de Força CD 17. Em caso de falha, o alvo fica paralisado por 1 minuto. O alvo pode repetir o teste de resistência no final de cada um de seus turnos, encerrando o efeito se obtiver sucesso. Esta propriedade não pode ser usada novamente até o próximo amanhecer.
+***Aterrorizar.*** Enquanto segura a vara, você pode usar uma ação para forçar cada criatura que você puder ver a até 9 metros de você a fazer um teste de resistência de Sabedoria CD 17. Em caso de falha, o alvo fica com medo de você por 1 minuto. Um alvo assustado pode repetir o teste de resistência no final de cada um de seus turnos, encerrando o efeito sobre si mesmo se obtiver sucesso. Esta propriedade não pode ser usada novamente até o próximo amanhecer.</description>
+</item>

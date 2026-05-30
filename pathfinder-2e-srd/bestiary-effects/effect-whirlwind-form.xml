@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-whirlwind-form" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Forma de Vórtex</name>
+  <name-en>Effect: Whirlwind Form</name-en>
+  <descricao>
+    <p>O criatura ganha resistência 10 em dano físico.</p>
+  </descricao>
+</item>

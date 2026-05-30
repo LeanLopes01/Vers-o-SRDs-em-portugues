@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="chained-charge" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Carga Encadeada</name>
+  <name-en>Chained Charge</name-en>
+  <descricao>
+    <p>Você Caminha e em seguida faz um Ataque de Toco no final do seu movimento. Se você se mover mais do que 15 pés da sua aliança encadeada, você os puxa para o espaço aberto mais próximo 15 pés atrás de você. O criatura atingida deve fazer uma tentativa de salvar ou cair.</p>
+  </descricao>
+</item>

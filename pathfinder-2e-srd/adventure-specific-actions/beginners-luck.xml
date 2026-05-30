@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="beginners-luck" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Sorte dos Iniciantes</name>
+  <name-en>Beginner's Luck</name-en>
+  <descricao>
+    <p>Aspecto da Sorte Ativar Envisão Frequência Uma vez por dia Desencadeador Você tenta um lance de d20 em que é inábil Em Efeito Trate seu bônus de proficiência como sendo igual à metade do seu nível, ou se o relicário for 7º nível ou superior, como sendo igual ao seu nível. Em seguida, faça dois lançamentos, tirando a melhor das duas resultados. Isso não permite que você use as ações treinadas de uma habilidade.</p>
+  </descricao>
+  <traits>
+    <trait>fortune</trait>
+  </traits>
+</item>

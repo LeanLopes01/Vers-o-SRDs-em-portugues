@@ -1,0 +1,59 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="bearded-devil">
+  <name>Bebedor de Demônio Barbeado</name>
+  <meta>Corruptor (Devil) Médio, Leal e Mau</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>13 (armadura natural)</armor-class>
+    <hit-points>52 (8d8 + 16)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">9 (-1)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">11 (+0)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>For +5, Con +4, Sab +2</saving-throws>
+    <damage-resistances>frio; concussão, perfuração, e corte de ataques não-mágicos que aren’t de prata</damage-resistances>
+    <damage-immunities>fogo, veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão no escuro 36 m, Percepção Passiva 10</senses>
+    <languages>Infernal, telepatia 36 m</languages>
+    <challenge>3 (700 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="devils-sight">
+      <name>Visão do Diabo</name>
+      <description> Magia não interfere com a visão noturna do demônio. </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O diabo tem vantagem em lançamentos de dados para evitar feitiços e outros efeitos mágicos. </description>
+    </trait>
+    <trait id="steadfast">
+      <name>Inabalável</name>
+      <description> O diabo não pode ser aterrorizado enquanto ele puder ver uma criatura aliada dentro de 9 metros dele. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O diabo faz dois ataques: um com sua barba e outro com sua glávia. </description>
+    </action>
+    <action id="beard">
+      <name>Barba</name>
+      <description> Ataque Corpo a Corpo com Arma:* +5 para atingir, alcance 1,5 m, um criatura.* Acerto:* 6 (1d8 + 2) de dano perfurante, e o alvo deve ter sucesso em uma jogada de salvação de Constituição DC 12 ou ficar envenenado por 1 minuto. Enquanto estiver assim envenenado, o alvo não pode recuperar pontos de vida. O alvo pode repetir a jogada de salvação ao final de cada uma de suas rodadas, encerrando o efeito sobre si mesmo em caso de sucesso. </description>
+    </action>
+    <action id="glaive">
+      <name>Espada de Lança</name>
+      <description> Ataque Corpo a Corpo com Arma:* +5 para atingir, alcance 3 m, um alvo. *Acerto:* 8 (1d10 + 3) de dano cortante. Se o alvo for uma criatura diferente de um morto-vivo ou uma construção, ele deve ter sucesso em um teste de salvação de Constituição DC 12 ou perder 5 (1d10) pontos de vida no início de cada uma de suas voltas devido a uma ferida infernal. Cada vez que o demônio atinge o alvo ferido com esse ataque, o dano causado pela ferida aumenta em 5 (1d10). Qualquer criatura pode tomar uma ação para estanciar a ferida com um teste de sucesso em DC 12 no Sabedoria (Medicina). A ferida também fecha se o alvo receber cura mágica. </description>
+    </action>
+  </actions>
+</monster>

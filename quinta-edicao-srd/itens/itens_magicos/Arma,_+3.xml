@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="weapon-3" source="Livro do Jogador">
+  <name>Arma, +3</name>
+  <summary>Arma (qualquer), muito rara</summary>
+  <metadata>
+    <category>Weapon (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Arma (qualquer), muito rara
+Você tem um bônus de +3 nas jogadas de ataque e dano feitas com esta arma mágica.</description>
+</item>

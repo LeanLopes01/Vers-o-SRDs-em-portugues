@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="desna-moderate-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Conjuro de Maldição Moderada</name>
+  <name-en>Desna - Moderate Curse</name-en>
+  <descricao>
+    <p>Desgraça acompanha você em suas viagens e requer atos de arrependimento ou bondade para mantê-la afastada. Você deve sempre rolar duas vezes e levar o pior resultado ao tentar um cheque. Isso é um efeito da desgraça. Você pode expressar seu remorso e ignorar esse efeito por [[/gmr 1d4 #rounds]]{1d4 rodadas} gastando uma ação, que tem a característica de concentração. Se você realizar um ato autossacrifício de compaixão, ignora esse efeito durante 1 dia.</p>
+  </descricao>
+</item>

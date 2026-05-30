@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-consume-soul" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Consumir Alma</name>
+  <name-en>Effect: Consume Soul</name-en>
+  <descricao>
+    <p>O demônio obscídion escolhe um dos seguintes efeitos.</p>
+    <p>Empregar Feitiço O demônio obscídion ganha uma bônus de status +2 em seus DCs de feitiços e lançamentos de feitiços até o fim de sua próxima vez.</p>
+  </descricao>
+</item>

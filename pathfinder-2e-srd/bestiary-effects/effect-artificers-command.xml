@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-artificers-command" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Comando do Artifício</name>
+  <name-en>Effect: Artificer's Command</name-en>
+  <descricao>
+    <p>O criado ganha um bônus de status de +1 em jogadas de ataque, jogadas de dano e arredos-salvos.</p>
+  </descricao>
+</item>

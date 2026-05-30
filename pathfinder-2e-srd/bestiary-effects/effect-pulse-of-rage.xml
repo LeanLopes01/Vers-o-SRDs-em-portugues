@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-pulse-of-rage" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Pulso de Fúria</name>
+  <name-en>Effect: Pulse of Rage</name-en>
+  <descricao>
+    <p>A criatura sofre uma penalidade de status de -1 no CA.</p>
+  </descricao>
+</item>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="tinkers-tools" source="Livro do Jogador">
+  <name>Ferramentas de Consertador</name>
+  <summary>Ferramentas para renovar e criar itens mecânicos.</summary>
+  
+  <metadata>
+    <category>Ferramenta</category>
+    <weight>10</weight>
+    <cost>25 gp</cost>
+    <rarity>Comum</rarity>
+    <proficiency>Tinker's Tools</proficiency>
+  </metadata>
+
+  <description>Martelos, limas, chaves fixas e outras ferramentas para restaurar e criar itens mecânicos.</description>
+</item>

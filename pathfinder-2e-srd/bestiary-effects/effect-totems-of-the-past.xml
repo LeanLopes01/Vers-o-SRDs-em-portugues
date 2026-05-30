@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-totems-of-the-past" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Totens da Verdadeira História</name>
+  <name-en>Effect: Totems of the Past</name-en>
+  <descricao>
+    <p>Qualquer aliado de lagartos na área é inspirado, ganhando um bônus de status de +1 nas jogadas de ataque.</p>
+  </descricao>
+</item>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="halfling" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Halfling</name>
+  <name-en>Halfling</name-en>
+  <summary>Sem lugar que chame seu, os halflings controlam poucas povoações maiores do que vilas. Em vez disso, eles frequentemente vivem entre humanos dentro dos muros de cidades maiores, cavando pequenas comunidades ao lado daqueles que são mais altos. Muitos halflings levam vidas perfeitamente repletas nos sombras de seus vizinhos maiores, enquanto outros preferem uma existência nômade, viajando pelo mund</summary>
+  <metadata>
+    <hp>6</hp>
+    <speed unit="pés">25</speed>
+    <size>Pequeno</size>
+    <reach unit="pés">5</reach>
+    <vision>normal</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost>SAB</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>FOR</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>halfling</language>
+    </languages>
+    <additional-languages count="0">
+      <language>dwarven</language>
+      <language>elven</language>
+      <language>gnomish</language>
+      <language>goblin</language>
+    </additional-languages>
+    <traits>
+      <trait>halfling</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Sem lugar que chame seu, os halflings controlam poucas povoações maiores do que vilas. Em vez disso, eles frequentemente vivem entre humanos dentro dos muros de cidades maiores, cavando pequenas comunidades ao lado daqueles que são mais altos. Muitos halflings levam vidas perfeitamente repletas nos sombras de seus vizinhos maiores, enquanto outros preferem uma existência nômade, viajando pelo mundo e aproveitando oportunidades e aventuras à medida em que elas surgem.</p>
+  </descricao>
+  <features>
+    <feature level="0" uuid="Keen Eyes">
+      <name>Olhos Ágeis</name>
+      <name-en>Keen Eyes</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Player Core</publication>
+</ancestry>

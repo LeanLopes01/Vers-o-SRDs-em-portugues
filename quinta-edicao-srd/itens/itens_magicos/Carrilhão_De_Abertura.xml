@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="chime-of-opening" source="Livro do Jogador">
+  <name>Carrilhão de Abertura</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Este tubo oco de metal mede cerca de 30 centímetros de comprimento e pesa 1 quilo. Você pode acertá-lo com uma ação, apontando-o para um objeto a até 36 metros de você que possa ser aberto, como uma porta, tampa ou fechadura. O sinal sonoro emite um tom claro e uma trava ou trava do objeto se abre, a menos que o som não alcance o objeto. Se não houver bloqueios ou travas, o próprio objeto será aberto.
+O carrilhão pode ser usado dez vezes. Após a décima vez, ele racha e se torna inútil.</description>
+</item>

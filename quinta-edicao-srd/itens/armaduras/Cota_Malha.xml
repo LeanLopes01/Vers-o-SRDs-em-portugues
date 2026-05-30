@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="chain-mail" source="Livro do Jogador">
+  <name>Cota de Malha</name>
+  <summary>Armadura pesada feita de anéis metálicos firmemente interligados.</summary>
+  
+  <metadata>
+    <category>armadura</category>
+    <subcategory>Armadura Pesada</subcategory>
+    <weight>55</weight>
+    <cost>75 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <armor>
+    <armor-class>16</armor-class>
+    <armor-class-formula>16</armor-class-formula>
+    <dex-bonus>false</dex-bonus>
+    <strength-requirement>13</strength-requirement>
+    <stealth-disadvantage>true</stealth-disadvantage>
+    <armor-type>Heavy</armor-type>
+  </armor>
+
+  <description>Anéis metálicos entrelaçados que oferecem proteção pesada contra golpes.</description>
+</item>

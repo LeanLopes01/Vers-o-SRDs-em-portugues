@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="forge-documents" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Documentos da Fundição</name>
+  <name-en>Forge Documents</name-en>
+  <descricao>
+    <p>Superar O jogador prepara várias falsificações que podem servir como artifícios convincentes durante o assalto.</p>
+    <p>Sucesso O jogador cria documentos convencentes que concedem um ponto de vantagem extra ao grupo, que pode ser usado quando apresentarem credenciais, ordens de trabalho ou convidados.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>secret</trait>
+  </traits>
+</item>

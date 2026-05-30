@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="little-ripples-blessing" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção da Pequena Onda</name>
+  <name-en>Little Ripple's Blessing</name-en>
+  <descricao>
+    <p>Frequência: uma vez Você conecta-se ao seu vínculo com Little Ripple para manifestar temporariamente o elemento de água. Uma esfera de água semi-tangível cerca você, purificando mágica seu espírito e expurgando toxinas do seu corpo. Little Ripple tenta contrabalançar uma única doença ou veneno que está afetado por ele com um modificador de [[/r 1d20+21 #Counteract]]{+21} e uma classificação de contração de 10. A presença de Little Ripple tem um efeito calmante no seu espírito. Você ganha um bônus de status +1 em salvações de Vontade por 1 minuto.</p>
+  </descricao>
+  <traits>
+    <trait>healing</trait>
+    <trait>magical</trait>
+    <trait>primal</trait>
+    <trait>vitality</trait>
+    <trait>water</trait>
+  </traits>
+</item>

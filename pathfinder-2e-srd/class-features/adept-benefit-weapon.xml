@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="adept-benefit-weapon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício de Aprendizado (Arma)</name>
+  <name-en>Adept Benefit (Weapon)</name-en>
+  <descricao>
+    <p>Quando sua implementa se lança contra seu inimigo, até uma falha próxima basta para fazer dano. Quando você usa Strike e ação falha (mas não crítico), você causa 1 dano do tipo normal da arma, possivelmente aplicando qualquer dano de bonus devido à fraqueza do alvo.</p>
+  </descricao>
+  <traits>
+    <trait>thaumaturge</trait>
+  </traits>
+</item>

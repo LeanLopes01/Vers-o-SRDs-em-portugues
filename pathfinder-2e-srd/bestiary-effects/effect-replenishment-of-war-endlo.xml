@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-replenishment-of-war-endlo" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Recomposição da Guerra (Endlo)</name>
+  <name-en>Effect: Replenishment of War (Endlo)</name-en>
+  <descricao>
+    <p>Quando o Endlo causa dano em um criatura com uma golpe de grande espada, ele ganha 6 pontos de vida temporários até o início do seu próximo turno. Se o golpe foi um acerto crítico, ele ganha 12 pontos de vida temporários.</p>
+  </descricao>
+</item>

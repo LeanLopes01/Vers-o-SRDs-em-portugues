@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="haunted" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Possuído</name>
+  <name-en>Haunted</name-en>
+  <descricao>
+    <p>Você é seguido por um espírito ou entidade, seja desde a infância ou desde algum evento marcante. Você e outros podem ter visto essa entidade. Você estudou assuntos esotéricos tentando entender sua situação, mas essa presença na vida continua sendo um mistério. Qualquer que seja essa entidade ou o que ela quer, ela influencia a vida de você em maneiras sutis, e nem sempre para melhor. Em alguns casos, a entidade ajuda você, porém outras vezes, sua influência é má ou prejudicial. A entidade provavelmente surgirá em situações estressantes. Escolha dois aumentos de atributo. Um deve ser para Sabedoria ou Carisma e o outro é um aumento de atributo livre. Você está treinado em Ocultismo e uma habilidade adicional na qual a entidade assombrante tem especialização, determinada pelo GM. A cada vez que tenta uma habilidade relacionada à habilidade da entidade, o GM pode oferecer-lhe um bônus de circunstância +1 no teste, como se a entidade estivesse auxiliando você. Se aceitar e falhar no teste, está Apavorado 2 (Apavorado 4 em um falha crítica). O valor inicial do nível de Apavorado não pode ser reduzido por efeitos que reduzissem ou evitassem a condição.</p>
+  </descricao>
+</item>

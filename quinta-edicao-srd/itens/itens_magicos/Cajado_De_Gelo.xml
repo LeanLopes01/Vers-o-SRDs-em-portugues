@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="staff-of-frost" source="Livro do Jogador">
+  <name>Cajado de Gelo</name>
+  <summary>Cajado, muito raro (requer iniciação de um druida, feiticeiro, feiticeiro ou mago)</summary>
+  <metadata>
+    <category>Staff (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Cajado, muito raro (requer iniciação de um druida, feiticeiro, feiticeiro ou mago)
+Você tem resistência a danos de frio enquanto segura este cajado.
+A equipe tem 10 cobranças. Enquanto estiver segurando-o, você pode usar uma ação para gastar 1 ou mais de suas cargas para lançar um dos seguintes feitiços dele, usando sua CD para salvar feitiços: cone de frio (5 cargas), nuvem de neblina (1 carga), tempestade de gelo (4 cargas) ou parede de gelo (4 cargas).
+O cajado recupera 1d6 + 4 cargas gastas diariamente ao amanhecer. Se você gastar a última carga, jogue um d20. Com 1, o cajado se transforma em água e é destruído.</description>
+</item>

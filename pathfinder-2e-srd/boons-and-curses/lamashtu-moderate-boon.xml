@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="lamashtu-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Moderado de Lamashtu</name>
+  <name-en>Lamashtu - Moderate Boon</name-en>
+  <descricao>
+    <p>Você espalha os pesadelos de Lamashtu onde quer que vá. Você pode lançar uma vez por dia como um feitiço inato divino.</p>
+  </descricao>
+</item>

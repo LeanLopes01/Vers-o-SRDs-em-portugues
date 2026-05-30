@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-mangling-rend" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Despedaçamento Destrutivo</name>
+  <name-en>Effect: Mangling Rend</name-en>
+  <descricao>
+    <p>O alvo sofre uma penalidade de –20 pés em todos os Esforços até o fim da próxima sua vez.</p>
+  </descricao>
+</item>

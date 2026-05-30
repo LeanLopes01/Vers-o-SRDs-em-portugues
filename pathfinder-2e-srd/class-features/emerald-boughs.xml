@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="emerald-boughs" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Emerald Boughs</name>
+  <name-en>Emerald Boughs</name-en>
+  <descricao>
+    <p>Emerald Boughs value the societies and natural communities of the present day, seeking to understand the world as it is and how magic operates therein. Emphasizing camaraderie and sociality, these students tend to be the ones that most eagerly embrace the Magaambya's "practical magic" curriculum where they leave campus and work within communities. While some of these students have been accused of spying for the school, espionage is not an official part of their curriculum. Magic that can serve or sway others—as well as magic that reveals knowledge or allows access to it—is, instead, at the heart of this curriculum.</p>
+    <p>Additional Curriculumcantrips: 1st: , 2nd: 3rd: 4th: 5th: 6th: 7th: 8th: 9th:</p>
+  </descricao>
+  <traits>
+    <trait>wizard</trait>
+  </traits>
+</item>

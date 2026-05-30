@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-giant-strength-storm" source="Livro do Jogador">
+  <name>Poção da Força da Tempestade Gigante</name>
+  <summary>Poção, lendária</summary>
+  <metadata>
+    <category>Potion (Item Mágico)</category>
+    <rarity>Legendary</rarity>
+  </metadata>
+  <description>Poção, lendária
+Quando você bebe esta poção, seu valor de Força muda para 29 por 1 hora. A poção não tem efeito sobre você se sua Força for igual ou maior que esse valor.
+O líquido transparente desta poção contém flutuando um pedaço de unha de um gigante da tempestade.</description>
+</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="brutality" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Brutality</name>
+  <name-en>Brutality</name-en>
+  <descricao>
+    <p>Your fury makes your weapons lethal. Your proficiency ranks for simple weapons, martial weapons, and unarmed attacks increase to expert. While raging, you have the critical specialization benefits for melee weapons and unarmed attacks.</p>
+  </descricao>
+  <traits>
+    <trait>barbarian</trait>
+  </traits>
+</item>

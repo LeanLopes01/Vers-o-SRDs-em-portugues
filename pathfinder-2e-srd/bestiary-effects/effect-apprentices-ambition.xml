@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-apprentices-ambition" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Ameaça ao Aprendizado</name>
+  <name-en>Effect: Apprentice's Ambition</name-en>
+  <descricao>
+    <p>O aprendiz ganha um bônus circunstancial de +2 nos lançamentos de ataques, dano, tentativas de salvação e verificação de habilidade.</p>
+  </descricao>
+</item>

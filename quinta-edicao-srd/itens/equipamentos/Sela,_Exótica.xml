@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="saddle-exotic" source="Livro do Jogador">
+  <name>Sela, Exótica</name>
+  <summary>Uma seleção especial é necessária para montar qualquer montaria aquática ou voadora.</summary>
+  <metadata>
+    <category>Montaria ou Veículo</category>
+    <weight>50</weight>
+    <cost>60 gp</cost>
+  </metadata>
+  <description>Uma seleção especial é necessária para montar qualquer montaria aquática ou voadora.</description>
+</item>

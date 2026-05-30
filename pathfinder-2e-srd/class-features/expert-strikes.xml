@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="expert-strikes" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Expert Strikes</name>
+  <name-en>Expert Strikes</name-en>
+  <descricao>
+    <p>You've practiced martial arts and have now surpassed your former skill. Your proficiency ranks for unarmed attacks and simple weapons increase to expert. When you get a critical hit with an unarmed attack in the brawling group, you get its critical specialization effect.</p>
+  </descricao>
+  <traits>
+    <trait>monk</trait>
+  </traits>
+</item>

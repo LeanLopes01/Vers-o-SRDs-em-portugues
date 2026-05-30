@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="ice-devil">
+  <name>Diabo de Gelo</name>
+  <meta>Corruptor (Devil) Grande, Leal e Mau</meta>
+  <categories>
+    <category>Grande</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>18 (armadura natural)</armor-class>
+    <hit-points>180 (19d10 + 76)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">21 (+5)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">18 (+4)</attribute>
+    <attribute name="INT">18 (+4)</attribute>
+    <attribute name="WIS">15 (+2)</attribute>
+    <attribute name="CHA">18 (+4)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +7, Con +9, Sab +7, Car +9</saving-throws>
+    <damage-resistances>concussão, perfuração, e corte de ataques não-mágicos que aren’t de prata</damage-resistances>
+    <damage-immunities>frio, fogo, veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>percepção cega 18 m, visão no escuro 36 m, Percepção Passiva 12</senses>
+    <languages>Infernal, telepatia 36 m</languages>
+    <challenge>14 (11.500 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="devils-sight">
+      <name>Visão do Diabo</name>
+      <description> Magia não interfere com a visão noturna do demônio. </description>
+    </trait>
+  </traits>
+</monster>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<race id="halfling" source="Player's Handbook">
+  <name>Halfling</name>
+  <summary>Pequenos mas sorrateiros, os halflings são conhecidos por sua sorte e agilidade.</summary>
+
+  <metadata>
+    <size>Small</size>
+    <speed unit="ft">25</speed>
+    <alignment>Tende a ser neutro bom</alignment>
+    <age>Adulto aos 20, lifespan ~150 anos</age>
+    <average-height>2'7"-3'0"</average-height>
+    <average-weight>30-35 lbs</average-weight>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <appearance>
+    <description>Halflings são humanoides pequenos, tipicamente com rostos redondos, cabelo castanho ou loiro, e pés desnudos e grandes.</description>
+    <notable-features>
+      <feature>Tamanho pequeno</feature>
+      <feature>Pés grandes com sola grossa</feature>
+      <feature>Aparência jovem mesmo quando adultos</feature>
+    </notable-features>
+  </appearance>
+
+  <languages>
+    <language>Comum</language>
+    <language>Halfling</language>
+  </languages>
+
+  <ability_scores>
+    <ability name="DEX" mod="2"/>
+  </ability_scores>
+
+  <traits>
+    <trait id="lucky">
+      <name>Sorte</name>
+      <description>Quando você rola um 1 em um d20 para um teste de ataque, teste de habilidade ou salvaguarda, você pode rolar novamente. Você deve usar o novo resultado.</description>
+    </trait>
+
+    <trait id="brave">
+      <name>Corajoso</name>
+      <description>Você tem vantagem em testes de salvaguarda contra ser assustado.</description>
+    </trait>
+
+    <trait id="halfling-nimbleness">
+      <name>Agilidade Halfling</name>
+      <description>Você pode se mover pelo espaço de qualquer criatura que seja de tamanho Grande ou maior.</description>
+    </trait>
+
+    <trait id="naturally-stealthy">
+      <name>Naturalmente Furtivo</name>
+      <description>Você pode tentar se esconder mesmo quando apenas levemente obscurecido pela presença de uma criatura pelo menos um tamanho maior que você.</description>
+    </trait>
+  </traits>
+
+  <subraces>
+    <subrace id="halfling-lightfoot">
+      <name>Halfling Leve</name>
+      <summary>Halflings Leves são viajantes naturais e frequentemente errantes.</summary>
+      <ability_scores>
+        <ability name="CHA" mod="1"/>
+      </ability_scores>
+    </subrace>
+
+    <subrace id="halfling-stout">
+      <name>Halfling Resistente</name>
+      <summary>Halflings Resistentes são mais robustos e resistentes a veneno.</summary>
+      <ability_scores>
+        <ability name="CON" mod="1"/>
+      </ability_scores>
+      <features>
+        <feature id="stout-resilience">
+          <name>Resiliência Resistente</name>
+          <description>Você tem vantagem em testes de salvaguarda contra veneno e resistência a dano de veneno.</description>
+        </feature>
+      </features>
+    </subrace>
+  </subraces>
+
+  <notes>
+    Halflings são conhecidos por sua sorte extraordinária e natureza amigável. Apesar de seu pequeno tamanho, são frequentemente heróis inesperados. Valorizam a comunidade, a comida e a tranquilidade.
+  </notes>
+</race>

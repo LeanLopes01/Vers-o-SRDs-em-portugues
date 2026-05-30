@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="mending" source="Player's Handbook">
+  <name>Conserto</name>
+  <summary>Um truque que repara itens danificados.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Transmutation</school>
+    <casting-time>1 minute</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Wizard</class>
+      <class>Bard</class>
+    </classes>
+  </metadata>
+
+  <description>Você toca um objeto que está quebrado. Se o objeto for quebrado em duas peças, você une os dois pedaços. Se houver uma ruga ou rasgo, ele é fechado. Se tiver um objeto rachado ou lascado, desaparece.</description>
+
+  <notes>
+    <note>Requer ajuste fino para objetos complexos</note>
+    <note>Leva 1 minuto para reparar</note>
+    <note>Não funciona em itens mágicos</note>
+  </notes>
+</spell>

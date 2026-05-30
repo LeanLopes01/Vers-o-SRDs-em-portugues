@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="hat-of-disguise" source="Livro do Jogador">
+  <name>Chapéu do Disfarce</name>
+  <summary>Item maravilhoso, incomum (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (solicite sintonização)
+Enquanto estiver usando este chapéu, você pode usar uma ação para lançar a magia disfarçar-se à vontade. O feitiço termina se o chapéu for removido.</description>
+</item>

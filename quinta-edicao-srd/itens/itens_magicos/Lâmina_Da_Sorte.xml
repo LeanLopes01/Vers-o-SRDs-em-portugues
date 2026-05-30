@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="luck-blade" source="Livro do Jogador">
+  <name>Lâmina da Sorte</name>
+  <summary>Arma (qualquer espada), lendária (requer sintonização)</summary>
+  <metadata>
+    <category>Weapon (Item Mágico)</category>
+    <rarity>Legendary</rarity>
+  </metadata>
+  <description>Arma (qualquer espada), lendária (requer sintonização)
+Você ganha um bônus de +1 nas jogadas de ataque e dano feitas com esta arma mágica. Enquanto a espada estiver com você, você também ganha um bônus de +1 em testes de resistência.
+***Sorte.*** Se a espada estiver com você, você pode invocar sua sorte (nenhuma ação necessária) para rolar novamente uma jogada de ataque, teste de habilidade ou teste de resistência que você não gosta. Você deve usar o segundo rolo. Esta propriedade não pode ser usada novamente até o próximo amanhecer.
+***Desejo.*** A espada tem 1d4 - 1 carga. Enquanto o segura, você pode usar uma ação para gastar 1 carga e lançar a magia desejo a partir dele. Esta propriedade não pode ser usada novamente até o próximo amanhecer. A espada perde esta propriedade se não tiver cargas.</description>
+</item>

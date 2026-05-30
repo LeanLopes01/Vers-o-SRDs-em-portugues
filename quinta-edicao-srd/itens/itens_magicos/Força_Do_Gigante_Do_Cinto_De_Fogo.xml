@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="belt-of-giant-strength-fire" source="Livro do Jogador">
+  <name>Força do Gigante do Cinto de Fogo</name>
+  <summary>Item maravilhoso, muito raro (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro (requer sintonização)
+Enquanto estiver usando este cinto, seu valor de Força muda para 25. Se sua Força já for igual ou maior que o valor do cinto, o item não terá efeito sobre você.</description>
+</item>

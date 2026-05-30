@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="crafter-in-the-vault" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Crafter in the Vault</name>
+  <name-en>Crafter in the Vault</name-en>
+  <descricao>
+    <p>Crafters in the vault are found in dungeons, forges, or other places where creation and injury occur concurrently. They enjoy partnering with animists who compliment them on their creations, but often become jealous when anyone else intrudes on their expertise, including casting any of the spells that appear on their apparition list.
+Apparition Skills Architecture Lore, Engineering Lore</p>
+    <p>Apparition SpellsCantrip 1st 2nd 3rd 4th 5th 6th 7th 8th 9th 
+Vessel Spell</p>
+    <p>Avatar Incarnate Dungeon Speed 50 feet, either burrow Speed 50 feet or fly Speed 50 feet</p>
+    <p>Melee 1 dungeon trap (reach 10 feet, versatile B or P), Damage ] plus Grab</p>
+    <p>Ranged 1 deadly darts (range 120 feet, versatile poison), Damage ]</p>
+  </descricao>
+  <traits>
+    <trait>animist</trait>
+  </traits>
+</item>

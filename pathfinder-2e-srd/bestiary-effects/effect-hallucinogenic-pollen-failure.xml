@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-hallucinogenic-pollen-failure" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Pólen Alucinógeno (Falha)</name>
+  <name-en>Effect: Hallucinogenic Pollen (Failure)</name-en>
+  <descricao>
+    <p>A criatura sofre uma penalidade de -2 aos testes de Percepção e nas salvaguardas contra efeitos mentais.</p>
+  </descricao>
+</item>

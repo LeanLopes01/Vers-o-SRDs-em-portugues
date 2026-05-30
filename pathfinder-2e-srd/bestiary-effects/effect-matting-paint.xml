@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-matting-paint" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Tinta de Materiais</name>
+  <name-en>Effect: Matting Paint</name-en>
+  <descricao>
+    <p>Você se torna Clumsy 1 e toma uma penalidade de circunstância de -5 pés em sua Velocidade.</p>
+  </descricao>
+</item>

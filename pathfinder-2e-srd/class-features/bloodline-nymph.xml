@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bloodline-nymph" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bloodline: Nymph</name>
+  <name-en>Bloodline: Nymph</name-en>
+  <descricao>
+    <p>One of your ancestors was inspired by a nymph, or perhaps was a nymph themself, and now the beauty of nature lives in you.</p>
+    <p>Spell List primal</p>
+    <p>Bloodline Skills Diplomacy, Nature</p>
+    <p>Granted Spells cantrip: ; 1st: ; 2nd: ; 3rd: ; 4th: ; 5th: ; 6th: ; 7th: ; 8th: ; 9th:</p>
+    <p>Bloodline Spells initial: ; advanced: ; greater:</p>
+    <p>Blood Magic Nymph grace accentuates your movements and distracts your foes, either granting you a +1 status bonus to Diplomacy checks for 1 round or imposing a -1 status penalty on one target's Will saves for 1 round.</p>
+  </descricao>
+  <traits>
+    <trait>sorcerer</trait>
+  </traits>
+</item>

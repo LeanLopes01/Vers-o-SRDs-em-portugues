@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="assessing-tatzlfords-defenses" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Avaliando as Defesas de Tatzlford</name>
+  <name-en>Assessing Tatzlford's Defenses</name-en>
+  <descricao>
+    <p>O partido leva uma hora para fazer um tour em Tatzlford para avaliar melhorias potenciais nas defesas da cidade. Eles automaticamente chegam à conclusão de que a construção de barricadas ajudará, dando-lhes acesso à atividade "Erigir Barricadas" abaixo. Faça uma tentativa de um teste de Defesa DC 23 ou DC 27 no Reino de Guerra para identificar melhorias defensivas adicionais, potencialmente permitindo o acesso a atividades como Posicionar Fuzileiros, Preparar Chamas, Recrutar Vida Selvagem ou Estabelecer Armadilhas abaixo. Se os jogadores vierem com alguma dessas ideias (ou por sua conveniência, ideias semelhantes), eles ganham acesso à atividade correspondente independente do resultado da tentativa. Sucesso Crítico O partido ganha todas as quatro ações defensivas adicionais. Sucesso O partido ganha duas ações defensivas adicionais, determinadas aleatoriamente. Falha O partido ganha uma ação defensiva adicional, determinada aleatoriamente. Falha Crítica Apenas a ideia de "Erigir Barricadas" sugere-se aos PCs.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>downtime</trait>
+  </traits>
+</item>

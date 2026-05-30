@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="blink-dog">
+  <name>Cão Piscante</name>
+  <meta>Fada Média, Leal e Bom</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Leal e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>13</armor-class>
+    <hit-points>22 (4d8 + 4)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">12 (+1)</attribute>
+    <attribute name="DEX">17 (+3)</attribute>
+    <attribute name="CON">12 (+1)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">11 (+0)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +3, Furtividade +5</skills>
+    <senses>Percepção Passiva 13</senses>
+    <languages>Blink Dog, understands Silvestre but can’t speak it</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-hearing-and-smell">
+      <name>Audição e Olfato Aguçados</name>
+      <description> O cão tem vantagem em verificações de Sabedoria (Percepção) que dependem da audição ou do olfato. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 4 (1d6 + 1) de dano perfurante. </description>
+    </action>
+    <action id="teleport-recharge-46">
+      <name>Teleporte (Recarregar 4-6) (Teleport (Recharge 4–6))</name>
+      <description> O cão teleporta magicamente, junto com qualquer equipamento que esteja usando ou carregando, até 12 metros para um espaço vazio que ele possa ver. Antes ou após se teleportar, o cão pode fazer um ataque de mordida. </description>
+    </action>
+  </actions>
+</creature>

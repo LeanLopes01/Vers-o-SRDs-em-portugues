@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-sylvan-wine" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Vinho Sylvano</name>
+  <name-en>Effect: Sylvan Wine</name-en>
+  <descricao>
+    <p>O criatura ganha um bônus de item +1 para economias de Volição e um bônus de item +3 às economias de Volição contra efeitos de medo.</p>
+  </descricao>
+</item>

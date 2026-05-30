@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="stench" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Fedorento</name>
+  <name-en>Stench</name-en>
+  <descricao>
+    <p>Um pé de distância.</p>
+  </descricao>
+  <traits>
+    <trait>aura</trait>
+    <trait>olfactory</trait>
+  </traits>
+</item>

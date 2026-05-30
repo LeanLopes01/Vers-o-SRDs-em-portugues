@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-ghonhatine-feed" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Alimentação de Ghonhatine</name>
+  <name-en>Effect: Ghonhatine Feed</name-en>
+  <descricao>
+    <p>O criatura ganha cura rápida 5 e um bônus de estatuto de +2 em lançamentos de dano.</p>
+  </descricao>
+</item>

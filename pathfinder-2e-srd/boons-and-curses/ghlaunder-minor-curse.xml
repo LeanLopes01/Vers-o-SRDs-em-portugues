@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="ghlaunder-minor-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Feitiço Minucioso de Ghlaunder</name>
+  <name-en>Ghlaunder - Minor Curse</name-en>
+  <descricao>
+    <p>O Ghlaunder desvia a sua força vital para si mesmo. Você se torna Enfraquecido 1 e não consegue reduzir sua condição enfraquecida abaixo de 1.</p>
+  </descricao>
+</item>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="poppet" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Marionete</name>
+  <name-en>Poppet</name-en>
+  <summary>Ancestrais são pequenos constructos básicos que geralmente ajudam seus donos com tarefas simples. Occasionalmente, os Ancestrais ganham sabedoria, independência e uma chama de vida. Elevados além de meros auxiliares ou brinquedos, esses ancestrais são livres para traçar seus próprios destinos.</summary>
+  <metadata>
+    <hp>6</hp>
+    <speed unit="pes">25</speed>
+    <size>Pequeno</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao no Escuro</vision>
+    <attribute-boosts>
+      <boost>CON</boost>
+      <boost>CAR</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>DES</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+    </languages>
+    <additional-languages count="0">
+      <language>draconic</language>
+      <language>dwarven</language>
+      <language>elven</language>
+      <language>fey</language>
+      <language>gnomish</language>
+      <language>goblin</language>
+    </additional-languages>
+    <traits>
+      <trait>construct</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Ancestrais são pequenos constructos básicos que geralmente ajudam seus donos com tarefas simples. Occasionalmente, os Ancestrais ganham sabedoria, independência e uma chama de vida. Elevados além de meros auxiliares ou brinquedos, esses ancestrais são livres para traçar seus próprios destinos.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Flammable">
+      <name>Inflamável</name>
+      <name-en>Flammable</name-en>
+    </feature>
+    <feature level="1" uuid="Constructed (Poppet)">
+      <name>Heróico (Poppet)</name>
+      <name-en>Constructed (Poppet)</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens The Grand Bazaar</publication>
+</ancestry>

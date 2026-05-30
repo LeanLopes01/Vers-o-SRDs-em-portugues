@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="dretch">
+  <name>Dretch</name>
+  <meta>Corruptor (Demon) Pequeno, Caótico e Mau</meta>
+  <categories>
+    <category>Pequeno</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>11 (armadura natural)</armor-class>
+    <hit-points>18 (4d6 + 4)</hit-points>
+    <speed>6 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">11 (+0)</attribute>
+    <attribute name="DEX">11 (+0)</attribute>
+    <attribute name="CON">12 (+1)</attribute>
+    <attribute name="INT">5 (-3)</attribute>
+    <attribute name="WIS">8 (-1)</attribute>
+    <attribute name="CHA">3 (-4)</attribute>
+  </attributes>
+  <details>
+    <damage-resistances>frio, fogo, eletricidade</damage-resistances>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 9</senses>
+    <languages>Abissal, telepatia 18 m (works only with creatures that compreende Abissal)</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O dretch faz dois ataques: um com sua mordida e outro com suas garras. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +2 para atingir, alcance 1,5 m, um alvo. Acerto: 3 (1d6) de dano perfurante. </description>
+    </action>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +2 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (2d4) de dano cortante. </description>
+    </action>
+    <action id="fetid-cloud-1day">
+      <name>Foguetão Fétido (1/Dia) (Fetid Cloud (1/Day))</name>
+      <description> Uma área de raio de 3 metros de um gás verde desagradável se estende do dretch. O gás espalha-se em volta das esquinas e sua área está ligeiramente obscurecida. Ele dura por 1 minuto ou até que um vento forte o disperse. Qualquer criatura que comece a sua vez nessa área deve ter sucesso em uma jogada de salvação de Constituição DC 11, senão é envenenado até o início da sua próxima vez. Enquanto está assim envenenado, o alvo pode realizar uma ação ou uma ação bônus na sua vez, não ambas, e não pode tomar reações. </description>
+    </action>
+  </actions>
+</monster>

@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="tarrasque">
+  <name>Tarrasque</name>
+  <meta>Monstruosidade (Titan) Imensa, imparcial</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>25 (armadura natural)</armor-class>
+    <hit-points>676 (33d20 + 330)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">30 (+10)</attribute>
+    <attribute name="DEX">11 (+0)</attribute>
+    <attribute name="CON">30 (+10)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">11 (+0)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Int +5, Sab +9, Car +9</saving-throws>
+    <damage-immunities>fogo, veneno; concussão, perfuração, e corte de ataques não-mágicos</damage-immunities>
+    <condition-immunities>enfeitiçado, assustado, paralisado, envenenado</condition-immunities>
+    <senses>percepção cega 36 m, Percepção Passiva 10</senses>
+    <languages>—</languages>
+    <challenge>30 (155.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="legendary-resistance-3day">
+      <name>Resistência Lendária</name>
+      <description> Se o tarrasque falhar em uma jogada de salvação, ele pode escolher ter sucesso em vez disso. </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O tarrasque tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+    <trait id="reflective-carapace">
+      <name>Carapaça Reflexiva</name>
+      <description> Qualquer vez que o tarasca for alvo de um feitiço *projétil mágico*, um feitiço em linha ou um feitiço que requer um lançamento de ataque a distância, rola um d6. Em 1 a 5, o tarasca não é afetado. Em 6, o tarasca não é afetado e o efeito é refletido para o lançador como se tivesse originado do tarasca, transformando o lançador no alvo. </description>
+    </trait>
+    <trait id="siege-monster">
+      <name>Monstro de Sítio</name>
+      <description> O tarrasque causa dobro o dano a objetos e estruturas. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O tarrasque pode usar sua Presença Terrível. Em seguida, ele faz cinco ataques: um com sua mordida, dois com suas garras, um com suas chifres e um com sua cauda. Ele pode usar seu Engulho em vez de sua mordida. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +19 para atingir, alcance 3 m, um alvo. *Acerto:* 36 (4d12 + 10) de dano perfurante. Se o alvo for uma criatura, ela é agarrada (DC de escape 20). Até que essa agarrada acabe, o alvo está restringido e o tarrasque não pode mordiscar outro alvo. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +19 para atingir, alcance 4,5 m, um alvo. Acerto: 28 (4d8 + 10) de dano cortante. </description>
+    </action>
+    <action id="horns">
+      <name>Chifres</name>
+      <description> Ataque Corpo a Corpo com Arma: +19 para atingir, alcance 3 m, um alvo. Acerto: 32 (4d10 + 10) de dano perfurante. </description>
+    </action>
+    <action id="tail">
+      <name>Cauda</name>
+      <description> Ataque Corpo a Corpo com Arma: +19 para atingir, alcance 6 m, um alvo. *Acerto:* 24 (4d6 + 10) de dano de concussão. Se o alvo for uma criatura, ela deve fazer um salto de resistência de Força com DC 20 ou ser jogada no chão. </description>
+    </action>
+    <action id="frightful-presence">
+      <name>Presença Terrível</name>
+      <description> Cada criatura da escolha do tarraxa dentro de 36 metros dela e que esteja ciente dela deve ter sucesso em um lançamento de salva de Sabedoria DC 17 ou ficar assustado por 1 minuto. Uma criatura pode repetir o lançamento de salva no final de cada uma das suas rodadas, com desvantagem se o tarraxa estiver dentro do campo de visão, encerrando o efeito em si mesmo com um sucesso. Se o lançamento de salva de uma criatura for bem-sucedido ou o efeito terminar para ela, a criatura é imune à Presença Assustadora do Tarraxa por mais 24 horas. </description>
+    </action>
+    <action id="swallow">
+      <name>Engolir</name>
+      <description> O tarrasque faz um ataque de mordida contra uma criatura maior ou menor que ele está agarrando. Se o ataque acerta, o alvo leva o dano da mordida, é engolido e a agarrada termina. Enquanto estiver engolido, a criatura fica cega e restringida, tem total cobertura contra ataques e outros efeitos fora do tarrasque e leva 56 (16d6) de dano ácido no início de cada uma das voltas do tarrasque. </description>
+    </action>
+  </actions>
+  <legendary-actions>
+    <action id="attack">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil, mantendo todas as tags originais. Qual é o texto que precisa ser traduzido?</name>
+      <description> O tarrasque faz um ataque com garras ou uma ataque com cauda. </description>
+    </action>
+    <action id="move">
+      <name>Mover</name>
+      <description> O tarrasque se move até metade da sua velocidade. </description>
+    </action>
+    <action id="chomp-costs-2-actions">
+      <name>Chopinhas (Custa 2 Ações)
+
+(Texto fornecido incompleto, por favor forneça o restante para uma tradução precisa.) (Chomp (Costs 2 Actions))</name>
+      <description> O tarrasque faz um ataque de mordida ou usa sua Engolir. </description>
+    </action>
+  </legendary-actions>
+</monster>

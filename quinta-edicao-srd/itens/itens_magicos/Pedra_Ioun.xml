@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ioun-stone" source="Livro do Jogador">
+  <name>Pedra Ioun</name>
+  <summary>Item maravilhoso, varia (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Varies</rarity>
+  </metadata>
+  <description>Item maravilhoso, varia (requer sintonização)
+Uma pedra de Ioun tem o nome de Ioun, um deus do conhecimento e da profecia reverenciado em alguns mundos. Existem muitos tipos de pedra Ioun, cada tipo com uma combinação distinta de forma e cor.
+Quando você usa uma ação para lançar uma dessas pedras no ar, a pedra orbita sua cabeça a uma distância de 1d3 pés e confere um benefício a você. Depois disso, outra criatura deve usar uma ação para agarrar ou capturar a pedra para separá-la de você, seja fazendo uma jogada de ataque bem sucedida contra CA 24 ou um teste bem sucedido de Destreza (Acrobacia) CD 24. Você pode usar uma ação para capturar e guardar a pedra, encerrando seu efeito.
+Uma pedra tem CA 24, 10 pontos de vida e resistência a todos os danos. É considerado um objeto que está sendo usado enquanto orbita sua cabeça.
+***Absorção (muito raro).*** Enquanto este elipsóide lilás claro orbita sua cabeça, você pode usar sua reação para cancelar uma magia de 4º nível ou inferior lançada por uma criatura que você pode ver e que tem como alvo apenas você.
+Depois que a pedra cancela 20 níveis de feitiços, ela queima e fica cinza opaca, perdendo sua magia. Se você for alvo de um feitiço cujo nível seja maior que o número de níveis de feitiço que a pedra ainda tem, a pedra não poderá cancelá-lo.
+***Agilidade (muito raro).*** Seu valor de Destreza aumenta em 2, até um máximo de 20, enquanto esta esfera vermelha escura orbita sua cabeça.
+***Consciência (Raro).*** Você não pode se surpreender enquanto este romboide azul escuro orbita sua cabeça.
+***Fortitude (muito raro).*** Seu valor de Constituição aumenta em 2, até um máximo de 20, enquanto este romboide rosa orbita sua cabeça.
+***Maior Absorção (Lendário).*** Enquanto este elipsóide marmorizado lilás e verde orbita sua cabeça, você pode usar sua reação para cancelar um feitiço de 8º nível ou inferior lançado por uma criatura que você pode ver e que tem como alvo apenas você.
+Depois que a pedra cancela 50 níveis de feitiços, ela queima e fica cinza opaca, perdendo sua magia. Se você for alvo de um feitiço cujo nível seja maior que o número de níveis de feitiço que a pedra ainda tem, a pedra não poderá cancelá-lo.
+***Intuição (muito raro).*** Seu valor de Sabedoria aumenta em 2, até um máximo de 20, enquanto esta esfera azul incandescente orbita sua cabeça.
+***Intelecto (Muito Raro).*** Seu valor de Inteligência aumenta em 2, até um máximo de 20, enquanto esta esfera marmorizada escarlate e azul orbita sua cabeça.
+***Liderança (muito raro).*** Seu valor de Carisma aumenta em 2, até um máximo de 20, enquanto esta esfera marmorizada rosa e verde orbita sua cabeça.
+***Maestria (Lendária).*** Seu bônus de proficiência aumenta em 1 enquanto este prisma verde claro orbita sua cabeça.
+***Proteção (Raro).*** Você ganha um bônus de +1 na CA enquanto este prisma rosa empoeirado orbita sua cabeça.
+***Regeneração (Lendário).*** Você recupera 15 pontos de vida no final de cada hora que este fuso branco perolado orbita sua cabeça, desde que você tenha pelo menos 1 ponto de vida.
+***Reserva (Raro).*** Este prisma roxo vibrante armazena feitiços lançados nele, mantendo-os até você usá-los. A pedra pode armazenar até 3 níveis de feitiços por vez. Quando encontrado, ele contém 1d4 – 1 níveis de magias armazenadas escolhidas pelo Mestre.
+Qualquer criatura pode lançar uma magia de 1º a 3º nível na pedra tocando-a enquanto a magia é lançada. O feitiço não tem efeito, a não ser ser armazenado na pedra. Se a pedra não conseguir segurar o feitiço, o feitiço será gasto sem efeito. O nível do espaço usado para lançar o feitiço determina quanto espaço ele ocupa.
+Enquanto esta pedra orbita sua cabeça, você pode lançar qualquer feitiço armazenado nela. A magia usa o nível do slot, a CD de resistência da magia, o bônus de ataque da magia e a habilidade de conjuração do conjurador original, mas é tratada como se você tivesse lançado a magia. O feitiço lançado da pedra não fica mais armazenado nela, liberando espaço.
+***Força (Muito Raro).*** Seu valor de Força aumenta em 2, até um máximo de 20, enquanto este romboide azul claro orbita sua cabeça.
+***Sustento (Raro).*** Você não precisa comer ou beber enquanto este fuso transparente orbita sua cabeça.</description>
+</item>

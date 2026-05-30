@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="lightning-bolt" source="Player's Handbook">
+  <name>Relâmpago</name>
+  <summary>Um feitiço de 3º nível que lança um raio de relâmpago.</summary>
+  
+  <metadata>
+    <level>3</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>Self (100-foot line)</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a bit of fur and a cedar rod)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Um relâmpago muito fino e reto flambeja de sua mão a um ponto de sua escolha Cada criatura na linha deve fazer um teste de Destreza. Uma criatura sofre 8d6 de dano trovejante se falhar, metade se passar.</description>
+
+  <notes>
+    <note>Pode ricochete em superfícies refletivas</note>
+  </notes>
+</spell>

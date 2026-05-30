@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-overdrive-engine" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Motor de Sobrecarga</name>
+  <name-en>Effect: Overdrive Engine</name-en>
+  <descricao>
+    <p>O Reginald ganha 200 pontos de vida temporários, um bônus de velocidade de +15 pés e um bônus de ataque em ataques corpo-a-corpo de +2.</p>
+  </descricao>
+</item>

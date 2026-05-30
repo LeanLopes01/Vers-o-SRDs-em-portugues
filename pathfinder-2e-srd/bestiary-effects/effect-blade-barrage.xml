@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-blade-barrage" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Carga de Lâminas</name>
+  <name-en>Effect: Blade Barrage</name-en>
+  <descricao>
+    <p>Eles ganham um bônus circunstancial acumulado de +2 para dano para cada ataque bem-sucedido.</p>
+  </descricao>
+</item>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="relictner-eroder" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Relicário Desintegrador</name>
+  <name-en>Relictner Eroder</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>dwarf</trait>
+    <trait>evil</trait>
+    <trait>humanoid</trait>
+    <trait>lawful</trait>
+    <trait>mortic</trait>
+  </traits>
+</item>

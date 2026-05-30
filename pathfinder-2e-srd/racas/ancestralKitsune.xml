@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="kitsune" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Kitsune</name>
+  <name-en>Kitsune</name-en>
+  <summary>Os kitsune são uma gente carismática e ágil que tem uma conexão espiritual que lhes concede muitas habilidades mágicas, sobretudo o poder de transformar-se em outras formas. Se passam inócuos entre outros povos ou erguem suas caudas para o alto, os kitsune são observadores sagazes das sociedades ao seu redor.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>CAR</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+    </languages>
+    <additional-languages count="0">
+      <language>dwarven</language>
+      <language>elven</language>
+      <language>fey</language>
+      <language>gnomish</language>
+      <language>goblin</language>
+      <language>halfling</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>kitsune</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os kitsune são uma gente carismática e ágil que tem uma conexão espiritual que lhes concede muitas habilidades mágicas, sobretudo o poder de transformar-se em outras formas. Se passam inócuos entre outros povos ou erguem suas caudas para o alto, os kitsune são observadores sagazes das sociedades ao seu redor.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Change Shape">
+      <name>Mudar Forma</name>
+      <name-en>Change Shape</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens Ancestry Guide</publication>
+</ancestry>

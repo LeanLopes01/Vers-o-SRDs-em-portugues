@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="giant-bat">
+  <name>Morcego Gigante</name>
+  <meta>Fera Grande, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>13</armor-class>
+    <hit-points>22 (4d10)</hit-points>
+    <speed>3 m, voo 18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">15 (+2)</attribute>
+    <attribute name="DEX">16 (+3)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <senses>percepção cega 18 m, Percepção Passiva 11</senses>
+    <languages>—</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="echolocation">
+      <name>Ecolocalização</name>
+      <description> O morcego não pode usar sua visão cega enquanto está surdo. </description>
+    </trait>
+    <trait id="keen-hearing">
+      <name>Audição Aguçada</name>
+      <description> O morcego tem vantagem em verificação de Percepção (Sabedoria) que dependem da audição. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um criatura.* Acerto:* 5 (1d6 + 2) de dano perfurante. </description>
+    </action>
+  </actions>
+</creature>

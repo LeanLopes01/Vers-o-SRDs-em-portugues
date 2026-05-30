@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="pharasma-moderate-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Maldição de Pharasma (moderada)</name>
+  <name-en>Pharasma - Moderate Curse</name-en>
+  <descricao>
+    <p>O destino se volta contra você e revela presságios sombrios. As divinações que você lança ou em que você está envolvido sempre sugerem desgraças. Uma vez por dia após tentar um teste, o GM pode tornar o resultado do lance um 1 natural.</p>
+  </descricao>
+</item>

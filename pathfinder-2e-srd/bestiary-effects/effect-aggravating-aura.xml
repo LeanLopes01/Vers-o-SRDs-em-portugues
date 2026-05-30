@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-aggravating-aura" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura Desestabilizadora</name>
+  <name-en>Effect: Aggravating Aura</name-en>
+  <descricao>
+    <p>A criatura ganha fraqueza para todo o dano.</p>
+  </descricao>
+</item>

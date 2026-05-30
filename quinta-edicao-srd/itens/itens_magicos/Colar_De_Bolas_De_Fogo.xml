@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="necklace-of-fireballs" source="Livro do Jogador">
+  <name>Colar de bolas de fogo</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Este colar tem 1d6 + 3 contas privilegiadas nele. Você pode usar uma ação para separar uma conta e jogá-la a até 18 metros de distância. Quando o final de sua trajetória atinge, a conta detona como uma magia bola de fogo de 3º nível (CD de resistência 15).
+Você pode lançar múltiplas contas, ou até mesmo o colar inteiro, em uma única ação. Ao fazer isso, aumente o nível da bola de fogo em 1 para cada conta além da primeira.</description>
+</item>

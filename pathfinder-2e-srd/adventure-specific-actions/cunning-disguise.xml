@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="cunning-disguise" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Disfarce Astuto</name>
+  <name-en>Cunning Disguise</name-en>
+  <descricao>
+    <p>Superar ou DC 33 (consulte abaixo) Os PCs escondem suas identidades verdadeiras, contando com falsas personalidades para serem admitidos na propriedade. Um PC pode usar uma habilidade intimamente conectada à sua escolha de disfarce em lugar da Enganação, como Intimidação para um guardião, Conhecimento de Guilda para um mercador ou qualquer Conhecimento de Culinária para um cozinheiro. Se um PC superar a Disfarce Astuta, faça um dado secreto para eles notarem algo fora do lugar em relação a um dos convidados. Em caso de sucesso, informe-os sobre a Oportunidade de Desfazer um Disfarce.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+  </traits>
+</item>

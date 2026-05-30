@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-construct-trap" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Armadilha de Construção</name>
+  <name-en>Effect: Construct Trap</name-en>
+  <descricao>
+    <p>Você sofre uma penalidade de status de -5 em todas as velocidades.</p>
+  </descricao>
+</item>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="fire-bolt" source="Player's Handbook">
+  <name>Raio de Fogo</name>
+  <summary>Um truque que arremessa um raio de fogo em um alvo.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>120 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+      <class>Artificer</class>
+    </classes>
+  </metadata>
+
+  <description>Você lança um raio de fogo em uma criatura ou objeto ao seu alcance. Faça um ataque de magia à distância. Se acertar, a criatura sofre 1d10 de dano de fogo.</description>
+
+  <notes>
+    <note>Dano aumenta quando você atinge certos níveis</note>
+    <note>Requer ataque de magia</note>
+    <note>Fogo é o tipo de dano</note>
+  </notes>
+</spell>

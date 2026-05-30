@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="rakshasa">
+  <name>Rakshasa</name>
+  <meta>Corruptor Médio, Leal e Mau</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>16 (armadura natural)</armor-class>
+    <hit-points>110 (13d8 + 52)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">14 (+2)</attribute>
+    <attribute name="DEX">17 (+3)</attribute>
+    <attribute name="CON">18 (+4)</attribute>
+    <attribute name="INT">13 (+1)</attribute>
+    <attribute name="WIS">16 (+3)</attribute>
+    <attribute name="CHA">20 (+5)</attribute>
+  </attributes>
+  <details>
+    <skills>Enganação +10, Intuição +8</skills>
+    <damage-vulnerabilities>perfuração from magic weapons wielded by good creatures</damage-vulnerabilities>
+    <damage-immunities>concussão, perfuração, e corte de ataques não-mágicos</damage-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 13</senses>
+    <languages>Comum, Infernal</languages>
+    <challenge>13 (10.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="limited-magic-immunity">
+      <name>Imunidade Mágica Limitada</name>
+      <description> O raksasha não pode ser afetado ou detectado por feitiços de nível 6 ou inferior, a menos que ele deseje sê-lo. Ele tem vantagem em jogos de resistência contra todos os outros feitiços e efeitos mágicos. </description>
+    </trait>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> Aqui está a tradução do texto fornecido:
+
+Texto original: The rakshasa’s innate spellcasting ability is Charisma (spell save DC 18, +10 to hit with spell attacks). The rakshasa can innately cast the following spells, requiring no material components:
+Tradução: A habilidade de lançar feitiços inata do rakshasa é Carisma (DC de salvação por feitiço 18, +10 para atingir com ataques de feitiço). O rakshasa pode lançar os seguintes feitiços de forma inata, sem necessidade de componentes materiais: </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O raksasha faz dois ataques com garras. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma:* +7 para atingir, alcance 1,5 m, um alvo. *Acerto:* 9 (2d6 + 2) de dano cortante, e o alvo é maldito se for uma criatura. A maldição mágica tem efeito sempre que o alvo tomar um descanso curto ou longo, enchendo os pensamentos do alvo com imagens horríveis e sonhos. O alvo maldito não ganha nenhum benefício de terminar um descanso curto ou longo. A maldição dura até ser removida por um *feitiço remove maldição* ou magia similar. </description>
+    </action>
+  </actions>
+</monster>

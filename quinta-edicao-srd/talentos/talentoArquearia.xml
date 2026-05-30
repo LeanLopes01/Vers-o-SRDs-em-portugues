@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="archery" source="Player's Handbook">
+  <name>Arquearia</name>
+  <prerequisite>Característica Estilo de Luta</prerequisite>
+  <summary>Você é especialista em combate com armas à distância.</summary>
+  <metadata>
+    <category>Fighting Style</category>
+    <level-requirement>1</level-requirement>
+    <affected-attributes />
+    <affected-skills />
+    <modifiers>
+      <modifier type="bonus" target="ranged_attacks" value="2"/>
+    </modifiers>
+  </metadata>
+  <description>
+    Você ganha um bônus de +2 nas jogadas de ataque que você realiza com armas à distância.
+  </description>
+  <benefits>
+    <benefit type="combat">+2 de bônus nas jogadas de ataque com armas à distância</benefit>
+  </benefits>
+</feat>

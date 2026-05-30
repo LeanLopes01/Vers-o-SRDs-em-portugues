@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language id="halfling" source="Player's Handbook">
+  <name>Halfling</name>
+  <summary>A língua dos halflings, suave e musical.</summary>
+  
+  <metadata>
+    <type>Standard</type>
+    <speakers>Halflings</speakers>
+    <script>Latin</script>
+    <origin>Halfling</origin>
+  </metadata>
+
+  <description>Halfling é a língua dos halflings, frequentemente usada apenas entre halflings. Caracteriza-se por sua natureza suave e informal.</description>
+
+  <cultural-notes>
+    <note>Linguagem comunitária e calorosa</note>
+    <note>Sons suaves e agradáveis</note>
+    <note>Reflete a natureza hospitaleira dos halflings</note>
+  </cultural-notes>
+
+  <sample-words>
+    <word translation="Casa">Home</word>
+    <word translation="Comida">Food</word>
+    <word translation="Celebração">Party</word>
+    <word translation="Amigo">Friend</word>
+  </sample-words>
+</language>

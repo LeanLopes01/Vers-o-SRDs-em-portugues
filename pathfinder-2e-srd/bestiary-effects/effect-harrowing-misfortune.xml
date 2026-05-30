@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-harrowing-misfortune" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desventura Calamitosa</name>
+  <name-en>Effect: Harrowing Misfortune</name-en>
+  <descricao>
+    <p>A criatura deve rolar duas vezes e levar o resultado mais baixo em sua próxima rolagem de determinado tipo, determinado pelo naipe do cartão. Os nipes e seus efeitos são: Martelos (rolagem de ataque corpo a corpo), Chaves (salva de Refelexo), Escudos (salva de Fortitude), Livros (verificação de habilidade), Estrelas (salva de Vontade), e Coroas (rolagem de ataque por feitiço).</p>
+  </descricao>
+</item>

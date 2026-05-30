@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="djinni">
+  <name>Espírito do Fogo</name>
+  <meta>Elemental Grande, Caótico e Bom</meta>
+  <categories>
+    <category>Grande</category>
+    <category>Caótico e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>161 (14d10 + 84)</hit-points>
+    <speed>9 m, voo 27 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">21 (+5)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">22 (+6)</attribute>
+    <attribute name="INT">15 (+2)</attribute>
+    <attribute name="WIS">16 (+3)</attribute>
+    <attribute name="CHA">20 (+5)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +6, Sab +7, Car +9</saving-throws>
+    <damage-immunities>eletricidade, trovão</damage-immunities>
+    <senses>visão no escuro 36 m, Percepção Passiva 13</senses>
+    <languages>Auran</languages>
+    <challenge>11 (7.200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="elemental-demise">
+      <name>Morte Elementar</name>
+      <description> Se o djinni morrer, seu corpo se desintegra em uma brisa quente, deixando apenas equipamentos que o djinni estava usando ou carregando. </description>
+    </trait>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> Aqui está a tradução do texto fornecido:
+
+The djinni's innate spellcasting ability is Charisma (spell save DC 17, +9 to hit with spell attacks). It can innately cast the following spells, requiring no material components:
+
+ Tradução:
+ A habilidade de lançar feitiços inata do djinni é Carisma (DC de salvação de feitiço 17, +9 para atingir com ataques de feitiço). Ele pode lançar os seguintes feitiços de forma inata, sem necessidade de componentes materiais: </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O djinni faz três ataques com cimitarra. </description>
+    </action>
+    <action id="scimitar">
+      <name>Escudo de Cimitarra</name>
+      <description> Ataque Corpo a Corpo com Arma:* +9 para atingir, alcance 1,5 m, um alvo. *Acerto:* 12 (2d6 + 5) de dano cortante mais 3 (1d6) de dano de raio ou trovão (escolha do djinni). </description>
+    </action>
+    <action id="create-whirlwind">
+      <name>Crie Vórtice</name>
+      <description> Um cilindro de 5 pés de raio e 30 pés de altura de ar em turbilhão forma magicamente em um ponto que o djinni pode ver dentro de 120 pés dele. O vendaval dura enquanto o djinni mantém a concentração (como se estivesse concentrando em um feitiço). Qualquer criatura, exceto o djinni, que entra no vendaval deve fazer uma jogada de salvação de Força com DC 18 ou ser restringido por ele. O djinni pode mover o vendaval até 60 pés como ação e as criaturas restringidas pelo vendaval se movem com ele. O vendaval termina se o djinni perder a visão dele. </description>
+    </action>
+  </actions>
+</monster>

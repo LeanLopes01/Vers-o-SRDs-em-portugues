@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="blend-in" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Misturar-se</name>
+  <name-en>Blend In</name-en>
+  <descricao>
+    <p>Superar , Avezes o melhor caminho para atravessar uma festa lotada é agir naturalmente e se juntar à multidão. Se um PC conseguir se Misturar na Multidão com sucesso, faça um teste secreto para notar que algo parece estranho em um dos convidados. Com um sucesso, informe sobre a Oportunidade de Desfazer um Disfarce.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+  </traits>
+</item>

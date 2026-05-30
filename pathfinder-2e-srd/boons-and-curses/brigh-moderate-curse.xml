@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="brigh-moderate-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Feitiço de Brigh - Maldição Moderada</name>
+  <name-en>Brigh - Moderate Curse</name-en>
+  <descricao>
+    <p>Quando você tenta realizar tarefas de engenharia ou ciência, tudo parece explodir. Quando você tentar criar ou usar um item alquímico ou uma construção, , e assim por diante, você deve realizar uma . Em caso de falha, algo explode e você leva ] de dano (ou outro tipo de dano apropriado) por nível do item, da construção ou dispositivo ( salvo ).</p>
+  </descricao>
+</item>

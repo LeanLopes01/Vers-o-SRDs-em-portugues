@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language id="gnomish" source="Player's Handbook">
+  <name>Gnômico</name>
+  <summary>A língua dos gnomos, rápida e criativa.</summary>
+  
+  <metadata>
+    <type>Standard</type>
+    <speakers>Gnomos</speakers>
+    <script>Dwarvish</script>
+    <origin>Gnômico</origin>
+  </metadata>
+
+  <description>Gnômico é a língua dos gnomos, caracterizada por palavras rápidas e por vezes complicadas. Reflete a natureza criativa e inventiva do povo gnômico.</description>
+
+  <cultural-notes>
+    <note>Linguagem rápida e ingenhosa</note>
+    <note>Rica em termos técnicos e inventivos</note>
+    <note>Conhecida por trocadilhos e piadas linguísticas</note>
+  </cultural-notes>
+
+  <sample-words>
+    <word translation="Invento">Invention</word>
+    <word translation="Imaginação">Imagination</word>
+    <word translation="Brincadeira">Joke</word>
+    <word translation="Máquina">Machine</word>
+  </sample-words>
+</language>

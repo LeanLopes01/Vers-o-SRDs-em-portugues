@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="dragon-scale-mail-green" source="Livro do Jogador">
+  <name>Correio de Escama de Dragão Verde</name>
+  <summary>Armadura (cota de malha), muito rara (requer sintonização)</summary>
+  <metadata>
+    <category>Armadura (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Armadura (cota de malha), muito rara (requer sintonização)
+A cota de malha de dragão é feita de escamas de um dragão verde. Às vezes, os dragões coletavam suas escamas descartadas e as apresentavam com humanóides. Outras vezes, os caçadores esfolam e preservam cuidadosamente a pele de um dragão morto. Em ambos os casos, a correspondência em escamas de dragão é altamente valorizada.
+Enquanto estiver usando esta armadura, você ganha um bônus de +1 na CA, tem vantagem em testes de resistência contra a Presença Aterrorizante e sopros de dragões e tem resistência a danos de veneno.
+Além disso, você pode focar seus sentidos como uma ação para discernir magicamente a distância e a direção do dragão verde mais próximo em um raio de 30 milhas de você. Esta ação especial não pode ser usada novamente até o próximo amanhecer.</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-towering-stance-disbelieved" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Postura de Torre (Descrente)</name>
+  <name-en>Effect: Towering Stance (Disbelieved)</name-en>
+  <descricao>
+    <p>O criatura se torna Médio.</p>
+  </descricao>
+</item>

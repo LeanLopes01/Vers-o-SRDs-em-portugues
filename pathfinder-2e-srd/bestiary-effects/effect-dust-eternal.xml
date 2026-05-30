@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-dust-eternal" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Poeira Eterna</name>
+  <name-en>Effect: Dust Eternal</name-en>
+  <descricao>
+    <p>Tudo dentro da auréola está ocultado.</p>
+  </descricao>
+</item>

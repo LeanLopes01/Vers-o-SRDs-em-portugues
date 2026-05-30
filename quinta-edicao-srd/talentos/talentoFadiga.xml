@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="resilient-constitution" source="Player's Handbook">
+  <name>Constitução Robusta</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você tem energia e resistência extraordinárias.</summary>
+  <metadata>
+    <category>Special</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>CON</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Aumentar sua pontuação de Constituição em 1, até um máximo de 20.
+    
+    Quando você é exigido a fazer um teste de salvaguarda de Constituição, você pode gastar até 2 pontos de vida para adicionar esse número ao teste. Você não pode fazer isso se você for 0 HP.
+  </description>
+  <benefits>
+    <benefit type="bonus">+1 CON</benefit>
+    <benefit type="misc">Gasta HP para melhorar salvaguardas de CON</benefit>
+  </benefits>
+</feat>

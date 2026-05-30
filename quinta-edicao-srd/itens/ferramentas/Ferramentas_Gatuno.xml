@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="thieves-tools" source="Livro do Jogador">
+  <name>Ferramentas de Gatuno</name>
+  <summary>Instrumentos para abrir fechaduras e desarmar armadilhas.</summary>
+  
+  <metadata>
+    <category>Ferramenta</category>
+    <weight>1</weight>
+    <cost>25 gp</cost>
+    <rarity>Comum</rarity>
+    <proficiency>Rogue</proficiency>
+  </metadata>
+
+  <description>Um kit com ganzuas, chaves falsas, e outras ferramentas para abrir fechaduras e desarmar armadilhas.</description>
+</item>

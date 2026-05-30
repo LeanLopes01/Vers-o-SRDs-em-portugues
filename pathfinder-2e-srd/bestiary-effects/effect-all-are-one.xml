@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-all-are-one" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Todos São Um</name>
+  <name-en>Effect: All Are One</name-en>
+  <descricao>
+    <p>A área de maelstrom bioluminescente e o alcance de seu golpe de tentáculo aumentam em 10 pés, chegando a um máximo adicional de 30 pés.</p>
+  </descricao>
+</item>

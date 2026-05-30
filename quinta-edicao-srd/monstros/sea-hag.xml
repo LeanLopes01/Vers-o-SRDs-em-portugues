@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="sea-hag">
+  <name>Vidente do Mar</name>
+  <meta>Fada Média, Caótico e Mau</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>14 (armadura natural)</armor-class>
+    <hit-points>52 (7d8 + 21)</hit-points>
+    <speed>9 m, natação 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">13 (+1)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">12 (+1)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">13 (+1)</attribute>
+  </attributes>
+  <details>
+    <senses>visão no escuro 18 m, Percepção Passiva 11</senses>
+    <languages>Aquático, Comum, Gigante</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="amphibious">
+      <name>Anfíbio</name>
+      <description> A bruxa pode respirar ar e água. </description>
+    </trait>
+    <trait id="horrific-appearance">
+      <name>Aparência Horrorosa</name>
+      <description> Qualquer humanoide que iniciar sua vez dentro de 30 pés da feiticeira e possa ver a forma verdadeira da feiticeira deve fazer uma jogada de salvação de Sabedoria com DC 11. Em um salva falha, o criatura está assustada por 1 minuto. Uma criatura pode repetir a jogada de salvação no final de cada uma de suas vezes, com desvantagem se a feiticeira estiver em linha de visão, encerrando o efeito nela mesma em um sucesso. Se a jogada de salvação de uma criatura for bem-sucedida ou o efeito terminar para ela, a criatura é imune à Aparência Horrível da feiticeira por mais 24 horas. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 10 (2d6 + 3) de dano cortante. </description>
+    </action>
+    <action id="death-glare">
+      <name>Olhar de Morte</name>
+      <description> A hag alvo um criatura assustada que ela possa ver dentro de 9 metros de distância dela. Se o alvo puder ver a hag, ele deve ter sucesso em uma jogada de salvação de Sabedoria com DC 11 contra essa magia ou cair para 0 pontos de dano. </description>
+    </action>
+    <action id="illusory-appearance">
+      <name>Aparência Ilusória</name>
+      <description> A feiticeira cobre-se e qualquer coisa que esteja usando ou carregando com uma ilusão mágica que faz com que ela pareça um criatura feia do seu tamanho geral e forma humana. O efeito termina se a feiticeira tomar uma ação de bônus para encerrá-lo ou se ela morrer. </description>
+    </action>
+  </actions>
+</monster>

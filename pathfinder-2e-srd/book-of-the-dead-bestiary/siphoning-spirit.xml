@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="siphoning-spirit" type="hazard" source="Pathfinder 2e" lang="pt-br">
+  <name>Espírito de Absorção</name>
+  <name-en>Siphoning Spirit</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>haunt</trait>
+  </traits>
+</item>

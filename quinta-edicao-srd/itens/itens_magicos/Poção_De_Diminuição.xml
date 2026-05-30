@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-diminution" source="Livro do Jogador">
+  <name>Poção de Diminuição</name>
+  <summary>Poção, rara</summary>
+  <metadata>
+    <category>Poção (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Poção, rara
+Quando você bebe esta poção, você ganha o efeito de “redução” do feitiço ampliar/reduzir por 1d4 horas (sem necessidade de concentração). O vermelho no líquido da poção é contraído continuamente em uma pequena esfera e depois se expande para colorir o líquido transparente ao seu redor. Agite a garrafa não interrompida esse processo.</description>
+</item>

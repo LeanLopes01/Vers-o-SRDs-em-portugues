@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-field-of-past-regrets" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Campo de Passados Arrependimentos</name>
+  <name-en>Effect: Field of Past Regrets</name-en>
+  <descricao>
+    <p>Os PCs ganham um bônus de status (+1) nas jogadas para resistir aos efeitos mentais. Criaturas vivas não nindorus sofrerão fraqueza (weakness 3) a danos mentais.</p>
+  </descricao>
+</item>

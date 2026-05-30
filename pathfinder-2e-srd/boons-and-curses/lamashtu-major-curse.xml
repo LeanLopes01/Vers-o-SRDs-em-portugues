@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="lamashtu-major-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>A maldição maior de Lamashtu. 
+ Nota: A maldição é usada para descrever os efeitos da característica "Maldição Maior"</name>
+  <name-en>Lamashtu - Major Curse</name-en>
+  <descricao>
+    <p>Seus sonhos são uma corrente infindável de pesadelos. Você precisa de 16 horas de descanso para tentar obter o suficiente sono para recuperar recursos em preparação diária que normalmente requerem um descanso de 8 horas, e mesmo assim, você deve ter sucesso nessa tentativa, e continua a estar com chance de sucesso.</p>
+  </descricao>
+</item>

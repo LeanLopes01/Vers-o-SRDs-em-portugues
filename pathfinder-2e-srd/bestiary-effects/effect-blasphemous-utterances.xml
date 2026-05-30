@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-blasphemous-utterances" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Palavras de Desonra</name>
+  <name-en>Effect: Blasphemous Utterances</name-en>
+  <descricao>
+    <p>O criado sofre uma penalidade de circunstância de -2 em salvamentos contra efeitos mentais. Ele não pode realizar ações que possuem o atributo concentrar, a menos que tenha sucesso em um teste. Falhar nesse teste desperdiça a ação.</p>
+  </descricao>
+</item>

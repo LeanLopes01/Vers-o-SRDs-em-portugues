@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-incendiary-dollop" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Bolo Inflamável</name>
+  <name-en>Effect: Incendiary Dollop</name-en>
+  <descricao>
+    <p>Durante os próximos 1 minuto, ou até que um criatura limpe o coelho de graxa com uma ação Interagir única, o DC das verificacões da criatura para se recuperar do dano por fogo persistente é aumentado em 2.</p>
+  </descricao>
+</item>

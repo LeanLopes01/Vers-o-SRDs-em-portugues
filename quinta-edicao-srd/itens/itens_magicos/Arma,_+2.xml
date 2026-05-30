@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="weapon-2" source="Livro do Jogador">
+  <name>Arma, +2</name>
+  <summary>Arma (qualquer), rara</summary>
+  <metadata>
+    <category>Weapon (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Arma (qualquer), rara
+Você tem um bônus de +2 nas jogadas de ataque e dano feitas com esta arma mágica.</description>
+</item>

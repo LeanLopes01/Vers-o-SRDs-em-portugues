@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bark-orders" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Dá ordens com latido</name>
+  <name-en>Effect: Bark Orders</name-en>
+  <descricao>
+    <p>Todos os aliados kobold dentro de 9 metros dele ganham um bônus de status +1 nas jogadas de ataque e nos lançamentos de salvamento contra efeitos de medo até o início da próxima vez que é a vez do Chief Sootscale.</p>
+  </descricao>
+</item>

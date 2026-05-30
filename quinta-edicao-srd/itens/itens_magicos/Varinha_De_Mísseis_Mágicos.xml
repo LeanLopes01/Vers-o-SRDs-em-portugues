@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="wand-of-magic-missiles" source="Livro do Jogador">
+  <name>Varinha de Mísseis Mágicos</name>
+  <summary>Varinha, incomum</summary>
+  <metadata>
+    <category>Wand (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Varinha, incomum
+Esta varinha tem 7 cargas. Enquanto o segura, você pode usar uma ação para gastar 1 ou mais de suas cargas para lançar a magia míssil mágico dele. Por 1 carga, você conjura a versão de 1º nível da magia. Você pode aumentar o nível do espaço de feitiço em um para cada carga adicional gasta.
+A varinha recupera 1d6 + 1 carga gasta diariamente ao amanhecer. Se você gastar a última carga da varinha, jogue um d20. Com um 1, a varinha se transforma em cinzas e é destruída.</description>
+</item>

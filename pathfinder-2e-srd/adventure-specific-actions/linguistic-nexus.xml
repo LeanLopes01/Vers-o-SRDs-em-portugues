@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="linguistic-nexus" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Conjunto Lingüístico</name>
+  <name-en>Linguistic Nexus</name-en>
+  <descricao>
+    <p>Aspecto mental Seu relicário concede uma plástica neural poderosa, e como resultado, você aprende idiomas com mais facilidade. Você aprende um idioma adicional de sua escolha para cada 2 níveis do relicário (mínimo 1). Você pode reeducar um dos idiomas do relicário apenas com uma semana de tempo de desligamento.</p>
+  </descricao>
+  <traits>
+    <trait>mental</trait>
+  </traits>
+</item>

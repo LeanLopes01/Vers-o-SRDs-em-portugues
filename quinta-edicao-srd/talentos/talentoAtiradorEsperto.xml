@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="sharpshooter" source="Player's Handbook">
+  <name>Atirador Esperado</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você é um mestre com armas à distância e pode fazer disparos impossíveis.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>CON</attribute>
+      <attribute>CHA</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Você já disparou centenas de flechas e balas, acertando seus alvos sob circunstâncias impossíveis. Antes de fazer um ataque com uma arma de ataque à distância, você pode escolher receber uma penalidade de -5 no papel do ataque. Se o ataque acertar, você adiciona +10 ao dano do ataque.
+    
+    Você ignora a cobertura meia quando determinar se um alvo está visível para seus ataques à distância.
+    
+    Os ataques de armas à distância não impõem uma penalidade por disparar contra um inimigo próximo a você.
+  </description>
+  <benefits>
+    <benefit type="damage">Trocar -5 de penalidade por +10 de dano</benefit>
+    <benefit type="misc">Ignorar cobertura meia</benefit>
+    <benefit type="misc">Disparar sem penalidade contra inimigos próximos</benefit>
+  </benefits>
+</feat>

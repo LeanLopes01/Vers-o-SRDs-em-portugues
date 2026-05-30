@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="scout-the-facility" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Percorra a Instalação</name>
+  <name-en>Scout the Facility</name-en>
+  <descricao>
+    <p>Superar , Observar o local da Bhetshamtal Estate, registrando rotas de patrulha, notando rotas de fuga e criando um mapa mental. Sucesso O PC faz observações decisivas que concedem 1 Ponto de Vantagem que pode ser usado para se esgueirar ou navegar pela propriedade. Falha O PC não aprende nada de destaque. Falha Crítica O PC mal julga algum elemento da segurança. Informe aos PCs que a escuta empreitada lhes concedeu 1 Ponto de Vantagem. Quando eles usarem esse Ponto de Vantagem, eles não obtêm o benefício normal e, se rolaram uma falha normal, eles obtêm uma falha crítica em vez disso.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+  </traits>
+</item>

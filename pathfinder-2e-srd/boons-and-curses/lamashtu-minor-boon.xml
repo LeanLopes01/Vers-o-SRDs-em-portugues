@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="lamashtu-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção Menor de Lamashtu</name>
+  <name-en>Lamashtu - Minor Boon</name-en>
+  <descricao>
+    <p>O toque de Lamashtu transforma uma parte do seu corpo. Você ganha uma golpe desarmado que causa 1d6 pontos de dano, ou um que causa 1d4 pontos de dano e tem as características habilidade fina e agilidade. Qualquer que seja o tipo de dano causado pelo golpe depende da transformação. Se o golpe desarmado substituir uma parte do corpo, você ainda pode usar a parte mutante para suas funções originais. Lamashtu escolhe a forma e função da sua mutação.</p>
+  </descricao>
+</item>

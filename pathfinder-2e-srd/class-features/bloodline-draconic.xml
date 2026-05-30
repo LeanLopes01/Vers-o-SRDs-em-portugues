@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bloodline-draconic" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bloodline: Draconic</name>
+  <name-en>Bloodline: Draconic</name-en>
+  <descricao>
+    <p>The blood of dragons flows through your veins. These beasts are both fearsome in combat and skilled at magic.</p>
+    <p>Tradition variable (see Draconic Exemplars below)</p>
+    <p>Bloodline Skills Intimidation and one other skill (see Draconic Exemplars below)</p>
+    <p>Sorcerous Gifts cantrip: ; 1st: ; 2nd: see Draconic Exemplars below; 3rd: ; 4th: ; 5th: see Draconic Exemplars below; 6th:  (dragon must match your draconic exemplar); 7th: ; 8th: see Draconic Exemplars below; 9th:</p>
+    <p>Bloodline Spells initial: ; advanced: ; greater:</p>
+    <p>Blood Magic—Scaly Hide Draconic scales grow briefly on you or one target, granting a +1 status bonus to AC for 1 round.Draconic Exemplars
+At 1st level, choose the tradition related to the dragon exemplar who influenced your bloodline. You can't change your dragon exemplar later. As noted, this affects both your bloodline's features and your sorcerous gift spells.Arcane—Tradition arcane; Bloodline Skill Arcana; Sorcerous Gifts 2nd: ; 5th: ; 8th: Divine—Tradition divine; Bloodline Skill Religion; Sorcerous Gifts 2nd: ; 5th: ; 8th: Occult—Tradition occult; Bloodline Skill Occultism; Sorcerous Gifts 2nd: ; 5th: ; 8th: 
+Primal—Tradition primal; Bloodline Skill Nature; Sorcerous Gifts 2nd: ; 5th: ; 8th: 
+Draconic Sorcerer Bloodlines</p>
+  </descricao>
+  <traits>
+    <trait>sorcerer</trait>
+  </traits>
+</item>

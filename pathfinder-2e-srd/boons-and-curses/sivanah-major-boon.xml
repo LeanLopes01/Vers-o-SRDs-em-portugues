@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="sivanah-major-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício de Maior Sivanah</name>
+  <name-en>Sivanah - Major Boon</name-en>
+  <descricao>
+    <p>Espalhe suas ilusões por uma área maior. Você pode designar uma área para ganhar permanentemente os efeitos de . Todos os criados dentro desta área ganham os efeitos de , mudando sua forma conforme desejar. Você pode designar uma nova área como atividade de 1 minuto, mas fazendo isso dissipa qualquer área previamente designada.</p>
+  </descricao>
+</item>

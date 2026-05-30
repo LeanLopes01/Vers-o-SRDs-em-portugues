@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="boon-of-night-spirit" source="Player's Handbook">
+  <name>Dádiva do Espírito Noturno</name>
+  <prerequisite>Nível 19+</prerequisite>
+  <summary>Transforma você no terror implacável das sombras.</summary>
+  <metadata>
+    <category>Epic Boon</category>
+    <level-requirement>19</level-requirement>
+    <affected-attributes />
+    <affected-skills />
+    <modifiers>
+      <modifier type="stat_increase" target="any" value="1"/>
+      <modifier type="action" target="invisibility" condition="dim_light_or_darkness" value="bonus_action"/>
+      <modifier type="defense" target="resistance" condition="dim_light_or_darkness" value="all_except_psychic_radiant"/>
+    </modifiers>
+  </metadata>
+  <description>
+    Você ganha os seguintes benefícios:
+    - Aumento de Valor de Habilidade: Aumente um valor de habilidade à sua escolha em 1, até um máximo de 30.
+    - Fundir com Sombras: Enquanto estiver em Penumbra (Dim Light) ou Escuridão, você pode aplicar a si mesmo a condição Invisível com uma Ação Bônus. A condição termina imediatamente após você realizar uma ação, uma Ação Bônus ou uma Reação.
+    - Forma Sombria: Enquanto estiver em Penumbra ou Escuridão, você tem Resistência a todos os danos, exceto dano Psíquico e Radiante.
+  </description>
+  <benefits>
+    <benefit type="stat_increase">+1 em um Atributo (máx 30)</benefit>
+    <benefit type="misc">Invisibilidade na penumbra ou escuridão via Ação Bônus</benefit>
+    <benefit type="defense">Resistência a tudo (exceto Psíquico e Radiante) em penumbra ou escuridão</benefit>
+  </benefits>
+</feat>

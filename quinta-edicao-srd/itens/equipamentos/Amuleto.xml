@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="amulet" source="Livro do Jogador">
+  <name>Amuleto</name>
+  <summary>Um símbolo sagrado é uma representação de um deus ou panteão. Pode ser um amuleto representando um símbolo representando uma divindade, o mesmo símbolo cuidadosamente gravado ou incrustado como emblema em um escudo, ou uma pequena caixa contendo um fragmento de uma relíquia sagrada.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>1</weight>
+    <cost>5 gp</cost>
+  </metadata>
+  <description>Um símbolo sagrado é uma representação de um deus ou panteão. Pode ser um amuleto representando um símbolo representando uma divindade, o mesmo símbolo cuidadosamente gravado ou incrustado como emblema em um escudo, ou uma pequena caixa contendo um fragmento de uma relíquia sagrada.
+O Apêndice B lista os símbolos comumente associados a muitos deuses no multiverso. Um clérigo ou paladino pode usar um símbolo sagrado como foco de lançamento de magias. Para usar o símbolo desta forma, o conjurador deve segurá-lo na mão, usá-lo visivelmente ou carregá-lo em um escudo.</description>
+</item>

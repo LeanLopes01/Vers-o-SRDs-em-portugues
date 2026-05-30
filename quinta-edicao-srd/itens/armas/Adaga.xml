@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="dagger" source="Livro do Jogador">
+  <name>Adaga</name>
+  <summary>Uma pequena arma branca versátil para combate corpo a corpo ou à distância.</summary>
+  
+  <metadata>
+    <category>arma</category>
+    <subcategory>Corpo a Corpo Simples</subcategory>
+    <weight>1</weight>
+    <cost>2 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <weapon>
+    <type>Melee/Ranged</type>
+    <damage>1d4</damage>
+    <damage-type>Piercing</damage-type>
+    <range>
+      <melee>5</melee>
+      <ranged>20/60</ranged>
+    </range>
+    <properties>
+      <property>Finesse</property>
+      <property>Light</property>
+      <property>Thrown</property>
+    </properties>
+  </weapon>
+
+  <description>Uma lâmina curta e afiada, excelente para combate próximo ou arremessada à distância.</description>
+</item>

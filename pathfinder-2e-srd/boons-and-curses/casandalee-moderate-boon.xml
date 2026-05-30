@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="casandalee-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Moderado de Casandalee</name>
+  <name-en>Casandalee - Moderate Boon</name-en>
+  <descricao>
+    <p>Seus órgãos são parcialmente transformados em contrapartes mecânicas. Você ganha resistência 10 a danos de vácuo, e o DC do seu verificação plana para remover dano persistente de sangramento é apenas 5.</p>
+  </descricao>
+</item>

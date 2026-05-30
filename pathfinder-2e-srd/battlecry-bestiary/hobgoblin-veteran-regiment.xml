@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="hobgoblin-veteran-regiment" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Regimento de Veteranos de Ogro</name>
+  <name-en>Hobgoblin Veteran Regiment</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>hobgoblin</trait>
+    <trait>humanoid</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

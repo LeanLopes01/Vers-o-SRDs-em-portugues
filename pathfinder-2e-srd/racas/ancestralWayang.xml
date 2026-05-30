@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="wayang" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Wayang</name>
+  <name-en>Wayang</name-en>
+  <summary>Os Wayangs são peregrinos diasporicos do submundo onde viveram e trabalharam ao lado de seus aliados, d'ziriaks que teciam luzes. Ambos compartilham afinidades por expressão artística e introspecção espiritual, inspirando uns os outros em suas sensibilidades para cores, formas e funções; também se apoiavam mutuamente em defesa contra dragões rampantes, oni e mortos-vivos. Esse idílio colapsou devi</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Pequeno</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao no Escuro</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost>CAR</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CON</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>shadowtongue</language>
+      <language>wayang</language>
+    </languages>
+    <additional-languages count="0">
+      <language>dziriak</language>
+      <language>diabolic</language>
+      <language>minaten</language>
+      <language>nagaji</language>
+      <language>thalassic</language>
+      <language>vudrani</language>
+      <language>yaksha</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>shadow</trait>
+      <trait>wayang</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os Wayangs são peregrinos diasporicos do submundo onde viveram e trabalharam ao lado de seus aliados, d'ziriaks que teciam luzes. Ambos compartilham afinidades por expressão artística e introspecção espiritual, inspirando uns os outros em suas sensibilidades para cores, formas e funções; também se apoiavam mutuamente em defesa contra dragões rampantes, oni e mortos-vivos. Esse idílio colapsou devido à interferência divina; alguns dizem que quando Abadar condenou Zon-Kuthon ao exílio no submundo, a presença divina do Senhor da Meia-Noite distorceu o plano em um domínio caótico, enquanto outros contam fadas a atribuir causas infernais a essa calamidade.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Lost Omens Tian Xia Character Guide</publication>
+</ancestry>

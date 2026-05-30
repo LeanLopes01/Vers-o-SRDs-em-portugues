@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-inspiring-presence" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Presença Inspiradora</name>
+  <name-en>Effect: Inspiring Presence</name-en>
+  <descricao>
+    <p>O criatura ganha um bônus circunstancial de +2 para salvar contra efeitos de medo.</p>
+  </descricao>
+</item>

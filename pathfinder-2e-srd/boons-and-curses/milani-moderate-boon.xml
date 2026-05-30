@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="milani-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Boa de Milani - Abençoado Moderado</name>
+  <name-en>Milani - Moderate Boon</name-en>
+  <descricao>
+    <p>Quando o usa para proteger outros, sua escudo explode com rosas repletas de espinhos afiados como navalhas. Você ganha a característica Shield Warden (Lutador), mesmo se não atender aos seus requisitos pré-requisito. Se já tivesse essa característica, caso seu escudo leve dano de uma Strike em defesa de seu aliado, o agressor leva danos perfurantes iguais à metade da dureza do escudo.</p>
+  </descricao>
+</item>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="fleshwarp-amalgam" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Amálgama de Desfiguramento de Carne</name>
+  <name-en>Fleshwarp Amalgam</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>aberration</trait>
+    <trait>mindless</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

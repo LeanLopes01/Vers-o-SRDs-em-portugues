@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="psstpsstmitl" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Pequeno sussurro mágico</name>
+  <name-en>Psstpsstmitl</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>animal</trait>
+    <trait>chaotic</trait>
+  </traits>
+</item>

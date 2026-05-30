@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="mental-ward" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Barragem Mental</name>
+  <name-en>Mental Ward</name-en>
+  <descricao>
+    <p>Frequência uma vez Desencadeador Você falha ou critica no arremesso de salva contra um efeito mental Efeito Você não é afetado pelo efeito que desencadeou.</p>
+  </descricao>
+</item>

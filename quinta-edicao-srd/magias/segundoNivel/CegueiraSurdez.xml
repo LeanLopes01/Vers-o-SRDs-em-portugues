@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="blindness-deafness" source="Player's Handbook">
+  <name>Cegueira/Surdez</name>
+  <summary>Um feitiço de 2º nível que deixa cego ou surdo.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Necromancy</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>1 minute</duration>
+    <classes>
+      <class>Cleric</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Para uma criatura que você consegua ver no alcance, ela deve fazer um teste de Constituição. Se falhar, ela fica cega ou surda de sua escolha até o feitiço terminar.</description>
+
+  <notes>
+    <note>A criatura pode tentar novamente a cada turno</note>
+  </notes>
+</spell>

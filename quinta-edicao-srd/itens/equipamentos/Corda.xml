@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="rope" source="Livro do Jogador">
+  <name>Corda</name>
+  <summary>Corda de cânhamo útil para escalada e amarração.</summary>
+  
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight-per-unit>0.04</weight-per-unit>
+    <quantity>50 feet</quantity>
+    <cost>1 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <description>Corda trançada de cânhamo com 50 pés de comprimento, resistente e confiável.</description>
+</item>

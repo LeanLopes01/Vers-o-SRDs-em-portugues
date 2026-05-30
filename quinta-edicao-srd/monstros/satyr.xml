@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="satyr">
+  <name>Sátiro</name>
+  <meta>Fada Média, chaotic neutral</meta>
+  <categories>
+    <category>Médio</category>
+    <category>chaotic neutral</category>
+  </categories>
+  <stats>
+    <armor-class>14 (armadura de couro)</armor-class>
+    <hit-points>31 (7d8)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">12 (+1)</attribute>
+    <attribute name="DEX">16 (+3)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">12 (+1)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">14 (+2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +2, Atuação +6, Furtividade +5</skills>
+    <senses>Percepção Passiva 12</senses>
+    <languages>Comum, Élfico, Silvestre</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O sátiro tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="ram">
+      <name>Ram</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 6 (2d4 + 1) de dano de concussão. </description>
+    </action>
+    <action id="shortsword">
+      <name>Espada Curta</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 6 (1d6 + 3) de dano perfurante. </description>
+    </action>
+    <action id="shortbow">
+      <name>Arco Curto</name>
+      <description> Ataque com Arma a Distância: +5 para atingir, alcance 24 m / 98 m, um alvo. Acerto: 6 (1d6 + 3) de dano perfurante. </description>
+    </action>
+  </actions>
+</monster>

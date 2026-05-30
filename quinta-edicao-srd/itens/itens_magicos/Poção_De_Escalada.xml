@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-climbing" source="Livro do Jogador">
+  <name>Poção de Escalada</name>
+  <summary>Poção, comum</summary>
+  <metadata>
+    <category>Poção (Item Mágico)</category>
+    <rarity>Comum</rarity>
+  </metadata>
+  <description>Poção, comum
+Ao beber esta poção, você ganha deslocamento de escalada igual ao seu deslocamento de caminhada por 1 hora. Durante esse tempo, você tem vantagem nos testes de Força (Atletismo) que fazem para escalar. A poção é separada em camadas marrons, prateadas e cinzas que lembram faixas de pedra. Agitar a garrafa não misture os núcleos.</description>
+</item>

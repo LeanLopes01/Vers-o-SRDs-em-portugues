@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="wand-of-secrets" source="Livro do Jogador">
+  <name>Varinha dos Segredos</name>
+  <summary>Varinha, incomum</summary>
+  <metadata>
+    <category>Wand (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Varinha, incomum
+A varinha tem 3 cargas. Enquanto a segura, você pode usar uma ação para gastar 1 de suas cargas e, se uma porta ou armadilha secreta estiver a até 9 metros de você, a varinha pulsa e aponta para aquela mais próxima de você. A varinha recupera 1d3 cargas gastas diariamente ao amanhecer.</description>
+</item>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="giant-frog">
+  <name>Rã Gigante</name>
+  <meta>Fera Média, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>11</armor-class>
+    <hit-points>18 (4d8)</hit-points>
+    <speed>9 m, natação 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">12 (+1)</attribute>
+    <attribute name="DEX">13 (+1)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">3 (-4)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +2, Furtividade +3</skills>
+    <senses>visão no escuro 9 m, Percepção Passiva 12</senses>
+    <languages>—</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="amphibious">
+      <name>Anfíbio</name>
+      <description> A rã pode respirar ar e água. </description>
+    </trait>
+    <trait id="standing-leap">
+      <name>Salto em Pulo</name>
+      <description> O salto longo da rã é até 6 metros e o salto alto é até 3 metros, com ou sem partida de corrida. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +3 para atingir, alcance 1,5 m, um alvo. *Acerto:* 4 (1d6 + 1) de dano perfurante, e o alvo é agarrado (DC de escape 11). Até que essa agarrada acabe, o alvo está restringido, e a rã não pode morder outro alvo. </description>
+    </action>
+    <action id="swallow">
+      <name>Engolir</name>
+      <description> O sapo faz um ataque de mordida contra um alvo pequeno ou menor que ele está agarrando. Se o ataque acerta, o alvo é engolido e a gravação termina. O alvo engolido fica cego e restringido, tem total cobertura contra ataques e outros efeitos fora do sapo, e sofre 5 (2d4) de dano ácido no início de cada turno do sapo. O sapo pode ter apenas um alvo engolido por vez. </description>
+    </action>
+  </actions>
+</creature>

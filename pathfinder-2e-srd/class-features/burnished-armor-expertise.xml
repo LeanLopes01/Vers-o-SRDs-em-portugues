@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="burnished-armor-expertise" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Burnished Armor Expertise</name>
+  <name-en>Burnished Armor Expertise</name-en>
+  <descricao>
+    <p>Exposure to your divine spark has reinforced your armor. Your proficiency ranks for light armor, medium armor, and unarmored defense increase to expert.</p>
+  </descricao>
+  <traits>
+    <trait>exemplar</trait>
+  </traits>
+</item>

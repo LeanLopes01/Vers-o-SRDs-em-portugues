@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="minor-illusion" source="Player's Handbook">
+  <name>Ilusão Menor</name>
+  <summary>Um truque que cria uma ilusão visual ou sonora.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Illusion</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="somatic">S</component>
+      <component type="material">M (a bit of fleece)</component>
+    </components>
+    <duration>1 minute</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você cria a ilusão de um objeto, criatura, ou fenômeno. A ilusão não pode ser maior que um cubo de 5 pés. Você controla a ilusão por concentração de até 1 minuto. Enquanto concentrado, você pode mover a ilusão.</description>
+
+  <notes>
+    <note>A ilusão quebra se alguém a tocar</note>
+    <note>Alguém pode usar seu turno para fazer um teste de Inteligência (Investigação) contra sua CD de truque de magia</note>
+  </notes>
+</spell>

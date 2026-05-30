@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="hobgoblin">
+  <name>Hobgoblin</name>
+  <meta>Humanoide (Goblinoid) Médio, Leal e Mau</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>18 (cota de malha, escudo)</armor-class>
+    <hit-points>11 (2d8 + 2)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">13 (+1)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">12 (+1)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">9 (-1)</attribute>
+  </attributes>
+  <details>
+    <senses>visão no escuro 18 m, Percepção Passiva 10</senses>
+    <languages>Comum, Goblin</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="martial-advantage">
+      <name>Vantagem Marcial</name>
+      <description> Uma vez por turno, o hobogolim pode causar um dano adicional de 7 (2d6) em uma criatura que atinge com um ataque de arma se essa criatura estiver a menos de 1,5 metros de um aliado do hobogolim que não esteja incapacitado. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="longsword">
+      <name>Espada Longa</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. *Acerto:* 5 (1d8 + 1) de dano cortante, ou 6 (1d10 + 1) de dano cortante se usado com duas mãos. </description>
+    </action>
+    <action id="longbow">
+      <name>Arco Longo</name>
+      <description> Ataque com Arma a Distância: *+3 para atingir, alcance 45/180 m, um alvo.* Acerto: *5 (1d8 + 1) de dano perfurante.* </description>
+    </action>
+  </actions>
+</monster>

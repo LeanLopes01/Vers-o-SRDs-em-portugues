@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="dimension-door" source="Player's Handbook">
+  <name>Porta Dimensional</name>
+  <summary>Um feitiço que teleporta o conjurador e possível um aliado a curta distância.</summary>
+  
+  <metadata>
+    <level>4</level>
+    <school>Conjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>500 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você teleporta a si mesmo de um ponto que você possa ver dentro do alcance para outro espaço visto que você possa ver dentro do alcance. Você pode teleportar uma criatura que esteja disposta com você se estiver dentro de 5 pés de você quando lançar esta magia.</description>
+
+  <notes>
+    <note>Teleportação instantânea</note>
+    <note>Alcance de 500 pés</note>
+    <note>Pode trazer um aliado</note>
+  </notes>
+</spell>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="longsword" source="Livro do Jogador">
+  <name>Espada Longa</name>
+  <summary>Uma arma marcial versátil que pode ser usada com uma ou duas mãos.</summary>
+  
+  <metadata>
+    <category>arma</category>
+    <subcategory>Corpo a Corpo Marcial</subcategory>
+    <weight>3</weight>
+    <cost>15 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <weapon>
+    <type>Melee</type>
+    <damage>
+      <one-handed>1d8</one-handed>
+      <two-handed>1d10</two-handed>
+    </damage>
+    <damage-type>Slashing</damage-type>
+    <properties>
+      <property>Versatile</property>
+    </properties>
+  </weapon>
+
+  <description>Uma lâmina clássica pode ser usada como arma primária ou secundária em combate.</description>
+</item>

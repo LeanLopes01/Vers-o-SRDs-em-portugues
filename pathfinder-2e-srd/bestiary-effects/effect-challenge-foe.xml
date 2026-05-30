@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-challenge-foe" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desafie Inimigo</name>
+  <name-en>Effect: Challenge Foe</name-en>
+  <descricao>
+    <p>Ganhe um bônus de circunstância para dano igual ao número de dados de dano do seu equipamento contra o seu alvo designado, mas leve uma penalidade equivalente a circunstância no dano contra qualquer outra criatura.</p>
+  </descricao>
+</item>

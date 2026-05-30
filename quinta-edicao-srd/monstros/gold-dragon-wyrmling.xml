@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="gold-dragon-wyrmling">
+  <name>Gold Dragon Wyrmling</name>
+  <meta>Dragão Médio, Leal e Bom</meta>
+  <categories>
+    <category>Dragão</category>
+    <category>Médio</category>
+    <category>Leal e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>60 (8d8 + 24)</hit-points>
+    <speed>9 m, voo 18 m, natação 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">19 (+4)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">17 (+3)</attribute>
+    <attribute name="INT">14 (+2)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">16 (+3)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +4, Con +5, Sab +2, Car +5</saving-throws>
+    <skills>Percepção +4, Furtividade +4</skills>
+    <damage-immunities>fogo</damage-immunities>
+    <senses>percepção cega 3 m, visão no escuro 18 m, Percepção Passiva 14</senses>
+    <languages>Dracônico</languages>
+    <challenge>3 (700 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="amphibious">
+      <name>Anfíbio</name>
+      <description> O dragão pode respirar ar e água. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 9 (1d10 + 4) de dano perfurante. </description>
+    </action>
+    <action id="breath-weapons-recharge-56">
+      <name>Breath Weapons (Recarregar 5-6) (Breath Weapons (Recharge 5–6))</name>
+      <description> O dragão usa uma das seguintes armas de respiração. </description>
+    </action>
+  </actions>
+</monster>

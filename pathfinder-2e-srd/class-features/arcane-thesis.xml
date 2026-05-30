@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="arcane-thesis" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Tese Arcana</name>
+  <name-en>Arcane Thesis</name-en>
+  <descricao>
+    <p>Durante seus estudos para se tornar um mágico completo, você produziu uma tese de pesquisa mágica única. Você ganha um benefício especial dependendo do tema da sua tese de pesquisa. Os temas da tese arcana apresentados neste livro estão abaixo; sua tese específica provavelmente tem um título muito mais longo e técnico, como "Sobre os Métodos de Interpolação de Feitiços e a Gênese de uma Nova Compreensão dos Blocos Construtores do Magia".</p>
+  </descricao>
+  <traits>
+    <trait>wizard</trait>
+  </traits>
+</item>

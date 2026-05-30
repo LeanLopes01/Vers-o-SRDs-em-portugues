@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="communicate-from-beyond" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Comunicação com Além</name>
+  <name-en>Communicate From Beyond</name-en>
+  <descricao>
+    <p>Requisitos Alguns estudantes estejam presentes para testemunhar sua tentativa de comunicação. Haja meios apropriados de comunicação disponíveis, como itens com Peso neglegível para manipular, pó para escrever ou luzes para criar padrões. Você tenta comunicar uma mensagem simples aos estudantes da sua fase de realidade. Faça um verificação de Nível 1-2 ou Nível 3-4, conforme o resultado.</p>
+    <p>Sucesso Crítico Você comunica uma frase com até 10 palavras. Sucesso Claro Você comunica claramente uma palavra aos estudantes. Falha Os estudantes não entendem suas mensagens. Falha Crítica Os estudantes mal interpretam sua mensagem, ganhando informações incorretas determinadas pelo GM.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>linguistic</trait>
+    <trait>manipulate</trait>
+    <trait>mental</trait>
+    <trait>visual</trait>
+  </traits>
+</item>

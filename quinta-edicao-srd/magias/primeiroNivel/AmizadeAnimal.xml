@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="animal-friendship" source="Player's Handbook">
+  <name>Amizade Animal</name>
+  <summary>Um feitiço de 1º nível que encanta um animal para você.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a morsel of food)</component>
+    </components>
+    <duration>24 hours</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Druid</class>
+      <class>Ranger</class>
+    </classes>
+  </metadata>
+
+  <description>Este feitiço permite que você convença um animal que não seja hostil de que você significa sem mal. Escolha uma besta que você possa ver no alcance. Ela deve fazer um teste de Sabedoria. Se falhar, o animal terá uma atitude amigável e não o atacará.</description>
+
+  <notes>
+    <note>O feitiço termina se o animal for ferido ou você ou seus companheiros atacarem</note>
+  </notes>
+</spell>

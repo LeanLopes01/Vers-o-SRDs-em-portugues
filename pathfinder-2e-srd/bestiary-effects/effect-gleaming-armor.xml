@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-gleaming-armor" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Armadura Dourada</name>
+  <name-en>Effect: Gleaming Armor</name-en>
+  <descricao>
+    <p>O criatura ganha um bônus de estado de +2 ao CA e resistência ao dano de energia baseado no criatura específica.</p>
+  </descricao>
+</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="extrasensory-perception" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Extrasensory Perception</name>
+  <name-en>Extrasensory Perception</name-en>
+  <descricao>
+    <p>Minor applications of clairvoyance let you know when danger is near. Your proficiency rank for Perception increases to expert.</p>
+  </descricao>
+  <traits>
+    <trait>psychic</trait>
+  </traits>
+</item>

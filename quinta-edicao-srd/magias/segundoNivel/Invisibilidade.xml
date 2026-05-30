@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="invisibility" source="Player's Handbook">
+  <name>Invisibilidade</name>
+  <summary>Um feitiço que torna uma criatura invisível.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Illusion</school>
+    <casting-time>1 action</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (an eyelash encased in gum arabic)</component>
+    </components>
+    <duration>Concentration, up to 1 hour</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma criatura que você toca fica invisível até o fim da magia. Qualquer coisa que o alvo estiver usando ou carregando também fica invisível enquanto na mão da criatura. Se o alvo atacar ou conjurar uma magia, a magia termina.</description>
+
+  <notes>
+    <note>Requer concentração</note>
+    <note>Dura até 1 hora</note>
+    <note>Termina se o alvo atacar</note>
+  </notes>
+</spell>

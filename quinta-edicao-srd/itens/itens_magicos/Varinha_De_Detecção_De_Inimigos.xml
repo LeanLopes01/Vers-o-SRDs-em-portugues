@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="wand-of-enemy-detection" source="Livro do Jogador">
+  <name>Varinha de Detecção de Inimigos</name>
+  <summary>Varinha, rara (requer sintonização)</summary>
+  <metadata>
+    <category>Wand (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Varinha, rara (requer sintonização)
+Esta varinha tem 7 cargas. Enquanto o segura, você pode usar uma ação e gastar 1 carga para falar sua palavra de comando. Durante o próximo minuto, você sabe a direção da criatura hostil mais próxima a você em um raio de 18 metros, mas não a distância dela. A varinha pode sentir a presença de criaturas hostis que são etéreas, invisíveis, disfarçadas ou ocultas, bem como aquelas que estão à vista de todos. O efeito termina se você parar de segurar a varinha.
+A varinha recupera 1d6 + 1 carga gasta diariamente ao amanhecer. Se você gastar a última carga da varinha, jogue um d20. Com um 1, a varinha se transforma em cinzas e é destruída.</description>
+</item>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="black-bear">
+  <name>Urso Negro</name>
+  <meta>Fera Média, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>11 (armadura natural)</armor-class>
+    <hit-points>19 (3d8 + 6)</hit-points>
+    <speed>12 m, escalada 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">15 (+2)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +3</skills>
+    <senses>Percepção Passiva 13</senses>
+    <languages>—</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-smell">
+      <name>Olfato Aguçada</name>
+      <description> O urso tem vantagem em verificação de Percepção (Sabedoria) que dependem do cheiro. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O urso faz dois ataques: um com a mordida e outro com as garras. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (1d6 + 2) de dano perfurante. </description>
+    </action>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 7 (2d4 + 2) de dano cortante. </description>
+    </action>
+  </actions>
+</creature>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-circle-of-horns" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Círculo de Cornos</name>
+  <name-en>Effect: Circle of Horns</name-en>
+  <descricao>
+    <p>A manada ganha um bônus de circunstância de +2 ao CA.</p>
+  </descricao>
+</item>

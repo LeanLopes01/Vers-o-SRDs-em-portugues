@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="headband-of-intellect" source="Livro do Jogador">
+  <name>Tiara do Intelecto</name>
+  <summary>Item maravilhoso, incomum (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (solicite sintonização)
+Sua pontuação de Inteligência é 19 enquanto você usa essa faixa. Não tem efeito sobre você se sua Inteligência já for 19 ou superior.</description>
+</item>

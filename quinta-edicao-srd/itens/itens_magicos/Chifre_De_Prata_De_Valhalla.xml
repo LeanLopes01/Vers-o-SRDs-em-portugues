@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="horn-of-valhalla-silver" source="Livro do Jogador">
+  <name>Chifre de Prata de Valhalla</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Você pode usar uma ação para tocar esta buzina. Em resposta, 2d4 + 2 espíritos guerreiros do Valhalla aparecem a até 18 metros de você. Eles usam estatísticas de um berserker. Eles retornam para Valhalla após 1 hora ou quando caem para 0 pontos de vida. Depois de usar a buzina, ela não poderá ser usada novamente antes de 7 dias.
+Os berserkers convocados são amigáveis ​​com você e seus companheiros e seguem seus comandos.</description>
+</item>

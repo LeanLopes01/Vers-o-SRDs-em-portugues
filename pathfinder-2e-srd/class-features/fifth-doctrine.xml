@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="fifth-doctrine" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Fifth Doctrine</name>
+  <name-en>Fifth Doctrine</name-en>
+  <descricao>
+    <p>You gain the fifth benefit of your doctrine:</p>
+    <p>Cloistered Cleric
+Warpriest</p>
+  </descricao>
+  <traits>
+    <trait>cleric</trait>
+  </traits>
+</item>

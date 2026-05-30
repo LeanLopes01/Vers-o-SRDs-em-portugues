@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="goggles-of-night" source="Livro do Jogador">
+  <name>Óculos da Noite</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Ao usar essas lentes escuras, você tem visão no escuro a um alcance de 18 metros. Se você já possui visão no escuro, usar os óculos aumenta seu alcance em 18 metros.</description>
+</item>

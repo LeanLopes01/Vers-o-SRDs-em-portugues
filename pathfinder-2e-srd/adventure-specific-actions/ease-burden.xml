@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="ease-burden" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Alivie Carga</name>
+  <name-en>Ease Burden</name-en>
+  <descricao>
+    <p>Benefício: Força da Terra
+Seu relicário desenha força da terra para aliviar sua carga.
+Enquanto seu relicário estiver em seu corpo e você estiver em pé no chão, você pode carregar 1 mais de peso do que o normal antes de se tornar sobrecarregado, e aumenta seu máximo de peso por 2.</p>
+  </descricao>
+  <traits>
+    <trait>earth</trait>
+  </traits>
+</item>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<race id="half-orc" source="Player's Handbook">
+  <name>Orc</name>
+  <summary>Fortes e tenazes, os orcs são guerreiros formidáveis conhecidos por sua vitalidade.</summary>
+
+  <metadata>
+    <size>Medium</size>
+    <speed unit="ft">30</speed>
+    <alignment>Tende a ser caótico neutro</alignment>
+    <age>Adulto aos 14, lifespan ~75 anos</age>
+    <average-height>5'4"-6'6"</average-height>
+    <average-weight>150-280 lbs</average-weight>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <appearance>
+    <description>Meio-orcs têm características órcas, como dentes proeminentes e narinas largas, mas construção mais próxima à dos humanos.</description>
+    <notable-features>
+      <feature>Pele verde ou cinzenta</feature>
+      <feature>Mandíbula proeminente</feature>
+      <feature>Construção musculosa</feature>
+    </notable-features>
+  </appearance>
+
+  <languages>
+    <language>Comum</language>
+    <language>Orc</language>
+  </languages>
+
+  <traits>
+    <trait id="adrenaline-rush">
+      <name>Explosão de Adrenalina</name>
+      <description>Você pode usar a Ação de Disparada como uma Ação Bônus. Quando faz isso, você ganha um número de Pontos de Vida Temporários igual ao seu Bônus de Proficiência. Você pode usar este traço um número de vezes igual ao seu Bônus de Proficiência, e recupera todos os usos gastos quando termina um Descanso Curto ou Longo.</description>
+      <usage>
+        <type>ShortRest</type>
+        <limit>ProficiencyBonus</limit>
+      </usage>
+    </trait>
+
+    <trait id="darkvision">
+      <name>Visão no Escuro</name>
+      <description>Você tem Visão no Escuro com um alcance de 36 metros (120 pés).</description>
+      <mechanics>
+        <range unit="ft">120</range>
+      </mechanics>
+    </trait>
+
+    <trait id="relentless-endurance">
+      <name>Resistência Implacável</name>
+      <description>Quando você é reduzido a 0 Pontos de Vida, mas não morre imediatamente, você pode cair para 1 Ponto de Vida em vez disso. Uma vez que use esse traço, você não pode usá-lo novamente até terminar um Descanso Longo.</description>
+      <usage>
+        <type>LongRest</type>
+        <limit>1</limit>
+      </usage>
+    </trait>
+  </traits>
+
+  <notes>
+    Meio-orcs frequentemente sofrem preconceito devido à sua herança. Apesar disso, muitos se tornam guerreiros e bárboros formidáveis. Sua natureza agressiva pode ser canalizados em coragem e honra.
+  </notes>
+</race>

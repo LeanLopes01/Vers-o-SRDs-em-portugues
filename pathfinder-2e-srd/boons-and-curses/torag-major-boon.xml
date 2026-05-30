@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="torag-major-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção Maior de Torag</name>
+  <name-en>Torag - Major Boon</name-en>
+  <descricao>
+    <p>Você pode considerar que está descansando enquanto estiver de vigília ou guardando um local, evitando assim ficar sem descanso por falta de sono, desde que esteja de vigília pelo menos 6 horas ao dia. Você pode recuperar seus Ponto(s) de Foco (se tiver), além de qualquer outra opção disponível para você, apenas se colocando em guarda. Ao estar em guarda, você ganha um bônus de +4 no Status à Percepção para notar armadilhas e outros perigos aproximando-se. Enquanto estiver em guarda, desde que esteja segurando um escudo, você sempre estará Defendendo durante a exploração sem precisar se deslocar na metade da velocidade normal de deslocamento e pode realizar outra atividade de exploração além disso. Enquanto usar um escudo, sua Dureza aumenta em 5.</p>
+  </descricao>
+</item>

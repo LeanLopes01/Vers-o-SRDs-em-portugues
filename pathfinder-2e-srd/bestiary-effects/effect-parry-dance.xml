@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-parry-dance" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Dança de Parar</name>
+  <name-en>Effect: Parry Dance</name-en>
+  <descricao>
+    <p>O arado ganha um bônus de circunstância de +2 para CA até o fim da sua próxima ação.</p>
+  </descricao>
+</item>

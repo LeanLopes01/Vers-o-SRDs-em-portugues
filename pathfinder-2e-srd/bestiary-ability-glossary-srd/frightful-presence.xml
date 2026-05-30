@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="frightful-presence" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Presença Terrível</name>
+  <name-en>Frightful Presence</name-en>
+  <descricao>
+    <p>Zero metros.</p>
+  </descricao>
+  <traits>
+    <trait>aura</trait>
+    <trait>emotion</trait>
+    <trait>fear</trait>
+    <trait>mental</trait>
+  </traits>
+</item>

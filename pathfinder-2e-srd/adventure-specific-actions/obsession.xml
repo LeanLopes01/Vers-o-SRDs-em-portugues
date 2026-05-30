@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="obsession" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Fixação</name>
+  <name-en>Obsession</name-en>
+  <descricao>
+    <p>Esta capacidade de poder espiritual representa uma fixação extrema em um objeto particular. Embora isso seja mais frequentemente resultado de uma insaciável ganância, também pode representar carinho por um herilóquo querido ou apego a uma peça de arte que define uma pessoa criada. Esse foco é adequado para um personagem especialmente ligado ao seu patrimônio ou a uma parte particular de equipamento específico. Ele se expressa como a capacidade de controlar telequineticamente objetos pequenos. Você pode lançar por vontade própria, assim como uma cantrip oculta inata do 5º grau. Uma vez por dia, você pode lançar um dos seguintes feitiços como uma cantrip oculta inata do 5º grau: ,  ou .</p>
+  </descricao>
+  <traits>
+    <trait>occult</trait>
+  </traits>
+</item>

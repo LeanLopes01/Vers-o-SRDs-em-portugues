@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="talisman-of-pure-good" source="Livro do Jogador">
+  <name>Talismã do Puro Bem</name>
+  <summary>Item maravilhoso, lendário (requer sintonização com uma criatura de boa tendência)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Legendary</rarity>
+  </metadata>
+  <description>Item maravilhoso, lendário (requer sintonização com uma criatura de boa tendência)
+Este talismã é um poderoso símbolo de bondade. Uma criatura que não seja nem boa nem má em alinhamento sofre 6d6 de dano radiante ao tocar o talismã. Uma criatura maligna sofre 8d6 de dano radiante ao tocar o talismã. Qualquer tipo de criatura sofre o dano novamente cada vez que termina seu turno segurando ou carregando o talismã.
+Se você for um bom clérigo ou paladino, você pode usar o talismã como um símbolo sagrado e ganha +2 de bônus nas jogadas de ataque mágico enquanto o usa ou segura.
+O talismã tem 7 cargas. Se você estiver usando ou segurando ele, você pode usar uma ação para gastar 1 carga dele e escolher uma criatura que você possa ver no chão a até 36 metros de você. Se o alvo for de tendência maligna, uma fissura flamejante se abrirá sob ele. O alvo deve ser bem sucedido em um teste de resistência de Destreza CD 20 ou cairá na fissura e será destruído, sem deixar restos mortais. A fissura então se fecha, não deixando vestígios de sua existência. Quando você gasta a última carga, o talismã se dispersa em partículas de luz dourada e é destruído.</description>
+</item>

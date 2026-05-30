@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-sight-prey-speed-penalty" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Caça com Visão (Penalidade de Velocidade)</name>
+  <name-en>Effect: Sight Prey (Speed Penalty)</name-en>
+  <descricao>
+    <p>Você sofre uma penalidade em sua Velocidade.</p>
+  </descricao>
+</item>

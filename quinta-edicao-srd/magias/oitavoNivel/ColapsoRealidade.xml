@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="colapso-realidade" source="Player's Handbook"><name>Colapso Realidade</name><summary>Você aperta a realidade em um ponto que escolha até 60 pés. Todas as criaturas devem fazer um teste ...</summary><metadata><level>8</level><school>Evocação</school><classes><class>Wizard</class></classes></metadata><description>Você aperta a realidade em um ponto que escolha até 60 pés. Todas as criaturas devem fazer um teste de Destreza. Aqueles que falham recebem 12d10 de dano de força.</description></spell>

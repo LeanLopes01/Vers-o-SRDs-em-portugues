@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ram-portable" source="Livro do Jogador">
+  <name>Ram, portátil</name>
+  <summary>Você pode usar um dispositivo portátil para arrombar portas. Ao fazer isso, você ganha um bônus de +4 no teste de Força. Um outro personagem pode ajudá-lo a usar o aríete, dando-lhe vantagem neste teste.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>35</weight>
+    <cost>4 gp</cost>
+  </metadata>
+  <description>Você pode usar um dispositivo portátil para arrombar portas. Ao fazer isso, você ganha um bônus de +4 no teste de Força. Um outro personagem pode ajudá-lo a usar o aríete, dando-lhe vantagem neste teste.</description>
+</item>

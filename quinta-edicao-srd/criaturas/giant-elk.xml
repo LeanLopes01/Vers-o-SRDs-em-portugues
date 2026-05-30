@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="giant-elk">
+  <name>Alce Gigante</name>
+  <meta>Fera Enorme, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Enorme</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>14 (armadura natural)</armor-class>
+    <hit-points>42 (5d12 + 10)</hit-points>
+    <speed>18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">19 (+4)</attribute>
+    <attribute name="DEX">16 (+3)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">7 (-2)</attribute>
+    <attribute name="WIS">14 (+2)</attribute>
+    <attribute name="CHA">10 (+0)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +4</skills>
+    <senses>Percepção Passiva 14</senses>
+    <languages>Gigante Elk, understands Comum, Élfico, and Silvestre but can’t speak them</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="charge">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> Se o alce se mover pelo menos 6 metros retos em direção a um alvo e então atingir com um ataque de chifre na mesma rodada, o alvo leva mais 7 (2d6) de dano. Se o alvo for uma criatura, ela deve fazer um lançamento de salva de Força com DC 14 ou ser derrubada. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="ram">
+      <name>Ram</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 3 m, um alvo. Acerto: 11 (2d6 + 4) de dano de concussão. </description>
+    </action>
+    <action id="hooves">
+      <name>Cascos</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um criatura imóvel. *Acerto:* 22 (4d8 + 4) de dano de concussão. </description>
+    </action>
+  </actions>
+</creature>

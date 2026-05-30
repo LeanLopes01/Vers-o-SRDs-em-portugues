@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="horn-of-valhalla-bronze" source="Livro do Jogador">
+  <name>Chifre de Bronze de Valhalla</name>
+  <summary>Item maravilhoso, muito raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro
+Você pode usar uma ação para tocar esta buzina. Em resposta, 4d4 + 4 espíritos guerreiros do Valhalla aparecem a até 18 metros de você. Eles usam as estatísticas de um berserker. Eles retornam para Valhalla após 1 hora ou quando caem para 0 pontos de vida. Depois de usar a buzina, ela não poderá ser usada novamente antes de 7 dias.
+Se você tocar a buzina sem ter proficiência com todas as armaduras médias, os furiosos invocados atacarão você. Se você atender aos requisitos, eles serão amigáveis ​​com você e seus companheiros e seguirão seus comandos.</description>
+</item>

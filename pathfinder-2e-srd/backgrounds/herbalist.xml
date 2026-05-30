@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="herbalist" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Bacharel no Estudo das Ervas</name>
+  <name-en>Herbalist</name-en>
+  <descricao>
+    <p>Como um apotecário treinado formalmente ou como um prático rural da medicina popular, você aprendeu as propriedades curativas de várias ervas. Você é hábil em coletar os remédios naturais certos em todos os tipos de ambientes e prepará-los corretamente. Escolha dois aumentos de atributo. Um deve ser para a Constituição ou Sabedoria, e um é um aumento livre de atributo. Você está treinado na habilidade Natureza e na habilidade Lore da Herbologia. Você ganha o feito de habilidade.</p>
+  </descricao>
+</item>

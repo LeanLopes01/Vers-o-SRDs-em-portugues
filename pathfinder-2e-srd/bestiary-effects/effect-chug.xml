@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-chug" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Chuvego</name>
+  <name-en>Effect: Chug</name-en>
+  <descricao>
+    <p>O criatura ganha um bônus de item +2 em verificações de Atletismo, rolos de dano e lançamentos de salva contra medo.</p>
+  </descricao>
+</item>

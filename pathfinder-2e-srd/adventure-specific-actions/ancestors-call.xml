@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="ancestors-call" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Llamada dos Antepassados</name>
+  <name-en>Ancestors' Call</name-en>
+  <descricao>
+    <p>Aspecto mental Os espíritos dos anões gravitam em direção a esse relicário e você pode chamá-los para habitarem você e seus aliados, compartilhando segredos ancestrais. Quando você adquirir este dom, escolha três feitos de ancestry comum de 1ª nível. Ativar uma frequência Envisage, uma vez por hora Efeito Selecione um dos três feitos de ancestry. Você e cada aliado em uma rajada de 10 pés centrada em você ganham esse feito e o traço do anão por 1 minuto.</p>
+  </descricao>
+  <traits>
+    <trait>dwarf</trait>
+    <trait>mental</trait>
+  </traits>
+</item>

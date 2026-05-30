@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-harrow-burst" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Arrebitação Rápida</name>
+  <name-en>Effect: Harrow Burst</name-en>
+  <descricao>
+    <p>Uma criatura que falha no seu rol de resistência joga 1d6 para determinar uma carta: 1 = martelos (Força), 2 = chaves (Destreza), 3 = escudos (Constituição), 4 = livros (Inteligência), 5 = estrelas (Sabedoria), 6 = coroas (Carisma). A criatura recebe uma penalidade de status –1 em todas as jogadas relacionadas a esse escore de habilidade por 1 rodada (penalidade de status –2 em um falha crítica)</p>
+  </descricao>
+</item>

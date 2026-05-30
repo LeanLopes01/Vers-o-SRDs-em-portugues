@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-fetid-fumes" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fumos Fedorentos</name>
+  <name-en>Effect: Fetid Fumes</name-en>
+  <descricao>
+    <p>Tudo dentro da área de efeito está obscurecido por fumaça.</p>
+  </descricao>
+</item>

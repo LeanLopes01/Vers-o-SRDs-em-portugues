@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-divine-aegis" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aegis Divina</name>
+  <name-en>Effect: Divine Aegis</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância (+1) nas tentativas de salvação contra efeitos mágicos não divinos e um desconto de circunstância (-1) em salvamentos contra efeitos divinos.</p>
+  </descricao>
+</item>

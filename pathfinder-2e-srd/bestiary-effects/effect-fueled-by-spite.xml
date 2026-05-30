@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-fueled-by-spite" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Alimentado pela Ressentimento</name>
+  <name-en>Effect: Fueled by Spite</name-en>
+  <descricao>
+    <p>A batalhão ganha 6 pontos de dano temporários.</p>
+  </descricao>
+</item>

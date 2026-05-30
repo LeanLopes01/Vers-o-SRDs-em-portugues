@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="scout-duneshadow" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Observador Duneshadow</name>
+  <name-en>Scout Duneshadow</name-en>
+  <descricao>
+    <p>Duneshadow é conhecido por percorrer uma ampla região no centro-norte de Katapesh e os PC precisam primeiro reduzir sua localização atual para alguns quilômetros. Um escaneamento completo leva 4 horas, durante o qual cada PC tenta um teste de habilidade escolhido entre as opções a seguir, dependendo do modo como desejam escanear: (para perguntar aos nomades locais sobre avistamentos) ou (saber sobre o comportamento de camelos e onde Duneshadow pode ser encontrado com mais facilidade). Por sua própria decisão, um PC pode substituir uma habilidade para qualquer dessas habilidades, reduzindo a DC em 2. Para encontrar a trilha do camelo, a parte precisa realizar com sucesso o Escaneio de Duneshadow três vezes. Sucessos críticos contam como dois sucessos e falhas críticas negam um sucesso. Se todos os PC abandonarem essa tarefa e ninguém estiver realizando o Escaneio de Duneshadow, a quantidade de acúmulos de sucesso é resetada para zero. Magia como  (dá duas succeesss no escaneio) leva em conta dois sucessos para encontrar Duneshadow, embora ele se mova tão frequentemente e de maneira tão estranha que mesmo nas 10 minutos de , somente sua trilha permanece. Uma vez que eles obtem três sucesso, os PC podem então . Eles precisam conseguir duas vezes seguidas ou com sucesso crítico uma vez e podem tentar novamente em um fracasso. Em um fracasso crítico, os PC devem aguardar pelo menos 24 horas antes de realizar o Escaneio de Duneshadow novamente.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>exploration</trait>
+    <trait>move</trait>
+  </traits>
+</item>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="killer-whale">
+  <name>Baleia Assassina</name>
+  <meta>Fera Enorme, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Enorme</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>12 (armadura natural)</armor-class>
+    <hit-points>90 (12d12 + 12)</hit-points>
+    <speed>0 m, natação 18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">19 (+4)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +3</skills>
+    <senses>percepção cega 36 m, Percepção Passiva 13</senses>
+    <languages>—</languages>
+    <challenge>3 (700 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="echolocation">
+      <name>Ecolocalização</name>
+      <description> O baleia não pode usar sua visão cega enquanto está surdo. </description>
+    </trait>
+    <trait id="hold-breath">
+      <name>Agarre a Respiração</name>
+      <description> O baleia pode manter a respiração suspensa por 30 minutos. </description>
+    </trait>
+    <trait id="keen-hearing">
+      <name>Audição Aguçada</name>
+      <description> O baleia tem vantagem em verificação de Percepção (Sabedoria) que dependem da audição. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 21 (5d6 + 4) de dano perfurante. </description>
+    </action>
+  </actions>
+</creature>

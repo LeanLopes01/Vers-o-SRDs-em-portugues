@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="seasonal-boon-willowshore-urchin" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício de Estação (Ourico de Willowshore)</name>
+  <name-en>Seasonal Boon (Willowshore Urchin)</name-en>
+  <descricao>
+    <p>Frequência: apenas uma vez por temporada Desencadeador Você (ou um personagem PC adjacent) está prestes a realizar um teste de recuperação Efeito Consegue um sucesso crítico automático no teste de recuperação, em lugar de fazê-lo como sua constituição robusta, atitude tenaz ou simplesmente boa sorte continuam ajudando-o a sobreviver da mesma forma que acontecia durante sua infância. Se você estiver adjacente a um PC que está prestes a realizar um teste de recuperação, pode em vez disso usar esse bem para conceder-lhes esse efeito.</p>
+  </descricao>
+</item>

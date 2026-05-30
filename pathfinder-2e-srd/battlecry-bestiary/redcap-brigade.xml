@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="redcap-brigade" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Batalhão dos Cabeças Vermelhas</name>
+  <name-en>Redcap Brigade</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>fey</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

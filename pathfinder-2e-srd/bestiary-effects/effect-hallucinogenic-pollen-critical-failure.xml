@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-hallucinogenic-pollen-critical-failure" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Pólen Alucinogênico (Falha Crítica)</name>
+  <name-en>Effect: Hallucinogenic Pollen (Critical Failure)</name-en>
+  <descricao>
+    <p>A criatura sofre uma penalidade de estado de -4 para as verificações de Percepção e os salvamentos contra efeitos mentais.</p>
+  </descricao>
+</item>

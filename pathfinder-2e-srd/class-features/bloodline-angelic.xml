@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bloodline-angelic" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bloodline: Angelic</name>
+  <name-en>Bloodline: Angelic</name-en>
+  <descricao>
+    <p>One of your forebears hailed from a celestial realm, or your ancestors' devotion led to their lineage being blessed.</p>
+    <p>Spell List divine</p>
+    <p>Bloodline Skills Diplomacy, Religion</p>
+    <p>Granted Spells cantrip , 1st: , 2nd: , 3rd: , 4th: , 5th: , 6th: , 7th: , 8th: , 9th:</p>
+    <p>Bloodline Spells initial: , advanced: , greater:</p>
+    <p>Blood Magic—Divine Aura You project a warming aura that protects you or one target, granting a +1 status bonus to saving throws for 1 round</p>
+  </descricao>
+  <traits>
+    <trait>sorcerer</trait>
+  </traits>
+</item>

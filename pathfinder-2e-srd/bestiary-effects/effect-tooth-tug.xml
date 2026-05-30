@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-tooth-tug" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Puxão da Dente</name>
+  <name-en>Effect: Tooth Tug</name-en>
+  <descricao>
+    <p>Você leva uma penalidade de Status -1 nos testes de habilidades baseados em Carisma e deve ter sucesso em um teste plano de Dificuldade 5 para Lançar um Feitiço, a menos que aquele feitiço tenha o traço Furtivo.</p>
+  </descricao>
+</item>

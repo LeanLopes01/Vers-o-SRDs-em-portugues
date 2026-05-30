@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-form-a-phalanx" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Formar a Línea.</name>
+  <name-en>Effect: Form a Phalanx</name-en>
+  <descricao>
+    <p>A criatura ganha um bônus de circunstância de +2 à AC.</p>
+  </descricao>
+</item>

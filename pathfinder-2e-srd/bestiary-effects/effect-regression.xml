@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-regression" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Regressão</name>
+  <name-en>Effect: Regression</name-en>
+  <descricao>
+    <p>A criatura diminui uma porção e todas as habilidades de especialidade e superior do alvo são reduzidas à treinada.</p>
+  </descricao>
+</item>

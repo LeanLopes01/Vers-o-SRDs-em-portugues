@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-drunken-stumble" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desequilibrio Bêbado</name>
+  <name-en>Effect: Drunken Stumble</name-en>
+  <descricao>
+    <p>Você leva uma penalidade de circunstância de -1 ao CA por 1 rodada.</p>
+  </descricao>
+</item>

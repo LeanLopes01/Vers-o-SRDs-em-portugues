@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="cloaker">
+  <name>Manto Negro</name>
+  <meta>Aberração Grande, chaotic neutral</meta>
+  <categories>
+    <category>Aberração</category>
+    <category>Grande</category>
+    <category>chaotic neutral</category>
+  </categories>
+  <stats>
+    <armor-class>14 (armadura natural)</armor-class>
+    <hit-points>78 (12d10 + 12)</hit-points>
+    <speed>3 m, voo 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">17 (+3)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">12 (+1)</attribute>
+    <attribute name="INT">13 (+1)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">14 (+2)</attribute>
+  </attributes>
+  <details>
+    <skills>Furtividade +5</skills>
+    <senses>visão no escuro 18 m, Percepção Passiva 11</senses>
+    <languages>Fala Profunda, Subcomum</languages>
+    <challenge>8 (3.900 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="damage-transfer">
+      <name>Transferência de Dano</name>
+      <description> Enquanto está preso a uma criatura, o cloaker leva apenas metade do dano que lhe é causado (arredondado para baixo) e essa criatura leva a outra metade. </description>
+    </trait>
+    <trait id="false-appearance">
+      <name>Aparência Falsa</name>
+      <description> Enquanto o Cloaker permanece imóvel sem que sua parte inferior esteja exposta, ele é indistinguível de um manto de couro escuro. </description>
+    </trait>
+    <trait id="light-sensitivity">
+      <name>Sensibilidade à Luz</name>
+      <description> Enquanto estiver em luz intensa, o Cloaker tem desvantagem nos lançamentos de ataque e nos testes de Percepção (Sabedoria) que dependem da visão. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O Cloaker faz dois ataques: um com a mordida e outro com a cauda. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +6 para atingir, alcance 1,5 m, um criatura. *Acerto:* 10 (2d6 + 3) de dano perfurante, e se o alvo for Grande ou menor, o cloaker se liga a ele. Se o cloaker tiver vantagem contra o alvo, o cloaker se liga à cabeça do alvo, e o alvo fica cego e não pode respirar enquanto o cloaker estiver preso. Enquanto preso, o cloaker pode fazer esse ataque apenas contra o alvo e tem vantagem no lançamento de ataques. O cloaker pode se desligar por gastar 1,5 m de sua movimentação. Uma criatura, incluindo o alvo, pode usar sua ação para desligar o cloaker com sucesso em um teste de Força DC 16. </description>
+    </action>
+    <action id="tail">
+      <name>Cauda</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 3 m, um criatura.* Acerto:* 7 (1d8 + 3) de dano cortante. </description>
+    </action>
+    <action id="moan">
+      <name>Suspirar</name>
+      <description> Cada criatura dentro de 18 metros do Cloaker que possa ouvir seu gemido e não seja um aberração deve ter sucesso em uma jogada de salvação de Sabedoria com DC 13, senão fica aterrorizado até o fim da próxima vez que o Cloaker agir. Se a jogada de salvação de uma criatura for bem-sucedida, a criatura é imune ao gemido do Cloaker por mais 24 horas. </description>
+    </action>
+    <action id="phantasms-recharges-after-a-short-or-long-rest">
+      <name>Phantasmas (Recarregável após uma Ressurreição Curta ou Longa)
+
+Nota: A tradução foi feita com base no texto fornecido. Se houver alguma dúvida, por favor forneça mais contexto para uma tradução mais precisa. (Phantasms (Recharges after a Short or Long Rest))</name>
+      <description> O Cloaker cria magicamente três duplicatas ilusórias de si mesmo se não estiver em luz intensa. As duplicatas se movem com ele e imitam suas ações, mudando posição para tornar impossível rastrear qual Cloaker é o verdadeiro. Se o Cloaker estiver algum dia em uma área de luz intensa, as duplicatas desaparecem. </description>
+    </action>
+  </actions>
+</monster>

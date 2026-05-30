@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="crystal-ball-of-mind-reading" source="Livro do Jogador">
+  <name>Bola de Cristal da Leitura da Mente</name>
+  <summary>Item maravilhoso, lendário (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Legendary</rarity>
+  </metadata>
+  <description>Item maravilhoso, lendário (requer sintonização)
+A bola de cristal tem cerca de 15 centímetros de diâmetro. Ao tocá-lo, você pode lançar a magia vidência (CD de resistência 17) com ele.
+***Bola de Cristal da Leitura da Mente.*** Você pode usar uma ação para lançar o feitiço detectar pensamentos (CD de resistência 17) enquanto estiver vidente com a bola de cristal, visando criaturas que você possa ver a até 9 metros do sensor do feitiço. Você não precisa se concentrar nesta detecção de pensamentos para mantê-la durante sua duração, mas ela termina se a vidência terminar.</description>
+</item>

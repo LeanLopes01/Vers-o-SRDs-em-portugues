@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="animistic-practice" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Prática Animística</name>
+  <name-en>Animistic Practice</name-en>
+  <descricao>
+    <p>Aos 1º nível, você escolhe uma prática animista que influencia o modo como seu poder cresce e se desenvolve, e você ganha sua primeira invocação. Aos 9º nível, você ganha a segunda invocação, e aos 17º, você ganha a terceira.</p>
+  </descricao>
+  <traits>
+    <trait>animist</trait>
+  </traits>
+</item>

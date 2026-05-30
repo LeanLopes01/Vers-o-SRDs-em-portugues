@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-five-color-dance" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Dança das Cinco Cororas</name>
+  <name-en>Effect: Five Color Dance</name-en>
+  <descricao>
+    <p>A sua vestimenta desgastada ou equipamento portado tem a Dureza aumentada em 3, Ponto de Vida aumentado em 20 e Limiar de Quebra aumentado em 10.</p>
+  </descricao>
+</item>

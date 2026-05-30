@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-unluck-aura" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: aura de Azar</name>
+  <name-en>Effect: Unluck Aura</name-en>
+  <descricao>
+    <p>O criatura deve rolar duas vezes e tomar o pior resultado em todos os testes.</p>
+  </descricao>
+</item>

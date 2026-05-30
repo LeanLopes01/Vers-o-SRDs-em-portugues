@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="ratfolk" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Gente-Rato</name>
+  <name-en>Ratfolk</name-en>
+  <summary>Os ysoki são criaturas que os humanóides habitantes das superfícies costumam chamar de "ratazões". São uma gente comunitária que prefere condições apertadas, com até 100 indivíduos vivendo em um mesmo lar. Se não conseguirem encontrar abrigos nas cidades, os ratazões podem viver em cavernas e complexos subterrâneos, pois esses oferecem grande armazenamento para os muitos e variados bens que eles t</summary>
+  <metadata>
+    <hp>6</hp>
+    <speed unit="pés">25</speed>
+    <size>Pequeno</size>
+    <reach unit="pés">5</reach>
+    <vision>Visão com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost>INT</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>FOR</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>ysoki</language>
+    </languages>
+    <additional-languages count="0">
+      <language>aklo</language>
+      <language>draconic</language>
+      <language>dwarven</language>
+      <language>gnomish</language>
+      <language>goblin</language>
+      <language>halfling</language>
+      <language>kholo</language>
+      <language>orcish</language>
+      <language>sakvroth</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>ratfolk</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os ysoki são criaturas que os humanóides habitantes das superfícies costumam chamar de "ratazões". São uma gente comunitária que prefere condições apertadas, com até 100 indivíduos vivendo em um mesmo lar. Se não conseguirem encontrar abrigos nas cidades, os ratazões podem viver em cavernas e complexos subterrâneos, pois esses oferecem grande armazenamento para os muitos e variados bens que eles trazem de suas expedições comerciais.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Sharp Teeth">
+      <name>Dentes Afiados</name>
+      <name-en>Sharp Teeth</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Player Core 2</publication>
+</ancestry>

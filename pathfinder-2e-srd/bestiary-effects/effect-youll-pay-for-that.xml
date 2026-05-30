@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-youll-pay-for-that" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Você Vai Arcar Com As Despesas Lá</name>
+  <name-en>Effect: You'll Pay for That</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status de +5 em seu próximo lance de dano contra o inimigo marcado.</p>
+  </descricao>
+</item>

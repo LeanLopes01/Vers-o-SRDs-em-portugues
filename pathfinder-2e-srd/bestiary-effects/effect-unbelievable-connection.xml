@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-unbelievable-connection" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Conexão Inacreditável</name>
+  <name-en>Effect: Unbelievable Connection</name-en>
+  <descricao>
+    <p>A criatura marcada está desatenta contra seus ataques até que não esteja mais atordoada.</p>
+  </descricao>
+</item>

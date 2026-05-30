@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="iron-flask" source="Livro do Jogador">
+  <name>Frasco de Ferro</name>
+  <summary>Item maravilhoso, lendário</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Lendário</rarity>
+  </metadata>
+  <description>Item maravilhoso, lendário
+Esta garrafa de ferro tem uma rolha de latão. Você pode usar uma ação para falar a palavra de comando do frasco, tendo como alvo uma criatura que você pode ver a até 18 metros de você. Se o alvo for nativo de um plano de existência diferente daquele em que você está, o alvo deve ser bem sucedido em um teste de resistência de Sabedoria CD 17 ou ficará preso no frasco. Se o alvo já tiver sido preso pelo frasco antes, ele terá vantagem no teste de resistência. Uma vez presa, a criatura permanece no frasco até ser libertada. O frasco pode conter apenas uma criatura por vez. Uma criatura presa no frasco não precisa respirar, comer ou beber e não envelhecer.
+Você pode usar uma ação para remover a tampa do frasco e libertar a criatura que o frasco contém. A criatura é amigável com você e seus companheiros por 1 hora e obedece aos seus comandos durante esse período. Se você não der nenhum comando ou um comando que provavelmente resultará em sua morte, ele se defenderá, mas não realizará nenhuma ação. Ao final da duração, a criatura é de acordo com sua disposição e tendência normais.
+Uma magia de identificação revela que uma criatura está dentro do frasco, mas a única maneira de determinar o tipo de criatura que está abrindo o frasco. Uma garrafa recém-descoberta já pode conter uma criatura escolhida pelo Mestre ou determinada aleatoriamente.
+| d100 | Conteúdo |
+|---|---|
+| 1-50 | Vácio |
+| 51-54 | Demônio (tipo 1) |
+| 55-58 | Demônio (tipo 2) |
+| 59-62 | Demônio (tipo 3) |
+| 63-64 | Demônio (tipo 4) |
+| 65 | Demônio (tipo 5) |
+| 66 | Demônio (tipo 6) |
+| 67 | Deva |
+| 68-69 | Diabo (maior) |
+| 70-73 | Diabo (menor) |
+| 74-75 | Djini |
+| 76-77 | Efreeti |
+| 78-83 | Elemental (qualquer) |
+| 84-86 | Perseguidor invisível |
+| 87-90 | Bruxa da noite |
+| 91 | Planetário |
+| 92-95 | Salamandra |
+| 96 | Solares |
+| 97-99 | Súcubo/íncubo |
+| 100 | Xorn |</description>
+</item>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="cloak-of-arachnida" source="Livro do Jogador">
+  <name>Manto dos Aracnídeos</name>
+  <summary>Item maravilhoso, muito raro (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro (requer sintonização)
+Esta bela vestimenta é feita de seda preta entrelaçada com fios prateados. Ao usá-lo, você ganha os seguintes benefícios:
+* Você tem resistência a dano venenoso.
+* Você tem uma velocidade de subida igual à sua velocidade de caminhada.
+* Você pode mover-se para cima, para baixo e através de superfícies verticais e de cabeça para baixo ao longo do teto, deixando as mãos livres.
+* Você não pode ser pego em qualquer tipo de teia e pode se mover através das teias como se elas fossem um terreno difícil.
+* Você pode usar uma ação para lançar a magia teia (CD de resistência 13). A teia criada pela magia preenche o dobro de sua área normal. Uma vez usada, esta propriedade da capa não poderá ser usada novamente até o próximo amanhecer.</description>
+</item>

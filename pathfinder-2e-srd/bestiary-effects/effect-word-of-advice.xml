@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-word-of-advice" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Conselho Sábio</name>
+  <name-en>Effect: Word of Advice</name-en>
+  <descricao>
+    <p>Sua Arremetida inflige danos de fogo adicionais.</p>
+  </descricao>
+</item>

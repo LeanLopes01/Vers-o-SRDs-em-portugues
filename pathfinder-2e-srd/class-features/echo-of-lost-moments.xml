@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="echo-of-lost-moments" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Echo of Lost Moments</name>
+  <name-en>Echo of Lost Moments</name-en>
+  <descricao>
+    <p>Echoes of lost moments are apparitions born from memories that everyone has forgotten, often arising from fragmented pieces of magic and memory left behind by time-altering magic. They may even occur in response to significant temporal tampering, cleaning up fragments of time damaged by irresponsible magic. These apparitions are drawn to animists who are orderly and responsible, and they can give such hosts access to spells that alter a target's timeline or removes them from the current timeline, reveal visions of past or future events, or even accelerate magical effects to a point in time where they have already ended.
+Apparition Skills Fortune-Telling Lore, Genealogy Lore</p>
+    <p>Apparition SpellsCantrip 1st 2nd 3rd 4th 5th 6th 7th 8th 9th 
+Vessel Spell</p>
+    <p>Avatar Devourer of Lost Time Speed 30 feet, fly Speed 50 feet</p>
+    <p>Melee 1 devour potential (reach 15 feet, void), Damage ]</p>
+    <p>Ranged 1 scream of loss (range 120 feet, void), Damage ]</p>
+  </descricao>
+  <traits>
+    <trait>animist</trait>
+  </traits>
+</item>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="affinity-ablaze-biting-roses-glimpses-to-beyond" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Aflamorados (Affinity Ablaze): Rosas Bífidas: Vislumbres além dos Muros</name>
+  <name-en>(Affinity Ablaze) Biting Roses: Glimpses to Beyond</name-en>
+  <descricao>
+    <p>Frequência: Uma vez por dia. Há poucas ligações como aquelas entre lutadores que compartilharam golpes em um anfiteatro e, ao fazê-lo, aprenderam uns com os outros. Você se concentra na conexão emocional com uma das outras equipes do torneio, e seu poder ressoa por ela até você como cordas acesas. Você usa a habilidade seguinte, que deve ter sido obtida da equipe original. Ganha um sentimento sobre o sobrenatural e a correnteza do destino. Por 1 hora, você ganha espíritosento como uma percepção precisa com alcance de 60 pés. O espíritosento permite que você sinta as almas das criaturas, incluindo criaturas vivas, a maioria dos não-estúpidos mortos-vivos e assombramentos dentro do alcance listado. Como com seu ouvido e outras percepções imprecisas, ainda precisa localizar uma criatura não detectada. Como o espíritosento detecta a essência espiritual, e não corpos físicos, pode detectar almas projetadas por feitiços como project image (imagem projectada) ou possuindo objetos de outra forma sem alma. Não pode detectar corpos sem alma, construções ou objetos. Uma vez durante o duração do feitiço, quando você rolar um fracasso ou falha crítica em uma tentativa de salvação ou verificação de habilidade, você obtém sucesso em vez disso.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>emotion</trait>
+    <trait>magical</trait>
+  </traits>
+</item>

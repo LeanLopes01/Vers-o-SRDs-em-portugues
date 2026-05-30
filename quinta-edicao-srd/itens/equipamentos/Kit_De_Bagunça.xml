@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="mess-kit" source="Livro do Jogador">
+  <name>Kit de bagunça</name>
+  <summary>Esta caixa de lata contém um copo e talheres simples. A caixa se encaixa e um lado pode ser usado como panela e o outro como prato ou tigela rasa.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>1</weight>
+    <cost>2 sp</cost>
+  </metadata>
+  <description>Esta caixa de lata contém um copo e talheres simples. A caixa se encaixa e um lado pode ser usado como panela e o outro como prato ou tigela rasa.</description>
+</item>

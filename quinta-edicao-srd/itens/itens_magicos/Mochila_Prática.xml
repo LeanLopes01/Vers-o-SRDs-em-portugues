@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="handy-haversack" source="Livro do Jogador">
+  <name>Mochila prática</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Esta mochila possui uma bolsa central e duas laterais, cada uma delas um espaço extradimensional. Cada bolsa lateral pode conter até 20 libras de material, não excedendo um volume de 2 pés cúbicos. Uma grande bolsa central pode conter até 8 pés cúbicos ou 80 libras de material. A mochila pesa sempre 5 quilos, independente do conteúdo.
+Colocar um objeto na mochila segue as regras normais de interação com objetos. Recuperar um item da mochila requer que você use uma ação. Quando você enfia a mão na mochila para pegar um item específico, o item fica sempre magicamente no topo.
+A mochila tem algumas limitações. Se você estiver sobrecarregado, ou se um objeto for pontiagudo para perfurar ou rasgar, a mochila se rompe e fica destruída. Se uma mochila for destruída, seu conteúdo será perdido para sempre, embora um artefato seja sempre encontrado novamente em algum lugar. Se a mochila for virada do avesso, seu conteúdo será derramado, ileso, e a mochila deverá ser arrumada antes de poder ser usada novamente. Se uma criatura que respira colocada dentro da mochila, a criatura pode sobreviver por até 10 minutos, após os quais começa a sufocar.
+Coloque uma mochila dentro de um espaço extradimensional criado por uma bolsa de carregamento, buraco portátil ou item semelhante, destruição instantânea de ambos os itens e abra um portão para o Plano Astral. O portão é originado onde um item foi colocado dentro do outro. Qualquer criatura a até 3 metros do portão é sugada através dele e depositada em um local aleatório no Plano Astral. O portão então fecha. O portão é de mão única e não pode ser aberto.</description>
+</item>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="prepare-the-processional" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Preparar o Desfile</name>
+  <name-en>Prepare the Processional</name-en>
+  <descricao>
+    <p>Você gasta quatro dias incorporando os seguintes elementos no seu cortejo (até quatro): Tente uma verificação de habilidade de cada um dos habilidades listadas para cada elemento que você escolher incluir em seu cortejo. Os resultados dessas verificações determinam quantos Pontos de Preparação você ganha.</p>
+    <p>Temáticas: Vem com a ideia de uma temática essencial ao cortejo e determine como infundir nela em todo o aspeto da celebração. Tente uma das seguintes habilidades: Conhecimento (se você se apoiar em conhecimentos sobre um assunto temático), Religião (se a temática envolver inspiração religiosa ou depender pesadamente de mortos-vivos de alguma forma), ou Sociedade (se você focar na história, política e espírito da Gea).</p>
+    <p>Exibições: Trabalhe para criar ou dispor os elementos físicos da exibição do cortejo, como estátuas ou ícones levantados, carruagens decoradas, teatros de fantoches extravagantes, animais treinados ou coisa semelhante. Tente uma das seguintes habilidades: Ação (se você forneça trabalho manual), Ofício (se você criar fantoches, cisele estátuas ou decora carruagens), ou Natureza (se você treinar os animais para participar do cortejo).</p>
+    <p>Festividade: Crie as vestimentas e acessórios que os participantes levam ou usam durante o cortejo. Tente uma das seguintes habilidades: Ofício (se você projetar as roupas ou itens a serem transportados), Falsidade (se a intenção for que essas roupas sejam representações reconhecíveis de indivíduos específicos na forma de disfarce), ou Performance (se você coreografe danças ou compuser música original).</p>
+    <p>Festinantes: Recrute uma grande quantidade de habitantes locais para participarem do seu cortejo. Tente uma das seguintes habilidades: Diplomacia (para convencer as pessoas a se juntarem ao seu cortejo), Intimidação (ameaçando consequências desagradáveis caso elas não participem), ou Performance (inspirar as pessoas a compartilhar da sua visão artística).</p>
+    <p>Sucesso Crítico: Ganha 2 Pontos de Preparação para a equipe. Sucesso: Ganha 1 Ponto de Preparação para a equipe. Falha Crítica: Perde 1 Ponto de Preparação para a equipe.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>downtime</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

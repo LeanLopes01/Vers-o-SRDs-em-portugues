@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feat id="charger" source="Player's Handbook">
+  <name>Atacante de Carga</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você pode fazer cargas devastadores.</summary>
+
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills>
+      <skill>Athletics</skill>
+    </affected-skills>
+  </metadata>
+
+  <description>
+    Quando você usa sua ação para desengajar, esta ação também permite você de fazer uma ataque corpo-a-corpo com uma ação como parte da mesma ação.
+    
+    Quando você usa a ação extras para desengajar de combate corpo-a-corpo, você pode cumprir com uma ataque corpo-a-corpo adicional como parte da mesma ação.
+  </description>
+
+  <benefits>
+    <benefit type="action">Ataque adicional ao desengajar</benefit>
+  </benefits>
+</feat>

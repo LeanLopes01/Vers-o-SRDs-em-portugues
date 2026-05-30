@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-drain-vigor" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Esvaziar a Vitalidade</name>
+  <name-en>Effect: Drain Vigor</name-en>
+  <descricao>
+    <p>Você ganha 20 pontos de força temporários.</p>
+  </descricao>
+</item>

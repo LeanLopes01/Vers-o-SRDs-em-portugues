@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="final-creed" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Final Creed</name>
+  <name-en>Final Creed</name-en>
+  <descricao>
+    <p>Your proficiency ranks for light and medium armor, as well as for unarmed defense, increase to master. Your proficiency rank for your class DC increases to legendary.</p>
+  </descricao>
+  <traits>
+    <trait>cleric</trait>
+  </traits>
+</item>

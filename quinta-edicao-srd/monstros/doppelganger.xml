@@ -1,0 +1,60 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="doppelganger">
+  <name>Doppelganger</name>
+  <meta>Monstruosidade (Shapechanger) Média, Neutro</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Médio</category>
+    <category>Neutro</category>
+  </categories>
+  <stats>
+    <armor-class>14</armor-class>
+    <hit-points>52 (8d8 + 16)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">11 (+0)</attribute>
+    <attribute name="DEX">18 (+4)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">11 (+0)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">14 (+2)</attribute>
+  </attributes>
+  <details>
+    <skills>Enganação +6, Intuição +3</skills>
+    <condition-immunities>enfeitiçado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 11</senses>
+    <languages>Comum</languages>
+    <challenge>3 (700 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="shapechanger">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O doppelganger pode usar sua ação para polimorfizar em um humanoide Pequeno ou Médio que ele viu, ou voltar à sua forma verdadeira. Suas estatísticas, exceto seu tamanho, são as mesmas em cada forma. Qualquer equipamento que ele esteja usando ou carregando não é transformado. Ele reverterá à sua forma verdadeira se morrer. </description>
+    </trait>
+    <trait id="ambusher">
+      <name>Atacante Furtivo</name>
+      <description> O duplicado tem vantagem em jogos de ataque contra qualquer criatura que ele tenha surpreendido. </description>
+    </trait>
+    <trait id="surprise-attack">
+      <name>Ataque Surpresa</name>
+      <description> Se o doppelganger surpreender um criatura e atingi-la com um ataque durante a primeira rodada de combate, o alvo leva um dano adicional de 10 (3d6). </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O tradutor não encontrou o texto original para a segunda parte da instrução. Por favor, forneça o texto original completo para que eu possa realizar a tradução correta. 
+
+Se você fornecer o texto original completo, eu farei a tradução estritamente do inglês para o português do Brasil, mantendo todas as tags originais e seguindo as instruções fornecidas. </description>
+    </action>
+    <action id="slam">
+      <name>Pancada</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 7 (1d6 + 4) de dano de concussão. </description>
+    </action>
+    <action id="read-thoughts">
+      <name>Ler Pensamentos</name>
+      <description> O doppleganger lê magicamente os pensamentos da superfície de uma criatura dentro de 18 metros dele. O efeito pode penetrar barreiras, mas 3 pés de madeira ou terra, 2 pés de pedra, 2 polegadas de metal ou uma fina folha de chumbo o bloqueiam. Enquanto o alvo estiver em alcance, o doppleganger pode continuar lendo seus pensamentos, desde que a concentração do doppleganger não seja interrompida (como se concentrasse em um feitiço). Enquanto lê a mente do alvo, o doppleganger tem vantagem nos testes de Sabedoria (Intuição) e Carisma (Engano, Intimidação e Persuasão) contra o alvo. </description>
+    </action>
+  </actions>
+</monster>

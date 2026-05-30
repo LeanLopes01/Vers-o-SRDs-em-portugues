@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<background id="outlander" source="Player's Handbook">
+  <name>Forasteiro</name>
+  <summary>Você passou a maior parte de sua vida nos desertos, bosques, colinas ou tundra. Você sabe como sobreviver na selvagem e possui habilidades de rastreamento e navegação.</summary>
+
+  <metadata>
+    <skill-proficiencies>
+      <skill>Athletics</skill>
+      <skill>Survival</skill>
+    </skill-proficiencies>
+    <tool-proficiencies>
+      <tool>One type of musical instrument</tool>
+    </tool-proficiencies>
+    <languages>
+      <language>One of your choice</language>
+    </languages>
+    <starting-wealth>10 gp</starting-wealth>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <equipment>
+    <fixed>
+      <item>Um bastão de viagem</item>
+      <item>Uma corda de 50 pés</item>
+      <item>Um instrumento musical</item>
+      <item>Roupas adequadas para ambiente selvagem</item>
+      <item id="Ouro">10</item>
+    </fixed>
+  </equipment>
+
+  <feature id="wanderer">
+    <name>Andarilho</name>
+    <description>
+      Você tem um talento natural para navegação e orientação. Você pode encontrar comida e água segura na selvagem onde quer que vá. Você sabe rastrear criaturas, ler pegadas e seguir trilhas. Você também conhece as melhores rotas através de terrenos selvagens.
+    </description>
+  </feature>
+
+  <personality>
+    <traits>
+      <option>Sou confortável no deserto; cidades me deixam desconfortável.</option>
+      <option>Tenho um profundo respeito pela natureza e seus poderes.</option>
+      <option>Sou observador e noto cosas que outros perdem.</option>
+      <option>Tenho uma conexão especial com um tipo de animal.</option>
+      <option>Falo sobre meus dias de viagem constantemente.</option>
+      <option>Sou desconfiado com pessoas que nunca deixaram a civilização.</option>
+    </traits>
+
+    <ideals>
+      <option>Liberdade. A mais grande sensação é estar aberto sob o céu. (Caótico)</option>
+      <option>Harmonia. Devo viver em equilíbrio com a natureza. (Neutro)</option>
+      <option>Busca. Sempre há algo novo para explorar no mundo. (Qualquer)</option>
+      <option>Honestidade. A vivide é simples e direta. (Leal)</option>
+      <option>Sobrevivência. O mais forte sobrevive; é um fato natural. (Qualquer)</option>
+      <option>Proteção. Devo proteger a natureza de quem a destrói. (Bom)</option>
+    </ideals>
+
+    <bonds>
+      <option>Uma criatura especial me salvou e agora a protejo completamente.</option>
+      <option>Vejo a história de minha própria sobrevivência em outros desprotegidos.</option>
+      <option>Um lugar selvagem é meu verdadeiro lar; sempre volto lá.</option>
+      <option>Estou perseguindo uma criatura que matou alguém próximo a mim.</option>
+      <option>Fui exilado da civilização e nunca posso retornar.</option>
+      <option>Um tesouro perdido está escondido em um lugar que só eu conheço.</option>
+    </bonds>
+
+    <flaws>
+      <option>Sou completamente perdido em ambientes urbanos civilizados.</option>
+      <option>Confio demais na natureza e não em tecnologia ou magia.</option>
+      <option>Tenho fobia de cidades e multidões; elas me sufocam.</option>
+      <option>Sou incapaz de compreender a política ou diplomacia urbana.</option>
+      <option>Uma fera me deixou cicatrizes e tenho medo é criaturas daquele tipo.</option>
+      <option>Sou incapaz de notar o perigo se vier de forma civilizada.</option>
+    </flaws>
+  </personality>
+
+  <notes>
+    O forasteiro é um sobrevivente que traz dureza e conhecimento prático para o grupo. Sua falta de sofisticação urbana pode criar humor ou conflitos.
+  </notes>
+</background>

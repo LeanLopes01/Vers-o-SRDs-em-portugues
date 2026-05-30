@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="silent-image" source="Player's Handbook">
+  <name>Imagem Silenciosa</name>
+  <summary>Um feitiço de 1º nível que cria uma ilusão visual.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Illusion</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="somatic">S</component>
+      <component type="material">M (a bit of fleece)</component>
+    </components>
+    <duration>Concentration, up to 10 minutes</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você cria a ilusão visual de um objeto no alcance. A ilusão não pode ser maior que um cubo de 15 pés de lado. A ilusão é puramente visual, ela não cria som, cheiro ou outras sensações.</description>
+
+  <notes>
+    <note>Requer concentração até 10 minutos</note>
+    <note>Qualquer ação realizada com a ilusão nela quebra</note>
+  </notes>
+</spell>

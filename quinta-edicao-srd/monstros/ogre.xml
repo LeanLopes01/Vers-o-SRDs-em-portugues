@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="ogre">
+  <name>Ogre</name>
+  <meta>Gigante Grande, Caótico e Mau</meta>
+  <categories>
+    <category>Gigante</category>
+    <category>Grande</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>11 (armadura de pele)</armor-class>
+    <hit-points>59 (7d10 + 21)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">19 (+4)</attribute>
+    <attribute name="DEX">8 (-1)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">5 (-3)</attribute>
+    <attribute name="WIS">7 (-2)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+  <details>
+    <senses>visão no escuro 18 m, Percepção Passiva 8</senses>
+    <languages>Comum, Gigante</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <actions>
+    <action id="greatclub">
+      <name>Grande Clava</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (2d8 + 4) de dano de concussão. </description>
+    </action>
+    <action id="javelin">
+      <name>Azagaia</name>
+      <description> Ataque Corpo a Corpo ou Ataque de Arma de Fogo com Arma:* +6 para atingir, alcance 1,5 m ou alcance 9/30 m, um alvo. *Acerto:* 11 (2d6 + 4) dano perfurante. </description>
+    </action>
+  </actions>
+</monster>

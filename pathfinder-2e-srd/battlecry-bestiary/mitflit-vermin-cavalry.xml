@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="mitflit-vermin-cavalry" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Cavalaria de Versos de Insetos de Mitflit</name>
+  <name-en>Mitflit Vermin Cavalry</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>animal</trait>
+    <trait>fey</trait>
+    <trait>gremlin</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

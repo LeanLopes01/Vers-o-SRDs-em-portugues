@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="thieves-tools" source="Livro do Jogador">
+  <name>Ferramentas de ladrões</name>
+  <summary>Este conjunto de ferramentas inclui uma pequena lima, um conjunto de gaze, um pequeno espelho montado em um cabo de metal, um conjunto de tesouras de lâmina estreita e um alicate. A proficiência com essas ferramentas permite que você adicione seus bônus de proficiência a qualquer teste de habilidade que você fizer para desarmar armadilhas ou abrir fechaduras.</summary>
+  <metadata>
+    <category>Ferramenta</category>
+    <weight>1</weight>
+    <cost>25 gp</cost>
+  </metadata>
+  <description>Este conjunto de ferramentas inclui uma pequena lima, um conjunto de gaze, um pequeno espelho montado em um cabo de metal, um conjunto de tesouras de lâmina estreita e um alicate. A proficiência com essas ferramentas permite que você adicione seus bônus de proficiência a qualquer teste de habilidade que você fizer para desarmar armadilhas ou abrir fechaduras.</description>
+</item>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="boon-of-dimensional-travel" source="Player's Handbook">
+  <name>Dádiva da Viagem Dimensional</name>
+  <prerequisite>Nível 19+</prerequisite>
+  <summary>Dádiva épica de teleportação tática rápida.</summary>
+  <metadata>
+    <category>Epic Boon</category>
+    <level-requirement>19</level-requirement>
+    <affected-attributes />
+    <affected-skills />
+    <modifiers>
+      <modifier type="stat_increase" target="any" value="1"/>
+      <modifier type="action" target="teleport" condition="after_attack_or_magic" value="30ft"/>
+    </modifiers>
+  </metadata>
+  <description>
+    Você ganha os seguintes benefícios:
+    - Aumento de Valor de Habilidade: Aumente um valor de habilidade à sua escolha em 1, até um máximo de 30.
+    - Passos Piscantes: Imediatamente após realizar a ação de Ataque ou a ação Magia, você pode se teletransportar até 9 metros (30 pés) para um espaço desocupado que possa ver.
+  </description>
+  <benefits>
+    <benefit type="stat_increase">+1 em um Atributo (máx 30)</benefit>
+    <benefit type="misc">Teleporte de até 30 pés após Ação de Ataque ou Magia</benefit>
+  </benefits>
+</feat>

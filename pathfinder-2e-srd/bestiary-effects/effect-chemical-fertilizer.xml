@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-chemical-fertilizer" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Adubo Químico</name>
+  <name-en>Effect: Chemical Fertilizer</name-en>
+  <descricao>
+    <p>Consegue um bônus de velocidade de +15 pés até o fim de sua próxima rodada.</p>
+  </descricao>
+</item>

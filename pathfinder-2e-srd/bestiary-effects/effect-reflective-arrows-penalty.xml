@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-reflective-arrows-penalty" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fita de Flecha Reflexiva (Pena)</name>
+  <name-en>Effect: Reflective Arrows (Penalty)</name-en>
+  <descricao>
+    <p>Você leva uma penalidade de circunstância -1 ao salto de Reflexão das Setas Refletivas.</p>
+  </descricao>
+</item>

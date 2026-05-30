@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="swarm-of-ravens">
+  <name>Enxame de Ravenses</name>
+  <meta>Swarm Of Tiny Beasts Médio, imparcial</meta>
+  <categories>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>24 (7d8 − 7)</hit-points>
+    <speed>3 m, voo 15 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">6 (-2)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">8 (-1)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +5</skills>
+    <damage-resistances>concussão, perfuração, corte</damage-resistances>
+    <condition-immunities>enfeitiçado, assustado, agarrado, paralisado, petrificado, caído, impedido, atordoado</condition-immunities>
+    <senses>Percepção Passiva 15</senses>
+    <languages>—</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="swarm">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O enxame pode ocupar o espaço de outro criatura e vice-versa, e o enxame pode se mover através de qualquer abertura grande o suficiente para um corvo-tiny. O enxame não pode recuperar pontos de dano ou ganhar pontos de dano temporários. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="beaks">
+      <name>Bicos</name>
+      <description> Ataque Corpo a Corpo com Arma:* +4 para atingir, alcance 1,5 m, um alvo na área da nuvem. *Acerto:* 7 (2d6) de dano perfurante, ou 3 (1d6) de dano perfurante se a nuvem tiver metade dos pontos de vida ou menos. </description>
+    </action>
+  </actions>
+</creature>

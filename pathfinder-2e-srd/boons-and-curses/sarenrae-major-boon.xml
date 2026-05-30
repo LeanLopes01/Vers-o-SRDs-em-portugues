@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="sarenrae-major-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bênção Mestra de Saranrae</name>
+  <name-en>Sarenrae - Major Boon</name-en>
+  <descricao>
+    <p>Você é uma voz da paz e reabilitação. Quando você rolar um sucesso em um verificação de algo, você obtém um sucesso crítico ao invés disso. Além disso, todos os criaturas exceto fiends, mortos-vivos e criaturas sem mente permitem que você tenha uma chance de falar sua peça e fazer pedidos antes de entrarem em combate. Se você ou seu aliado algum dia usar o tempo do pedido para obter vantagem em um subsequente combate (por exemplo, lançando feitiços preparatórios, posicionando-se para combate ou esperando que seus oponentes lancem feitiços preparatórios), Sarenrae revoga imediatamente essa benção.</p>
+  </descricao>
+</item>

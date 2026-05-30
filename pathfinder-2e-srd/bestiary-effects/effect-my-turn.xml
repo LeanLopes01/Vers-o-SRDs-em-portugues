@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-my-turn" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: A Minha Vez!</name>
+  <name-en>Effect: My Turn!</name-en>
+  <descricao>
+    <p>Kar ganha um bônus de status +1 nos lançamentos de ataque, em jogos de resistência e nas verificação de habilidades.</p>
+  </descricao>
+</item>

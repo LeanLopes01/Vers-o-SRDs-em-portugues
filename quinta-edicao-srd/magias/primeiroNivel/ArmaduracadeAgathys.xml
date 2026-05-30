@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="armor-of-agathys" source="Player's Handbook">
+  <name>Armadura de Agathys</name>
+  <summary>Um feitiço de 1º nível que cria escudo de gelo.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Abjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a cup of water)</component>
+    </components>
+    <duration>1 hour</duration>
+    <classes>
+      <class>Warlock</class>
+    </classes>
+  </metadata>
+
+  <description>Uma camada de gelo mágico cobre sua pele. Você ganha 5 pontos de escudo temporário. Quando uma criatura te atacar corpo a corpo e acertar você enquanto esse escudo permanece, a criatura recebe 5 de dano de frio.</description>
+
+  <notes>
+    <note>Durações até 1 hora com Concentração</note>
+  </notes>
+</spell>

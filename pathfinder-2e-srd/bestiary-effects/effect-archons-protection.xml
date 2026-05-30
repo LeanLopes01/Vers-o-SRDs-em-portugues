@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-archons-protection" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Proteção do Arcanólogo</name>
+  <name-en>Effect: Archon's Protection</name-en>
+  <descricao>
+    <p>Você ganha resistência a todos os danos contra o dano desencadeador.</p>
+  </descricao>
+</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="flight" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Voo</name>
+  <name-en>Flight</name-en>
+  <descricao>
+    <p>Frequência uma vez por dia Desprezando o peso da carne e dos ossos, você fica imune até às experiências mais básicas das criaturas mortais – a gravidade. Você ganha um Voo igual à sua Velocidade ou 30 pés, o que for maior, durante 10 minutos. Enquanto voa, você pode se tornar cada vez mais fantasmagórico em aparência, ou deixar uma espécie de trilha fugaz temporária no ar enquanto viaja à vontade.</p>
+  </descricao>
+  <traits>
+    <trait>occult</trait>
+  </traits>
+</item>

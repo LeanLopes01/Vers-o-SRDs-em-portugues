@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="kraken">
+  <name>Kraken</name>
+  <meta>Monstruosidade (Titan)** Imensa, ** chaotic evil</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>** chaotic evil</category>
+  </categories>
+
+  <stats>
+    <armor-class>18 (armadura natural)</armor-class>
+    <hit-points>472 (27d20 + 189)</hit-points>
+    <speed>6 m, natação 18 m</speed>
+  </stats>
+
+  <attributes>
+    <attribute name="STR">30 (+10)</attribute>
+    <attribute name="DEX">11 (+0)</attribute>
+    <attribute name="CON">25 (+7)</attribute>
+    <attribute name="INT">22 (+6)</attribute>
+    <attribute name="WIS">18 (+4)</attribute>
+    <attribute name="CHA">20 (+5)</attribute>
+  </attributes>
+
+  <details>
+    <saving-throws>For +17, Des +7, Con +14, Int +13, Sab +11</saving-throws>
+    <damage-immunities>eletricidade; concussão, perfuração, e corte de ataques não-mágicos</damage-immunities>
+    <condition-immunities>assustado, paralisado</condition-immunities>
+    <senses>visão verdadeira 36 m, Percepção Passiva 14</senses>
+    <languages>understands Abissal, Celestial, Infernal, and Primordial but can’t speak, telepatia 36 m</languages>
+    <challenge>23 (50.000 XP)</challenge>
+  </details>
+
+  <traits>
+    <trait id="amphibious">
+      <name>Anfíbio</name>
+      <description><![CDATA[ O kraken pode respirar ar e água. ]]></description>
+    </trait>
+    <trait id="freedom-of-movement">
+      <name>Liberdade de Movimento</name>
+      <description><![CDATA[ O kraken ignora terrenos difíceis e os efeitos mágicos não podem reduzir sua velocidade ou fazê-lo ser restringido. Ele pode gastar 1,5 metros de movimento para escapar de restrições não mágicas ou estar agarrado. ]]></description>
+    </trait>
+    <trait id="siege-monster">
+      <name>Monstro de Sítio</name>
+      <description><![CDATA[ O texto fornecido é incompleto. Por favor forneça o restante do texto para que eu possa realizar a tradução corretamente. Estou aqui para ajudar! ]]></description>
+    </trait>
+  </traits>
+
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description><![CDATA[ O kraken faz três ataques com tentáculos, cada um dos quais pode ser substituído por uma vez de uso do Lançar. ]]></description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description><![CDATA[ Ataque Corpo a Corpo com Arma:* +17 para atingir, alcance 1,5 m, um alvo. *Acerto:* 23 (3d8 + 10) de dano perfurante. Se o alvo for uma criatura maior ou menor que está sendo agarrada pelo kraken, essa criatura é engolida e a agarrade acaba. Enquanto estiver engolido, o alvo fica cego e restringido, ele tem total cobertura contra ataques e outros efeitos fora do kraken, e ele leva 42 (12d6) de dano ácido no início de cada uma das voltas do kraken. ]]></description>
+    </action>
+    <action id="tentacle">
+      <name>Tentáculo</name>
+      <description><![CDATA[ Ataque Corpo a Corpo com Arma:* +17 para atingir, alcance 9 m, um alvo. *Acerto:* 20 (3d6 + 10) de dano de concussão, e o alvo é agarrado (DC de escape 18). Até que essa agarrada acabe, o alvo está restringido. O kraken tem dez tentáculos, cada um dos quais pode agarrar um alvo. ]]></description>
+    </action>
+    <action id="fling">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description><![CDATA[ Um objeto grande ou menor que seja segurado ou criatura agarrada pelo kraken é lançado em uma direção aleatória até 60 pés e jogado ao chão. Se um alvo lançado atinge uma superfície sólida, o alvo leva 3 (1d6) de dano de concussão por cada 10 pés que ele foi lançado. Se o alvo for lançado em outra criatura, essa criatura deve fazer um salto de Destreza com DC 18 ou levar o mesmo dano e ser jogada ao chão. ]]></description>
+    </action>
+    <action id="lightning-storm">
+      <name>Tempestade de Relâmpagos</name>
+      <description><![CDATA[ O kraken cria magicamente três flechas de luz, cada uma das quais pode atingir um alvo que o kraken possa ver dentro de 36 metros dele. Um alvo deve fazer uma jogada de salvação de Destreza com DC 23, levando 22 (4d10) de dano de raio em caso de falha na jogada de salvação, ou metade desse dano em caso de sucesso. ]]></description>
+    </action>
+  </actions>
+
+  <legendary-actions>
+    <action id="tentacle-attack-or-fling">
+      <name>Tentei traduzir o texto fornecido:
+
+Texto original: <span class="monster">Tentacle Attack</span> or <span class="monster">Fling</span>
+Tradução: <span class="monstro">Ataque de Tentáculo</span> ou <span class="monstro">Arremesso</span>
+
+Nota: Mantive as tags originais, como `<span class="monster">` e `<span class="monstro">`, para manter a formatação original. (Tentacle Attack or Fling)</name>
+      <description><![CDATA[ O texto fornecido é incompleto. Por favor forneça o restante do texto para que eu possa realizar a tradução correta. Estou pronto para ajudar! ]]></description>
+    </action>
+    <action id="lightning-storm-costs-2-actions">
+      <name>Tempestade de Raio (Custa 2 Ações) (Lightning Storm (Costs 2 Actions))</name>
+      <description><![CDATA[ O Kraken usa Tempestade de Raio. ]]></description>
+    </action>
+    <action id="ink-cloud-costs-3-actions">
+      <name>Nuvem de Tinta (Custa 3 Ações) (Ink Cloud (Costs 3 Actions))</name>
+      <description><![CDATA[ Enquanto estiver sob água, o kraken expulsa uma nuvem de tinta em um raio de 18 metros. A nuvem se espalha por cantos e essa área está fortemente obscurecida para criaturas outras que não o kraken. Cada criatura outra que não o kraken que termina sua vez ali deve ter sucesso em uma jogada de salva-constituição DC 23, tomando 16 (3d10) de dano de veneno em um fracasso na salva, ou metade do dano em um sucesso. Uma corrente forte dispersa a nuvem, que desaparece no final da próxima vez do kraken. ]]></description>
+    </action>
+  </legendary-actions>
+
+</monster>

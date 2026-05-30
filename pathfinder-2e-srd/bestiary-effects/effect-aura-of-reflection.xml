@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-aura-of-reflection" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura de Reflexão</name>
+  <name-en>Effect: Aura of Reflection</name-en>
+  <descricao>
+    <p>Você fica deslumbrado e sofre uma penalidade de -2 para os saves contra as habilidades do Ninkonda.</p>
+  </descricao>
+</item>

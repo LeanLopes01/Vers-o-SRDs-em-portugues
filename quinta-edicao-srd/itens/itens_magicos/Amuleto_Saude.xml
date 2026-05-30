@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="amulet-health" source="Livro do Jogador">
+  <name>Amuleto de Saúde</name>
+  <summary>Um amuleto que protege de doenças e venenos.</summary>
+  
+  <metadata>
+    <category>Item Maravilhoso (Item Mágico)</category>
+    <type>Item maravilhoso</type>
+    <weight>0</weight>
+    <cost>500 gp</cost>
+    <rarity>Cru</rarity>
+    <requires-attunement>true</requires-attunement>
+  </metadata>
+
+  <properties>
+    <effect>Imunidade a doenças e venenos</effect>
+    <type>Proteção</type>
+  </properties>
+
+  <description>Um amuleto precioso que concede imunidade a veneno e doenças ao seu portador.</description>
+</item>

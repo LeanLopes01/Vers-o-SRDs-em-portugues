@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="lantern-of-revealing" source="Livro do Jogador">
+  <name>Lanterna da Revelação</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Enquanto acesa, esta lanterna com capuz queima por 6 horas com 1 litro de óleo, emitindo luz brilhante em um raio de 9 metros e luz fraca por mais 9 metros adicionais. Criaturas e objetos invisíveis são visíveis enquanto estiverem sob a luz forte da lanterna. Você pode usar uma ação para abaixar o capô, reduzindo a luz para penumbra em um raio de 1,5 metro.</description>
+</item>

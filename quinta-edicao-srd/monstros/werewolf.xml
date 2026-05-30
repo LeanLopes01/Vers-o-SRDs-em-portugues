@@ -1,0 +1,63 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="werewolf">
+  <name>Lobisomem</name>
+  <meta>Humanoide (Human Médio, shapechanger)</meta>
+  <categories>
+    <category>Médio</category>
+    <category>shapechanger)</category>
+  </categories>
+  <stats>
+    <armor-class>11 in humanoid form, 12 (armadura natural) in wolf or hybrid form</armor-class>
+    <hit-points>58 (9d8 + 18)</hit-points>
+    <speed>9 m (12 m in wolf form)</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">15 (+2)</attribute>
+    <attribute name="DEX">13 (+1)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">10 (+0)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +4, Furtividade +3</skills>
+    <damage-immunities>concussão, perfuração, e corte de ataques não-mágicos not made com de prata weapons</damage-immunities>
+    <senses>Percepção Passiva 14</senses>
+    <languages>Comum (can’t speak in wolf form)</languages>
+    <challenge>3 (700 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="shapechanger">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O lobisomem pode usar sua ação para polimorfizar em um híbrido lobisomem-humano ou em um lobo, ou voltar à sua forma verdadeira, que é humana. Suas estatísticas, exceto seu AC, são as mesmas em cada forma. Qualquer equipamento que esteja usando ou carregando não é transformado. Ele reverterá à sua forma verdadeira se morrer. </description>
+    </trait>
+    <trait id="keen-hearing-and-smell">
+      <name>Audição e Olfato Aguçados</name>
+      <description> O lobisomem tem vantagem em verificações de Sabedoria (Percepção) que dependam da audição ou do olfato. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack-humanoid-or-hybrid-form-only">
+      <name>Multiataque (Só em Forma Humanoide ou Híbrida)
+
+Nota: A tradução foi feita estritamente do texto fornecido, mantendo as tags originais. (Multiattack (Humanoid or Hybrid Form Only))</name>
+      <description> O lobo-guerra faz dois ataques: um com a mordida e outro com as garras ou lança. </description>
+    </action>
+    <action id="bite-wolf-or-hybrid-form-only">
+      <name>Mordida (Somente em forma de Lobo ou Híbrido) (Bite (Wolf or Hybrid Form Only))</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. *Acerto:* 6 (1d8 + 2) de dano perfurante. Se o alvo for um humanoide, ele deve ter sucesso em uma jogada de salvação de Constituição com DC 12 ou ser maldito com licantrópia lobisomem. </description>
+    </action>
+    <action id="claws-hybrid-form-only">
+      <name>Claw (Só na Forma Híbrida)
+
+Nota: A tradução "Claw" pode ser interpretada como "Garras", mas para manter a precisão, mantive a forma original.
+
+Se você deseja uma tradução mais livre, posso sugerir "Garras (Somente na Forma Híbrida)". (Claws (Hybrid Form Only))</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um criatura.* Acerto:* 7 (2d4 + 2) de dano cortante. </description>
+    </action>
+    <action id="spear-humanoid-form-only">
+      <name>Espada (Só na Forma Humanoide) (Spear (Humanoid Form Only))</name>
+      <description> Ataque com Arma Corpo a Corpo ou de Longo Alcance:* +4 para atingir, alcance 1,5 m ou alcance 6/18 m, um criatura. *Acerto:* 5 (1d6 + 2) de dano perfurante, ou 6 (1d8 + 2) de dano perfurante se usado com duas mãos para fazer um ataque corpo a corpo. </description>
+    </action>
+  </actions>
+</monster>

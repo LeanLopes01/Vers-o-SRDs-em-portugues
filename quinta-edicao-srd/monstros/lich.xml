@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="lich">
+  <name>Lich</name>
+  <meta>Morto-Vivo Médio, qualquer tendência maligna</meta>
+  <categories>
+    <category>Morto-vivo</category>
+    <category>Médio</category>
+    <category>qualquer tendência maligna</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>135 (18d8 + 54)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">11 (+0)</attribute>
+    <attribute name="DEX">16 (+3)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">20 (+5)</attribute>
+    <attribute name="WIS">14 (+2)</attribute>
+    <attribute name="CHA">16 (+3)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Con +10, Int +12, Sab +9</saving-throws>
+    <skills>Arcanismo +18, História +12, Intuição +9, Percepção +9</skills>
+    <damage-resistances>frio, eletricidade, necrótico</damage-resistances>
+    <damage-immunities>veneno; concussão, perfuração, e corte de ataques não-mágicos</damage-immunities>
+    <condition-immunities>enfeitiçado, exaustão, assustado, paralisado, envenenado</condition-immunities>
+    <senses>visão verdadeira 36 m, Percepção Passiva 19</senses>
+    <languages>Comum plus up to five other idiomas</languages>
+    <challenge>21 (33.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="legendary-resistance-3day">
+      <name>Resistência Lendária</name>
+      <description> Se o lich falhar em uma tentativa de salvação, ele pode escolher ter sucesso em vez disso. </description>
+    </trait>
+    <trait id="rejuvenation">
+      <name>Renovação</name>
+      <description> Se ele tiver um fólico, um lich destruído ganha um novo corpo em 1d10 dias, recuperando todos os seus pontos de vida e se tornando ativo novamente. O novo corpo aparece dentro de 5 pés do fólico. </description>
+    </trait>
+    <trait id="spellcasting">
+      <name>Conjuração</name>
+      <description> O liche é um mago de nível 18. Sua habilidade de magia é Inteligência (DC de resistência mágica 20, +12 para atingir com ataques mágicos). O liche tem os seguintes feitiços do feiticeiro preparados: </description>
+    </trait>
+    <trait id="turn-resistance">
+      <name>Resistência de Turn</name>
+      <description> O lich tem vantagem em jogos de salvação contra qualquer efeito que volte os mortos-vivos para a vida. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="paralyzing-touch">
+      <name>Toque Paralisante</name>
+      <description> Ataque de Feitiço Corpo a Corpo:* +12 para atingir, alcance 1,5 m, um criatura. *Acerto:* 10 (3d6) de dano frio. O alvo deve ter sucesso em uma jogada de salvação de Constituição com DC 18 ou ficar paralisado por 1 minuto. O alvo pode repetir a jogada de salvação ao final de cada um de suas turnos, encerrando o efeito sobre si mesmo em caso de sucesso. </description>
+    </action>
+  </actions>
+  <legendary-actions>
+    <action id="cantrip">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O lich lança um cantrip. </description>
+    </action>
+    <action id="paralyzing-touch-costs-2-actions">
+      <name>Toque Paralisante (Custa 2 Ações) (Paralyzing Touch (Costs 2 Actions))</name>
+      <description> O lich usa seu Toque Paralisante. </description>
+    </action>
+    <action id="frightening-gaze-costs-2-actions">
+      <name>Olhar Aterrorizante (Custa 2 Ações) (Frightening Gaze (Costs 2 Actions))</name>
+      <description> O lich fixa seu olhar em uma criatura que ele possa ver dentro de 3 metros dele. O alvo deve ter sucesso em um lançamento de salva de Sabedoria com DC 18 contra essa magia ou ficar assustado por 1 minuto. O alvo assustado pode repetir o lançamento de salva no final de cada uma de suas rodadas, encerrando esse efeito sobre ele mesmo em um sucesso. Se o lançamento de salva do alvo for bem-sucedido ou se o efeito terminar para ele, o alvo é imune ao olhar do lich por mais 24 horas. </description>
+    </action>
+    <action id="disrupt-life-costs-3-actions">
+      <name>Interrompa a Vida (Custa 3 Ações) (Disrupt Life (Costs 3 Actions))</name>
+      <description> Cada criatura viva dentro de 6 metros do lich deve fazer uma jogada de resistência de Constituição DC 18 contra essa magia, levando 21 (6d6) de dano necrótico em caso de falha na jogada de resistência, ou metade desse dano em caso de sucesso. </description>
+    </action>
+  </legendary-actions>
+</monster>

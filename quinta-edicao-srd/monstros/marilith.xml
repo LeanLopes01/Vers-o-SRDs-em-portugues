@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="marilith">
+  <name>Marilith</name>
+  <meta>Corruptor (Demon) Grande, Caótico e Mau</meta>
+  <categories>
+    <category>Grande</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>18 (armadura natural)</armor-class>
+    <hit-points>189 (18d10 + 90)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">20 (+5)</attribute>
+    <attribute name="CON">20 (+5)</attribute>
+    <attribute name="INT">18 (+4)</attribute>
+    <attribute name="WIS">16 (+3)</attribute>
+    <attribute name="CHA">20 (+5)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>For +9, Con +10, Sab +8, Car +10</saving-throws>
+    <damage-resistances>frio, fogo, eletricidade; concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão verdadeira 36 m, Percepção Passiva 13</senses>
+    <languages>Abissal, telepatia 36 m</languages>
+    <challenge>16 (15.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> The marilith tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+    <trait id="magic-weapons">
+      <name>Armas Mágicas</name>
+      <description> As armas de combate do marilith são mágicas. </description>
+    </trait>
+    <trait id="reactive">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O marilith pode tomar uma reação em cada turno de combate. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O marilith faz sete ataques: seis com suas espadas longas e um com sua cauda. </description>
+    </action>
+    <action id="longsword">
+      <name>Espada Longa</name>
+      <description> Ataque Corpo a Corpo com Arma: +9 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (2d8 + 4) de dano cortante. </description>
+    </action>
+    <action id="tail">
+      <name>Cauda</name>
+      <description> Ataque Corpo a Corpo com Arma:* +9 para atingir, alcance 3 m, um criatura. *Acerto:* 15 (2d10 + 4) de dano de concussão. Se o alvo for Médio ou menor, é agarrado (DC de escape 19). Até que essa agarrada acabe, o alvo está restringido, a marilith pode atingir automaticamente o alvo com sua cauda e a marilith não consegue fazer ataques de cauda contra outros alvos. </description>
+    </action>
+    <action id="teleport">
+      <name>Teletransporte</name>
+      <description> O marilith teleporta magicamente, junto com qualquer equipamento que esteja usando ou carregando, até 36 metros para um espaço vazio que possa ver. </description>
+    </action>
+    <action id="parry">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O marilith adiciona 5 ao seu CA contra um ataque corpo a corpo que o atingiria. Para fazê-lo, o marilith deve ver o atacante e estar segurando uma arma de combate corpo a corpo. </description>
+    </action>
+  </actions>
+</monster>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-medical-malpractice" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desacato Médico</name>
+  <name-en>Effect: Medical Malpractice</name-en>
+  <descricao>
+    <p>O golpe em combate corpo a corpo da cirurgia inflige dano adicional de precisão contra a criatura marcada.</p>
+  </descricao>
+</item>

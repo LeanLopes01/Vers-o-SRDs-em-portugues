@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-spear-parry" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Parar com Lança</name>
+  <name-en>Effect: Spear Parry</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância de +1 para AC até o início da sua próxima vez de ação.</p>
+  </descricao>
+</item>

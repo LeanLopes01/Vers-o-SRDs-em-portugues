@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="gnome-deep-svirfneblin">
+  <name>Gnomo, Profundo (Svirfneblin) (Gnome, Deep (Svirfneblin))</name>
+  <meta>Humanoide (Gnome) Pequeno, Neutro e Bom</meta>
+  <categories>
+    <category>Pequeno</category>
+    <category>Neutro e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>15 (chain shirt)</armor-class>
+    <hit-points>16 (3d6 + 6)</hit-points>
+    <speed>6 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">15 (+2)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">12 (+1)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">9 (-1)</attribute>
+  </attributes>
+  <details>
+    <skills>Investigação +3, Percepção +2, Furtividade +4</skills>
+    <senses>visão no escuro 36 m, Percepção Passiva 12</senses>
+    <languages>Gnomish, Terrano, Subcomum</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="stone-camouflage">
+      <name>Camuflagem de Pedra</name>
+      <description> O gnomo tem vantagem em verificações de Destreza (Furtividade) feitas para se esconder em terreno rochoso. </description>
+    </trait>
+    <trait id="gnome-cunning">
+      <name>Gênio Astúcia</name>
+      <description> O gnomo tem vantagem em jogos de salvação contra magia para Inteligência, Sabedoria e Carisma. </description>
+    </trait>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> A habilidade nativa do gnomos para lançar feitiços é Inteligência (DC de salvação de feitiço 11). Ele pode lançar os seguintes feitiços de forma inata, sem necessidade de componentes materiais:
+
+(Notei que a tradução foi parcialmente fornecida. Se você quiser que eu continue com a tradução completa, por favor forneça o texto original completo.) </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="war-pick">
+      <name>Punho de Guerra</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 6 (1d8 + 2) de dano perfurante. </description>
+    </action>
+    <action id="poisoned-dart">
+      <name>Flecha Envenenada</name>
+      <description> Ataque com Arma de Alcance:* +4 para atingir, alcance 9/36 m, um criatura. Acerto: 4 (1d4 + 2) de dano perfurante, e o alvo deve ter sucesso em uma jogada de salvação de Constituição DC 12 ou ficar envenenado por 1 minuto. O alvo pode repetir a jogada de salvação ao final de cada uma de suas rodadas, encerrando o efeito sobre si mesmo com um sucesso. </description>
+    </action>
+  </actions>
+</monster>

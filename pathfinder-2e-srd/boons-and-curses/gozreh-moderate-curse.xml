@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="gozreh-moderate-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Feitiço de Maldição Moderada de Gozreh</name>
+  <name-en>Gozreh - Moderate Curse</name-en>
+  <descricao>
+    <p>A corrente das ondas luta constantemente contra você, colocando-o em risco de afogamento a qualquer momento que você precise. Você perde qualquer Velocidade Nadar que tiver, exceto se essa for sua única Velocidade, caso em que você sofrerá uma penalidade de -20 pés na Velocidade Nadar. Quando você rolar um verificativo de Atingência para Nadar, sempre usa o resultado como se fosse um grau de sucesso pior do que a obtenção da sua rolagem.</p>
+  </descricao>
+</item>

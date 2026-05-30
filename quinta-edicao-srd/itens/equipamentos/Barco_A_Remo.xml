@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="rowboat" source="Livro do Jogador">
+  <name>Barco a remo</name>
+  <summary>Barcos de quilha e barcos a remo são usados ​​em lagos e rios. Se estiver descendo o rio, adicione a velocidade da corrente (normalmente 3 milhas por hora) à velocidade do veículo. Esses veículos não podem ser remados contra nenhuma corrente significativa, mas podem ser puxados rio acima por animais de tração nas margens. Um barco a remo pesa 45 quilos, caso os aventureiros o carreguem por terra.</summary>
+  <metadata>
+    <category>Montaria ou Veículo</category>
+    <cost>50 gp</cost>
+  </metadata>
+  <description>Barcos de quilha e barcos a remo são usados ​​em lagos e rios. Se estiver descendo o rio, adicione a velocidade da corrente (normalmente 3 milhas por hora) à velocidade do veículo. Esses veículos não podem ser remados contra nenhuma corrente significativa, mas podem ser puxados rio acima por animais de tração nas margens. Um barco a remo pesa 45 quilos, caso os aventureiros o carreguem por terra.</description>
+</item>

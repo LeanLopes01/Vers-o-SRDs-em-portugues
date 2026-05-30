@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="figurine-of-wondrous-power-ebony-fly" source="Livro do Jogador">
+  <name>Estatueta de Mosca de Ébano de Poder Maravilhoso</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Uma estatueta de poder maravilhosa é uma estatueta de uma fera pequena o suficiente para caber no bolso. Se você usar uma ação para falar a palavra de comando e jogar uma estatueta em um ponto no chão a até 18 metros de você, a estatueta se tornará uma criatura viva. Se o espaço onde uma criatura aparecer estará ocupado por outras criaturas ou objetos, ou se não houver espaço suficiente para uma criatura, a estatueta não se tornará uma criatura.
+A criatura é amigável com você e seus companheiros. Ele entende seus idiomas e obedece aos seus comandos falados. Se você não emitir nenhum comando, uma criatura se defenderá, mas não realizará outras ações.
+A criatura existe por um período específico para cada estatueta. Ao final da duração, a criatura volta à sua forma de estatueta. Ele reverte para uma estatueta mais cedo se cair para 0 pontos de vida ou se você usar uma ação para falar a palavra de comando novamente enquanto toca nele. Quando uma criatura se torna uma estatueta novamente, sua propriedade não pode ser usada novamente até que um certo tempo tenha passado, conforme especificado na descrição da estatueta.
+***Mosca de Ébano.*** Esta estatueta de ébano é esculpida à semelhança de uma mosca. Pode se tornar uma mosca gigante por até 12 horas e pode ser montada como montaria. Depois de usado, não poderá ser usado novamente antes de corridos 2 dias.
+Mosca Gigante
+Melhor grande, dessalinhada
+Classe de Armadura 11
+Pontos de Vida 19 (3d10 + 3)
+Velocidade 30 pés, voo 60 pés.
+| PARA | DES | CON | INT | SAI | ACHA |
+|---|---|---|---|---|---|
+| 14 (+2) | 13 (+1) | 13 (+1) | 2 (-4) | 10 (+0) | 3 (-4) |
+Sentidos visão no escuro 18 metros, Percepção passiva 10
+Idiomas -</description>
+</item>

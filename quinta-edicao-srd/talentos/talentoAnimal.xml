@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="sprite" source="Player's Handbook">
+  <name>Esprito Animal</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você tem uma conexão com o mundo natural.</summary>
+  <metadata>
+    <category>Magic</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>WIS</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Você aprende o truque Manipulação (Druidcraft). Sua Sabedoria é seu modificador de lançador de feitiço para ele.
+    
+    Você aprende uma magia de 1º nível de sua escolha da lista do Druida. Você pode lançá-la uma vez sem usar um espaço de magia. Você deve terminar um descanso longo antes de poder lançá-la desta forma novamente.
+    
+    Sua Sabedoria é seu modificador de lançador de feitiço para isso feitiço.
+  </description>
+  <benefits>
+    <benefit type="misc">Truque Druidcraft</benefit>
+    <benefit type="misc">1 magia de nível 1 de Druida 1x por descanso</benefit>
+  </benefits>
+</feat>

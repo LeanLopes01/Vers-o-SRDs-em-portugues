@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-rage-of-the-sky-father" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Ódio do Pai do Céu</name>
+  <name-en>Effect: Rage of the Sky Father</name-en>
+  <descricao>
+    <p>Você ganha a característica elétrica, imunidade ao dano elétrico e seus ataques causam um dano adicional de 1d6 elétrico.</p>
+  </descricao>
+</item>

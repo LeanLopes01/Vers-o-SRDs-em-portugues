@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="swarm-of-rats">
+  <name>Enxame de Ratses</name>
+  <meta>Swarm Of Tiny Beasts Médio, imparcial</meta>
+  <categories>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>10</armor-class>
+    <hit-points>24 (7d8 − 7)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">9 (-1)</attribute>
+    <attribute name="DEX">11 (+0)</attribute>
+    <attribute name="CON">9 (-1)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">3 (-4)</attribute>
+  </attributes>
+  <details>
+    <damage-resistances>concussão, perfuração, corte</damage-resistances>
+    <condition-immunities>enfeitiçado, assustado, agarrado, paralisado, petrificado, caído, impedido, atordoado</condition-immunities>
+    <senses>visão no escuro 9 m, Percepção Passiva 10</senses>
+    <languages>—</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-smell">
+      <name>Olfato Aguçada</name>
+      <description> O enxame tem vantagem em verificação de Percepção (Sabedoria) que dependem do cheiro. </description>
+    </trait>
+    <trait id="swarm">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O enxame pode ocupar o espaço de outra criatura e vice-versa, e o enxame pode se mover por qualquer abertura grande o suficiente para um rato Tíquio. O enxame não pode recuperar pontos de dano ou ganhar pontos de dano temporários. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bites">
+      <name>Mordidas</name>
+      <description> Ataque Corpo a Corpo com Arma:* +2 para atingir, alcance 0 m, um alvo no espaço da nuvem. *Acerto:* 7 (2d6) de dano perfurante, ou 3 (1d6) de dano perfurante se a nuvem tiver metade dos pontos de vida ou menos. </description>
+    </action>
+  </actions>
+</creature>

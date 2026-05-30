@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ball-bearings-bag-of-1000" source="Livro do Jogador">
+  <name>Rolamentos de esferas (saco de 1.000)</name>
+  <summary>Como uma ação, você pode derramar essas pequenas bolas de metal de sua bolsa para cobrir uma área plana e quadrada de 3 metros de lado.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>2</weight>
+    <cost>1 gp</cost>
+  </metadata>
+  <description>Como uma ação, você pode derramar essas pequenas bolas de metal de sua bolsa para cobrir uma área plana e quadrada de 3 metros de lado.
+Uma criatura que se mova pela área coberta deve ser bem sucedida em um teste de resistência de Destreza CD 10 ou cairá no chão.
+Uma criatura se move pela área com metade do deslocamento não precisa fazer o teste de resistência.</description>
+</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="secure-disguises" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Disfarces Seguros</name>
+  <name-en>Secure Disguises</name-en>
+  <descricao>
+    <p>Superar, , , O personagem tenta encontrar disfarces de um certo tipo (guardas, por exemplo, ou sociedades). Sucesso O personagem encontra ou cria disfarces úteis que concedem 1 Pontos de Bônus que os PCs podem usar para manter uma identidade de capa. Falha O personagem não encontra disfarces.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+  </traits>
+</item>

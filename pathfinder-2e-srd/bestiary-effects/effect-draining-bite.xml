@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-draining-bite" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Mordida Desgastante</name>
+  <name-en>Effect: Draining Bite</name-en>
+  <descricao>
+    <p>Você ganha 10 pontos de dano temporários.</p>
+  </descricao>
+</item>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="delusion" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Ilusão</name>
+  <name-en>Delusion</name-en>
+  <descricao>
+    <p>Você tecem ilusões para enganar os sentidos mortais. No entanto, a distância metafísica entre o mundo espiritual e o dos vivos distorce como essas aparências aparecem para espectadores vivos. Para os não-mortos e para criaturas com habilidades de perfurar ilusões, como visão crua, as imagens aparecem exatamente da forma que você deseja. Para outros observadores, essas ilusões sempre adotam uma tonalidade macabra. Sangue, osso e sombra substituem materiais mais comuns na composição. A fala é distorcida para se parecer com gritos agudos ou rugidos baixos e geralmente é ininteligível. Você ganha um bônus de status +2 em veracidade de deboches. Uma vez por dia, você pode lançar uma das seguintes mágicas como uma magia oculta nativa de 5ª grau: , , ou .</p>
+  </descricao>
+  <traits>
+    <trait>auditory</trait>
+    <trait>illusion</trait>
+    <trait>occult</trait>
+    <trait>olfactory</trait>
+    <trait>visual</trait>
+  </traits>
+</item>

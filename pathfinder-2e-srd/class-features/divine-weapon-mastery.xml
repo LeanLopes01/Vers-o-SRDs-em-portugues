@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="divine-weapon-mastery" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Divine Weapon Mastery</name>
+  <name-en>Divine Weapon Mastery</name-en>
+  <descricao>
+    <p>Your skill with weapons is divinely inspired. Your proficiency ranks for simple weapons, martial weapons, and unarmed attacks increase to master.</p>
+  </descricao>
+  <traits>
+    <trait>exemplar</trait>
+  </traits>
+</item>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="archon-bastion" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Bastião dos Arqueões</name>
+  <name-en>Archon Bastion</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>archon</trait>
+    <trait>celestial</trait>
+    <trait>holy</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

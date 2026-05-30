@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="aprimoramento-de-habilidade" source="Player's Handbook"><name>Aprimoramento de Habilidade</name><summary>Você toca uma criatura. Escolha uma habilidade. Até quando o feitiço termina, a criatura tem vantage...</summary><metadata><level>2</level><school>Transmutação</school><classes><class>Wizard</class></classes></metadata><description>Você toca uma criatura. Escolha uma habilidade. Até quando o feitiço termina, a criatura tem vantagem em testes de habilidade usando a habilidade escolhida.</description></spell>

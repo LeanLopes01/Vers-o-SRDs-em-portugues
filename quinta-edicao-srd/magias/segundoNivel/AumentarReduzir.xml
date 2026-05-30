@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="enlarge-reduce" source="Player's Handbook">
+  <name>Aumentar/Reduzir</name>
+  <summary>Um feitiço de 2º nível que aumenta ou reduz o tamanho de uma criatura.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a pinch of powdered iron)</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você faz uma criatura ou objeto parecer dobrar de tamanho em todas as dimensões, e seu peso é multiplicado por oito. Alternativamente, você pode fazer uma criatura parecer metade do tamanho.</description>
+
+  <notes>
+    <note>Requer concentração até 1 minuto</note>
+  </notes>
+</spell>

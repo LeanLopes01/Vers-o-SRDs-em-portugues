@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="staff-of-the-python" source="Livro do Jogador">
+  <name>Cajado do Python</name>
+  <summary>Cajado, muito raro (requer iniciação de um clérigo, druida ou bruxo)</summary>
+  <metadata>
+    <category>Staff (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Cajado, muito raro (requer iniciação de um clérigo, druida ou bruxo)
+Você pode usar uma ação para falar a palavra de comando deste cajado e jogá-lo no chão a até 3 metros de você. O cajado se torna uma cobra constritora gigante sob seu controle e age por conta própria. Ao usar uma ação bônus para falar a palavra de comando novamente, você retorna o cajado à sua forma normal em um espaço anteriormente ocupado pela cobra.
+No seu turno, você pode comandar mentalmente a cobra se ela estiver a até 18 metros de você e você não estiver incapacitado. Você decide qual ação a cobra realiza e para onde ela se move durante seu próximo turno, ou pode emitir um comando geral, como atacar seus inimigos ou proteger um local.
+Se a cobra for reduzida a 0 pontos de vida, ela morre e volta à sua forma de cajado. O cajado então se quebra e é destruído. Se a cobra voltar à forma de cajado antes de perder todos os seus pontos de vida, ela recupera todos eles.</description>
+</item>

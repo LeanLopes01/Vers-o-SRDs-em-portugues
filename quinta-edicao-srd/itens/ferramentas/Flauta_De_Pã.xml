@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="pan-flute" source="Livro do Jogador">
+  <name>Flauta de Pã</name>
+  <summary>Vários dos tipos mais comuns de instrumentos musicais são indicados na mesa como exemplos. Se você tiver proficiência com um determinado instrumento musical, poderá adicionar seus bônus de proficiência a qualquer teste de habilidade que faça para tocar música com o instrumento. Um bardo pode usar um instrumento musical como foco para lançar magias. Cada tipo de instrumento musical requer uma proficiência separada.</summary>
+  <metadata>
+    <category>Ferramenta</category>
+    <weight>2</weight>
+    <cost>12 gp</cost>
+  </metadata>
+  <description>Vários dos tipos mais comuns de instrumentos musicais são indicados na mesa como exemplos. Se você tiver proficiência com um determinado instrumento musical, poderá adicionar seus bônus de proficiência a qualquer teste de habilidade que faça para tocar música com o instrumento. Um bardo pode usar um instrumento musical como foco para lançar magias. Cada tipo de instrumento musical requer uma proficiência separada.</description>
+</item>

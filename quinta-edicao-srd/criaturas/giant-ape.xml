@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="giant-ape">
+  <name>Macaco Gigante</name>
+  <meta>Fera Enorme, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Enorme</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>157 (15d12 + 60)</hit-points>
+    <speed>12 m, escalada 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">23 (+6)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">18 (+4)</attribute>
+    <attribute name="INT">7 (-2)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Atletismo +9, Percepção +4</skills>
+    <senses>Percepção Passiva 14</senses>
+    <languages>—</languages>
+    <challenge>7 (2.900 XP)</challenge>
+  </details>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O macaco faz dois ataques de punho. </description>
+    </action>
+    <action id="fist">
+      <name>Punho</name>
+      <description> Ataque Corpo a Corpo com Arma: +9 para atingir, alcance 3 m, um alvo.* Acerto:* 22 (3d10 + 6) de dano de concussão. </description>
+    </action>
+    <action id="rock">
+      <name>Pedra</name>
+      <description> Ataque com Arma a Distância: *+9 para atingir, alcance 15 m / 30 m, um alvo.* Acerto: *30 (7d6 + 6) de dano de concussão.* </description>
+    </action>
+  </actions>
+</creature>

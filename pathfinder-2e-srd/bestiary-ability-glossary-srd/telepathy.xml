@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="telepathy" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Telepatia</name>
+  <name-en>Telepathy</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>aura</trait>
+    <trait>magical</trait>
+    <trait>mental</trait>
+  </traits>
+</item>

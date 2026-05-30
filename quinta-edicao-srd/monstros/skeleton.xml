@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="skeleton">
+  <name>Esqueleto</name>
+  <meta>Morto-Vivo Médio, Leal e Mau</meta>
+  <categories>
+    <category>Morto-vivo</category>
+    <category>Médio</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>13 (armor scraps)</armor-class>
+    <hit-points>13 (2d8 + 4)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">10 (+0)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">6 (-2)</attribute>
+    <attribute name="WIS">8 (-1)</attribute>
+    <attribute name="CHA">5 (-3)</attribute>
+  </attributes>
+  <details>
+    <damage-vulnerabilities>concussão</damage-vulnerabilities>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>exaustão, envenenado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 9</senses>
+    <languages>understands todos idiomas it knew in life but can’t speak</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <actions>
+    <action id="shortsword">
+      <name>Espada Curta</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 5 (1d6 + 2) de dano perfurante. </description>
+    </action>
+    <action id="shortbow">
+      <name>Arco Curto</name>
+      <description> Ataque com Arma a Distância: *+4 para atingir, alcance 24/97 m, um alvo.* Acerto: *5 (1d6 + 2) de dano perfurante.* </description>
+    </action>
+  </actions>
+</monster>

@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="balor">
+  <name>Balor</name>
+  <meta>Corruptor (Demon) Enorme, Caótico e Mau</meta>
+  <categories>
+    <category>Enorme</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>19 (armadura natural)</armor-class>
+    <hit-points>262 (21d12 + 126)</hit-points>
+    <speed>12 m, voo 24 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">26 (+8)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">22 (+6)</attribute>
+    <attribute name="INT">20 (+5)</attribute>
+    <attribute name="WIS">16 (+3)</attribute>
+    <attribute name="CHA">22 (+6)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>For +14, Con +12, Sab +9, Car +12</saving-throws>
+    <damage-resistances>frio, eletricidade; concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <damage-immunities>fogo, veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão verdadeira 36 m, Percepção Passiva 13</senses>
+    <languages>Abissal, telepatia 36 m</languages>
+    <challenge>19 (22.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="death-throes">
+      <name>Últimos Suspiros de Vida</name>
+      <description> Quando o balor morre, ele explode e cada criatura dentro de 9 metros dele deve fazer uma jogada de salvação de Destreza com DC 20, levando 140 (40d6) de dano de fogo em caso de falha na salvação ou metade disso em caso de sucesso. A explosão inflama objetos inflamáveis nessa área que não estão sendo usados ou carregados e destrói as armas do balor. </description>
+    </trait>
+    <trait id="fire-aura">
+      <name>Aura de Fogo</name>
+      <description> Até o início de cada uma das voltas do balor, cada criatura dentro de 1,5 m dele sofre 10 (3d6) de dano de fogo e objetos inflamáveis na aura que não estão sendo usados ou transportados se incendiam. Uma criatura que tocar no balor ou atingir com um ataque corpo a corpo enquanto estiver dentro de 1,5 m dele sofre 10 (3d6) de dano de fogo. </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O balor tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+    <trait id="magic-weapons">
+      <name>Armas Mágicas</name>
+      <description> As armas do balor são mágicas. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O balor faz dois ataques: um com sua espada longa e outro com seu chicote. </description>
+    </action>
+    <action id="longsword">
+      <name>Espada Longa</name>
+      <description> Ataque Corpo a Corpo com Arma: *+14 para atingir, alcance 3 m, um alvo.* *Acerto:* 21 (3d8 + 8) de dano cortante mais 13 (3d8) de dano de raio. Se o balor marcar um acerto crítico, ele rola os dados de dano três vezes, em vez de duas. </description>
+    </action>
+    <action id="whip">
+      <name>Corda de aço</name>
+      <description> Ataque Corpo a Corpo com Arma:* +14 para atingir, alcance 9 m, um alvo. *Acerto:* 15 (2d6 + 8) de dano cortante mais 10 (3d6) de dano de fogo, e o alvo deve ter sucesso em uma jogada de salvação de Força com DC 20 ou ser puxado até 7,62 m em direção ao balor. </description>
+    </action>
+    <action id="teleport">
+      <name>Teletransporte</name>
+      <description> O balor mágicamente teleporta, junto com qualquer equipamento que esteja usando ou transportando, até 36 metros para um espaço vazio que possa ver. </description>
+    </action>
+  </actions>
+</monster>

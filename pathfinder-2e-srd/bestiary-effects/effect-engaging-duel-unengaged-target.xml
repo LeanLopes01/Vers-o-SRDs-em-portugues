@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-engaging-duel-unengaged-target" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Duelo de Envolvimento (Alvo não Engajado)</name>
+  <name-en>Effect: Engaging Duel (Unengaged Target)</name-en>
+  <descricao>
+    <p>O bônus do duelo engajado aumenta para +2.</p>
+  </descricao>
+</item>

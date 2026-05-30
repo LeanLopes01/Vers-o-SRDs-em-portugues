@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="alchemist-armor-expertise-level-13" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Especialidade em Armadura Química (Nível 13)</name>
+  <name-en>Alchemist Armor Expertise (Level 13)</name-en>
+  <descricao>
+    <p>Você aprendeu a se desviar enquanto usa armadura média, leve ou nenhuma. Seus graus de habilidade para defesa com armadura média, leve e sem armadura aumentam para especialista.</p>
+  </descricao>
+  <traits>
+    <trait>alchemist</trait>
+  </traits>
+</item>

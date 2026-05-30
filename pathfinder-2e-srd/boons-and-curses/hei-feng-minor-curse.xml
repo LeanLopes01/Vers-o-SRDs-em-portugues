@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="hei-feng-minor-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Maldição de Hei Feng</name>
+  <name-en>Hei Feng - Minor Curse</name-en>
+  <descricao>
+    <p>A beligerância de Hei Feng paira sobre você como uma nuvem de tempestade. Você recebe um desconto de estatuto no valor de -1 em verificação com habilidades baseadas em Carisma. Se você consumir até mesmo uma gotícula de álcool, esse desconto torna-se -3 até o próximo nascer do sol.</p>
+  </descricao>
+</item>

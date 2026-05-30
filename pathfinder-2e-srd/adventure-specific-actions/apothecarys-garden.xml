@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="apothecarys-garden" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Jardim da Farmacêutica</name>
+  <name-en>Apothecary's Garden</name-en>
+  <descricao>
+    <p>Aspecto de Planta: Sua relíquia cresce medicamentos naturais potentes. Cada noite, duas ervas medicinais (ou outras plantas) crescem da sua reliquia e podem ser colhidas inofensivamente durante suas próximas preparações diárias. Um criatura viva que consome uma erva com ação Interagir regenera] Pontos de Cura por cada 2 níveis de reliquia (mínimo d8). A partir do 9º nível, a reliquia cresce três ervas por noite, e a partir do 17º nível, a reliquia cresce quatro ervas por noite. As ervas se secam após um dia de serem colhidas.</p>
+  </descricao>
+  <traits>
+    <trait>plant</trait>
+  </traits>
+</item>

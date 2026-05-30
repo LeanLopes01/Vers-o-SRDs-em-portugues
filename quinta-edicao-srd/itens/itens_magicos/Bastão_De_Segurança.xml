@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="rod-of-security" source="Livro do Jogador">
+  <name>Bastão de Segurança</name>
+  <summary>Rod, muito raro</summary>
+  <metadata>
+    <category>Vara (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Rod, muito raro
+Enquanto estiver seguro, você pode usar uma ação para ativá-la. A vara transporta instantaneamente você e até 199 outras criaturas dispostas que você pode ver para um paraíso que existe em um espaço extraplanar. Você escolhe a forma que o paraíso assume. Pode ser um jardim tranquilo, uma clareira encantadora, uma taberna alegre, um imenso palácio, uma ilha tropical, um carnaval fantástico ou qualquer outra coisa que você possa imaginar. Independentemente da sua natureza, o paraíso contém água e alimentos suficientes para sustentar os seus visitantes. Tudo o mais com o que se pode interagir dentro do espaço extraplanar só pode existir lá. Por exemplo, uma flor colhida num jardim do paraíso desaparece para retirada do espaço extraplanar.
+Para cada hora passada no paraíso, um visitante recupera pontos de vida como se tivesse gasto 1 Dado de Vida. Além disso, as criaturas não envelhecem enquanto estão no paraíso, embora o tempo passe normalmente. Os visitantes podem permanecer no paraíso por até 200 dias divididos pelo número de criaturas presentes (arredondado para baixo).
+Quando o tempo acabar ou você usar uma ação para encerrá-lo, todos os visitantes reaparecerão no local que ocuparam quando você ativou o bastão, ou em um espaço desocupado mais próximo desse local. A pressa não pode ser usada novamente antes de dez dias.</description>
+</item>

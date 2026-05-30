@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bloodline-undead" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bloodline: Undead</name>
+  <name-en>Bloodline: Undead</name-en>
+  <descricao>
+    <p>The touch of undeath runs through your blood. Your family tree might contain powerful undead, like a vampire.</p>
+    <p>Tradition divine</p>
+    <p>Bloodline Skills Intimidation, Religion</p>
+    <p>Sorcerous Gifts cantrip , 1st: , 2nd: , 3rd: , 4th: , 5th: , 6th: , 7th: , 8th: , 9th:</p>
+    <p>Bloodline Spells initial: , advanced: , greater:</p>
+    <p>Blood Magic—Stolen Life You can channel the necromantic energy in your blood. Either you gain temporary Hit Points equal to the spell's rank that last until the start of your next turn, or a target takes 1 void damage per spell rank (if the spell already deals initial void damage, combine this with the spell's initial damage before determining weaknesses and resistances).</p>
+  </descricao>
+  <traits>
+    <trait>sorcerer</trait>
+  </traits>
+</item>

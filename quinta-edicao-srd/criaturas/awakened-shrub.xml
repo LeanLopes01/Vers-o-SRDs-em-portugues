@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="awakened-shrub">
+  <name>Arbusto Desperto</name>
+  <meta>Planta Pequena, imparcial</meta>
+  <categories>
+    <category>Planta</category>
+    <category>Pequeno</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>9</armor-class>
+    <hit-points>10 (3d6)</hit-points>
+    <speed>6 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">3 (-4)</attribute>
+    <attribute name="DEX">8 (-1)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <damage-vulnerabilities>fogo</damage-vulnerabilities>
+    <damage-resistances>perfuração</damage-resistances>
+    <senses>Percepção Passiva 10</senses>
+    <languages>one language known by its creator</languages>
+    <challenge>0 (10 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="false-appearance">
+      <name>Aparência Falsa</name>
+      <description> Enquanto o arbusto permanece imóvel, ele é indistinguível de um arbusto normal. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="rake">
+      <name>Arado</name>
+      <description> Ataque Corpo a Corpo com Arma: +1 para atingir, alcance 1,5 m, um alvo. Acerto: 1 (1d4 - 1) de dano cortante. </description>
+    </action>
+  </actions>
+</creature>

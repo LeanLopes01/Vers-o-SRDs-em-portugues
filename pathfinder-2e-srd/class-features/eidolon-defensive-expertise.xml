@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="eidolon-defensive-expertise" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Eidolon Defensive Expertise</name>
+  <name-en>Eidolon Defensive Expertise</name-en>
+  <descricao>
+    <p>Your eidolon increases its ability to avoid attacks. Its proficiency rank for unarmored defense increases to expert.</p>
+  </descricao>
+  <traits>
+    <trait>summoner</trait>
+  </traits>
+</item>

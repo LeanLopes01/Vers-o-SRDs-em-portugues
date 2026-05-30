@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bloodletting" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Sanguessoco</name>
+  <name-en>Effect: Bloodletting</name-en>
+  <descricao>
+    <p>O Pai Skinsaw ganha 40 pontos de vida temporários.</p>
+  </descricao>
+</item>

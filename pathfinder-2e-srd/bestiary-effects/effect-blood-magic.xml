@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-blood-magic" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Magia Sanguínea</name>
+  <name-en>Effect: Blood Magic</name-en>
+  <descricao>
+    <p>O criatura ganha um bônus de estatuto de +2 para jogos de salvação de Vontade.</p>
+  </descricao>
+</item>

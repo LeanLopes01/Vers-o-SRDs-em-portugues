@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="eidolon-defensive-mastery" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Eidolon Defensive Mastery</name>
+  <name-en>Eidolon Defensive Mastery</name-en>
+  <descricao>
+    <p>Your eidolon's form becomes particularly difficult to assail. Its proficiency rank for unarmored defense increases to master.</p>
+  </descricao>
+  <traits>
+    <trait>summoner</trait>
+  </traits>
+</item>

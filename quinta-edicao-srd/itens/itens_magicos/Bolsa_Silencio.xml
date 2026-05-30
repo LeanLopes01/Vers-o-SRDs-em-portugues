@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="bag-holding" source="Livro do Jogador">
+  <name>Bolsa do Silêncio</name>
+  <summary>Uma bolsa mágica que se expande internamente para armazenar itens.</summary>
+  
+  <metadata>
+    <category>Item Maravilhoso (Item Mágico)</category>
+    <type>Item maravilhoso</type>
+    <weight>15</weight>
+    <cost>100 gp</cost>
+    <rarity>Incomum</rarity>
+    <requires-attunement>false</requires-attunement>
+  </metadata>
+
+  <properties>
+    <capacity>250 libras</capacity>
+    <interior-volume>64 pés cúbicos</interior-volume>
+    <special>Reduza o peso dos itens em 25%</special>
+  </properties>
+
+  <description>Uma bolsa de lona que possui espaço interno muito maior que seu tamanho externo, podendo armazenar até 250 libras.</description>
+</item>

@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="pit-fiend">
+  <name>Pit Fiend</name>
+  <meta>Corruptor (Devil) Grande, Leal e Mau</meta>
+  <categories>
+    <category>Grande</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>19 (armadura natural)</armor-class>
+    <hit-points>300 (24d10 + 168)</hit-points>
+    <speed>9 m, voo 18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">26 (+8)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">24 (+7)</attribute>
+    <attribute name="INT">22 (+6)</attribute>
+    <attribute name="WIS">18 (+4)</attribute>
+    <attribute name="CHA">24 (+7)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +8, Con +13, Sab +10</saving-throws>
+    <damage-resistances>frio; concussão, perfuração, e corte de ataques não-mágicos que aren’t de prata</damage-resistances>
+    <damage-immunities>fogo, veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão verdadeira 36 m, Percepção Passiva 14</senses>
+    <languages>Infernal, telepatia 36 m</languages>
+    <challenge>20 (25.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="fear-aura">
+      <name>Aura de Medo</name>
+      <description> Qual é o texto original que deseja ser traduzido? Estou pronto para fornecer a tradução exata e precisa. </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O demônio da cova tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+    <trait id="magic-weapons">
+      <name>Armas Mágicas</name>
+      <description> Os ataques de armas do demônio da cova são mágicos. </description>
+    </trait>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> A habilidade de magia do demônio da cova é Carisma (DC de salvação de feitiço 21). O demônio da cova pode lançar os seguintes feitos de forma inata, sem componentes materiais:
+
+```
+        Ataque de Fogo: _fireball_
+        Ataque de Fogo: _wall_of_fire_
+``` </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O demônio da cova faz quatro ataques: um com sua mordida, um com seu garras, um com sua maça e outro com sua cauda. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma:* +14 para atingir, alcance 1,5 m, um alvo. *Acerto:* 22 (4d6 + 8) de dano perfurante. O alvo deve ter sucesso em uma jogada de salvação de Constituição com DC 21 ou ficar envenenado. Enquanto estiver assim envenenado, o alvo não pode recuperar pontos de vida e toma 21 (6d6) de dano por veneno no início de cada um de seus turnos. O alvo envenenado pode repetir a jogada de salvação no final de cada um de seus turnos, encerrando o efeito sobre si mesmo em caso de sucesso. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +14 para atingir, alcance 3 m, um alvo. Acerto: 17 (2d8 + 8) de dano cortante. </description>
+    </action>
+    <action id="mace">
+      <name>Maça</name>
+      <description> Ataque Corpo a Corpo com Arma: +14 para atingir, alcance 3 m, um alvo.* Acerto:* 15 (2d6 + 8) de dano de concussão mais 21 (6d6) de dano de fogo. </description>
+    </action>
+    <action id="tail">
+      <name>Cauda</name>
+      <description> Ataque Corpo a Corpo com Arma: +14 para atingir, alcance 3 m, um alvo. Acerto: 24 (3d10 + 8) de dano de concussão. </description>
+    </action>
+  </actions>
+</monster>

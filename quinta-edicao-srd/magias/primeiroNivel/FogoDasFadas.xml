@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="faerie-fire" source="Player's Handbook">
+  <name>Fogo das Fadas</name>
+  <summary>Um feitiço de 1º nível que envolve criaturas em fogo mágico.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Druid</class>
+    </classes>
+  </metadata>
+
+  <description>Objetos e criaturas no alcance de 60 pés em um cubo de 10 pés são envoltos em fogo mágico. Criaturas em um raio de 10 pés devem fazer um teste de Destreza. Se falharem, elas ficam iluminadas com fogo mágico que emite luz brilhante até 10 pés. Qualquer ataque contra a criatura tem vantagem.</description>
+
+  <notes>
+    <note>Requer concentração até 1 minuto</note>
+  </notes>
+</spell>

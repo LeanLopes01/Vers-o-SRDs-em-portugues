@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-sepulchral-drain" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Drenagem Fúnebre</name>
+  <name-en>Effect: Sepulchral Drain</name-en>
+  <descricao>
+    <p>O criado ganha fraqueza 2 a danos de vazio.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-inspiring-presence-empyreal-dragon" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Presença Inspiradora (Dragão Empíreo)</name>
+  <name-en>Effect: Inspiring Presence (Empyreal Dragon)</name-en>
+  <descricao>
+    <p>Criaturas dentro da aura ganham um bônus de status de +1 em jogos de salvação e verificação de habilidades.</p>
+  </descricao>
+</item>

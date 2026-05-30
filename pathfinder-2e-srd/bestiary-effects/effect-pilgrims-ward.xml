@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-pilgrims-ward" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Proteção do Peregrino</name>
+  <name-en>Effect: Pilgrim's Ward</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status de +1 em todos os testes de Religião e salva de Vontade.</p>
+  </descricao>
+</item>

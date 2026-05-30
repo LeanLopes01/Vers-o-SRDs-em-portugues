@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="battle-hardened" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Battle Hardened</name>
+  <name-en>Battle Hardened</name-en>
+  <descricao>
+    <p>Your experience in battle helps protect you against magic and toxins alike. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead.</p>
+  </descricao>
+  <traits>
+    <trait>fighter</trait>
+    <trait>guardian</trait>
+  </traits>
+</item>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="prepare-firepots" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Preparar Vasilhas de Fogo</name>
+  <name-en>Prepare Firepots</name-en>
+  <descricao>
+    <p>Preparar Bombas de Fogo (ação)</p>
+    <p>Com o conhecimento de que há alguns trolls no exército, pode ser de grande valor para a batalha preparar bombas de fogo contendo fogo alquímico, óleo ou alguma forma de material combustível rápido. Preparar Bombas de Fogo requer uma verificação de Criação (treinado).</p>
+    <p>Sucesso Crítico São criadas tantas bombas de fogo que elas estão rapidamente disponíveis em todos os pontos do campo de batalha, e como resultado, o exército de trolls que ataca Tatzlford perde sua tática de regeneração.</p>
+    <p>Sucesso Não são criadas o suficiente para garantir a rápida colocação. No final da vez dos trolls no exército, ele deve tentar uma verificação de Mobilidade com DC 20. Se falhar, ele perderá sua tática de regeneração até o final do seu próxima vez.</p>
+    <p>Falha Crítica O esforço para preparar bombas de fogo resulta em um explosão espetacular que inflige ] dano ao PC ( ).</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

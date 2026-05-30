@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-commanding-aura-quara" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Quara de Comando (Quara)</name>
+  <name-en>Effect: Commanding Aura (Quara)</name-en>
+  <descricao>
+    <p>Concedido por Drow ao redor de Quara estão animados pela sua presença. Os aliados drow na aura obtêm um +1 de bônus de status em rolos de ataque e em habilidades de concurso.</p>
+  </descricao>
+</item>

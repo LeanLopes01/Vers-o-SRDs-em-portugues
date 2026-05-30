@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="armor-2" source="Livro do Jogador">
+  <name>Armadura, +2</name>
+  <summary>Armadura (leve, média ou pesada), muito rara</summary>
+  <metadata>
+    <category>Armor (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Armadura (leve, média ou pesada), muito rara
+Você recebe um bônus de +2 na CA enquanto usa esta armadura.</description>
+</item>

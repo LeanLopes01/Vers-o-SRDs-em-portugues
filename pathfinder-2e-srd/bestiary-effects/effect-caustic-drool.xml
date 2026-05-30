@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-caustic-drool" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Saliva Corrosiva</name>
+  <name-en>Effect: Caustic Drool</name-en>
+  <descricao>
+    <p>A mandíbula do cão da abissalia atinge inflige um dano adicional de ácido de 2 pontos em um ataque bem-sucedido, ou 4 pontos em um sucesso crítico.</p>
+  </descricao>
+</item>

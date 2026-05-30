@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-kettle-up-boiling" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Chaleira Preparada (Fervente)</name>
+  <name-en>Effect: Kettle Up (Boiling)</name-en>
+  <descricao>
+    <p>Você sofre uma penalidade de -2 nas verificacoes de Percepção para ouvir fontes outras que não a "Kettle Up (Boilindo)".</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-posses-edge" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Borda da Propriedade</name>
+  <name-en>Effect: Posse's Edge</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância +1 em rodadas de iniciativa.</p>
+  </descricao>
+</item>

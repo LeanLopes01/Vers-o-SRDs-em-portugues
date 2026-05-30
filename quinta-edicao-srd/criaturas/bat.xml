@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="bat">
+  <name>Morcego</name>
+  <meta>Fera Miúda, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Miúdo</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>1 (1d4 − 1)</hit-points>
+    <speed>1,5 m, voo 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">2 (-4)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">8 (-1)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">4 (-3)</attribute>
+  </attributes>
+  <details>
+    <senses>percepção cega 18 m, Percepção Passiva 11</senses>
+    <languages>—</languages>
+    <challenge>0 (10 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="echolocation">
+      <name>Ecolocalização</name>
+      <description> O morcego não pode usar sua visão cega enquanto está surdo. </description>
+    </trait>
+    <trait id="keen-hearing">
+      <name>Audição Aguçada</name>
+      <description> O morcego tem vantagem em verificação de Percepção (Sabedoria) que dependem da audição. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +0 para atingir, alcance 1,5 m, um criatura.* Acerto:* 1 de dano perfurante. </description>
+    </action>
+  </actions>
+</creature>

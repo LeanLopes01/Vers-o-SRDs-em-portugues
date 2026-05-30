@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="saddle-military" source="Livro do Jogador">
+  <name>Sela, Militar</name>
+  <summary>Uma sela militar apoia o cavaleiro, ajudando você a manter seu assento em uma montagem ativa na batalha. Isso lhe dá vantagem em qualquer teste que você faça para permanecer montado.</summary>
+  <metadata>
+    <category>Montaria ou Veículo</category>
+    <weight>30</weight>
+    <cost>20 gp</cost>
+  </metadata>
+  <description>Uma sela militar apoia o cavaleiro, ajudando você a manter seu assento em uma montagem ativa na batalha. Isso lhe dá vantagem em qualquer teste que você faça para permanecer montado.</description>
+</item>

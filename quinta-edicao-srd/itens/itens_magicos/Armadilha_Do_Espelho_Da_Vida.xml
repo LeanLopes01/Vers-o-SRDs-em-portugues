@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="mirror-of-life-trapping" source="Livro do Jogador">
+  <name>Armadilha do Espelho da Vida</name>
+  <summary>Item maravilhoso, muito raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro
+Quando este espelho de mais de um metro de altura é visto diretamente, sua superfície mostra imagens tênues de criaturas. O espelho pesa 50 libras e tem CA 11, 10 pontos de vida e vulnerabilidade a danos por concussão. Ele se estilhaça e é destruído quando limitado a 0 pontos de vida.
+Se o espelho estiver pendurado em uma superfície vertical e você estiver a até 1,5 metro dele, você pode usar uma ação para falar sua palavra de comando e ativá-lo. Ele permanece ativado até que você use uma ação para falar a palavra de comando novamente.
+Qualquer criatura além de você que veja seu reflexo no espelho ativado enquanto estiver a até 9 metros dele deve ser bem sucedida em um teste de resistência de Carisma CD 15 ou ficará presa, junto com qualquer coisa que você usa ou carregando, em uma das doze células extradimensionais do espelho. Este teste de resistência é feito com vantagem se uma criatura conhecer a natureza do espelho, e os construtores obtiverem sucesso no teste de resistência automaticamente.
+Uma célula extradimensional é uma extensão infinita cheia de névoa espessa que reduz a visibilidade a 3 metros. As criaturas presas nas células do espelho não envelhecem e não precisam comer, beber ou dormir. Uma criatura presa dentro de uma cela pode escapar usando magia que permite viagens planares. Caso contrário, a criatura ficará confinada na cela até ser libertada.
+Se o espelho prender uma criatura, mas suas doze células extradimensionais já estão ocupadas, o espelho libertará aleatoriamente uma criatura presa para acomodar o novo prisioneiro. Uma criatura libertada aparece em um espaço desocupado à vista do espelho, mas de costas para ele. Se o espelho for quebrado, todas as criaturas que ele contém serão libertadas e aparecerão em espaços desocupados próximos a ele.
+Enquanto estiver até 1,5 metro do espelho, você pode usar uma ação para falar o nome de uma criatura presa nele ou chamar uma célula específica por número. A criatura nomeada ou contida na célula nomeada aparece como uma imagem na superfície do espelho. Você e a criatura poderão então se comunicar normalmente.
+De maneira semelhante, você pode usar uma ação para falar uma segunda palavra de comando e libertar uma criatura presa no espelho. A criatura libertada aparece, junto com seus pertences, no espaço desocupado mais próximo do espelho e de costas para ele.</description>
+</item>

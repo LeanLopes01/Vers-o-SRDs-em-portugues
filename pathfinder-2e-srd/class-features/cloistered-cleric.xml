@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="cloistered-cleric" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Cloistered Cleric</name>
+  <name-en>Cloistered Cleric</name-en>
+  <descricao>
+    <p>You are a cleric of the cloth, focusing on divine magic and your connection to your deity's domains.</p>
+    <p>First Doctrine (1st): You gain the  cleric feat.</p>
+    <p>Second Doctrine (3rd): Your proficiency rank for Fortitude saves increases to expert.</p>
+    <p>Third Doctrine (7th): Your proficiency ranks for the spell attack modifier and spell DC statistics increase to expert.</p>
+    <p>Fourth Doctrine (11th): You gain expert proficiency with your deity's favored weapon, simple weapons, and unarmed attacks. When you critically succeed at an attack roll using your deity's favored weapon, you apply the weapon's critical specialization effect; you can use your spell DC in place of your class DC.</p>
+    <p>Fifth Doctrine (15th): Your proficiency ranks for the spell attack modifier and spell DC statistics increase to master.</p>
+    <p>Final Doctrine (19th): Your proficiency ranks for the spell attack modifier and spell DC statistics increase to legendary.</p>
+  </descricao>
+  <traits>
+    <trait>cleric</trait>
+  </traits>
+</item>

@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="sword-of-wounding" source="Livro do Jogador">
+  <name>Espada da Ferida</name>
+  <summary>Arma (qualquer espada), rara (requer sintonização)</summary>
+  <metadata>
+    <category>Weapon (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Arma (qualquer espada), rara (requer sintonização)
+Os pontos de vida perdidos devido ao dano desta arma podem ser recuperados apenas através de um descanso curto ou longo, ao invés de regeneração, magia ou qualquer outro meio.
+Uma vez por turno, ao atingir uma criatura com um ataque usando esta arma mágica, você pode ferir o alvo. No início de cada turno da criatura ferida, ela sofre 1d4 de dano necrótico para cada vez que você a feriu, e ela pode então fazer um teste de resistência de Constituição CD 15, encerrando o efeito de todos esses ferimentos em si mesma com um sucesso. Alternativamente, a criatura ferida, ou uma criatura a até 1,5 metro dela, pode usar uma ação para fazer um teste de Sabedoria (Medicina) CD 15, encerrando o efeito de tais ferimentos sobre ela se obtiver sucesso.</description>
+</item>

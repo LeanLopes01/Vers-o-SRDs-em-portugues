@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="winter-wolf">
+  <name>Lobo do Inverno</name>
+  <meta>Monstruosidade Grande, Neutro e Mau</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Grande</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>13 (armadura natural)</armor-class>
+    <hit-points>75 (10d10 + 20)</hit-points>
+    <speed>15 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">13 (+1)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">7 (-2)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">8 (-1)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +5, Furtividade +3</skills>
+    <damage-immunities>frio</damage-immunities>
+    <senses>Percepção Passiva 15</senses>
+    <languages>Comum, Gigante, Winter Wolf</languages>
+    <challenge>3 (700 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-hearing-and-smell">
+      <name>Audição e Olfato Aguçados</name>
+      <description> O lobo tem vantagem em verificações de Sabedoria (Percepção) que dependem da audição ou do olfato. </description>
+    </trait>
+    <trait id="pack-tactics">
+      <name>Táticas de Matilha</name>
+      <description> O lobo tem vantagem em um lance de ataque contra uma criatura se, pelo menos, um dos aliados do lobo estiver a menos de 1,5 metros da criatura e o aliado não estiver incapacitado. </description>
+    </trait>
+    <trait id="snow-camouflage">
+      <name>Camuflagem de Neve</name>
+      <description> O lobo tem vantagem em verificações de Destreza (Furtividade) feitas para se esconder em terreno nevado. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. *Acerto:* 11 (2d6 + 4) de dano perfurante. Se o alvo for uma criatura, ela deve realizar um salto de Força DC 14 ou ser derrubada. </description>
+    </action>
+    <action id="cold-breath-recharge-56">
+      <name>Respiração Gelada (Recarregar 5-6) (Cold Breath (Recharge 5–6))</name>
+      <description> O lobo expele um jato de vento congelante em uma cone de 4,5 metros. Cada criatura nessa área deve fazer uma jogada de salvação de Destreza com DC 12, levando 36 (8d8) de dano frio em caso de falha ou metade disso em caso de sucesso. </description>
+    </action>
+  </actions>
+</creature>

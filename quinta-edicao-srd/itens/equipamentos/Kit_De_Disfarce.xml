@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="disguise-kit" source="Livro do Jogador">
+  <name>Kit de disfarce</name>
+  <summary>Esta bolsa com cosméticos, tintura de cabelo e pequenos adereços permite criar disfarces que mudam sua aparência física. A proficiência com este kit permite que você adicione seus bônus de proficiência a quaisquer testes de habilidade que você fizer para criar uma disfarce visual.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>3</weight>
+    <cost>25 gp</cost>
+  </metadata>
+  <description>Esta bolsa com cosméticos, tintura de cabelo e pequenos adereços permite criar disfarces que mudam sua aparência física. A proficiência com este kit permite que você adicione seus bônus de proficiência a quaisquer testes de habilidade que você fizer para criar uma disfarce visual.</description>
+</item>

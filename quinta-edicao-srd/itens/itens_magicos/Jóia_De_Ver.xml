@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="gem-of-seeing" source="Livro do Jogador">
+  <name>Jóia de ver</name>
+  <summary>Item maravilhoso, raro (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro (solicite sintonização)
+Esta joia tem 3 cargas. Com uma ação, você pode falar a palavra de comando da gema e gastar 1 carga. Pelos próximos 10 minutos, você terá visão verdadeira de até 36 metros ao espiar através da gema.
+A gema recupera 1d3 cargas gastas diariamente ao amanhecer.</description>
+</item>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="suggestion" source="Player's Handbook">
+  <name>Cativar</name>
+  <summary>Um feitiço de 2º nível que sugere um curso de ação.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a snake tongue and a bit of honeycomb)</component>
+    </components>
+    <duration>Concentration, up to 8 hours</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você sugere um curso razoável de ação em palavras que o alvo conseguir entender. A criatura deve fazer um teste de Sabedoria. Se falhar, ela segue sua sugestão.</description>
+
+  <notes>
+    <note>Requer concentração até 8 horas</note>
+  </notes>
+</spell>

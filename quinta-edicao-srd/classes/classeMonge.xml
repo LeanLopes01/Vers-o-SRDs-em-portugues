@@ -1,0 +1,231 @@
+<?xml version='1.0' encoding='utf-8'?>
+<class id="monk" source="Player's Handbook">
+  <name>Monge</name>
+  <summary>Um discípulo de artes marcais que canaliza uma energia mística chamada Ki para feitos sobrenaturais e defesa sem armadura.</summary>
+
+  <metadata>
+    <hit-die>d8</hit-die>
+    <hp>
+      <description>Cálculo de PV da classe: no 1º nível use o valor máximo do dado de vida + modificador de Constituição; do 2º nível em diante use 1 dado de vida da classe (ou valor médio da mesa) + modificador de Constituição por nível.</description>
+      <formula id="1" when="level==1">hitDieMax+CON</formula>
+      <formula id="2" when="level!=1">hitDieRollOrAverage+CON</formula>
+    </hp>
+    <primary-abilities>
+      <ability>DEX</ability>
+    </primary-abilities>
+    <saving-throws>
+      <save>STR</save>
+      <save>DEX</save>
+    </saving-throws>
+    <armor-proficiencies>
+      <armor>None</armor>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon>Simple weapons</weapon>
+      <weapon>Shortswords</weapon>
+    </weapon-proficiencies>
+    <tool-proficiencies>
+      <tool>Artisan's tools or Musical instrument</tool>
+    </tool-proficiencies>
+    <skill-choices count="2">
+      <option>Acrobatics</option>
+      <option>Animal Handling</option>
+      <option>Athletics</option>
+      <option>History</option>
+      <option>Insight</option>
+      <option>Religion</option>
+      <option>Stealth</option>
+    </skill-choices>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <equipment>
+    <choice text="(a) Uma espada curta ou (b) Qualquer arma simples">
+      <option id="shortsword">Uma espada curta</option>
+      <option id="simple-weapon">Qualquer arma simples</option>
+    </choice>
+    <choice text="(a) Um pacote de dungeon delver ou (b) Um pacote de explorador">
+      <option id="dungeoneering-pack">Um pacote de dungeon delver</option>
+      <option id="explorer-pack">Um pacote de explorador</option>
+    </choice>
+    <fixed>
+      <item>10 dardos</item>
+    </fixed>
+  </equipment>
+
+  <features>
+    <feature id="unarmored-defense-monk">
+      <name>Defesa Desarmada</name>
+      <level>1</level>
+      <description>A partir do 1º nível, enquanto estiver sem armadura e não estiver portando escudo, sua CA é 10 + seu modificador de Destreza + seu modificador de Sabedoria.</description>
+    </feature>
+
+    <feature id="martial-arts">
+      <name>Artes Marciais</name>
+      <level>1</level>
+      <description>No 1º nível, seu treinamento em artes marciais oferece-lhe domínio sobre estilos de combate que usam punhos desarmados, espadas curtas e outras armas simples que não tenham as propriedades de zwei-Handed ou pesada. Você pode usar Destreza em vez de Força para ataques desarmados e com espadas curtas. Seu golpe desarmado inflige 1d4 de dano, ou 1d6 se você estiver usando dois em um ataque.</description>
+    </feature>
+
+    <feature id="ki">
+      <name>Ki</name>
+      <level>2</level>
+      <description>No 2º nível, sua prática de artes marciais desbloqueia uma mística em seu corpo. Você ganha um número de pontos de Ki igual a seu nível de monge. Você usa pontos de Ki para potencializar várias características de seus poderes de monge. Você recupera todos os seus pontos de Ki quando você termina um descanso longo. Você pode gastar pontos de Ki para fazer ataques extras ou aprimorar seus movimentos.</description>
+    </feature>
+
+    <feature id="unarmored-movement">
+      <name>Movimento Desarmado</name>
+      <level>2</level>
+      <description>No 2º nível, sua velocidade aumenta em 3 metros enquanto você não estiver usando armadura ou portando escudo.</description>
+    </feature>
+
+    <feature id="monastic-tradition">
+      <name>Tradição Monástica</name>
+      <level>3</level>
+      <description>No 3º nível, você escolhe uma Tradição Monástica. A sua escolha concede-lhe características no 3º nível, e novamente no 6º, 11º e 17º níveis.</description>
+    </feature>
+
+    <feature id="deflect-missiles">
+      <name>Defletir Mísseis</name>
+      <level>3</level>
+      <description>No 3º nível, você pode usar sua reação para defletir ou apanhar o míssil quando for atingido por um ataque de arma à distância. Quando fizer isso, o dano que sofrer é reduzido em 1d10 + seu modificador de Destreza + seu nível de monge.</description>
+    </feature>
+
+    <feature id="slow-fall">
+      <name>Queda Lenta</name>
+      <level>4</level>
+      <description>No 4º nível, você pode usar sua reação quando cai para reduzir qualquer dano de queda que sofra em uma quantidade igual a 5 vezes seu nível de monge.</description>
+    </feature>
+
+    <feature id="extra-attack-monk">
+      <name>Ataque Extra</name>
+      <level>5</level>
+      <description>No 5º nível, você pode atacar duas vezes, em vez de uma, quando fizer a ação de Ataque em seu turno.</description>
+    </feature>
+
+    <feature id="stunning-strike">
+      <name>Golpe Atordoante</name>
+      <level>5</level>
+      <description>No 5º nível, você pode gastar 1 ponto de Ki para tentar atordoar uma criatura atingida por seu ataque desarmado. Alvo tem de fazer uma salvaguarda de Constituição DC 12. Se falhar, é atordoado até o final do próximo turno.</description>
+    </feature>
+
+    <feature id="diamond-soul">
+      <name>Alma de Diamante</name>
+      <level>14</level>
+      <description>No 14º nível, sua maestria de Ki concede a você proficiência em todos os testes de salvaguarda do atributo.</description>
+    </feature>
+
+    <feature id="timeless-body-monk">
+      <name>Corpo Intemporal</name>
+      <level>15</level>
+      <description>No 15º nível, sua Ki sustenta seu corpo, de modo que você não sofra com fragilidade por idade, e você não pode ser envelhecido magicamente.</description>
+    </feature>
+
+    <feature id="empty-body">
+      <name>Corpo Vazio</name>
+      <level>18</level>
+      <description>No 18º nível, você pode gastar 4 pontos de Ki como uma ação para se tornar invisível, juntamente com qualquer equipamento que você estiver carregando, por 1 minuto ou até que você faça um ataque ou conjure uma magia.</description>
+    </feature>
+
+    <feature id="perfect-self">
+      <name>Eu Perfeito</name>
+      <level>20</level>
+      <description>No 20º nível, quando você termina um descanso curto, você recupera 4 pontos de Ki ao invés de qualquer número normal.</description>
+    </feature>
+
+    <feature id="ability-improvement">
+      <name>Melhoria de Atributo</name>
+      <level>4</level>
+      <description>Você pode aumentar um atributo em 2 pontos ou dois atributos em 1 ponto cada, ou escolha um talento. Não pode exceder 20 em nenhum atributo.</description>
+    </feature>
+  </features>
+
+  <spellcasting><spells-per-level><class-level-1><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-1><class-level-2><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-2><class-level-3><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-3><class-level-4><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-4><class-level-5><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-5><class-level-6><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-6><class-level-7><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-7><class-level-8><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-8><class-level-9><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-9><class-level-10><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-10><class-level-11><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-11><class-level-12><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-12><class-level-13><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-13><class-level-14><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-14><class-level-15><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-15><class-level-16><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-16><class-level-17><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-17><class-level-18><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-18><class-level-19><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-19><class-level-20><spell-level-1><spell name="Curar Ferimentos" /></spell-level-1></class-level-20></spells-per-level><all-available-spells><level-1><spell name="Curar Ferimentos" /></level-1></all-available-spells></spellcasting><level-progression>
+    <level number="1"><proficiency-bonus>+2</proficiency-bonus><features><feature-ref id="unarmored-defense-monk" /><feature-ref id="martial-arts" /></features></level>
+    <level number="2"><proficiency-bonus>+2</proficiency-bonus><features><feature-ref id="ki" /><feature-ref id="unarmored-movement" /></features></level>
+    <level number="3"><proficiency-bonus>+2</proficiency-bonus><features><feature-ref id="monastic-tradition" /><feature-ref id="deflect-missiles" /></features></level>
+    <level number="4"><proficiency-bonus>+2</proficiency-bonus><features><feature-ref id="ability-improvement" /><feature-ref id="slow-fall" /></features></level>
+    <level number="5"><proficiency-bonus>+3</proficiency-bonus><features><feature-ref id="extra-attack-monk" /><feature-ref id="stunning-strike" /></features></level>
+    <level number="6"><proficiency-bonus>+3</proficiency-bonus><features><feature-ref id="monastic-tradition" /></features></level>
+    <level number="7"><proficiency-bonus>+3</proficiency-bonus><features /></level>
+    <level number="8"><proficiency-bonus>+3</proficiency-bonus><features><feature-ref id="ability-improvement" /></features></level>
+    <level number="9"><proficiency-bonus>+4</proficiency-bonus><features /></level>
+    <level number="10"><proficiency-bonus>+4</proficiency-bonus><features /></level>
+    <level number="11"><proficiency-bonus>+4</proficiency-bonus><features><feature-ref id="monastic-tradition" /></features></level>
+    <level number="12"><proficiency-bonus>+4</proficiency-bonus><features><feature-ref id="ability-improvement" /></features></level>
+    <level number="13"><proficiency-bonus>+5</proficiency-bonus><features /></level>
+    <level number="14"><proficiency-bonus>+5</proficiency-bonus><features><feature-ref id="diamond-soul" /></features></level>
+    <level number="15"><proficiency-bonus>+5</proficiency-bonus><features><feature-ref id="timeless-body-monk" /></features></level>
+    <level number="16"><proficiency-bonus>+5</proficiency-bonus><features><feature-ref id="ability-improvement" /></features></level>
+    <level number="17"><proficiency-bonus>+6</proficiency-bonus><features><feature-ref id="monastic-tradition" /></features></level>
+    <level number="18"><proficiency-bonus>+6</proficiency-bonus><features><feature-ref id="empty-body" /></features></level>
+    <level number="19"><proficiency-bonus>+6</proficiency-bonus><features><feature-ref id="ability-improvement" /></features></level>
+    <level number="20"><proficiency-bonus>+6</proficiency-bonus><features><feature-ref id="perfect-self" /></features></level>
+  </level-progression>
+
+  <subclasses>
+    <subclass id="way-of-the-open-hand">
+      <name>Caminho da Mão Aberta (Way of the Open Hand)</name>
+      <summary>Monges do Caminho da Mão Aberta percorreram os caminhos para iluminar músculos, ossos e espírrito para aperfeiçoar a arte de combate desarmado.</summary>
+      <level-gain>3</level-gain>
+      <features>
+        <feature id="open-hand-technique">
+          <name>Técnica da Mão Aberta</name>
+          <level>3</level>
+          <description>No 3º nível, você pode gastar 1 ponto de Ki para fazer ataques desarmados extras. Quando você ataca com um golpe desarmado, você pode gastar 1 ponto de Ki para fazer um ataque desarmado extra como parte da mesma reação.</description>
+        </feature>
+        <feature id="wholeness-of-body">
+          <name>Integridade do Corpo</name>
+          <level>6</level>
+          <description>No 6º nível, você pode gastar 1 ponto de Ki para recuperar um número de pontos de vida igual a 2 vezes o seu nível de monge.</description>
+        </feature>
+        <feature id="tranquility">
+          <name>Tranquilidade</name>
+          <level>11</level>
+          <description>No 11º nível, você emana tranquilidade. Todos os observadores a até 6 metros começam com desvantagem em testes que os levam à violência contra você no seu próximo turno.</description>
+        </feature>
+        <feature id="immune-disease">
+          <name>Imunidade a Doença</name>
+          <level>11</level>
+          <description>No 11º nível, você tem imunidade a doença por causa de sua integridade de corpo.</description>
+        </feature>
+        <feature id="unarmored-mastery">
+          <name>Maestria Desarmada</name>
+          <level>17</level>
+          <description>No 17º nível, seus ataques desarmados contam como sendo mágicos para fins de superar a resistência e imunidade ao dano não-mágico.</description>
+        </feature>
+      </features>
+    </subclass>
+
+    <subclass id="four-elements">
+      <name>Caminho dos Quatro Elementos (Way of the Four Elements)</name>
+      <summary>Você segue uma tradição monástica focada em explorar os quatro elementos: ar, água, terra e fogo.</summary>
+      <level-gain>3</level-gain>
+      <features>
+        <feature id="discipline-elements">
+          <name>Disciplina dos Elementos</name>
+          <level>3</level>
+          <description>No 3º nível, você pode aprender técnicas de disciplina de elemento. Você aprende duas técnicas de elemento de 1º nível ao escolher esta tradição.</description>
+        </feature>
+        <feature id="versatile-combat">
+          <name>Versatilidade Combativa</name>
+          <level>6</level>
+          <description>No 6º nível, você pode gastar um ponto de Ki para aplicar uma magia de elemento como parte de um golpe desarmado.</description>
+        </feature>
+        <feature id="elemental-attunement">
+          <name>Afinidade Elemental</name>
+          <level>11</level>
+          <description>No 11º nível, você pode moldar o clima ao seu redor em um raio de 3 metros para fins menores e cosméticos.</description>
+        </feature>
+        <feature id="master-elements">
+          <name>Dominar os Elementos</name>
+          <level>17</level>
+          <description>No 17º nível, você pode conjurar técnicas de elemento sem gastar pontos de Ki uma vez por elemento por descanso longo.</description>
+        </feature>
+      </features>
+    </subclass>
+  </subclasses>
+
+  <notes>
+    O Monge é uma classe de combate desarmado versátil que oferece velocidade, mobilidade e versatilidade. Enquanto seus pontos de vida não são tão altos quanto guerreiros, sua capacidade de se mover rapidamente, esquivar e causar dano faz dele uma força importante em combate. A escolha de sua Tradição Monástica no 3º nível oferece caminhos especializados, desde artes marciais puras até magia elemental.
+  </notes>
+</class>

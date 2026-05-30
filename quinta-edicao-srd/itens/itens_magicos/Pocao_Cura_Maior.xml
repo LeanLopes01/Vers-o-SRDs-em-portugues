@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-greater-healing" source="Livro do Jogador">
+  <name>Poção de Cura Maior</name>
+  <summary>Uma poção mágica mais potente que restaura mais saúde.</summary>
+  
+  <metadata>
+    <category>Item Maravilhoso (Item Mágico)</category>
+    <type>Poção</type>
+    <weight>0.5</weight>
+    <cost>100 gp</cost>
+    <rarity>Incomum</rarity>
+  </metadata>
+
+  <properties>
+    <effect>Restaure 4d4+4 pontos de vida</effect>
+    <action>Ação</action>
+    <range>Auto</range>
+  </properties>
+
+  <description>Uma poção brilhante de cor rúbe que restaura 4d4+4 pontos de vida quando consumida.</description>
+</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="hellknight-centaur" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Centáurio Cavaleiro Infernal</name>
+  <name-en>Hellknight Centaur</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>beast</trait>
+    <trait>lawful</trait>
+  </traits>
+</item>

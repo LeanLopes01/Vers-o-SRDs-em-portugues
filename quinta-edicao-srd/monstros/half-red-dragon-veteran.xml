@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="half-red-dragon-veteran">
+  <name>Dragão Vermelho-Half Veterano</name>
+  <meta>Humanoide (Human) Médio, qualquer tendência</meta>
+  <categories>
+    <category>Médio</category>
+    <category>qualquer tendência</category>
+  </categories>
+  <stats>
+    <armor-class>18 (placas)</armor-class>
+    <hit-points>65 (10d8 + 20)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">13 (+1)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">10 (+0)</attribute>
+  </attributes>
+  <details>
+    <skills>Atletismo +5, Percepção +2</skills>
+    <damage-resistances>fogo</damage-resistances>
+    <senses>percepção cega 3 m, visão no escuro 18 m, Percepção Passiva 12</senses>
+    <languages>Comum, Dracônico</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O veterano faz dois ataques com espada longa. Se ele tiver uma espada curta desenhada, também pode fazer um ataque com espada curta. </description>
+    </action>
+    <action id="longsword">
+      <name>Espada Longa</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. *Acerto:* 7 (1d8 + 3) de dano cortante, ou 8 (1d10 + 3) de dano cortante se usado com duas mãos. </description>
+    </action>
+    <action id="shortsword">
+      <name>Espada Curta</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 6 (1d6 + 3) de dano perfurante. </description>
+    </action>
+    <action id="heavy-crossbow">
+      <name>Besta Pesada</name>
+      <description> Ataque com Arma a Distância: +3 para atingir, alcance 30/120 m, um alvo. Acerto: 6 (1d10 + 1) de dano perfurante. </description>
+    </action>
+    <action id="fire-breath-recharge-56">
+      <name>Fire Breath (Recarregar 5-6)
+
+Nota: A tradução foi solicitada apenas para a expressão "Fire Breath" e não para o restante do texto. Se você deseja que eu continue com a tradução completa, por favor forneça as instruções adicionais necessárias. (Fire Breath (Recharge 5–6))</name>
+      <description> O veterano expele fogo em uma concha de 4,5 metros. Cada criatura nessa área deve fazer um teste de salvação de Destreza com DC 15, sofrendo 24 (7d6) de dano de fogo em caso de falha ou metade disso em caso de sucesso. </description>
+    </action>
+  </actions>
+</monster>

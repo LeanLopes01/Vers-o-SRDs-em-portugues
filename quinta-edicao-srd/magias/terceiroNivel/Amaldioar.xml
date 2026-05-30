@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="curse" source="Player's Handbook">
+  <name>Amaldiçoar</name>
+  <summary>Um feitiço de 3º nível que amaldiçoa uma criatura.</summary>
+  
+  <metadata>
+    <level>3</level>
+    <school>Necromancy</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Cleric</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma criatura que você consegua ver no alcance deve fazer um teste de Sabedoria. Se falhar, ela fica amaldiçoada. A criatura tem desvantagem em testes de habilidade.</description>
+
+  <notes>
+    <note>Requer concentração até 1 minuto</note>
+  </notes>
+</spell>

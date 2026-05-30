@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-harmonizing-aura-enemies" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura de Harmonização (Inimigos)</name>
+  <name-en>Effect: Harmonizing Aura (Enemies)</name-en>
+  <descricao>
+    <p>O criado ganha um bônus de status de -2 nos lançamentos de dano sonoro e um bônus de status de -1 no CA e em todos os salvos contra efeitos sonoros e auditivos.</p>
+  </descricao>
+</item>

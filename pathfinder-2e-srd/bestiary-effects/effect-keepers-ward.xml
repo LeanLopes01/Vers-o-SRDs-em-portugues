@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-keepers-ward" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Vila Guardada</name>
+  <name-en>Effect: Keeper's Ward</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status +1 em salvamentos contra efeitos mágicos. O bônus aumenta para +2 se o efeito teve origem em uma criatura aquática.</p>
+  </descricao>
+</item>

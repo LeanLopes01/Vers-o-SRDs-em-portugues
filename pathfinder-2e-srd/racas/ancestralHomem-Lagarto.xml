@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="lizardfolk" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Homem-Lagarto</name>
+  <name-en>Lizardfolk</name-en>
+  <summary>Os ansestrais lagarto são sobreviventes consumados, herdeiros de impérios considerados antigos até mesmo pelos elfos.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>normal</vision>
+    <attribute-boosts>
+      <boost>FOR</boost>
+      <boost>SAB</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>INT</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>iruxi</language>
+    </languages>
+    <additional-languages count="0">
+      <language>amurrun</language>
+      <language>boggard</language>
+      <language>draconic</language>
+      <language>elven</language>
+      <language>fey</language>
+      <language>jotun</language>
+      <language>thalassic</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>lizardfolk</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os ansestrais lagarto são sobreviventes consumados, herdeiros de impérios considerados antigos até mesmo pelos elfos.</p>
+    <p>Nota: O termo "Ancestral" aqui se refere a uma raça no sistema de jogo Pathfinder 2e.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Aquatic Adaptation">
+      <name>Adaptação Aquática</name>
+      <name-en>Aquatic Adaptation</name-en>
+    </feature>
+    <feature level="1" uuid="Claws">
+      <name>Garras</name>
+      <name-en>Claws</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Player Core 2</publication>
+</ancestry>

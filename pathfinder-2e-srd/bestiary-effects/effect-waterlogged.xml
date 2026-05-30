@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-waterlogged" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Encharcado</name>
+  <name-en>Effect: Waterlogged</name-en>
+  <descricao>
+    <p>Sua tamanho aumenta para Gargantuano e você sofre um -15 em seu Velocidade.</p>
+  </descricao>
+</item>

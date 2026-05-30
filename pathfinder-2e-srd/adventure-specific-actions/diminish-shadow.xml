@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="diminish-shadow" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Minimizar Sombra</name>
+  <name-en>Diminish Shadow</name-en>
+  <descricao>
+    <p>Use a magia da estrela sem luz para diminuir o poder de sombras próximas. As resistências da gárgula das sombras são reduzidas em 2 até o início do seu próximo turno. Além disso, a gárgula das sombras deve fazer uma tentativa de salvação. Em caso de fracasso, ela precisa parar de voar imediatamente e pousar na área mais próxima abaixo dela. Você pode usar Sombra Diminuída apenas uma vez por turno.</p>
+  </descricao>
+  <traits>
+    <trait>divine</trait>
+    <trait>light</trait>
+  </traits>
+</item>

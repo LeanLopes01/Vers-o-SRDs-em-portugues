@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-in-our-wake-hell-will-break" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Quando Retirarmos, o Inferno quebrará!</name>
+  <name-en>Effect: In Our Wake, Hell Will Break!</name-en>
+  <descricao>
+    <p>Cada criatura aliada na área de efeito ganha um bônus circunstancial de +1 às jogadas de salvação contra efeitos mentais.</p>
+  </descricao>
+</item>

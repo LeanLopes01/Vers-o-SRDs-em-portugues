@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="last-guard" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Última Vigília</name>
+  <name-en>Last Guard</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>incorporeal</trait>
+    <trait>lawful</trait>
+    <trait>spirit</trait>
+    <trait>troop</trait>
+    <trait>undead</trait>
+  </traits>
+</item>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="helm-of-comprehending-languages" source="Livro do Jogador">
+  <name>Elmo de Compreensão de Idiomas</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Enquanto estiver usando este elmo, você pode usar uma ação para lançar a magia compreender idiomas à vontade.</description>
+</item>

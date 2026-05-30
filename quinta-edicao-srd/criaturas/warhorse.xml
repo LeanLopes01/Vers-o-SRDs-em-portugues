@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="warhorse">
+  <name>Cavalo de Guerra</name>
+  <meta>Fera Grande, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>11</armor-class>
+    <hit-points>19 (3d10 + 3)</hit-points>
+    <speed>18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+  <details>
+    <senses>Percepção Passiva 11</senses>
+    <languages>—</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="trampling-charge">
+      <name>Carga de Pisoteamento</name>
+      <description> Se o cavalo se mover pelo menos 6 metros retos em direção a uma criatura e então atingi-la com um ataque de casco na mesma rodada, esse alvo deve ter sucesso em um teste de salvação de Força com DC 14 ou ficar caído. Se o alvo estiver caído, o cavalo pode fazer outro ataque com seu casco contra ele como ação bônus. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="hooves">
+      <name>Cascos</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 11 (2d6 + 4) de dano de concussão. </description>
+    </action>
+  </actions>
+</creature>

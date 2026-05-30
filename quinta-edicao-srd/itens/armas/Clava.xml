@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="club" source="Livro do Jogador">
+  <name>Clava</name>
+  <summary>Uma arma simples de uma mão feita de madeira e ferro.</summary>
+  
+  <metadata>
+    <category>arma</category>
+    <subcategory>Corpo a Corpo Simples</subcategory>
+    <weight>2</weight>
+    <cost>1 sp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <weapon>
+    <type>Melee</type>
+    <damage>1d4</damage>
+    <damage-type>Bludgeoning</damage-type>
+    <properties>
+      <property>Light</property>
+    </properties>
+  </weapon>
+
+  <description>Uma arma simples de madeira com uma extremidade de ferro, fácil de usar.</description>
+</item>

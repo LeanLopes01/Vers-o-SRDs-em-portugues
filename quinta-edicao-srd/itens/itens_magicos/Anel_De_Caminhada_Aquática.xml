@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-water-walking" source="Livro do Jogador">
+  <name>Anel de Caminhada Aquática</name>
+  <summary>Anel, incomum</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Anel, incomum
+Ao usar este anel, você pode ficar de pé e se mover sobre qualquer superfície líquida como se fosse um solo sólido.</description>
+</item>

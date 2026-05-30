@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-fanatical-frenzy-legacy" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fúria Fanática (Herança)</name>
+  <name-en>Effect: Fanatical Frenzy (Legacy)</name-en>
+  <descricao>
+    <p>Você ganha um bônus de status de +1 para jogadas de ataque e um bônus de status de +2 para jogadas de dano, e você sofre uma penalidade de status de -2 em sua CA.</p>
+  </descricao>
+</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="desynchronized-motions" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Desynchronized Motions</name>
+  <name-en>Desynchronized Motions</name-en>
+  <descricao>
+    <p>As your body speeds faster and faster, you risk falling out of sync with reality, as the world slows around you to the point that your interactions with it become strange and unpredictable.</p>
+    <p>Mild Backlash The friction of your motion through a slower world sets you alight. You take ] damage. At 5th level, and every 5 levels after, the persistent fire damage increases by 1d4. You take this persistent fire damage even if in a liquid environment, such as underwater, as your motion simply surrounds you in boiling water.</p>
+    <p>Moderate Backlash You fall out of phase with nearby matter, becoming trapped in the process. You take the mild backlash effects, catching on fire, and your legs also partially phase into the ground, making you . You can attempt to  against your deviation DC, or you can slowly extract yourself without attempting a check over the course of 1 minute.</p>
+    <p>Severe Backlash Your body accelerates to such a degree that your senses and impulses cannot keep up. You become trapped in your own mind for what seems like an eternity, taking 1d4 nonlethal mental damage for each level you have (]). When you return, you are Stupefied 3 for 10 minutes, and then Stupefied 1 until your next daily preparation. Your body ages one year during this time.</p>
+  </descricao>
+</item>

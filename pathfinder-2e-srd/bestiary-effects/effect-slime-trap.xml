@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-slime-trap" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Armadilha de Lodo</name>
+  <name-en>Effect: Slime Trap</name-en>
+  <descricao>
+    <p>O criado sofre uma penalidade de circunstância de -10 pés em sua Velocidade.</p>
+  </descricao>
+</item>

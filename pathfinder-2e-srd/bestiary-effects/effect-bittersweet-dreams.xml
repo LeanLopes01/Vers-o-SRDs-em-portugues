@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-bittersweet-dreams" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Sonhos Amargos.</name>
+  <name-en>Effect: Bittersweet Dreams</name-en>
+  <descricao>
+    <p>O criatura sofre uma penalidade de status para os jogos de ataque, tentativas de salvação e verificação de habilidades de acordo com o resultado da sua tentativa de resistir.</p>
+  </descricao>
+</item>

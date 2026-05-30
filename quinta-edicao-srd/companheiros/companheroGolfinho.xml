@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<companion id="dolphin" source="Player's Handbook" type="animal">
+  <name>Golfinho</name>
+  <category>Aquatic Companion</category>
+  <summary>Um golfinho inteligente, ideal para exploração aquática e combate no mar.</summary>
+
+  <description>
+    Um golfinho inteligente e treinado, frequentemente escolhido por druidas e rangers aquáticos para exploração submarina e combate aquático.
+  </description>
+
+  <attributes>
+    <size>Large</size>
+    <type>Beast</type>
+    <armor-class>12</armor-class>
+    <hit-points>22</hit-points>
+    <speed unit="ft">0</speed>
+    <swim-speed unit="ft">60</swim-speed>
+  </attributes>
+
+  <ability-scores>
+    <str>14</str>
+    <dex>13</dex>
+    <con>13</con>
+    <int>6</int>
+    <wis>12</wis>
+    <cha>7</cha>
+  </ability-scores>
+
+  <skills>
+    <skill name="Percepção">+3</skill>
+  </skills>
+
+  <special-traits>
+    <trait id="echolocation">
+      <name>Ecolocalização</name>
+      <description>O golfinho pode usar ecolocalização para "ver" em até 60 pés de distância mesmo em escuridão total.</description>
+    </trait>
+    <trait id="amphibious">
+      <name>Anfíbio Parcial</name>
+      <description>O golfinho pode respirar ar e água, mas precisa voltar à superfície regularmente.</description>
+    </trait>
+  </special-traits>
+
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <attack-bonus>+4</attack-bonus>
+      <damage>1d6+2</damage>
+      <damage-type>Perfurante</damage-type>
+    </action>
+  </actions>
+
+  <uses>
+    <use>Druida - Companheiro Aquático</use>
+    <use>Ranger - Companheiro Marítimo</use>
+  </uses>
+
+  <notes>
+    Golfinhos são companheiros aquáticos inteligentes, oferecendo exploração submarina superior e combate em ambientes aquáticos. Sua ecolocalização os torna eficazes mesmo em escuridão.
+  </notes>
+</companion>

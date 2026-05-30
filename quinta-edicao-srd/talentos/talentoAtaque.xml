@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feat id="great-weapon-master" source="Player's Handbook">
+  <name>Mestre de Grandes Armas</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você aprendeu a usar o peso de uma grande arma para seus ataques.</summary>
+
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills>
+      <skill>Athletics</skill>
+    </affected-skills>
+  </metadata>
+
+  <description>
+    Antes de fazer um ataque de melee com uma arma grande que você está segurando com ambas as mãos, você pode escolher receber uma penalidade de -5 no papel do ataque. Se o ataque acertar, você adiciona +10 ao dano do ataque.
+    
+    Quando você obtém um crítico com uma arma de ataque melee, você pode fazer um ataque de arma adicional com a mesma arma como parte da mesma reação. Você pode usar esta capacidade uma vez por turno.
+  </description>
+
+  <benefits>
+    <benefit type="trade" description="-5 de penalidade por +10 de dano" />
+    <benefit type="action" usage="once-per-turn" description="Ataque adicional em críticos" />
+  </benefits>
+</feat>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="forgery-kit" source="Livro do Jogador">
+  <name>Kit de falsificação</name>
+  <summary>Esta pequena caixa contém uma variedade de papéis e pergaminhos, canetas e tintas, selos e lacre, folhas de ouro e prata e outros suprimentos necessários para criar falsificações convincentes de documentos físicos. A proficiência com este kit permite que você adicione seus bônus de proficiência a qualquer teste de habilidade que você faça para criar uma falsificação física de um documento.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>5</weight>
+    <cost>15 gp</cost>
+  </metadata>
+  <description>Esta pequena caixa contém uma variedade de papéis e pergaminhos, canetas e tintas, selos e lacre, folhas de ouro e prata e outros suprimentos necessários para criar falsificações convincentes de documentos físicos. A proficiência com este kit permite que você adicione seus bônus de proficiência a qualquer teste de habilidade que você faça para criar uma falsificação física de um documento.</description>
+</item>

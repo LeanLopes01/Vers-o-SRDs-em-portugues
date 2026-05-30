@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-focused-assault" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Assalto Concentrado</name>
+  <name-en>Effect: Focused Assault</name-en>
+  <descricao>
+    <p>O criatura inflige dano adicional com base na quantidade de espadas longas que ela portar.</p>
+  </descricao>
+</item>

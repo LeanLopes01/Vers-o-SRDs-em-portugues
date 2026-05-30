@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="druid-circle" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Círculo de Druidas</name>
+  <name-en>Druid Circle</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>human</trait>
+    <trait>humanoid</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

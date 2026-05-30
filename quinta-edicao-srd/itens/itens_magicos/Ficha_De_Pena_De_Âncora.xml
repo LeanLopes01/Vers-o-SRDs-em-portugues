@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="feather-token-anchor" source="Livro do Jogador">
+  <name>Ficha de Pena de Âncora</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Este pequeno objeto parece uma pena.
+Você pode usar uma ação para encostar a ficha em um barco ou navio. Nas próximas 24 horas, o embarque não poderá ser movido de forma alguma. Tocar a ficha no recipiente novamente encerra o efeito. Quando o efeito termina, a ficha desaparece.</description>
+</item>

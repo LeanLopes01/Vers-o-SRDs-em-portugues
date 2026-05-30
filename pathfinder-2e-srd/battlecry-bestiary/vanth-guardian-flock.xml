@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="vanth-guardian-flock" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Vanth Flock de Guardas</name>
+  <name-en>Vanth Guardian Flock</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>monitor</trait>
+    <trait>psychopomp</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

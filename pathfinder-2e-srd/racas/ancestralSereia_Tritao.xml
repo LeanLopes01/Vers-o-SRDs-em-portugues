@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="merfolk" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Sereia/Tritao</name>
+  <name-en>Merfolk</name-en>
+  <summary>O texto em português do Brasil:</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">5</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost>CAR</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CON</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>thalassic</language>
+    </languages>
+    <additional-languages count="0">
+      <language>aklo</language>
+      <language>azlanti</language>
+      <language>draconic</language>
+      <language>elven</language>
+      <language>fey</language>
+    </additional-languages>
+    <traits>
+      <trait>amphibious</trait>
+      <trait>humanoid</trait>
+      <trait>merfolk</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>O texto em português do Brasil:</p>
+    <p>Merfolk vivem em todas as oceânicas de Golarion, infinitas na sua variedade e inspiradoras na sua majestade. Eles se consideram, não sem mérito, os governantes do mar. Entre as praias tropicais da Maré-Fevere, merfolk construem templos e palácios feitos de corais brilhantemente coloridos. Sob a geleira flutuante do Mar Brilhante, merfolk caçam focas e baleias para se alimentar em pequenas clânicas distantes. Na Oceânia Embaralada, os merfolk habitam a grande cidade de comércio de Alohmab, construída dentro da casca de uma caracol titânico que rasteja pelo fundo do mar.</p>
+  </descricao>
+  <features>
+    <feature level="0" uuid="Hydration (Merfolk)">
+      <name>Hidratação (Ancestral Merfolk)</name>
+      <name-en>Hydration (Merfolk)</name-en>
+    </feature>
+    <feature level="0" uuid="Aquatic Grace">
+      <name>Graca Aquatica</name>
+      <name-en>Aquatic Grace</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Howl of the Wild</publication>
+</ancestry>

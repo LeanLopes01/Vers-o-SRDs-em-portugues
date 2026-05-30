@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-spell-turning" source="Livro do Jogador">
+  <name>Anel de Viragem de Feitiço</name>
+  <summary>Anel, lendário (solicite sintonização)</summary>
+  <metadata>
+    <category>Anel (Item Mágico)</category>
+    <rarity>Lendário</rarity>
+  </metadata>
+  <description>Anel, lendário (solicite sintonização)
+Enquanto estiver usando este anel, você terá vantagem em testes de resistência contra qualquer magia que atinja apenas você (não em área de efeito). Além disso, se você rolar um 20 para o salvamento e a magia para o 7º nível ou inferior, a magia não terá efeito sobre você e, em vez disso, terá como alvo o conjurador, usando o nível do slot, CD de salvamento da magia, bônus de ataque e habilidade de conjuração do conjurador.</description>
+</item>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="cubic-gate" source="Livro do Jogador">
+  <name>Portão Cúbico</name>
+  <summary>Item maravilhoso, lendário</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Lendário</rarity>
+  </metadata>
+  <description>Item maravilhoso, lendário
+Este cubo tem 7 centímetros de diâmetro e irradia energia mágica palpável. Cada um dos seis lados do cubo está ligado a um plano de existência diferente, um dos quais é o Plano Material. Os demais lados estão relacionados a aviões específicos pela GM.
+Você pode usar uma ação para iniciar um lado do cubo para lançar a magia portão com ele, abrindo um portal para o plano ligado a esse lado. Alternativamente, se você usar uma ação para iniciar um lado duas vezes, você pode lançar uma mágica mudança de plano (CD de resistência 17) com o cubo e transportar os alvos para o plano ligado a esse lado.
+O cubo tem 3 cargas. Cada uso do cubo gasta 1 carga. O cubo recupera 1d3 cargas gastas diariamente ao amanhecer.</description>
+</item>

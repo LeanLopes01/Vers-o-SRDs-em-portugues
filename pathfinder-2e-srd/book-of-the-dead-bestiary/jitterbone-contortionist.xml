@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="jitterbone-contortionist" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Contorcionista das Ossadas de Jitterbone</name>
+  <name-en>Jitterbone Contortionist</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>chaotic</trait>
+    <trait>halfling</trait>
+    <trait>humanoid</trait>
+    <trait>mortic</trait>
+  </traits>
+</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="dense-plating" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Dense Plating</name>
+  <name-en>Dense Plating</name-en>
+  <descricao>
+    <p>You have encased your armor in robust plating. While wearing your armor, you gain resistance to slashing damage equal to half your level.</p>
+  </descricao>
+  <traits>
+    <trait>inventor</trait>
+  </traits>
+</item>

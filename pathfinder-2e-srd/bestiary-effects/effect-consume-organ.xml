@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-consume-organ" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Consumir Órgão</name>
+  <name-en>Effect: Consume Organ</name-en>
+  <descricao>
+    <p>O criatura ganha 15 pontos de HP temporários e um bônus estático (+) de +1 nas rodadas de ataque e dano.</p>
+  </descricao>
+</item>

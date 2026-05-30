@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="magic-mouth" source="Player's Handbook">
+  <name>Boca Mágica</name>
+  <summary>Um feitiço de 2º nível que cria uma boca mágica em um objeto.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Illusion</school>
+    <casting-time>1 minute</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a small bit of honeycomb and jade dust worth at least 10 gp)</component>
+    </components>
+    <duration>Until dispelled</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você imbuir um objeto visível que você conseguir tocar com uma voz mágica. Uma vez que você terminar para a duração, qualquer um que ler a palavra-chave ativa faz a boca mágica falar sua mensagem.</description>
+
+  <notes>
+    <note>Dura até ser dissipada</note>
+  </notes>
+</spell>

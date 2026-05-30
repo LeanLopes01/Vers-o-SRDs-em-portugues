@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="decanter-of-endless-water" source="Livro do Jogador">
+  <name>Decantador de Água Infinita</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Este frasco com rolha estremece quando agitado, como se contivesse água. O decantador pesa 2 libras.
+Você pode usar uma ação para remover a tampa e falar uma das três palavras de comando, após o que uma quantidade de água doce ou salgada (sua escolha) escorre do frasco. A água para de escorrer no início do seu próximo turno. Escolha entre as seguintes opções:
+"Stream" produz 1 galão de água.
+"Fonte" produz 5 galões de água.
+"Geyser" produz 30 galões de água que jorra em um gêiser de 9 metros de comprimento e 30 centímetros de largura. Como uma ação bônus enquanto segura o decantador, você pode mirar o gêiser em uma criatura que você possa ver a até 9 metros de você. O alvo deve ser bem sucedido em um teste de resistência de Força CD 13 ou sofrerá 1d4 de dano de concussão e cairá no chão. Em vez de uma criatura, você pode mirar em um objeto que não esteja sendo usado ou carregado e que não pese mais que 90 quilos. O objeto é derrubado ou empurrado até 4,5 metros de você.</description>
+</item>

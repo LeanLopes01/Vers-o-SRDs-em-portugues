@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="leshy" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Leshy</name>
+  <name-en>Leshy</name-en>
+  <summary>Guardiões e embaixadores do ambiente, os leshy são espíritos imortais da natureza temporariamente dotados de uma forma física. </summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Pequeno</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>CON</boost>
+      <boost>SAB</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>INT</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>fey</language>
+    </languages>
+    <additional-languages count="0">
+      <language>draconic</language>
+      <language>elven</language>
+      <language>gnomish</language>
+      <language>goblin</language>
+      <language>halfling</language>
+      <language>sakvroth</language>
+    </additional-languages>
+    <traits>
+      <trait>leshy</trait>
+      <trait>plant</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Guardiões e embaixadores do ambiente, os leshy são espíritos imortais da natureza temporariamente dotados de uma forma física.</p>
+    <p>Os leshy possuem habilidades de camuflagem e conhecimento das florestas.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Plant Nourishment">
+      <name>Nutrição Vegetal</name>
+      <name-en>Plant Nourishment</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Player Core</publication>
+</ancestry>

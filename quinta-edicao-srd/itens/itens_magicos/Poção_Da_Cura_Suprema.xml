@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-healing-supreme" source="Livro do Jogador">
+  <name>Poção da Cura Suprema</name>
+  <summary>Poção, muito rara</summary>
+  <metadata>
+    <category>Poção (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Poção, muito rara
+Você recupera 10d4 + 20 pontos de vida quando bebe esta poção. O líquido da poção brilha quando agitado.</description>
+</item>

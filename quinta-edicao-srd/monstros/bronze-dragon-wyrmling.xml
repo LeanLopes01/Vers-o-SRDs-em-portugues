@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="bronze-dragon-wyrmling">
+  <name>Bronze Wyrm de Dragão Adolescente</name>
+  <meta>Dragão Médio, Leal e Bom</meta>
+  <categories>
+    <category>Dragão</category>
+    <category>Médio</category>
+    <category>Leal e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>32 (5d8 + 10)</hit-points>
+    <speed>9 m, voo 18 m, natação 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">17 (+3)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">12 (+1)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">15 (+2)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +2, Con +4, Sab +2, Car +4</saving-throws>
+    <skills>Percepção +4, Furtividade +2</skills>
+    <damage-immunities>eletricidade</damage-immunities>
+    <senses>percepção cega 3 m, visão no escuro 18 m, Percepção Passiva 14</senses>
+    <languages>Dracônico</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="amphibious">
+      <name>Anfíbio</name>
+      <description> O dragão pode respirar ar e água. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 8 (1d10 + 3) de dano perfurante. </description>
+    </action>
+    <action id="breath-weapons-recharge-56">
+      <name>Breath Weapons (Recarregar 5-6) (Breath Weapons (Recharge 5–6))</name>
+      <description> O dragão usa uma das seguintes armas de respiração. </description>
+    </action>
+  </actions>
+</monster>

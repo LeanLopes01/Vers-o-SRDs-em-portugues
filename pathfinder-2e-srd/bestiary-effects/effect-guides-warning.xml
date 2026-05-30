@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-guides-warning" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aviso do Guia</name>
+  <name-en>Effect: Guide's Warning</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância de +1 às suas rodadas de iniciativa. Este bônus aumenta para +2 se o guia estava a Caçar.</p>
+  </descricao>
+</item>

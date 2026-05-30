@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-infernal-wound" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Ferida Infernal</name>
+  <name-en>Effect: Infernal Wound</name-en>
+  <descricao>
+    <p>A verificação plana para parar a hemorragia começa em DC 20. O DC é reduzido apenas a 15 se o criado que está sangrando ou um aliado conseguir ajudar na recuperação com sucesso.</p>
+  </descricao>
+</item>

@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="troll">
+  <name>Troll</name>
+  <meta>Gigante Grande, Caótico e Mau</meta>
+  <categories>
+    <category>Gigante</category>
+    <category>Grande</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>15 (armadura natural)</armor-class>
+    <hit-points>84 (8d10 + 40)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">13 (+1)</attribute>
+    <attribute name="CON">20 (+5)</attribute>
+    <attribute name="INT">7 (-2)</attribute>
+    <attribute name="WIS">9 (-1)</attribute>
+    <attribute name="CHA">7 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +2</skills>
+    <senses>visão no escuro 18 m, Percepção Passiva 12</senses>
+    <languages>Gigante</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-smell">
+      <name>Olfato Aguçada</name>
+      <description> O troll tem vantagem em verificação de Percepção (Sabedoria) que dependem do cheiro. </description>
+    </trait>
+    <trait id="regeneration">
+      <name>Regeneração</name>
+      <description> O troll recupera 10 pontos de dano ao início de sua vez. Se o troll sofrer dano ácido ou de fogo, esse traço não funciona no início da próxima vez do troll. O troll morre apenas se começar sua vez com 0 pontos de dano e não regenerar. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O troll faz três ataques: um com a mordida e dois com as garras. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 7 (1d6 + 4) de dano perfurante. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 11 (2d6 + 4) de dano cortante. </description>
+    </action>
+  </actions>
+</monster>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-evoke-fault" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desencadear Falha</name>
+  <name-en>Effect: Evoke Fault</name-en>
+  <descricao>
+    <p>Brakknap ganha um bônus de status (+1) no lance de ataque da sua próxima Ação de Agressão contra esse alvo e essa Ação de Agressão causa dano preciso adicional de 1d6.</p>
+  </descricao>
+</item>

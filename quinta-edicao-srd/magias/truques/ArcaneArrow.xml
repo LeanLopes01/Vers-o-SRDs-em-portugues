@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="seta-arcana" source="Player's Handbook"><name>Seta Arcana</name><summary>Um projétil de energia mágica forma em sua mão. Você realiza um ataque de feitiço à distância contra...</summary><metadata><level>0</level><school>Evocação</school><classes><class>Wizard</class></classes></metadata><description>Um projétil de energia mágica forma em sua mão. Você realiza um ataque de feitiço à distância contra uma criatura que você possa ver até 120 pés. Se acertar, o alvo recebe 1d4 de dano de força.</description></spell>

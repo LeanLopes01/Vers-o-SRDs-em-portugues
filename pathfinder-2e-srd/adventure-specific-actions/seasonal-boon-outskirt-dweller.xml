@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="seasonal-boon-outskirt-dweller" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Benção sazonal (Dweller das margens)</name>
+  <name-en>Seasonal Boon (Outskirt Dweller)</name-en>
+  <descricao>
+    <p>Frequência apenas uma vez por temporada Desencadear Você está prestes a rolar iniciativa Efeito Há algo no cenário que aciona suas defesas, permitindo que você reaja para perigos imprevistos mais rapidamente. Ganha um bônus de status na sua rodada de iniciativa igual ao número de estações desde que começou A Sazonal dos Fantasmas (+1 durante a primeira aventura, até um máximo de +4 durante a quarta e última aventura). Se você puder comunicar uma advertência aos outros PC, eles ganham esse bônus na sua rodada de iniciativa também.</p>
+  </descricao>
+</item>

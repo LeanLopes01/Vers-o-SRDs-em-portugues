@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="holy-light" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Luz Santa</name>
+  <name-en>Holy Light</name-en>
+  <descricao>
+    <p>Aspecto Celestial Ativar: 2 comandos, Interagir Efeito Seu relicário brilha com luz divina. Isso cria uma luz intensa em torno do item. Criaturas malignas na área são Aterrorizadas 1, e não podem diminuir seu valor aterrorizado abaixo de 1 enquanto permanecerem sob a luz. Adversários infernais na área aumentam qualquer fraqueza ao sagrado que têm em 5. Pode Sustentar esta Ativação por até 1 minuto.</p>
+  </descricao>
+</item>

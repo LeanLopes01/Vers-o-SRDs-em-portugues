@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-shroud-of-burning-pages" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Manto das Páginas Ardentes</name>
+  <name-en>Effect: Shroud of Burning Pages</name-en>
+  <descricao>
+    <p>Você está oculto e sofre uma penalidade de circunstância de -2 em verificações de Percepção.</p>
+  </descricao>
+</item>

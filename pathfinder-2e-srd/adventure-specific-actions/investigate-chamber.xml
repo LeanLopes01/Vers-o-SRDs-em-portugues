@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="investigate-chamber" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Investigar Câmara</name>
+  <name-en>Investigate Chamber</name-en>
+  <descricao>
+    <p>Investigue a Câmara de Investigação (ação) - 10 minutos para investigar uma sala específica no Citadela Dourada e aprender qualquer informação sobre ela. Guardas não normalmente se importam com isso se você investiga uma área pública, mas se eles veem você investigando uma área privada, eles tentarão escortá-lo para fora antes que possa completar a investigação. Faça um teste para determinar o seu nível de sucesso.</p>
+    <p>Sucesso Crítico: Aprenda o texto de leitura em voz alta da sala, informações básicas e qualquer informação secreta.</p>
+    <p>Sucesso: Aprenda o texto de leitura em voz alta da sala e as informações básicas.</p>
+    <p>Falha: Não aprende nada sobre a sala além do seu texto de leitura em voz alta.</p>
+    <p>Falha Crítica: Como falha acima, mas quaisquer guardas que possam observá-lo notam atividade suspeita e tentarão escortá-lo para fora da área, seja para o salão do conselho ou inteiramente do prédio.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+    <trait>manipulate</trait>
+    <trait>move</trait>
+  </traits>
+</item>

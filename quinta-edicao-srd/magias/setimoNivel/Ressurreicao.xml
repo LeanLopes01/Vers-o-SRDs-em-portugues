@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="resurrection" source="Player's Handbook">
+  <name>Ressurreição</name>
+  <summary>Um feitiço de 7º nível que ressuscita um morto.</summary>
+  
+  <metadata>
+    <level>7</level>
+    <school>Necromancy</school>
+    <casting-time>1 hour</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a diamond worth at least 1,000 gp)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Artificer</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+    </classes>
+  </metadata>
+
+  <description>Você toca uma criatura que morreu recentemente. A criatura retorna à vida com todos os seus pontos de vida.</description>
+
+  <notes>
+    <note>Um dos feitiços mais procurados</note>
+  </notes>
+</spell>

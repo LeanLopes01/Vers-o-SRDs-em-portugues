@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="wight-battalion" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Batalhão de Wight</name>
+  <name-en>Wight Battalion</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>troop</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+    <trait>wight</trait>
+  </traits>
+</item>

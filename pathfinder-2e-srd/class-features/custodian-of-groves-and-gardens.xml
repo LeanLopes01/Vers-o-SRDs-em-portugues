@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="custodian-of-groves-and-gardens" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Custodian of Groves and Gardens</name>
+  <name-en>Custodian of Groves and Gardens</name-en>
+  <descricao>
+    <p>Custodians of groves and gardens frequent tended greenery and farmlands cared for by loving stewards, and other places of reflection and restoration where green things grow. Some of these apparitions linger in the mortal realms not because they have lost their way, but because they believe they have already found Elysium. Others are the cultivated spiritual essence of the location itself. Custodians of groves and gardens are peaceful, quiet, and averse to conflict.
+Apparition Skills Farming Lore, Herbalism Lore</p>
+    <p>Apparition SpellsCantrip 1st 2nd 3rd 4th 5th 6th 7th 8th 9th 
+Vessel Spell</p>
+    <p>Avatar Peaceful Reaches Speed 60 feet, ignore difficult terrain and greater difficult terrain</p>
+    <p>Melee 1 garden's cradle (agile, nonlethal, reach 10 feet, trip), Damage ] plus Grab</p>
+    <p>Ranged 1 impose peace (nonlethal, range 120 feet), Damage ]</p>
+  </descricao>
+  <traits>
+    <trait>animist</trait>
+  </traits>
+</item>

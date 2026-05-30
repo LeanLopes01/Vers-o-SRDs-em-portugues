@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="figurine-of-wondrous-power-golden-lions" source="Livro do Jogador">
+  <name>Estatueta de Leões Dourados de Poder Maravilhoso</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Uma estatueta de poder maravilhoso é a estatueta de uma fera pequena o suficiente para caber no bolso. Se você usar uma ação para falar a palavra de comando e jogar a estatueta em um ponto no chão a até 18 metros de você, a estatueta se tornará uma criatura viva. Se o espaço onde a criatura apareceria estiver ocupado por outras criaturas ou objetos, ou se não houver espaço suficiente para a criatura, a estatueta não se torna uma criatura.
+A criatura é amigável com você e seus companheiros. Ele entende seus idiomas e obedece aos seus comandos falados. Se você não emitir nenhum comando, a criatura se defenderá, mas não realizará outras ações.
+A criatura existe por um período específico para cada estatueta. Ao final da duração, a criatura volta à sua forma de estatueta. Ele reverte para uma estatueta mais cedo se cair para 0 pontos de vida ou se você usar uma ação para falar a palavra de comando novamente enquanto toca nele. Quando a criatura se torna uma estatueta novamente, sua propriedade não pode ser usada novamente até que um certo tempo tenha passado, conforme especificado na descrição da estatueta.
+***Leões Dourados.*** Estas estatuetas douradas de leões são sempre criadas em pares. Você pode usar uma estatueta ou ambas simultaneamente. Cada um pode se tornar um leão por até 1 hora. Depois que um leão for usado, ele não poderá ser usado novamente até que 7 dias tenham se passado.</description>
+</item>

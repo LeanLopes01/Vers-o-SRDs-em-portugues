@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="engulf" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Achatar</name>
+  <name-en>Engulf</name-en>
+  <descricao>
+    <p>Danos de Engolfamento, , Evitar a ação com DC 0, Romper [0]</p>
+  </descricao>
+</item>

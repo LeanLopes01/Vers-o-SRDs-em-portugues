@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="pegasus">
+  <name>Pégaso</name>
+  <meta>Celestial Grande, Caótico e Bom</meta>
+  <categories>
+    <category>Celestial</category>
+    <category>Grande</category>
+    <category>Caótico e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>59 (7d10 + 21)</hit-points>
+    <speed>18 m, voo 27 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">15 (+2)</attribute>
+    <attribute name="CHA">13 (+1)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +4, Sab +4, Car +3</saving-throws>
+    <skills>Percepção +6</skills>
+    <senses>Percepção Passiva 16</senses>
+    <languages>understands Celestial, Comum, Élfico, and Silvestre but can’t speak</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <actions>
+    <action id="hooves">
+      <name>Cascos</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 11 (2d6 + 4) de dano de concussão. </description>
+    </action>
+  </actions>
+</monster>

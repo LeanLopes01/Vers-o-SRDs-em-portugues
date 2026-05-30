@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="iroran-mummy" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Múmia de Iror</name>
+  <name-en>Iroran Mummy</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>lawful</trait>
+    <trait>mummy</trait>
+    <trait>undead</trait>
+  </traits>
+</item>

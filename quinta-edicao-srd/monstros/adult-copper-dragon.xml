@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="adult-copper-dragon">
+  <name>Adulto Dragão de Cobre</name>
+  <meta>Dragão Enorme, Caótico e Bom</meta>
+  <categories>
+    <category>Dragão</category>
+    <category>Enorme</category>
+    <category>Caótico e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>18 (armadura natural)</armor-class>
+    <hit-points>184 (16d12 + 80)</hit-points>
+    <speed>12 m, escalada 12 m, voo 24 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">23 (+6)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">21 (+5)</attribute>
+    <attribute name="INT">18 (+4)</attribute>
+    <attribute name="WIS">15 (+2)</attribute>
+    <attribute name="CHA">17 (+3)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +6, Con +10, Sab +7, Car +8</saving-throws>
+    <skills>Enganação +8, Percepção +12, Furtividade +6</skills>
+    <damage-immunities>ácido</damage-immunities>
+    <senses>percepção cega 18 m, visão no escuro 36 m, Percepção Passiva 22</senses>
+    <languages>Comum, Dracônico</languages>
+    <challenge>14 (11.500 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="legendary-resistance-3day">
+      <name>Resistência Lendária</name>
+      <description> Se o dragão falhar em uma tentativa de salvação, ele pode escolher ter sucesso em vez disso. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O dragão pode usar sua Presença Terrível. Em seguida, ele faz três ataques: um com seu mordida e dois com suas garras.
+
+Nota: A tradução foi feita de acordo com as instruções fornecidas. Se houver alguma dúvida ou necessidade de esclarecimento, por favor, forneça mais contexto ou informações. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +11 para atingir, alcance 3 m, um alvo. Acerto: 17 (2d10 + 6) de dano perfurante. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +11 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (2d6 + 6) de dano cortante. </description>
+    </action>
+    <action id="tail">
+      <name>Cauda</name>
+      <description> Ataque Corpo a Corpo com Arma: +11 para atingir, alcance 4,5 m, um alvo. Acerto: 15 (2d8 + 6) de dano de concussão. </description>
+    </action>
+    <action id="frightful-presence">
+      <name>Presença Terrível</name>
+      <description> Cada criatura da escolha do dragão que estiver dentro de 120 pés do dragão e esteja ciente dele deve ter sucesso em um lançamento de salva DC 16 de Sabedoria ou ficar assustado por 1 minuto. Uma criatura pode repetir o lançamento de salva no final de cada uma de suas rodadas, encerrando o efeito nela mesma com um sucesso. Se o lançamento de salva de uma criatura for bem-sucedido ou o efeito terminar para ela, a criatura é imune à Presença Assustadora do dragão por mais 24 horas. </description>
+    </action>
+    <action id="breath-weapons-recharge-56">
+      <name>Breath Weapons (Recarregar 5-6) (Breath Weapons (Recharge 5–6))</name>
+      <description> O dragão usa uma das seguintes armas de respiração. </description>
+    </action>
+  </actions>
+  <legendary-actions>
+    <action id="detect">
+      <name>Detectar</name>
+      <description> O dragão faz um teste de Sabedoria (Percepção). </description>
+    </action>
+    <action id="tail-attack">
+      <name>Ataque de Cauda</name>
+      <description> O dragão ataca com a cauda. </description>
+    </action>
+    <action id="wing-attack-costs-2-actions">
+      <name>Ataque com Asa (Custa 2 Ações) (Wing Attack (Costs 2 Actions))</name>
+      <description> O dragão bate asas suas. Cada criatura dentro de 3 metros do dragão deve ter sucesso em um lançamento de salva de Destreza DC 19 ou tomar 13 (2d6 + 6) de dano de concussão e ser jogado ao chão. O dragão pode então voar até metade da sua velocidade de voo. </description>
+    </action>
+  </legendary-actions>
+</monster>

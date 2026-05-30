@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-noxious-exhalation" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Exalacao Toxica</name>
+  <name-en>Effect: Noxious Exhalation</name-en>
+  <descricao>
+    <p>A criatura ganha fraqueza mental de 10 e uma penalidade de status -1 em salvamentos de Vontade.</p>
+  </descricao>
+</item>

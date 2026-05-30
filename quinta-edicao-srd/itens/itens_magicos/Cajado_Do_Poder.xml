@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="staff-of-power" source="Livro do Jogador">
+  <name>Cajado do Poder</name>
+  <summary>Cajado, muito raro (requer iniciação de um feiticeiro, feiticeiro ou mago)</summary>
+  <metadata>
+    <category>Staff (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Cajado, muito raro (requer iniciação de um feiticeiro, feiticeiro ou mago)
+Este cajado pode ser empunhado como um cajado mágico que concede um bônus de +2 nas jogadas de ataque e dano feitas com ele. Enquanto segura-o, você ganha um bônus de +2 na Classe de Armadura, testes de resistência e jogadas de ataque mágico.
+A equipe tem 20 cobranças para as seguintes propriedades. O cajado recupera 2d8 + 4 cargas gastas diariamente ao amanhecer. Se você gastar a última carga, jogue um d20. Com 1, o cajado retém seu bônus de +2 nas jogadas de ataque e dano, mas perde todas as outras propriedades. Com 20, o cajado recupera 1d8 + 2 cargas.
+***Power Strike.*** Quando você acerta um ataque corpo a corpo usando o cajado, você pode gastar 1 carga para causar 1d6 de dano de força extra ao alvo.
+***Feitiços.*** Enquanto segura este cajado, você pode usar uma ação para gastar 1 ou mais de suas cargas para lançar um dos seguintes feitiços dele, usando sua CD de salvamento de feitiço e bônus de ataque de feitiço: cone de frio (5 cargas), bola de fogo (versão de 5º nível, 5 cargas), globo de invulnerabilidade (6 cargas), segurar monstro (5 cargas), levitar (2 cargas), relâmpago (versão de 5º nível, 5 cargas), míssil mágico (1 carga), raio de enfraquecimento (1 carga) ou parede de força (5 cargas).
+***Golpe Retributivo.*** Você pode usar uma ação para quebrar o bastão sobre o joelho ou contra uma superfície sólida, realizando um golpe retributivo. O cajado é destruído e libera sua magia restante em uma explosão que se expande para preencher uma esfera de 9 metros de raio centrada nele.
+Você tem 50% de chance de viajar instantaneamente para um plano de existência aleatório, evitando a explosão. Se você não conseguir evitar o efeito, você sofrerá dano de força igual a 16 × o número de cargas no cajado. Todas as outras criaturas na área devem realizar um teste de resistência de Destreza CD 17. Se falhar na resistência, uma criatura sofre uma quantidade de dano baseada na distância que ela está do ponto de origem, conforme mostrado na tabela a seguir. Em um teste bem-sucedido, a criatura sofre metade do dano.
+| Distância da Origem | Danos |
+|---|---|
+| 10 pés de distância ou mais perto | 8 × o número de encargos no pessoal |
+| 11 a 20 pés de distância | 6 × o número de encargos no pessoal |
+| 21 a 30 pés de distância | 4 × o número de encargos no pessoal |</description>
+</item>

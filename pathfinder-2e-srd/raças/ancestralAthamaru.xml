@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="athamaru" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Athamaru</name>
+  <name-en>Athamaru</name-en>
+  <summary>Os athamarus são humanóides semelhantes a peixes que formam comunidades estreitamente unidas em ambientes subaquáticos. Em pequenas aldeias, eles se dedicam à agricultura de algas para subsistência, treinam enguias para servirem como montarias e criam obras elaboradas de arte de coral. Suas interações com outras ancestrias aquáticas são tensas, pois os athamarus sofreram tratamento cruel por suas </summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pés">20</speed>
+    <size>Médio</size>
+    <reach unit="pés">5</reach>
+    <vision>Visão com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>FOR</boost>
+      <boost>SAB</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>INT</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>thalassic</language>
+    </languages>
+    <additional-languages count="0">
+      <language>alghollthu</language>
+      <language>azlanti</language>
+      <language>fey</language>
+      <language>tien</language>
+    </additional-languages>
+    <traits>
+      <trait>amphibious</trait>
+      <trait>athamaru</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os athamarus são humanóides semelhantes a peixes que formam comunidades estreitamente unidas em ambientes subaquáticos. Em pequenas aldeias, eles se dedicam à agricultura de algas para subsistência, treinam enguias para servirem como montarias e criam obras elaboradas de arte de coral. Suas interações com outras ancestrias aquáticas são tensas, pois os athamarus sofreram tratamento cruel por suas mãos. No entanto, eles permanecem curiosos sobre potenciais conexões e quais novas oportunidades possam oferecer.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Howl of the Wild</publication>
+</ancestry>

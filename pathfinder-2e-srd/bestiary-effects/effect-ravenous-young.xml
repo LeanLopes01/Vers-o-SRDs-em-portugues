@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-ravenous-young" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fome Juvenil</name>
+  <name-en>Effect: Ravenous Young</name-en>
+  <descricao>
+    <p>Uma vez que uma larva esteja presa ao alvo, o mesmo fica Exaurido (Drained) de nível 1. Enquanto a larva permanecer presa, o alvo não pode se recuperar de Hemorragia Permanente (persistent bleed).</p>
+  </descricao>
+</item>

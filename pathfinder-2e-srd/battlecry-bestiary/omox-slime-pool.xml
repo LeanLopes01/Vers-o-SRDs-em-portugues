@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="omox-slime-pool" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Pôlo de Lodo de Omox</name>
+  <name-en>Omox Slime Pool</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>demon</trait>
+    <trait>fiend</trait>
+    <trait>ooze</trait>
+    <trait>troop</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

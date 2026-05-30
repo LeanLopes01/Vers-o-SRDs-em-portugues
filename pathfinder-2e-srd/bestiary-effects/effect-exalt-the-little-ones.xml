@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-exalt-the-little-ones" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Exalte os Pequeninos</name>
+  <name-en>Effect: Exalt the Little Ones</name-en>
+  <descricao>
+    <p>Criaturas com a traço animal ganham um bônus de estatuto de +1 em lançamentos de ataque, rolagens de dano e jogos de resistência. Se os animais tiverem o traço enxame, o DC para resistir às ações danosas desses criaturas ganha um bônus de estatuto de +1. Esse bônus aumenta a +2 para aliados cujo nível é 2 ou menor.</p>
+  </descricao>
+</item>

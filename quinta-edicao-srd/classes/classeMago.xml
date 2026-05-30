@@ -1,0 +1,4119 @@
+<?xml version='1.0' encoding='utf-8'?>
+<class id="wizard" source="Player's Handbook">
+  <name>Mago</name>
+  <summary>Um estudioso da magia que manipula as forças arcanas através de estudo e prática rigorosa.</summary>
+  <metadata>
+    <hit-die>d6</hit-die>
+    <hp>
+      <description>Cálculo de PV da classe: no 1º nível use o valor máximo do dado de vida + modificador de Constituição; do 2º nível em diante use 1 dado de vida da classe (ou valor médio da mesa) + modificador de Constituição por nível.</description>
+      <formula id="1" when="level==1">hitDieMax+CON</formula>
+      <formula id="2" when="level!=1">hitDieRollOrAverage+CON</formula>
+    </hp>
+    <primary-abilities>
+      <ability>INT</ability>
+    </primary-abilities>
+    <saving-throws>
+      <save>INT</save>
+      <save>WIS</save>
+    </saving-throws>
+    <armor-proficiencies>
+      <armor>None</armor>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon>Daggers</weapon>
+      <weapon>Darts</weapon>
+      <weapon>Slings</weapon>
+      <weapon>Quarterstaffs</weapon>
+      <weapon>Light crossbows</weapon>
+    </weapon-proficiencies>
+    <tool-proficiencies>
+      <tool>None</tool>
+    </tool-proficiencies>
+    <skill-choices count="2">
+      <option>Arcana</option>
+      <option>History</option>
+      <option>Insight</option>
+      <option>Investigation</option>
+      <option>Medicine</option>
+      <option>Religion</option>
+    </skill-choices>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+  <equipment>
+    <choice text="(a) Um bordão ou (b) uma adaga">
+      <option id="quarterstaff">Um bordão</option>
+      <option id="dagger">Uma adaga</option>
+    </choice>
+    <choice text="(a) Um componente arcano ou (b) uma bolsa de componentes">
+      <option id="arcane-focus">Um componente arcano</option>
+      <option id="component-pouch">Uma bolsa de componentes</option>
+    </choice>
+    <choice text="(a) Um pacote de estudioso ou (b) um pacote de explorador">
+      <option id="scholar-pack">Um pacote de estudioso</option>
+      <option id="explorer-pack">Um pacote de explorador</option>
+    </choice>
+    <fixed>
+      <item>Um grimório</item>
+    </fixed>
+  </equipment>
+  <features>
+    <feature id="spellcasting" level="1">
+      <name>Conjuração</name>
+      <description>Você é capaz de conjurar magias arcanas a partir do seu grimório, que contém as magias que você estudou e memorizou.</description>
+    </feature>
+    <feature id="arcane-recovery" level="1">
+      <name>Recuperação Arcana</name>
+      <description>Uma vez por dia, após um descanso curto, você pode recuperar espaços de magia gastos. O nível total recuperado é igual à metade do seu nível de mago (arredondado para cima).</description>
+      <usage>
+        <type>ShortRest</type>
+        <limit>1</limit>
+      </usage>
+    </feature>
+    <feature id="arcane-tradition" level="2">
+      <name>Tradição Arcana</name>
+      <description>Escolha uma escola de magia que representa sua área de estudo especializada, como Evocação, Ilusão ou Necromancia.</description>
+    </feature>
+    <feature id="ability-improvement" level="4">
+      <name>Melhoria de Atributo</name>
+      <description>Aumente um atributo em 2 pontos ou dois atributos em 1 ponto cada, ou escolha um talento. Não pode exceder 20 em nenhum atributo.</description>
+    </feature>
+    <feature id="spell-mastery" level="18">
+      <name>Maestria em Magia</name>
+      <description>Escolha uma magia de 1º nível e uma de 2º nível do seu grimório. Você pode conjurá-las sem gastar espaços de magia.</description>
+    </feature>
+    <feature id="signature-spells" level="20">
+      <name>Magias Assinatura</name>
+      <description>Escolha duas magias de 3º nível em seu grimório. Você as tem sempre preparadas e pode conjurá-las uma vez por descanso curto sem gastar espaço de magia.</description>
+    </feature>
+  </features>
+  <spellcasting>
+    <spell-slots>
+      <level-1>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>2</spell-level-1>
+      </level-1>
+      <level-2>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>3</spell-level-1>
+      </level-2>
+      <level-3>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>3</spell-level-1>
+        <spell-level-2>2</spell-level-2>
+      </level-3>
+      <level-4>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+      </level-4>
+      <level-5>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>2</spell-level-3>
+      </level-5>
+      <level-6>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+      </level-6>
+      <level-7>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>1</spell-level-4>
+      </level-7>
+      <level-8>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>2</spell-level-4>
+      </level-8>
+      <level-9>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>1</spell-level-5>
+      </level-9>
+      <level-10>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+      </level-10>
+      <level-11>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+      </level-11>
+      <level-12>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+      </level-12>
+      <level-13>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+      </level-13>
+      <level-14>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+      </level-14>
+      <level-15>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+      </level-15>
+      <level-16>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+      </level-16>
+      <level-17>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+        <spell-level-9>1</spell-level-9>
+      </level-17>
+      <level-18>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>3</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+        <spell-level-9>1</spell-level-9>
+      </level-18>
+      <level-19>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>3</spell-level-5>
+        <spell-level-6>2</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+        <spell-level-9>1</spell-level-9>
+      </level-19>
+      <level-20>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>3</spell-level-5>
+        <spell-level-6>2</spell-level-6>
+        <spell-level-7>2</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+        <spell-level-9>1</spell-level-9>
+      </level-20>
+    </spell-slots>
+    <spells-per-level>
+      <class-level-1>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-1>
+      <class-level-2>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-2>
+      <class-level-3>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-3>
+      <class-level-4>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-4>
+      <class-level-5>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-5>
+      <class-level-6>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-6>
+      <class-level-7>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-7>
+      <class-level-8>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-8>
+      <class-level-9>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-9>
+      <class-level-10>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-10>
+      <class-level-11>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-11>
+      <class-level-12>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-12>
+      <class-level-13>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-13>
+      <class-level-14>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-14>
+      <class-level-15>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-15>
+      <class-level-16>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-16>
+      <class-level-17>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-17>
+      <class-level-18>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-18>
+      <class-level-19>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-19>
+      <class-level-20>
+        <spell-level-1>
+          <spell name="Buscar Familiar" />
+          <spell name="Escudo Arcano" />
+          <spell name="Falsa Vida" />
+          <spell name="Retira Acelerada" />
+          <spell name="Queda Leve" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Encantamento de Pessoa" />
+          <spell name="Mãos em Chamas" />
+          <spell name="Gordura Escorregadia" />
+          <spell name="Escrita Ilusória" />
+          <spell name="Compreender Línguas" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Salto Ampliado" />
+          <spell name="Gargalhada Hedionda" />
+          <spell name="Passos Longos" />
+          <spell name="Riso Histérico de Tasha" />
+          <spell name="Raio Adoecente" />
+          <spell name="Identificar" />
+          <spell name="Projétil Mágico" />
+          <spell name="Armadura Mágica" />
+          <spell name="Sono" />
+          <spell name="Maços Queimantes" />
+          <spell name="Disco Instável" />
+          <spell name="Nuvem de Névoa" />
+          <spell name="Magia de Detecção" />
+          <spell name="Sono Profundo" />
+          <spell name="Leque Cromático" />
+          <spell name="Imagem Silenciosa" />
+          <spell name="Orbe Cromático" />
+          <spell name="Área Escorregadia" />
+          <spell name="Retirada Expedita" />
+          <spell name="Adormecer" />
+          <spell name="Disfarçar-se" />
+          <spell name="Alarme" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Escuridão" />
+          <spell name="Arma Mágica" />
+          <spell name="Aura Mágica de Nystul" />
+          <spell name="Respiração Aquática" />
+          <spell name="Nuvem Pegajosa" />
+          <spell name="Servo Invisível" />
+          <spell name="Imagem Espelho" />
+          <spell name="Arrombar" />
+          <spell name="Invisibilidade" />
+          <spell name="Alterar-se" />
+          <spell name="Detectar Pensamentos" />
+          <spell name="Roubar Pensamento" />
+          <spell name="Travar Pessoa" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Resistir Elemento" />
+          <spell name="Silêncio" />
+          <spell name="Localizar Objeto" />
+          <spell name="Levitar" />
+          <spell name="Borboletas Iridescentes" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Chama Contínua" />
+          <spell name="Aumentar/Reduzir" />
+          <spell name="Ver o Invisível" />
+          <spell name="Raio Escaldante" />
+          <spell name="Visão no Escuro" />
+          <spell name="Cativar" />
+          <spell name="Boca Mágica" />
+          <spell name="Aprimoramento de Habilidade" />
+          <spell name="Manter Humanóide" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Bola Fundida" />
+          <spell name="Imagem Maior" />
+          <spell name="Bola de Fogo" />
+          <spell name="Chuva Meteoros" />
+          <spell name="Nuvem Branca" />
+          <spell name="Anzol Invisível" />
+          <spell name="Relâmpago" />
+          <spell name="Nuvem Mortal" />
+          <spell name="Porta Privada" />
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Restauração Menor" />
+          <spell name="Replicação Mágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Piscina de Escuridão" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Lentidão" />
+          <spell name="Raio" />
+          <spell name="Invocar Criatura" />
+          <spell name="Rapidez" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Confusão" />
+          <spell name="Congelamento Total" />
+          <spell name="Muralha de Fogo" />
+          <spell name="Porta Dimensional" />
+          <spell name="Dimensão Extra" />
+          <spell name="Polimorfismo" />
+          <spell name="Invisibilidade Maior" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Contato com Plano" />
+          <spell name="Cone de Frio" />
+          <spell name="Telecinesia" />
+          <spell name="Sonho" />
+          <spell name="Telecinese" />
+          <spell name="Bola Fogo Maior" />
+          <spell name="Muro de Foice" />
+          <spell name="Conjurar Elemental" />
+          <spell name="Muralha de Pedra" />
+          <spell name="Contato com Plano" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+          <spell name="Corrente de Relâmpagos" />
+          <spell name="Desintegração" />
+          <spell name="Prisão Dimension" />
+          <spell name="Relâmpago em Cadeia" />
+          <spell name="Sugestão em Massa" />
+          <spell name="Relâmpago" />
+          <spell name="Desintegração" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teletransporte" />
+          <spell name="Teleportação" />
+          <spell name="Inferno Planar" />
+          <spell name="Rajada Prismática" />
+          <spell name="Prisão Etérea" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Colapso Realidade" />
+          <spell name="Palavra de Poder Atordoar" />
+          <spell name="Mente em Branco" />
+          <spell name="Clone" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Desejo" />
+          <spell name="Polimorfismo Verdadeiro" />
+          <spell name="Palavra de Poder Matar" />
+          <spell name="Parar o Tempo" />
+          <spell name="Desejo" />
+          <spell name="Apocalipse Arcano" />
+          <spell name="Parar o Tempo" />
+          <spell name="Palavra de Poder: Morte" />
+          <spell name="Previsão" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Enxame de Meteoros" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-20>
+    </spells-per-level>
+    <all-available-spells>
+      <level-0>
+        <spell name="Amizade" />
+        <spell name="Ataque Certeiro" />
+        <spell name="Barreira Cortante" />
+        <spell name="Bordão Mágico" />
+        <spell name="Conserto" />
+        <spell name="Globos de Luz" />
+        <spell name="Ilusão Menor" />
+        <spell name="Luz" />
+        <spell name="Luzes Dança Excecantes" />
+        <spell name="Manipulação Menor" />
+        <spell name="Mensagem" />
+        <spell name="Mão do Mago" />
+        <spell name="Perdido - Spray de Fogo" />
+        <spell name="Prestidigitação" />
+        <spell name="Proteção contra Lâminas" />
+        <spell name="Raio Frio" />
+        <spell name="Raio de Fogo" />
+        <spell name="Rajada de Veneno" />
+        <spell name="Seta Arcana" />
+        <spell name="Toque Arrepiante" />
+        <spell name="Toque Eletrizante" />
+        <spell name="Toque Frio" />
+        <spell name="Ácido Salpicado" />
+      </level-0>
+      <level-1>
+        <spell name="Adormecer" />
+        <spell name="Alarme" />
+        <spell name="Armadura Mágica" />
+        <spell name="Buscar Familiar" />
+        <spell name="Compreender Línguas" />
+        <spell name="Disco Instável" />
+        <spell name="Disfarçar-se" />
+        <spell name="Encantamento de Pessoa" />
+        <spell name="Escrita Ilusória" />
+        <spell name="Escudo Arcano" />
+        <spell name="Falsa Vida" />
+        <spell name="Gargalhada Hedionda" />
+        <spell name="Gordura Escorregadia" />
+        <spell name="Identificar" />
+        <spell name="Imagem Silenciosa" />
+        <spell name="Leque Cromático" />
+        <spell name="Magia de Detecção" />
+        <spell name="Maços Queimantes" />
+        <spell name="Mãos em Chamas" />
+        <spell name="Nuvem de Névoa" />
+        <spell name="Orbe Cromático" />
+        <spell name="Passos Longos" />
+        <spell name="Projétil Mágico" />
+        <spell name="Proteção contra o Bem e Mal" />
+        <spell name="Queda Leve" />
+        <spell name="Raio Adoecente" />
+        <spell name="Raio de Bruxa" />
+        <spell name="Retira Acelerada" />
+        <spell name="Retirada Expedita" />
+        <spell name="Riso Histérico de Tasha" />
+        <spell name="Salto Ampliado" />
+        <spell name="Sono" />
+        <spell name="Sono Profundo" />
+        <spell name="Área Escorregadia" />
+      </level-1>
+      <level-2>
+        <spell name="Alterar-se" />
+        <spell name="Aprimoramento de Habilidade" />
+        <spell name="Arma Mágica" />
+        <spell name="Arrombar" />
+        <spell name="Aumentar/Reduzir" />
+        <spell name="Aura Mágica de Nystul" />
+        <spell name="Boca Mágica" />
+        <spell name="Borboletas Iridescentes" />
+        <spell name="Cativar" />
+        <spell name="Cegueira/Surdez" />
+        <spell name="Chama Contínua" />
+        <spell name="Coroa da Loucura" />
+        <spell name="Detectar Armadilhas" />
+        <spell name="Detectar Pensamentos" />
+        <spell name="Escuridão" />
+        <spell name="Imagem Espelho" />
+        <spell name="Invisibilidade" />
+        <spell name="Levitar" />
+        <spell name="Localizar Objeto" />
+        <spell name="Manter Humanóide" />
+        <spell name="Nuvem Pegajosa" />
+        <spell name="Prender Pessoa" />
+        <spell name="Raio Escaldante" />
+        <spell name="Resistir Elemento" />
+        <spell name="Respiração Aquática" />
+        <spell name="Roubar Pensamento" />
+        <spell name="Servo Invisível" />
+        <spell name="Silêncio" />
+        <spell name="Travar Pessoa" />
+        <spell name="Ver o Invisível" />
+        <spell name="Visão no Escuro" />
+      </level-2>
+      <level-3>
+        <spell name="Amaldiçoar" />
+        <spell name="Andar na Água" />
+        <spell name="Animar Mortos" />
+        <spell name="Anzol Invisível" />
+        <spell name="Bola Fundida" />
+        <spell name="Bola de Fogo" />
+        <spell name="Chuva Meteoros" />
+        <spell name="Contramágica" />
+        <spell name="Círculo Mágico" />
+        <spell name="Dissipar Magia" />
+        <spell name="Falar com Mortos" />
+        <spell name="Imagem Maior" />
+        <spell name="Invocar Criatura" />
+        <spell name="Lentidão" />
+        <spell name="Nuvem Branca" />
+        <spell name="Nuvem Mortal" />
+        <spell name="Piscina de Escuridão" />
+        <spell name="Porta Privada" />
+        <spell name="Raio" />
+        <spell name="Rapidez" />
+        <spell name="Relâmpago" />
+        <spell name="Replicação Mágica" />
+        <spell name="Restauração Menor" />
+      </level-3>
+      <level-4>
+        <spell name="Banimento" />
+        <spell name="Confusão" />
+        <spell name="Congelamento Total" />
+        <spell name="Dimensão Extra" />
+        <spell name="Invisibilidade Maior" />
+        <spell name="Muralha de Fogo" />
+        <spell name="Polimorfismo" />
+        <spell name="Porta Dimensional" />
+        <spell name="Porta Dimensional" />
+      </level-4>
+      <level-5>
+        <spell name="Bola Fogo Maior" />
+        <spell name="Cone de Frio" />
+        <spell name="Conhecimento Lendário" />
+        <spell name="Conjurar Elemental" />
+        <spell name="Contato com Plano" />
+        <spell name="Contato com Plano" />
+        <spell name="Muralha de Pedra" />
+        <spell name="Muro de Foice" />
+        <spell name="Sonho" />
+        <spell name="Telecinese" />
+        <spell name="Telecinesia" />
+      </level-5>
+      <level-6>
+        <spell name="Corrente de Relâmpagos" />
+        <spell name="Desintegração" />
+        <spell name="Desintegração" />
+        <spell name="Prisão Dimension" />
+        <spell name="Relâmpago" />
+        <spell name="Relâmpago em Cadeia" />
+        <spell name="Sugestão em Massa" />
+        <spell name="Visão da Verdade" />
+      </level-6>
+      <level-7>
+        <spell name="Inferno Planar" />
+        <spell name="Prisão Etérea" />
+        <spell name="Rajada Prismática" />
+        <spell name="Teleportação" />
+        <spell name="Teletransporte" />
+      </level-7>
+      <level-8>
+        <spell name="Clone" />
+        <spell name="Colapso Realidade" />
+        <spell name="Controlar o Clima" />
+        <spell name="Mente em Branco" />
+        <spell name="Palavra de Poder Atordoar" />
+        <spell name="Raio Solar" />
+        <spell name="Terremoto" />
+      </level-8>
+      <level-9>
+        <spell name="Apocalipse Arcano" />
+        <spell name="Desejo" />
+        <spell name="Desejo" />
+        <spell name="Enxame de Meteoros" />
+        <spell name="Enxame de Meteoros" />
+        <spell name="Palavra de Poder Matar" />
+        <spell name="Palavra de Poder: Morte" />
+        <spell name="Parar o Tempo" />
+        <spell name="Parar o Tempo" />
+        <spell name="Polimorfismo Verdadeiro" />
+        <spell name="Polimorfismo Verdadeiro" />
+        <spell name="Previsão" />
+      </level-9>
+    </all-available-spells>
+  </spellcasting>
+  <level-progression>
+    <level number="1">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="spellcasting" />
+        <feature-ref id="arcane-recovery" />
+      </features>
+      <spell-slots>
+        <slot level="1">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <spells-known>6</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="2">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="arcane-tradition" />
+      </features>
+      <spell-slots>
+        <slot level="1">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <spells-known>8</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="3">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <spells-known>10</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="4">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>12</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="5">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>14</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="6">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>16</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="7">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>18</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="8">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>20</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="9">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>22</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="10">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="arcane-tradition" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <spells-known>24</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="11">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <spells-known>26</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="12">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <spells-known>28</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="13">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <spells-known>30</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="14">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="arcane-tradition" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <spells-known>32</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="15">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <spells-known>34</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="16">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <spells-known>36</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="17">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+        <slot level="9">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <spells-known>38</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="18">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="spell-mastery" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">3</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+        <slot level="9">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <spells-known>40</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="19">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">3</slot>
+        <slot level="6">2</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+        <slot level="9">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <spells-known>42</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+    <level number="20">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="signature-spells" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">3</slot>
+        <slot level="6">2</slot>
+        <slot level="7">2</slot>
+        <slot level="8">1</slot>
+        <slot level="9">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <spells-known>44</spells-known>
+        <prepared>INT + Nível de Mago</prepared>
+      </known-spells>
+    </level>
+  </level-progression>
+  
+  <subclasses>
+    <subclass id="abjuration">
+      <name>Escola de Abjuração</name>
+      <summary>Foco em magias que bloqueiam, banem ou protegem.</summary>
+      <level-gain>2</level-gain>
+      <features>
+        <feature id="abjuration-savant" level="2">
+          <name>Prodígio da Abjuração</name>
+          <description>O tempo e o ouro para copiar magias de abjuração no grimório são reduzidos à metade.</description>
+        </feature>
+        <feature id="arcane-ward" level="2">
+          <name>Proteção Arcana</name>
+          <description>Ao conjurar uma magia de abjuração de 1º nível ou superior, você cria uma proteção mágica que absorve dano igual a duas vezes seu nível de mago + seu mod de INT.</description>
+        </feature>
+      </features>
+    </subclass>
+    <subclass id="conjuration">
+      <name>Escola de Conjuração</name>
+      <summary>Especialistas em produzir objetos e criaturas do nada.</summary>
+      <level-gain>2</level-gain>
+      <features>
+        <feature id="conjuration-savant" level="2">
+          <name>Prodígio da Conjuração</name>
+          <description>O tempo e o ouro para copiar magias de conjuração no grimório são reduzidos à metade.</description>
+        </feature>
+        <feature id="minor-conjuration" level="2">
+          <name>Conjuração Menor</name>
+          <description>Pode usar sua ação para conjurar um objeto inanimado em sua mão ou no chão (até 1m em qualquer dimensão e até 5kg).</description>
+        </feature>
+      </features>
+    </subclass>
+    <subclass id="divination">
+      <name>Escola de Adivinhação</name>
+      <summary>Mestres em discernir a verdade, o passado, o presente e o futuro.</summary>
+      <level-gain>2</level-gain>
+      <features>
+        <feature id="divination-savant" level="2">
+          <name>Prodígio da Adivinhação</name>
+          <description>O tempo e o ouro para copiar magias de adivinhação no grimório são reduzidos à metade.</description>
+        </feature>
+        <feature id="portent" level="2">
+          <name>Presságio</name>
+          <description>Role dois d20s após um descanso longo e anote-os. Você pode substituir qualquer jogada de ataque, teste de resistência ou habilidade feita por você ou uma criatura que possa ver por um desses resultados predeterminados.</description>
+        </feature>
+      </features>
+    </subclass>
+    <subclass id="enchantment">
+      <name>Escola de Encantamento</name>
+      <summary>Foco em magias que encantam e manipulam a mente alheia.</summary>
+      <level-gain>2</level-gain>
+      <features>
+        <feature id="enchantment-savant" level="2">
+          <name>Prodígio do Encantamento</name>
+          <description>O tempo e o ouro para copiar magias de encantamento no grimório são reduzidos à metade.</description>
+        </feature>
+        <feature id="hypnotic-gaze" level="2">
+          <name>Olhar Hipnótico</name>
+          <description>Use sua ação para encantar uma criatura a até 1,5m de você que possa ver ou ouvi-lo (Teste Sabedoria). Falhando, a criatura fica incapacitada e não pode se mover.</description>
+        </feature>
+      </features>
+    </subclass>
+    <subclass id="evocation">
+      <name>Escola de Evocação</name>
+      <summary>Especialista em magias destrutivas e energia elemental pura.</summary>
+      <level-gain>2</level-gain>
+      <features>
+        <feature id="evocation-savant" level="2">
+          <name>Prodígio da Evocação</name>
+          <description>O tempo e o ouro necessários para copiar magias de evocação em seu grimório são reduzidos à metade.</description>
+        </feature>
+        <feature id="sculpt-spells" level="2">
+          <name>Esculpir Magias</name>
+          <description>Ao conjurar magias de evocação que afetam aliados, você pode proteger um número de criaturas igual a 1 + o nível da magia (elas passam automaticamente no teste e recebem 0 dano).</description>
+        </feature>
+      </features>
+    </subclass>
+    <subclass id="illusion">
+      <name>Escola de Ilusão</name>
+      <summary>Mestres em enganar os sentidos e mentes com magia.</summary>
+      <level-gain>2</level-gain>
+      <features>
+        <feature id="illusion-savant" level="2">
+          <name>Prodígio da Ilusão</name>
+          <description>O tempo e o ouro para copiar magias de ilusão no grimório são reduzidos à metade.</description>
+        </feature>
+        <feature id="improved-minor-illusion" level="2">
+          <name>Ilusão Menor Aprimorada</name>
+          <description>Você aprende o truque Ilusão Menor. Se já o conhece, aprende outro truque de mago. Ao conjurá-lo, você pode criar o som e a imagem de forma simultânea.</description>
+        </feature>
+      </features>
+    </subclass>
+    <subclass id="necromancy">
+      <name>Escola de Necromancia</name>
+      <summary>Explorações da força vital, morte e mortos-vivos.</summary>
+      <level-gain>2</level-gain>
+      <features>
+        <feature id="necromancy-savant" level="2">
+          <name>Prodígio da Necromancia</name>
+          <description>O tempo e o ouro para copiar magias de necromancia no grimório são reduzidos à metade.</description>
+        </feature>
+        <feature id="grim-harvest" level="2">
+          <name>Colheita Sombria</name>
+          <description>Uma vez por turno ao matar uma criatura com magia de 1º nível ou maior, você recupera PV igual a 2x o nível da magia (ou 3x se for uma magia de Necromancia).</description>
+        </feature>
+      </features>
+    </subclass>
+    <subclass id="transmutation">
+      <name>Escola de Transmutação</name>
+      <summary>Estudiosos focados em modificar energia e matéria.</summary>
+      <level-gain>2</level-gain>
+      <features>
+        <feature id="transmutation-savant" level="2">
+          <name>Prodígio da Transmutação</name>
+          <description>O tempo e o ouro para copiar magias de transmutação no grimório são reduzidos à metade.</description>
+        </feature>
+        <feature id="minor-alchemy" level="2">
+          <name>Alquimia Menor</name>
+          <description>Você pode alterar temporariamente a propriedade física de um objeto não-mágico (como madeira para prata, ou cobre para ferro) gastando 10 minutos de manipulação mágica.</description>
+        </feature>
+      </features>
+    </subclass>
+  </subclasses>
+  <notes>
+    Magos são estudiosos que registram suas magias em grimórios e aprendem novas conforme progridem.  
+    São a classe mais flexível em termos de magias conhecidas, e dependem de sua inteligência para aumentar a eficácia de suas magias.
+  </notes>
+</class>

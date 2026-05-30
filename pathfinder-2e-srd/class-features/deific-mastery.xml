@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="deific-mastery" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Deific Mastery</name>
+  <name-en>Deific Mastery</name-en>
+  <descricao>
+    <p>You have achieved full mastery over your divine spark as its power flows through your body and ikons. Your proficiency rank for your exemplar class DC increases to master.</p>
+  </descricao>
+  <traits>
+    <trait>exemplar</trait>
+  </traits>
+</item>

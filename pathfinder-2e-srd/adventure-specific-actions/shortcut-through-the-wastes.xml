@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="shortcut-through-the-wastes" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Corte pelo Deserto Vazio</name>
+  <name-en>Shortcut Through the Wastes</name-en>
+  <descricao>
+    <p>Enquanto estiver viajando sobre terreno, usa seu conhecimento da área ou do relevo natural para navegar e encontrar o melhor possível caminho, aproveitando um trilho de game, uma corrente d'água rápida ou outro atalho natural. Faça um verificação DC 20 (DC 22 na Subtira 7-8) em Natureza, Scouting Lore, Lore Relevante ou (como Numeria Lore). Somente um PC pode fazer essa atividade e tentar o verificação; os outros podem tentar ajudar (DC 20).</p>
+    <p>Caso de Sucesso Crítico Você encontra uma rota que economiza enormes quantidades de tempo. Ganhe 2 pontos de Exploração.</p>
+    <p>Sucesso Encontrou um atalho. Ganhe 1 ponto de Exploração.</p>
+    <p>Falha Crítica Acaba entrando em terreno particularmente perigoso. Perca 1 ponto de Exploração.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>exploration</trait>
+    <trait>move</trait>
+  </traits>
+</item>

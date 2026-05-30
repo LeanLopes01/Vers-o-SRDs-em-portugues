@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="archaeologist" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Arqueólogo</name>
+  <name-en>Archaeologist</name-en>
+  <descricao>
+    <p>Você já escavou o suficiente sítios para saber que civilizações antigas não estão perdidas; elas estão simplesmente enterradas e esperando por algum acadêmico capaz de desenterrar os escombros e contar sua história. Você pode ter trabalhado como trabalhador ou guia local antes de aprender técnicas arqueológicas formais. Escolha dois aumentos de atributo. Um deve ser para Constituição ou Inteligência, e o outro é um aumento livre de atributos. Você está treinado nas habilidades Sociedade e Arquitetura (Lore). Você ganha o feito de habilidade relacionado a uma cultura antiga ou à história de uma cultura que estudou (como Azlanti Lore ou Osirian History Lore).</p>
+  </descricao>
+</item>

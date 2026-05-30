@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="wind-fan" source="Livro do Jogador">
+  <name>Ventilador de Vento</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Enquanto segura este leque, você pode usar uma ação para lançar o feitiço rajada de vento (CD de resistência 13) dele. Uma vez utilizado, o ventilador não deverá ser utilizado novamente até a próxima madrugada. Cada vez que for usado novamente antes disso, ele terá uma chance cumulativa de 20% de não funcionar e se rasgar em farrapos inúteis e não-mágicos.</description>
+</item>

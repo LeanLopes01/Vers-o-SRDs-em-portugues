@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-aura-of-the-all-seeing-eye" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura do Olho que Vê Tudo</name>
+  <name-en>Effect: Aura of the All-Seeing Eye</name-en>
+  <descricao>
+    <p>Ganha um bônus de Status +1 para tentativas de resistência contra feitiços.</p>
+  </descricao>
+</item>

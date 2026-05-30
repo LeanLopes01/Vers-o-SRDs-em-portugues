@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="build-infirmary" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Construir Posto de Saúde</name>
+  <name-en>Build Infirmary</name-en>
+  <descricao>
+    <p>Requisitos: Oficina (mestre), Medicina (mestre) ou médico contratado; especialistas organizados Escolha uma única sala no Citadel Altaerein para servir como infirmeiro dedicado. Uma vez concluído, o infirmeiro atende ao requisito de ferramentas do curador para ações de habilidade Medicina e concede um bônus circunstancial +2 às verificacões da habilidade Medicina realizadas no local. Esta melhoria requer 20 dias de trabalho e uma checagem ou .</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

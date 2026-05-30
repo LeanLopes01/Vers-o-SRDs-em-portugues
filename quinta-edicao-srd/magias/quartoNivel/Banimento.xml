@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="banishment" source="Player's Handbook">
+  <name>Banimento</name>
+  <summary>Um feitiço de 4º nível que banicia uma criatura de outro plano.</summary>
+  
+  <metadata>
+    <level>4</level>
+    <school>Abjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (an item distasteful to the target)</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Cleric</class>
+      <class>Paladin</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma criatura que você consegua ver no alcance deve fazer um teste de Carisma. Se falhar, a criatura desaparece e é banida para outro plano.</description>
+
+  <notes>
+    <note>Requer concentração até 1 minuto</note>
+  </notes>
+</spell>

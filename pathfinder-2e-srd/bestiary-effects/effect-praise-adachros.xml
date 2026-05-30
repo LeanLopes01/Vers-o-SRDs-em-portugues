@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-praise-adachros" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Louva Adachros</name>
+  <name-en>Effect: Praise Adachros</name-en>
+  <descricao>
+    <p>A criatura ganha +1 bônus de status em rolos de ataque, verificação de percepção, jogos de salvação e verificação de habilidades.</p>
+  </descricao>
+</item>

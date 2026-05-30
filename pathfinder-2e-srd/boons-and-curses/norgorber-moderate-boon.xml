@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="norgorber-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Moderado de Norgorber</name>
+  <name-en>Norgorber - Moderate Boon</name-en>
+  <descricao>
+    <p>Seus venenos são eternos. Se o golpe com uma arma envenenada falhar criticamente ou for um sucesso, mas não causar danos cortantes ou perfurantes, o veneno não é consumido. O veneno ainda é consumido após ser aplicado a um criatura com sucesso.</p>
+  </descricao>
+</item>

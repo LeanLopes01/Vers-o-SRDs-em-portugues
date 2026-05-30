@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-feather-falling" source="Livro do Jogador">
+  <name>Anel de pena caindo</name>
+  <summary>Anel, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Anel, raro (requer sintonização)
+Quando você cai enquanto usa este anel, você desce 18 metros por rodada e não sofre nenhum dano por queda.</description>
+</item>

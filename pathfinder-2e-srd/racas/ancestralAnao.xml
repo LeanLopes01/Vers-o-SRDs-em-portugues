@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="dwarf" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Anao</name>
+  <name-en>Dwarf</name-en>
+  <summary>Os Dwarves têm uma reputação merecida como um povo severo e sério, enclausurados em cidadelas e cidades esculpidas diretamente na rocha. Enquanto alguns os veem como duros e sem humor, artífices de pedra e metal, os Dwarves e aqueles que passaram tempo entre eles entendem seu entusiasmo desmedido pelo trabalho, se importando muito mais com a qualidade do que com a quantidade. Para um estranho, ele</summary>
+  <metadata>
+    <hp>10</hp>
+    <speed unit="pes">20</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao no Escuro</vision>
+    <attribute-boosts>
+      <boost>CON</boost>
+      <boost>SAB</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CAR</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>dwarven</language>
+    </languages>
+    <additional-languages count="0">
+      <language>gnomish</language>
+      <language>goblin</language>
+      <language>jotun</language>
+      <language>orcish</language>
+      <language>petran</language>
+      <language>sakvroth</language>
+    </additional-languages>
+    <traits>
+      <trait>dwarf</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os Dwarves têm uma reputação merecida como um povo severo e sério, enclausurados em cidadelas e cidades esculpidas diretamente na rocha. Enquanto alguns os veem como duros e sem humor, artífices de pedra e metal, os Dwarves e aqueles que passaram tempo entre eles entendem seu entusiasmo desmedido pelo trabalho, se importando muito mais com a qualidade do que com a quantidade. Para um estranho, eles podem parecer desconfiados e clanhísticos, mas para seus amigos e familiares, são quentes e cuidadores, suas salas lotadas de risos e martelos batendo em anfivas.</p>
+  </descricao>
+  <features>
+    <feature level="0" uuid="Clan Dagger">
+      <name>Culto da Lâmina</name>
+      <name-en>Clan Dagger</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Player Core</publication>
+</ancestry>

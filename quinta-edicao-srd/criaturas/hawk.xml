@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="hawk">
+  <name>Falcão</name>
+  <meta>Fera Miúda, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Miúdo</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>13</armor-class>
+    <hit-points>1 (1d4 − 1)</hit-points>
+    <speed>3 m, voo 18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">5 (-3)</attribute>
+    <attribute name="DEX">16 (+3)</attribute>
+    <attribute name="CON">8 (-1)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">14 (+2)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +4</skills>
+    <senses>Percepção Passiva 14</senses>
+    <languages>—</languages>
+    <challenge>0 (10 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-sight">
+      <name>Visão Aguçada</name>
+      <description> O falcão tem vantagem em verificação de Percepção (Sabedoria) que dependem da visão. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="talons">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 1 de dano cortante. </description>
+    </action>
+  </actions>
+</creature>

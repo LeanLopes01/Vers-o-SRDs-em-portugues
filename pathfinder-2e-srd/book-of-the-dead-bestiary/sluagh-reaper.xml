@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="sluagh-reaper" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Caçador de Sluaigh</name>
+  <name-en>Sluagh Reaper</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>fey</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

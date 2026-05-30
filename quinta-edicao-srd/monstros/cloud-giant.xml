@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="cloud-giant">
+  <name>Gigante das Nuvens</name>
+  <meta>Gigante Enorme, neutral good (50%) or neutral evil (50%)</meta>
+  <categories>
+    <category>Gigante</category>
+    <category>Enorme</category>
+    <category>neutral good (50%) or neutral evil (50%)</category>
+  </categories>
+  <stats>
+    <armor-class>14 (armadura natural)</armor-class>
+    <hit-points>200 (16d12 + 96)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">27 (+8)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">22 (+6)</attribute>
+    <attribute name="INT">12 (+1)</attribute>
+    <attribute name="WIS">16 (+3)</attribute>
+    <attribute name="CHA">16 (+3)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Con +10, Sab +7, Car +7</saving-throws>
+    <skills>Intuição +7, Percepção +7</skills>
+    <senses>Percepção Passiva 17</senses>
+    <languages>Comum, Gigante</languages>
+    <challenge>9 (5.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-smell">
+      <name>Olfato Aguçada</name>
+      <description> O gigante tem vantagem em verificação de Percepção (Sabedoria) que dependem do olfato. </description>
+    </trait>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> A habilidade mágica inata do gigante é Carisma. Ele pode lançar os seguintes feitiços de forma inata, sem necessidade de componentes materiais: </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O gigante faz dois ataques de estrela matutina. </description>
+    </action>
+    <action id="morningstar">
+      <name>Estrela da Manhã</name>
+      <description> Ataque Corpo a Corpo com Arma: +12 para atingir, alcance 3 m, um alvo. Acerto: 21 (3d8 + 8) de dano perfurante. </description>
+    </action>
+    <action id="rock">
+      <name>Pedra</name>
+      <description> Ataque com Arma a Distância: *+12 para atingir, alcance 18 m / 73 m, um alvo.* Acerto: *30 (4d10 + 8) de dano de concussão.* </description>
+    </action>
+  </actions>
+</monster>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-regeneration" source="Livro do Jogador">
+  <name>Anel de Regeneração</name>
+  <summary>Anel, muito raro (requer sintonização)</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Very Rare</rarity>
+  </metadata>
+  <description>Anel, muito raro (requer sintonização)
+Enquanto estiver usando este anel, você recupera 1d6 pontos de vida a cada 10 minutos, desde que tenha pelo menos 1 ponto de vida. Se você perder uma parte do corpo, o anel faz com que a parte faltante cresça novamente e retorne à funcionalidade total após 1d6 + 1 dias se você tiver pelo menos 1 ponto de vida o tempo todo.</description>
+</item>

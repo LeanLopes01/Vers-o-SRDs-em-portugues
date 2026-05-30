@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-lawbringer" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Lawbringer</name>
+  <name-en>Effect: Lawbringer</name-en>
+  <descricao>
+    <p>O escudo-marechal marca um inimigo para julgamento.</p>
+  </descricao>
+</item>

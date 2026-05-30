@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="fight-the-fire" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Lutou contra o Fogo</name>
+  <name-en>Fight the Fire</name-en>
+  <descricao>
+    <p>Você trabalha para conter o fogo. Tente um teste de movimentação rápida pelo prédio e extinguir áreas em chamas oportunisticamente, um teste de remoção de entulhos para prevenir a propagação do fogo ou puxar baldes de água ou areia para apagar as chamas, ou um ou mais testes para organizar espectadores em ajudar a lutar contra o fogo.</p>
+    <p>Sucesso Crítico Você faz progressos significativos, permitindo que [[/r 1d6]]{1d6 cidadãos} escapem para a segurança sozinhos e nenhum cidadão ainda preso no prédio pereça ao fim da fase. Qualquer teste de Resgate de Cidadão restante nessa fase ganha um bônus circunstancial de +2. Aumente o número de fases restantes antes do colapso do prédio em 1.</p>
+    <p>Sucesso Você consegue as chamas em áreas onde os cidadãos ainda estão presos. Nenhum cidadão ainda preso no prédio pereça ao fim da fase. Qualquer teste de Resgate de Cidadão restante nessa fase ganha um bônus circunstancial de +1.</p>
+    <p>Falha Você leva ] danos.</p>
+    <p>Falha Crítica Seus esforços para Lutar contra o Fogo acabam por espalhar as chamas em vez disso. Você leva ] danos. Reduza o número de fases restantes antes do colapso do prédio em 1.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

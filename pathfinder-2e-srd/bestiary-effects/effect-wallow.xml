@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-wallow" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Sufocar</name>
+  <name-en>Effect: Wallow</name-en>
+  <descricao>
+    <p>O porco da guerra ganha pontos de dano temporários.</p>
+  </descricao>
+</item>

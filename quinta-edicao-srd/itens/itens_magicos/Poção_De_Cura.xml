@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-healing-common" source="Livro do Jogador">
+  <name>Poção de Cura</name>
+  <summary>Poção, comum</summary>
+  <metadata>
+    <category>Potion (Item Mágico)</category>
+    <rarity>Common</rarity>
+  </metadata>
+  <description>Poção, comum
+Você recupera 2d4 + 2 pontos de vida quando bebe esta poção. O líquido vermelho da poção brilha quando agitado.</description>
+</item>

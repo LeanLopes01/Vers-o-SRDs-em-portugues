@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="mage-hand" source="Player's Handbook">
+  <name>Bordão Mágico</name>
+  <summary>Um truque que cria uma mão mágica invisível para manipular objetos.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Conjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Artificer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma mão espectral e invisível de tamanho humano aparece em um espaço que você consegue ver no alcance. A mão perdura pela duração ou até você cancelar o truque como uma ação. Você pode usar sua ação para controlar a mão. Você pode usá-la para manipular um objeto, abrir uma porta sem trancada ou recipiente, ou derramar o conteúdo de um frasco.</description>
+
+  <notes>
+    <note>A mão não consegue atacar, ativar itens mágicos, ou carregar mais de 10 libras</note>
+    <note>Você pode ter apenas uma mão mágica por vez</note>
+  </notes>
+</spell>

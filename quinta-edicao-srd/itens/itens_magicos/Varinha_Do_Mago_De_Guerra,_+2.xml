@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="wand-of-the-war-mage-2" source="Livro do Jogador">
+  <name>Varinha do Mago de Guerra, +2</name>
+  <summary>Varinha, rara (requer sintonização com um conjurador)</summary>
+  <metadata>
+    <category>Varinha (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Varinha, rara (requer sintonização com um conjurador)
+Enquanto segura esta varinha, você ganha +2 de bônus nas jogadas de ataque mágico. Além disso, você ignora a meia cobertura ao fazer um ataque mágico.</description>
+</item>

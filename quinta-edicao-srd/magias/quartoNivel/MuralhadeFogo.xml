@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="wall-of-fire" source="Player's Handbook">
+  <name>Muralha de Fogo</name>
+  <summary>Um feitiço de 4º nível que cria uma muralha de fogo.</summary>
+  
+  <metadata>
+    <level>4</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>120 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a flammable material)</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Druid</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma muralha de fogo surge em um lugar que você consegue ver no alcance. A muralha é de 60 pés de comprimento, 20 pés de altura e 1 pé de espessura.</description>
+
+  <notes>
+    <note>Requer concentração até 1 minuto</note>
+  </notes>
+</spell>

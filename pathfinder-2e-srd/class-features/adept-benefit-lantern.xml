@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="adept-benefit-lantern" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Adepto (Tocha)</name>
+  <name-en>Adept Benefit (Lantern)</name-en>
+  <descricao>
+    <p>Além dos benefícios do iniciado, ao segurar sua lanterna, a luz dela revela o invisível e o etéreo. O aura de luz da lanterna aumenta para . Enquanto você está segurando sua lanterna e criaturas etéreas estão dentro dessa aura, elas se tornam visíveis como distorções ondulantes embora ainda estejam . Isso não lhe dá nenhuma habilidade especial para afetar uma criatura do Plano Eteral, mas garante que você é consciente da presença das criaturas.</p>
+  </descricao>
+  <traits>
+    <trait>thaumaturge</trait>
+  </traits>
+</item>

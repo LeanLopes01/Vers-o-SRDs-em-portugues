@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="werebear">
+  <name>Urso Oca</name>
+  <meta>Humanoide (Human Médio, shapechanger)</meta>
+  <categories>
+    <category>Médio</category>
+    <category>shapechanger)</category>
+  </categories>
+  <stats>
+    <armor-class>10 in humanoid form, 11 (armadura natural) in bear and hybrid form</armor-class>
+    <hit-points>135 (18d8 + 54)</hit-points>
+    <speed>9 m (12 m, escalada 9 m in bear or hybrid form)</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">19 (+4)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">17 (+3)</attribute>
+    <attribute name="INT">11 (+0)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">12 (+1)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +7</skills>
+    <damage-immunities>concussão, perfuração, e corte de ataques não-mágicos not made com de prata weapons</damage-immunities>
+    <senses>Percepção Passiva 17</senses>
+    <languages>Comum (can’t speak in bear form)</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="shapechanger">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O ursobruto pode usar sua ação para polimorfizar em um híbrido de urso-humanóide grande ou em um urso grande, ou voltar à sua forma verdadeira, que é humana. Suas estatísticas, exceto por seu tamanho e AC, são as mesmas em cada forma. Qualquer equipamento que esteja usando ou carregando não é transformado. Ele reverterá à sua forma verdadeira se morrer. </description>
+    </trait>
+    <trait id="keen-smell">
+      <name>Olfato Aguçada</name>
+      <description> O urso lobo tem vantagem em verificação de Percepção (Sabedoria) que dependem do cheiro. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> Em forma de urso, o ursobruxo faz dois ataques com garras. Em forma humana, ele faz dois ataques com grande machado. Em forma híbrida, ele pode atacar como um urso ou uma criatura humana. </description>
+    </action>
+    <action id="bite-bear-or-hybrid-form-only">
+      <name>Mordida (Só em Forma de Urso ou Híbrido) (Bite (Bear or Hybrid Form Only))</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. *Acerto:* 15 (2d10 + 4) de dano perfurante. Se o alvo for um humanoide, ele deve ter sucesso em uma jogada de salvação de Constituição com DC 14 ou ser maldito com licantrópia ursina. </description>
+    </action>
+    <action id="claw-bear-or-hybrid-form-only">
+      <name>Claro, estou aqui para ajudar! Aqui está a tradução do texto fornecido:
+
+Texto original: <span class="monster">Claw</span> (<span class="monster">Bear</span> or <span class="monster">Hybrid Form Only</span>)
+Tradução: <span class="monstro">Garras</span> (Só na forma de Urso ou Híbrido) (Claw (Bear or Hybrid Form Only))</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (2d8 + 4) de dano cortante. </description>
+    </action>
+    <action id="greataxe-humanoid-or-hybrid-form-only">
+      <name>Greataxe (Somente na forma Humanoide ou Híbrida)
+
+Nota: A tradução foi feita diretamente do texto fornecido, mantendo as tags originais e a formatação. (Greataxe (Humanoid or Hybrid Form Only))</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 10 (1d12 + 4) de dano cortante. </description>
+    </action>
+  </actions>
+</monster>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="elemental-gem" source="Livro do Jogador">
+  <name>Gema Elemental</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Esta gema contém um grão de energia elementar. Quando você usa uma ação para quebrar a gema, um elemental é invocado como se você tivesse lançado o feitiço conjurar elemental, e a magia da gema é perdida. O tipo de gema determina o elemental invocado pelo feitiço.
+| Gema | Elemental Convocado |
+|---|---|
+| Safira azul | Elemental do ar |
+| Diamante amarelo | Elemental da Terra |
+| Corindo vermelho | Elemental do fogo |
+| Esmeralda | Elemental da água |</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-fanatical-frenzy" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fúria Fanática</name>
+  <name-en>Effect: Fanatical Frenzy</name-en>
+  <descricao>
+    <p>Você ganha um bônus de estado (+1) nas rodadas de ataque e um bônus de estado (+2) nas rodadas de dano, e você sofre uma penalidade de -2 para AC.</p>
+  </descricao>
+</item>

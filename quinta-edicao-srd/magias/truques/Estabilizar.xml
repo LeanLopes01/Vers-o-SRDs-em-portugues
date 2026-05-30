@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="stabilize" source="Player's Handbook">
+  <name>Estabilizar</name>
+  <summary>Um truque que evita a morte de uma criatura.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Abjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Cleric</class>
+    </classes>
+  </metadata>
+
+  <description>Uma criatura viva que você consegue ver no alcance e que tenha 0 pontos de vida ficar estável. Este truque não causa qualquer dano a uma criatura.</description>
+
+  <notes>
+    <note>Apenas funciona em criaturas vivas</note>
+  </notes>
+</spell>

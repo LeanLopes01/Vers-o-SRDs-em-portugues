@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="greatclub" source="Livro do Jogador">
+  <name>Grande clube</name>
+  <summary>Item importado do SRD.</summary>
+  <metadata>
+    <category>arma</category>
+    <weight>10</weight>
+    <cost>2 sp</cost>
+  </metadata>
+  <description>Sem descrição.</description>
+</item>

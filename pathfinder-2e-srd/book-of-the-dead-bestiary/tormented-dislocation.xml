@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="tormented-dislocation" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Desgraçado (Deslocamento)</name>
+  <name-en>Tormented (Dislocation)</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>chaotic</trait>
+    <trait>evil</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="spyglass" source="Livro do Jogador">
+  <name>Luneta</name>
+  <summary>Os objetos vistos através de uma luneta são ampliados para o dobro do seu tamanho.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>1</weight>
+    <cost>1000 gp</cost>
+  </metadata>
+  <description>Os objetos vistos através de uma luneta são ampliados para o dobro do seu tamanho.</description>
+</item>

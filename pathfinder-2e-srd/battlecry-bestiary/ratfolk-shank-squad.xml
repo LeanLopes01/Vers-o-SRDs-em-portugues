@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="ratfolk-shank-squad" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Equipe de Faca das Ratas</name>
+  <name-en>Ratfolk Shank Squad</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>humanoid</trait>
+    <trait>ratfolk</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

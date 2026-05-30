@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="magic-circle" source="Player's Handbook">
+  <name>Círculo Mágico</name>
+  <summary>Um feitiço de 3º nível que cria um círculo protetor.</summary>
+  
+  <metadata>
+    <level>3</level>
+    <school>Abjuration</school>
+    <casting-time>1 minute</casting-time>
+    <range>10 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (the ashes of a holy character in a 10-foot-diameter circle), and the remains of a slain fiend, fey, or undead creature</component>
+    </components>
+    <duration>1 hour</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+      <class>Paladin</class>
+      <class>Ranger</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você cria um círculo protetor de 10 feet de raio. Certas criaturas não conseguem entrar no círculo.</description>
+
+  <notes>
+    <note>Duração: 1 hora</note>
+  </notes>
+</spell>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="eyes-of-the-eagle" source="Livro do Jogador">
+  <name>Olhos da Águia</name>
+  <summary>Item maravilhoso, incomum (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (solicite sintonização)
+Essas lentes de cristal se ajustam aos olhos. Enquanto estiver usando-os, você tem vantagem em testes de Sabedoria (Percepção) que dependem da visão. Em condições de visibilidade claras, você pode distinguir detalhes até mesmo de criaturas e objetos extremamente distantes, com até 60 centímetros de diâmetro.</description>
+</item>

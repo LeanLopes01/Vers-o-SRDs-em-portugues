@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-vicious-bluster" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Burla Cruel</name>
+  <name-en>Effect: Vicious Bluster</name-en>
+  <descricao>
+    <p>Quando um gargarezu bem-sucedido desmoralizar um adversário, ele ganha 1d6 pontos de vida temporários (2d6 em um sucesso crítico) que duram por 1 minuto.</p>
+  </descricao>
+</item>

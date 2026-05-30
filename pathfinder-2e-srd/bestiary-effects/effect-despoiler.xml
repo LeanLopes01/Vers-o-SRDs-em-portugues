@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-despoiler" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Despoilador</name>
+  <name-en>Effect: Despoiler</name-en>
+  <descricao>
+    <p>A criatura sofre uma penalidade de circunstância de -2 em todas as tentativas de salvar contra toxinas, doenças e drogas.</p>
+  </descricao>
+</item>

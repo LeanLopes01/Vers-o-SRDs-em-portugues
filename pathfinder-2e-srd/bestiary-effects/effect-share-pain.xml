@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-share-pain" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Partilhe o Sofrimento</name>
+  <name-en>Effect: Share Pain</name-en>
+  <descricao>
+    <p>A criatura sofre uma penalidade de status em suas Velocidades com base no resultado de sua tentativa de salvar.</p>
+  </descricao>
+</item>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="great-weapon-fighting" source="Player's Handbook">
+  <name>Luta com Armas Grandes</name>
+  <prerequisite>Característica Estilo de Luta</prerequisite>
+  <summary>Você é perigoso empunhando grandes armas de duas mãos.</summary>
+  <metadata>
+    <category>Fighting Style</category>
+    <level-requirement>1</level-requirement>
+    <affected-attributes />
+    <affected-skills />
+    <modifiers>
+      <modifier type="reroll" target="damage_die" condition="two_handed_melee_1_or_2" value="1"/>
+    </modifiers>
+  </metadata>
+  <description>
+    Quando você rola o dano para um ataque que realizou com uma arma Corpo-a-Corpo que está segurando com as duas mãos, você pode tratar qualquer 1 ou 2 no dado de dano como um 3. A arma precisa ter a propriedade Duas Mãos ou Versátil para receber esse benefício.
+  </description>
+  <benefits>
+    <benefit type="combat">Rolar 1 ou 2 num dado de dano com arma de duas mãos conta como 3</benefit>
+  </benefits>
+</feat>

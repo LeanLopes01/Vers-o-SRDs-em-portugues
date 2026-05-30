@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="specialist" source="Player's Handbook">
+  <name>Especialista Arcano</name>
+  <prerequisite>Capacidade de lançar pelo menos um feitiço</prerequisite>
+  <summary>Você focou seus estudos em uma escola de magia.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>CON</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Escolha uma escola de magia: Abjuração, Adivinhação, Encantamento, Evocação, Ilusão, Necromancia, Transmutação ou Conjuração.
+    
+    Quando você lança um feitiço dessa escola, você pode adicionar +1 ao teste de ataque de magia ou ao teste de salvaguarda do feitiço. Além disso, você ganha vantagem em verificações de armadura mágica daquela escola.
+  </description>
+  <benefits>
+    <benefit type="bonus">+1 em testes de ataque ou salvaguardas da escola eleita</benefit>
+    <benefit type="misc">Vantagem em salvaguardas contra escola eleita</benefit>
+  </benefits>
+</feat>

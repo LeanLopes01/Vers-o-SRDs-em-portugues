@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="swarm-of-insects">
+  <name>Enxame de Insectses</name>
+  <meta>Swarm Of Tiny Beasts Médio, imparcial</meta>
+  <categories>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>12 (armadura natural)</armor-class>
+    <hit-points>22 (5d8)</hit-points>
+    <speed>6 m, escalada 6 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">3 (-4)</attribute>
+    <attribute name="DEX">13 (+1)</attribute>
+    <attribute name="CON">10 (+0)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">7 (-2)</attribute>
+    <attribute name="CHA">1 (-5)</attribute>
+  </attributes>
+  <details>
+    <damage-resistances>concussão, perfuração, corte</damage-resistances>
+    <condition-immunities>enfeitiçado, assustado, agarrado, paralisado, petrificado, caído, impedido, atordoado</condition-immunities>
+    <senses>percepção cega 3 m, Percepção Passiva 8</senses>
+    <languages>—</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="swarm">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O enxame pode ocupar o espaço de outra criatura e vice-versa, e o enxame pode se mover por qualquer abertura grande o suficiente para um inseto Pequeno. O enxame não pode recuperar pontos de dano ou ganhar pontos de dano temporários. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bites">
+      <name>Mordidas</name>
+      <description> Ataque Corpo a Corpo com Arma:* +3 para atingir, alcance 0 m, um alvo na área da formiguinha. *Acerto:* 10 (4d4) de dano perfurante, ou 5 (2d4) de dano perfurante se a formiguinha tiver metade dos pontos de vida ou menos. </description>
+    </action>
+  </actions>
+</creature>

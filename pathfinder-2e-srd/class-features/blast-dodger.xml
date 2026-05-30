@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="blast-dodger" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Blast Dodger</name>
+  <name-en>Blast Dodger</name-en>
+  <descricao>
+    <p>Your reflexes have a hair trigger. Your proficiency rank for Reflex saves increases to master. When you roll a success on a Reflex save, you get a critical success instead.</p>
+  </descricao>
+  <traits>
+    <trait>gunslinger</trait>
+  </traits>
+</item>

@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-elemental-command-fire" source="Livro do Jogador">
+  <name>Comando Elemental do Anel de Fogo</name>
+  <summary>Anel, lendário (solicite sintonização)</summary>
+  <metadata>
+    <category>Anel (Item Mágico)</category>
+    <rarity>Lendário</rarity>
+  </metadata>
+  <description>Anel, lendário (solicite sintonização)
+Este anel está ligado ao Plano Elemental do Fogo.
+Enquanto estiver usando este anel, você terá vantagem nas ações de ataque contra elementais do fogo, e eles terão desvantagem nas ações de ataque contra você. Além disso, você tem acesso às propriedades baseadas no Plano Elemental do Fogo.
+O anel tem 5 cargas. Ele recupera 1d4 + 1 carga gasta diariamente ao amanhecer. Feitiços lançados do anel possuem CD de resistência de 17.
+Você pode gastar 2 das cargas do anel para lançar monstruoso em um elemental do fogo. Além disso, você possui resistência a danos de fogo. Você também pode falar e entender Ignan.
+Se você ajudar a matar um elemental do fogo enquanto estiver sintonizado com o anel, você terá acesso às seguintes propriedades adicionais:
+Você está imune a danos de fogo.
+Você pode lançar os seguintes feitiços do anel, gastando o número necessário de cargas: mãos ardentes (1 carga), bola de fogo (2 cargas) e parede de fogo (3 cargas).</description>
+</item>

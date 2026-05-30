@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="telekinesis" source="Player's Handbook">
+  <name>Telecinese</name>
+  <summary>Um feitiço que permite ao conjurador manipular objetos à distância através da mente.</summary>
+  
+  <metadata>
+    <level>5</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Concentration, up to 10 minutes</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você movimenta para mais 5,000 libras de peso não-mágicas que você possa ver dentro do alcance. Se múltiplos objetos estão sendo movidos por magia para o mesmo local, você pode mover apenas uma coisa a um tempo.</description>
+
+  <notes>
+    <note>Requer concentração</note>
+    <note>Movimento lento e preciso</note>
+    <note>Limite de peso de 5,000 libras</note>
+  </notes>
+</spell>

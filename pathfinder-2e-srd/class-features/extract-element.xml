@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="extract-element" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Extract Element</name>
+  <name-en>Extract Element</name-en>
+  <descricao>
+    <p>Creatures with a strong tie to your element might be troublesome for you to deal with, at least until you've learned to turn their elemental nature to your advantage. You gain the  action.</p>
+  </descricao>
+  <traits>
+    <trait>kineticist</trait>
+  </traits>
+</item>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="awakened-animal" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Animal Desperto</name>
+  <name-en>Awakened Animal</name-en>
+  <summary>Você uma vez desfrutou das simples e ilimitadas alegrias da natureza com uma mente inocente e sem acasos. Você vivia do momento presente, nunca questionando o que virá em seguida ou ponderando as ramificações de o que aconteceu antes. Você estava em harmonia com a vida selvagem. Em seguida veio o evento que mudou tudo. Você bebeu na lagoa luminosa, alguém puxou uma brincadeira mágica, um druído bu</summary>
+  <metadata>
+    <hp>6</hp>
+    <speed unit="pés">5</speed>
+    <size>Médio</size>
+    <reach unit="pés">5</reach>
+    <vision>normal</vision>
+    <attribute-boosts>
+      <boost>CON</boost>
+      <boost>SAB</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>INT</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+    </languages>
+    <traits>
+      <trait>awakened-animal</trait>
+      <trait>beast</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Você uma vez desfrutou das simples e ilimitadas alegrias da natureza com uma mente inocente e sem acasos. Você vivia do momento presente, nunca questionando o que virá em seguida ou ponderando as ramificações de o que aconteceu antes. Você estava em harmonia com a vida selvagem. Em seguida veio o evento que mudou tudo. Você bebeu na lagoa luminosa, alguém puxou uma brincadeira mágica, um druído buscou elevar sua mente. Você foi puxado para fora do momento presente da vida selvagem e para um mundo de pensamentos. Animalia Acordada</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Awakened Mind">
+      <name>Mente Acordada</name>
+      <name-en>Awakened Mind</name-en>
+    </feature>
+    <feature level="1" uuid="Awakened Form">
+      <name>Forma Despertada</name>
+      <name-en>Awakened Form</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Howl of the Wild</publication>
+</ancestry>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language id="orcish" source="Player's Handbook">
+  <name>Orc</name>
+  <summary>A língua dos orcs, áspera e agressiva em som.</summary>
+  
+  <metadata>
+    <type>Standard</type>
+    <speakers>Orcs</speakers>
+    <script>Dwarvish</script>
+    <origin>Orc</origin>
+  </metadata>
+
+  <description>Orc é a língua dos orcs, caracterizada por sons ásperos e guturais que refletem a natureza guerreira do povo orc.</description>
+
+  <cultural-notes>
+    <note>Linguagem guerreira e simples</note>
+    <note>Sons profundos e agressivos</note>
+    <note>Valoriza a honra e a força em suas palavra</note>
+  </cultural-notes>
+
+  <sample-words>
+    <word translation="Guerra">War</word>
+    <word translation="Honra">Honor</word>
+    <word translation="Força">Strength</word>
+    <word translation="Batalha">Battle</word>
+  </sample-words>
+</language>

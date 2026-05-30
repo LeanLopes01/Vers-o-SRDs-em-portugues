@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="lucky" source="Player's Handbook">
+  <name>Sorte</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você tem sorte extraordinária.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>CON</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Você tem 3 pontos de sorte. Quando você faz um teste de ataque, teste de habilidade ou teste de salvaguarda, você pode gastar um ponto de sorte para rolar um d4 adicional e adicionar ao resultado. Você pode fazer isso após ver o resultado do d20, mas antes de qualquer consequência do rolo ser aplicada.
+    
+    Além disso, quando uma criatura que você pode ver dentro de 30 pés de você faz um teste de ataque, teste de habilidade ou teste de salvaguarda, você pode gastar um ponto de sorte para fazer com que ela role um d4 adicional e subtraia do resultado.
+    
+    Você recupera seus pontos de sorte gastos quando termina um descanso longo.
+  </description>
+  <benefits>
+    <benefit type="misc">3 pontos de sorte por descanso longo</benefit>
+    <benefit type="bonus">+1d4 ou -1d4 para testes variados</benefit>
+  </benefits>
+</feat>

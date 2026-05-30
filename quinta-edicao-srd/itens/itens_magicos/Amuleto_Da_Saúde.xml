@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="amulet-of-health" source="Livro do Jogador">
+  <name>Amuleto da Saúde</name>
+  <summary>Item maravilhoso, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro (requer sintonização)
+Seu valor de Constituição é 19 enquanto você usa este amuleto. Não tem efeito sobre você se sua Constituição já for 19 ou superior</description>
+</item>

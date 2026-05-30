@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-zinba-restoration" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Restauração de Zinba</name>
+  <name-en>Effect: Zinba Restoration</name-en>
+  <descricao>
+    <p>O criatura ganha cura rápida de 5 para um minuto.</p>
+  </descricao>
+</item>

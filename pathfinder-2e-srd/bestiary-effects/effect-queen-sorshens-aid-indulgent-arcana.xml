@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-queen-sorshens-aid-indulgent-arcana" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Ajudas da Rainha Sorshen (Arcana Indulgente)</name>
+  <name-en>Effect: Queen Sorshen's Aid (Indulgent Arcana)</name-en>
+  <descricao>
+    <p>O próximo feitiço que você lançar com a característica psíquica tem o seu valor de defesa aumentado em 2 e remove a característica de incapacidade, se houver.</p>
+  </descricao>
+</item>

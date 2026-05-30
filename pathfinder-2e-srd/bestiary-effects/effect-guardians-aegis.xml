@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-guardians-aegis" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Escudo do Guardião</name>
+  <name-en>Effect: Guardian's Aegis</name-en>
+  <descricao>
+    <p>A criatura ganha um bônus de estatuto +1 nos salvamentos contra efeitos mágicos. O bônus aumenta para +2 se o efeito tiver origem em uma criatura desencantada.</p>
+  </descricao>
+</item>

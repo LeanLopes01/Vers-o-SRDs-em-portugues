@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="centaur">
+  <name>Centauro</name>
+  <meta>Monstruosidade Grande, Neutro e Bom</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Grande</category>
+    <category>Neutro e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>45 (6d10 + 12)</hit-points>
+    <speed>15 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">9 (-1)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">11 (+0)</attribute>
+  </attributes>
+  <details>
+    <skills>Atletismo +6, Percepção +3, Sobrevivência +3</skills>
+    <senses>Percepção Passiva 13</senses>
+    <languages>Élfico, Silvestre</languages>
+    <challenge>2 (450 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="charge">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> Se o centauro se mover pelo menos 9 metros retos em direção a um alvo e atingi-lo com um ataque de lança na mesma rodada, o alvo leva mais 30 (1d6 × 3) de dano perfurante. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O centauro faz dois ataques: um com sua lança e outro com suas patas ou dois com seu arco longo. </description>
+    </action>
+    <action id="pike">
+      <name>Pique</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 3 m, um alvo. Acerto: 9 (1d10 + 4) de dano perfurante. </description>
+    </action>
+    <action id="hooves">
+      <name>Cascos</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. Acerto: 11 (2d6 + 4) de dano de concussão. </description>
+    </action>
+    <action id="longbow">
+      <name>Arco Longo</name>
+      <description> Ataque com Arma a Distância: +4 para atingir, alcance 45/180 m, um alvo. Acerto: 6 (1d8 + 2) de dano perfurante. </description>
+    </action>
+  </actions>
+</monster>

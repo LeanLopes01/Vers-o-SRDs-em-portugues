@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-choose-weakness" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Escolha Fraca</name>
+  <name-en>Effect: Choose Weakness</name-en>
+  <descricao>
+    <p>O Ghaleto altera o dano elementar infligido pela sua espada grande e raio de luz para ácido, frio, eletricidade, fogo ou som. Ele também pode alterar sua resistência energética para qualquer um desses tipos de energia (isso pode ser diferente do tipo usado nos ataques).</p>
+  </descricao>
+</item>

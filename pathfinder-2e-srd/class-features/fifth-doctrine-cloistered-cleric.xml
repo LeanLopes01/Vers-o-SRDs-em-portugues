@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="fifth-doctrine-cloistered-cleric" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Fifth Doctrine (Cloistered Cleric)</name>
+  <name-en>Fifth Doctrine (Cloistered Cleric)</name-en>
+  <descricao>
+    <p>Your proficiency ranks for the spell attack modifier and spell DC statistics increase to master.</p>
+  </descricao>
+  <traits>
+    <trait>cleric</trait>
+  </traits>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-spiritual-warden" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Vigilante Espiritual</name>
+  <name-en>Effect: Spiritual Warden</name-en>
+  <descricao>
+    <p>Alguns aliados na aura ganham um bônus de estatuto de +2 nos lançamentos de sobrevivência contra efeitos de morte e efeitos que almejem ou manipulem suas almas.</p>
+  </descricao>
+</item>

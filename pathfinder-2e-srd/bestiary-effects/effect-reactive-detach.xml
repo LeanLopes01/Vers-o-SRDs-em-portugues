@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-reactive-detach" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desacoplar Reactivo</name>
+  <name-en>Effect: Reactive Detach</name-en>
+  <descricao>
+    <p>O sarcóvoro ganha resistência 5 ao dano cortante que desencadeou a habilidade.</p>
+  </descricao>
+</item>

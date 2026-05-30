@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="grappling-spirit" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Espírito de Agarrar</name>
+  <name-en>Grappling Spirit</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>incorporeal</trait>
+    <trait>lawful</trait>
+    <trait>spirit</trait>
+    <trait>undead</trait>
+  </traits>
+</item>

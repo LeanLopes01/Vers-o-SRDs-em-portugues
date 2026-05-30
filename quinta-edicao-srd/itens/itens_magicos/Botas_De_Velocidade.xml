@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="boots-of-speed" source="Livro do Jogador">
+  <name>Botas de velocidade</name>
+  <summary>Item maravilhoso, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro (requer sintonização)
+Enquanto você usa essas botas, você pode usar uma ação bônus e encaixar os saltos das botas. Se você fizer isso, as botas dobram seu deslocamento de caminhada, e qualquer criatura que fizer um ataque de oportunidade contra você terá desvantagem na jogada de ataque. Se você bater os calcanhares novamente, o efeito será encerrado.
+Quando a propriedade das botas for usada por um total de 10 minutos, a magia para de funcionar até você terminar um descanso longo.</description>
+</item>

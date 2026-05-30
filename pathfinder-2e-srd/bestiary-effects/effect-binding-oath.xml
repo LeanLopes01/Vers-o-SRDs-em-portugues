@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-binding-oath" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Juramento de Ligação</name>
+  <name-en>Effect: Binding Oath</name-en>
+  <descricao>
+    <p>Você consegue sucesso crítico automático em tentativas de Salvação Básica contra as habilidades e feitiços da origem.</p>
+  </descricao>
+</item>

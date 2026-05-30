@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-shizurus-light" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Luz de Shizuru</name>
+  <name-en>Effect: Shizuru's Light</name-en>
+  <descricao>
+    <p>Concedido pelo Seu armamento brilha com uma luz intensa até 18 metros e meio.</p>
+  </descricao>
+</item>

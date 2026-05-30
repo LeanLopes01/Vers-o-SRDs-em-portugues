@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-manipulate-luck-bad" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Manipular a Sorte (Péssima)</name>
+  <name-en>Effect: Manipulate Luck (Bad)</name-en>
+  <descricao>
+    <p>O criatura deve rolar duas vezes e usar o resultado menor em sua próxima rolagem de d20.</p>
+  </descricao>
+</item>

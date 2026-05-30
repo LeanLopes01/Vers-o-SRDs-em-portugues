@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="spell-sniper" source="Player's Handbook">
+  <name>Invasor de Feitiço</name>
+  <prerequisite>Capacidade de lançar pelo menos um feitiço</prerequisite>
+  <summary>Você pode lançar feitiços a distâncias maiores.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>DEX</attribute>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Quando você lança um feitiço com alcance de 5 pés ou maior, o alcance máximo do feitiço é dobrado.
+    
+    Quando você lança um feitiço que requer um teste de ataque e não tem vantagem visual do alvo, a criatura não recebe benefício de cobertura parcial se a cobertura não bloquear tanto linha de visão quanto movimento.
+  </description>
+  <benefits>
+    <benefit type="misc">Dobro do alcance de feitiços</benefit>
+    <benefit type="misc">Ignora cobertura parcial para feitiços</benefit>
+  </benefits>
+</feat>

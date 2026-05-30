@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="octopus">
+  <name>Polvo</name>
+  <meta>Fera Pequena, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Pequeno</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>3 (1d6)</hit-points>
+    <speed>1,5 m, natação 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">4 (-3)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">4 (-3)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +2, Furtividade +4</skills>
+    <senses>visão no escuro 9 m, Percepção Passiva 12</senses>
+    <languages>—</languages>
+    <challenge>0 (10 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="hold-breath">
+      <name>Agarre a Respiração</name>
+      <description> Enquanto estiver fora da água, o polvo pode manter a respiração por 30 minutos. </description>
+    </trait>
+    <trait id="underwater-camouflage">
+      <name>Camuflagem Subaquática</name>
+      <description> O oitavo tentáculo tem vantagem em verificações de Destreza (Furtividade) feitas enquanto estiver submerso. </description>
+    </trait>
+    <trait id="water-breathing">
+      <name>Respiração Aquática</name>
+      <description> O oitavo pode respirar apenas sob água. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="tentacles">
+      <name>Tentáculos</name>
+      <description> Ataque Corpo a Corpo com Arma:* +4 para atingir, alcance 1,5 m, um alvo. *Acerto:* 1 de dano de concussão, e o alvo é agarrado (DC de escape 10). Até que essa agarrada acabe, a lula não pode usar suas tentáculos em outro alvo. </description>
+    </action>
+    <action id="ink-cloud-recharges-after-a-short-or-long-rest">
+      <name>Nuvem de Tinta (Recarrega após um Descanso Curto ou Longo) (Ink Cloud (Recharges after a Short or Long Rest))</name>
+      <description> Uma nuvem de tinta com raio de 5 pés se estende em todas as direções ao redor do oitavo se ele estiver submerso na água. A área está fortemente obscurecida por 1 minuto, embora um forte corrente possa dispersar a tinta. Após liberar a tinta, o oitavo pode usar a ação de Corrida como uma ação bônus. </description>
+    </action>
+  </actions>
+</creature>

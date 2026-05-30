@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="animal-order" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Ordem Animal</name>
+  <name-en>Animal Order</name-en>
+  <descricao>
+    <p>Você tem uma forte conexão com os animais, sempre se sentindo que os entende melhor do que a sua própria gente. Você luta pela natureza animal, com um companheiro animal poderoso ao seu lado.</p>
+    <p>Skill de Ordem Atletismo Druida Feiticeiro (Ordem) Anátema Não cometa crueldade desalmada aos animais ou mate-os desnecessariamente. (Isso não impede que você se defenda contra os animais ou os mate limpo para comida).</p>
+  </descricao>
+  <traits>
+    <trait>druid</trait>
+  </traits>
+</item>

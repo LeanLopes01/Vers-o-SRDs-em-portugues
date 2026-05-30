@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="wrestle" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Derrubar</name>
+  <name-en>Wrestle</name-en>
+  <descricao>
+    <p>Você lança um golpe de mordida contra uma criatura ou outra por você. Se acertar, causa dano como habitual e essa criatura é atirada.</p>
+  </descricao>
+</item>

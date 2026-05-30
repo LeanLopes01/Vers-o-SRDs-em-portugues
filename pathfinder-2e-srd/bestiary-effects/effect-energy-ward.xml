@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-energy-ward" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Barreira de Energia</name>
+  <name-en>Effect: Energy Ward</name-en>
+  <descricao>
+    <p>O fluxo de energia ganha resistência 15 ao dano desencadeador, substituindo qualquer outra resistência obtida com essa habilidade. Os golpes em close combat do fluxo de energia também causam um dano adicional de 4d10 do tipo.</p>
+  </descricao>
+</item>

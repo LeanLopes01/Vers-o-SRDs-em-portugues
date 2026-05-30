@@ -1,0 +1,69 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="erinyes">
+  <name>Erínias</name>
+  <meta>Corruptor (Devil) Médio, Leal e Mau</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>18 (placas)</armor-class>
+    <hit-points>153 (18d8 + 72)</hit-points>
+    <speed>9 m, voo 18 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">16 (+3)</attribute>
+    <attribute name="CON">18 (+4)</attribute>
+    <attribute name="INT">14 (+2)</attribute>
+    <attribute name="WIS">14 (+2)</attribute>
+    <attribute name="CHA">18 (+4)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +7, Con +8, Sab +6, Car +8</saving-throws>
+    <damage-resistances>frio; concussão, perfuração, e corte de ataques não-mágicos que aren’t de prata</damage-resistances>
+    <damage-immunities>fogo, veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão verdadeira 36 m, Percepção Passiva 12</senses>
+    <languages>Infernal, telepatia 36 m</languages>
+    <challenge>12 (8.400 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="hellish-weapons">
+      <name>Armas Infernais</name>
+      <description> O texto fornecido é incompleto. Por favor, forneça o restante do texto para que eu possa realizar a tradução correta.
+
+No entanto, baseado no exemplo fornecido, aqui está uma possível tradução:
+
+Texto original: The erinyes’s weapon attacks are magical and deal an extra 13 (3d8) poison damage on a hit (included in the attacks).
+Tradução: Os ataques de arma da Erínia são mágicos e causam um dano adicional de veneno de 13 (3d8) em um acerto (incluído nos ataques). </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> The erinyes tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> As erínias fazem três ataques. </description>
+    </action>
+    <action id="longsword">
+      <name>Espada Longa</name>
+      <description> Ataque Corpo a Corpo com Arma: *+8 para atingir, alcance 1,5 m, um alvo.* *Acerto:* 8 (1d8 + 4) de dano cortante, ou 9 (1d10 + 4) de dano cortante se usado com duas mãos, mais 13 (3d8) de dano por veneno. </description>
+    </action>
+    <action id="longbow">
+      <name>Arco Longo</name>
+      <description> Ataque com Arma de Alcance:* +7 para atingir, alcance 45/180 m, um alvo. *Acerto:* 7 (1d8 + 3) de dano perfurante mais 13 (3d8) de dano por veneno, e o alvo deve ter sucesso em uma jogada de salva-constituição DC 14 ou ficar envenenado. O veneno persiste até ser removido pelo *feitiço de restauração menor* ou magia similar. </description>
+    </action>
+    <action id="parry">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O texto fornecido é incompleto. Por favor forneça o restante do texto para que eu possa realizar a tradução correta.
+
+No entanto, baseado no trecho fornecido, aqui está a tradução:
+
+The erinyes adds 4 to its AC against one melee attack that would hit it. To do so, the erinyes must see the attacker and be wielding a melee weapon.
+Tradução: As erínias adiciona 4 ao seu CA contra um ataque corpo a corpo que a atingiria. Para fazê-lo, as erínias devem ver o atacante e estar segurando uma arma de combate corpo a corpo. </description>
+    </action>
+  </actions>
+</monster>

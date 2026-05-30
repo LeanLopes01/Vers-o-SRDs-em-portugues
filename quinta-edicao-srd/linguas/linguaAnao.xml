@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language id="dwarvish" source="Player's Handbook">
+  <name>Anão</name>
+  <summary>A língua dos anões, conhecida por seus sons guturais e estrutura complexa.</summary>
+  
+  <metadata>
+    <type>Standard</type>
+    <speakers>Anões</speakers>
+    <script>Dwarvish</script>
+    <origin>Anão</origin>
+  </metadata>
+
+  <description>Anão é a língua dos povos das montanhas, conhecida por ser difícil para não-anões pronunciarem. É rica em palavras relacionadas a pedra, metal e arquitetura.</description>
+
+  <cultural-notes>
+    <note>Língua antiga com raízes na era das forjas</note>
+    <note>Sons profundos e guturais</note>
+    <note>Muitos clãs têm dialetos especiais</note>
+  </cultural-notes>
+
+  <sample-words>
+    <word translation="Montanha">Mountain</word>
+    <word translation="Ouro">Gold</word>
+    <word translation="Clã">Clan</word>
+    <word translation="Forja">Forge</word>
+  </sample-words>
+</language>

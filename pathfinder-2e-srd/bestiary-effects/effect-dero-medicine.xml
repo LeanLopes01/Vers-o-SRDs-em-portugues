@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-dero-medicine" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Medicina Dero</name>
+  <name-en>Effect: Dero Medicine</name-en>
+  <descricao>
+    <p>Você ganha fraqueza de 2 contra cortes.</p>
+  </descricao>
+</item>

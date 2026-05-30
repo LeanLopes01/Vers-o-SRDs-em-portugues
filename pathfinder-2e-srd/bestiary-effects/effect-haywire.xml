@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-haywire" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desgovernado</name>
+  <name-en>Effect: Haywire</name-en>
+  <descricao>
+    <p>A criatura leva uma penalidade de circunstância de -1 em Golpes, mas causa um dano adicional de ] +.</p>
+  </descricao>
+</item>

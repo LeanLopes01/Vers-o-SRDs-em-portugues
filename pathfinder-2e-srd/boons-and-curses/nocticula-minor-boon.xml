@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="nocticula-minor-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Menor de Nocticula</name>
+  <name-en>Nocticula - Minor Boon</name-en>
+  <descricao>
+    <p>O céu noturno inspira você de uma forma específica. Uma vez, quando você rolar um falha em um teste de Artesanato ou Performance sob o céu noturno, você acerta com sucesso crítico em vez disso. Nocticula geralmente concede esse favor por uma peça de arte ou performance de consequência.</p>
+  </descricao>
+</item>

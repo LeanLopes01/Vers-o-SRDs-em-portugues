@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="cram" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Cram</name>
+  <name-en>Cram</name-en>
+  <descricao>
+    <p>Requisitos: Você é iniciante, assistente ou conversante e o seu nível da rama para a sua rama primária ou secundária é 2 ou mais níveis abaixo do limite. Percebendo que está caindo atrás em seus estudos, você estuda mais do que provavelmente deve. Você Estuda duas vezes, cada uma em uma rama que satisfaça os requisitos de atividade. No entanto, o estudo adicional tem um preço. Até a próxima vez que você realizar a atividade "Downtime - Estudo", está particularmente cansado por causa das horas extras estudadando; no início de cada dia de aventura, você deve obter sucesso em uma verificação ou ficar para esse dia.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+  </traits>
+</item>

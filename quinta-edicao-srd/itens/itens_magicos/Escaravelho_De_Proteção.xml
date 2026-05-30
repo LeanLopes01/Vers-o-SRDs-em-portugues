@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="scarab-of-protection" source="Livro do Jogador">
+  <name>Escaravelho de Proteção</name>
+  <summary>Item maravilhoso, lendário (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Legendary</rarity>
+  </metadata>
+  <description>Item maravilhoso, lendário (requer sintonização)
+Se você segurar este medalhão em forma de besouro em sua mão por 1 rodada, uma inscrição aparecerá em sua superfície revelando sua natureza mágica. Ele oferece dois benefícios enquanto estiver com você:
+Você tem vantagem em testes de resistência contra feitiços.
+O escaravelho tem 12 cargas. Se você falhar em um teste de resistência contra uma magia de necromancia ou um efeito prejudicial originado de uma criatura morta-viva, você pode usar sua reação para gastar 1 carga e transformar a falha no teste de resistência em um sucesso. O escaravelho se transforma em pó e é destruído quando sua última carga é gasta.</description>
+</item>

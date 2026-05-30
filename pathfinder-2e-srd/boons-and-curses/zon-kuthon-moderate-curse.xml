@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="zon-kuthon-moderate-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Maldição de Zon-Kuthon - Grau Moderado</name>
+  <name-en>Zon-Kuthon - Moderate Curse</name-en>
+  <descricao>
+    <p>Compartilhamos a dor dos outros e até mesmo lesões menores causam uma dor incrível. 
+Quando você vê (ou sinta de outra forma) um criatura tomar dano, você toma ] dano. 
+Quando você tomar dano por qualquer meio que não seja da primeira parte desta maldição, você toma 1d6 de dano mental de dor exacerbada e fica Enfeitiçado.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="torag-minor-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Curva Menor de Torag</name>
+  <name-en>Torag - Minor Curse</name-en>
+  <descricao>
+    <p>Artefatos ruinosos revelam sua presença. O dano que a arma ou equipamento você está usando sofre é aumentado por +1d6.</p>
+  </descricao>
+</item>

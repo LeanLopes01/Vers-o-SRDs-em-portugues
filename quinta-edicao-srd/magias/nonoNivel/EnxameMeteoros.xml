@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="meteor-swarm" source="Player's Handbook">
+  <name>Enxame de Meteoros</name>
+  <summary>Um feitiço que faz chover meteoros sobre uma grande área.</summary>
+  
+  <metadata>
+    <level>9</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>1 mile</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Meteoros chovem para baixo em um ponto de sua escolha dentro do alcance. Cada criatura em uma esfera de 40 pés centrada naquele ponto deve fazer uma salvaguarda de Destreza. Uma criatura sofre 20d6 de dano de fogo se falhar na salvaguarda, ou metade se tiver sucesso.</description>
+
+  <notes>
+    <note>Feitiço de 9º nível de dano massivo</note>
+    <note>40 pés de raio de explosão</note>
+    <note>20d6 de dano de fogo</note>
+  </notes>
+</spell>

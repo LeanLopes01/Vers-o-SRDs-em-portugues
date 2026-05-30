@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="curse-of-creeping-ashes" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Curse of Creeping Ashes</name>
+  <name-en>Curse of Creeping Ashes</name-en>
+  <descricao>
+    <p>Your body is slowly being consumed by the fires of your internal power, purifying you with each passing day. You are occasionally wracked with dry, wheezing coughs, and wherever you go you leave behind a fine trace of ash that falls from your body.</p>
+    <p>Cursebound 1 You gain weakness 2 to fire damage. Any immunity or resistance you have to fire is suppressed.</p>
+    <p>Cursebound 2 Swirling ash imposes a -2 circumstance penalty to ranged attack rolls you make.</p>
+    <p>Cursebound 3 Your weakness to fire damage is equal to 5 + your level.</p>
+    <p>Cursebound 4 You take a –10-foot status penalty to all your Speeds as your limbs begin to crumble like ash.</p>
+  </descricao>
+  <traits>
+    <trait>curse</trait>
+    <trait>divine</trait>
+    <trait>fire</trait>
+    <trait>oracle</trait>
+  </traits>
+</item>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="lantern-hooded" source="Livro do Jogador">
+  <name>Lanterna Fechada</name>
+  <summary>Uma lanterna fechada que produz luz direcionada.</summary>
+  
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>2</weight>
+    <cost>5 gp</cost>
+    <rarity>Comum</rarity>
+    <fuel-type>Oil</fuel-type>
+  </metadata>
+
+  <description>Uma lanterna de metal que ilumina um raio de 30 pés de luz clara e 30 pés adicionais de luz fraca.</description>
+</item>

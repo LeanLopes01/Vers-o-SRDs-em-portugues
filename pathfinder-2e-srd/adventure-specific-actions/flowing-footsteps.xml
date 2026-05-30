@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="flowing-footsteps" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Passos Fluidos</name>
+  <name-en>Flowing Footsteps</name-en>
+  <descricao>
+    <p>Característica água Seu relico garantir que nenhuma agua impeça sua movimentação. Você ganha os efeitos do feitiço, e a capacidade de respirar água. Você também ganha uma Velocidade nado igual à sua Velocidade ou 15 pés, o que for maior.</p>
+  </descricao>
+  <traits>
+    <trait>water</trait>
+  </traits>
+</item>

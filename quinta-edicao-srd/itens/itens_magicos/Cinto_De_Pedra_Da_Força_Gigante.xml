@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="belt-of-giant-strength-stone" source="Livro do Jogador">
+  <name>Cinto de Pedra da Força Gigante</name>
+  <summary>Item maravilhoso, muito raro (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Item maravilhoso, muito raro (solicite sintonização)
+Enquanto estiver usando este cinto, seu valor de Força muda para 23. Se sua Força já for igual ou maior que o valor do cinto, o item não terá efeito sobre você.</description>
+</item>

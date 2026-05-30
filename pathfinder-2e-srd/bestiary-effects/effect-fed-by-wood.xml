@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-fed-by-wood" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Alimentado por Madeira</name>
+  <name-en>Effect: Fed by Wood</name-en>
+  <descricao>
+    <p>O dano de fogo causado pela mordida da criatura aumenta em um dado.</p>
+  </descricao>
+</item>

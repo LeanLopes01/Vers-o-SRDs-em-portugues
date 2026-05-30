@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="oracle" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Oráculo</name>
+  <name-en>Oracle</name-en>
+  <summary>Sua conexão com o poder divino evita os canais tradicionais de oração e servidão - em vez disso, você extrai verdades sagradas e grandes mistérios encarnados em conceitos sobrepondo-se, seja porque percebe a base comum entre várias deidades ou evita seu poder completamente. Você explora um desses mistérios e desenha sobre o seu poder para lançar feitiços milagrosos, mas esse poder vem com um custo terrível: uma maldição que cresce mais forte à medida que você a usa, seja como instrumento da divi</summary>
+  <metadata>
+    <hp-por-nivel>8</hp-por-nivel>
+    <key-abilities>
+      <ability>CAR</ability>
+    </key-abilities>
+    <saving-throws>
+      <save name="Fortitude" proficiency="treinado"/>
+      <save name="Reflexo" proficiency="treinado"/>
+      <save name="Vontade" proficiency="especialista"/>
+    </saving-throws>
+    <perception proficiency="treinado"/>
+    <armor-proficiencies>
+      <armor name="Armadura Pesada" proficiency="sem-treinamento"/>
+      <armor name="Armadura Leve" proficiency="treinado"/>
+      <armor name="Armadura Média" proficiency="sem-treinamento"/>
+      <armor name="Sem Armadura" proficiency="treinado"/>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon name="Armas Avançadas" proficiency="sem-treinamento"/>
+      <weapon name="Armas Marciais" proficiency="sem-treinamento"/>
+      <weapon name="Armas Simples" proficiency="treinado"/>
+      <weapon name="Desarmado" proficiency="treinado"/>
+    </weapon-proficiencies>
+    <trained-skills additional="3"/>
+    <spellcasting proficiency="treinado"/>
+  </metadata>
+  <descricao>
+    <p>Sua conexão com o poder divino evita os canais tradicionais de oração e servidão - em vez disso, você extrai verdades sagradas e grandes mistérios encarnados em conceitos sobrepondo-se, seja porque percebe a base comum entre várias deidades ou evita seu poder completamente. Você explora um desses mistérios e desenha sobre o seu poder para lançar feitiços milagrosos, mas esse poder vem com um custo terrível: uma maldição que cresce mais forte à medida que você a usa, seja como instrumento da divindade ou como castigo dos deuses.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Oracle Spellcasting">
+      <name>Casting de Feitiços Oráculo</name>
+      <name-en>Oracle Spellcasting</name-en>
+    </feature>
+    <feature level="1" uuid="Mystery">
+      <name>Enigmas</name>
+      <name-en>Mystery</name-en>
+    </feature>
+    <feature level="1" uuid="Oracular Curse">
+      <name>Maldição Oracular</name>
+      <name-en>Oracular Curse</name-en>
+    </feature>
+    <feature level="1" uuid="Revelation Spells">
+      <name>Armadilhas divinas
+(Você pode considerar isso uma habilidade de invocação)</name>
+      <name-en>Revelation Spells</name-en>
+    </feature>
+    <feature level="1" uuid="Spell Repertoire">
+      <name>Repertório de Feitiços</name>
+      <name-en>Spell Repertoire</name-en>
+    </feature>
+    <feature level="3" uuid="Signature Spells">
+      <name>Encantamentos Signaturosos</name>
+      <name-en>Signature Spells</name-en>
+    </feature>
+    <feature level="7" uuid="Mysterious Resolve">
+      <name>Resolução Enigmática</name>
+      <name-en>Mysterious Resolve</name-en>
+    </feature>
+    <feature level="7" uuid="Expert Spellcaster">
+      <name>Feiticeiro Experiente</name>
+      <name-en>Expert Spellcaster</name-en>
+    </feature>
+    <feature level="9" uuid="Magical Fortitude">
+      <name>Resistência Mágica</name>
+      <name-en>Magical Fortitude</name-en>
+    </feature>
+    <feature level="11" uuid="Weapon Expertise">
+      <name>Especialista em Armas</name>
+      <name-en>Weapon Expertise</name-en>
+    </feature>
+    <feature level="11" uuid="Major Curse">
+      <name>Maldição Mais Forte</name>
+      <name-en>Major Curse</name-en>
+    </feature>
+    <feature level="11" uuid="Divine Access">
+      <name>Acesso Divino</name>
+      <name-en>Divine Access</name-en>
+    </feature>
+    <feature level="11" uuid="Oracular Senses">
+      <name>Senso Oracular</name>
+      <name-en>Oracular Senses</name-en>
+    </feature>
+    <feature level="13" uuid="Weapon Specialization">
+      <name>Especialização em Arma</name>
+      <name-en>Weapon Specialization</name-en>
+    </feature>
+    <feature level="13" uuid="Premonition Reflexes">
+      <name>Reações Prévias</name>
+      <name-en>Premonition Reflexes</name-en>
+    </feature>
+    <feature level="13" uuid="Light Armor Expertise">
+      <name>Especialista em Armadura Leve</name>
+      <name-en>Light Armor Expertise</name-en>
+    </feature>
+    <feature level="15" uuid="Master Spellcaster">
+      <name>Mestre Encantador</name>
+      <name-en>Master Spellcaster</name-en>
+    </feature>
+    <feature level="17" uuid="Greater Mysterious Resolve">
+      <name>Resolução Misteriosa Mais Afirmada</name>
+      <name-en>Greater Mysterious Resolve</name-en>
+    </feature>
+    <feature level="17" uuid="Extreme Curse">
+      <name>Maldição Extrema</name>
+      <name-en>Extreme Curse</name-en>
+    </feature>
+    <feature level="19" uuid="Legendary Spellcaster">
+      <name>Arcanólogo Lendário</name>
+      <name-en>Legendary Spellcaster</name-en>
+    </feature>
+    <feature level="19" uuid="Oracular Clarity">
+      <name>Clareza Oracular</name>
+      <name-en>Oracular Clarity</name-en>
+    </feature>
+  </features>
+  <feat-levels>
+    <feat-type type="ancestry" levels="1,5,9,13,17"/>
+    <feat-type type="class" levels="2,4,6,8,10,12,14,16,18,20"/>
+    <feat-type type="general" levels="3,7,11,15,19"/>
+    <feat-type type="skill" levels="2,4,6,8,10,12,14,16,18,20"/>
+  </feat-levels>
+  <skill-increase-levels>3,5,7,9,11,13,15,17,19</skill-increase-levels>
+  <publication>Pathfinder Player Core 2</publication>
+</class>

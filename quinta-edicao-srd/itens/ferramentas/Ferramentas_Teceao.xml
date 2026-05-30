@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="weavers-tools" source="Livro do Jogador">
+  <name>Ferramentas de Tecelão</name>
+  <summary>Equipamento para tecer e costurar tecidos.</summary>
+  
+  <metadata>
+    <category>Ferramenta</category>
+    <weight>5</weight>
+    <cost>1 gp</cost>
+    <rarity>Comum</rarity>
+    <proficiency>Weaver's Tools</proficiency>
+  </metadata>
+
+  <description>Teares, agulhas e outros equipamentos para tecer e trabalhar com tecidos.</description>
+</item>

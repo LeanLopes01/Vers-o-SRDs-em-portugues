@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-ancestral-journey" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Viagem dos Antepassados</name>
+  <name-en>Effect: Ancestral Journey</name-en>
+  <descricao>
+    <p>O criado ganha um bônus de estado +1 em lançamentos de Volição e em todas as verificações de habilidade.</p>
+  </descricao>
+</item>

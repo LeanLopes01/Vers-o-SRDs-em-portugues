@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="scamp-whirlwind" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Vento Fútil de Scamp</name>
+  <name-en>Scamp Whirlwind</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>air</trait>
+    <trait>elemental</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

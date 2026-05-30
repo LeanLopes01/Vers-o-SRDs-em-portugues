@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="post-snipers" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Furões de Posição</name>
+  <name-en>Post Snipers</name-en>
+  <descricao>
+    <p>Os Guardiões da Marca de Narl são caçadores habilidosos, mas ao retirar alguns destes arqueiros das linhas do exército e enviá-los para locais estratégicos em telhados ou árvores pelo campo de batalha, os PCs podem maximizar seu potencial.</p>
+    <p>**Sucesso Crítico**</p>
+    <p>Os arqueiros estão posicionados em várias posições-chave. Ao fim de uma jornada durante a Batalha de Tatzlford, tente um Ataque Rápido ([[/r 1d20+18 #Ataque Rápido]]{+18}) contra qualquer exército que não esteja engajado. Os arqueiros infligem 1 ponto de dano em um ataque bem-sucedido (2 pontos em caso de acerto crítico). Os arqueiros podem realizar esse ataque adicional até 3 vezes durante a Batalha de Tatzlford, mas não mais do que uma vez ao fim de qualquer turno.</p>
+    <p>**Sucesso**</p>
+    <p>Como sucesso crítico, mas os arqueiros apenas podem realizar o ataque adicional uma vez durante a batalha.</p>
+    <p>**Falha Crítica**</p>
+    <p>Além dos arqueiros estarem posicionados em áreas que acabam não sendo vantajosas, os PCs retiraram demais arqueiros das linhas. Os Caçadores da Marca de Narl sofrerão uma penalidade de -2 nos Ataques Rápidos durante a Batalha de Tatzlford.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

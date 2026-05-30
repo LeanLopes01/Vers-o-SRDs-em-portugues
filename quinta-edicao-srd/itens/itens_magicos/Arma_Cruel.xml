@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="vicious-weapon" source="Livro do Jogador">
+  <name>Arma cruel</name>
+  <summary>Arma (qualquer), rara</summary>
+  <metadata>
+    <category>Arma (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Arma (qualquer), rara
+Quando você obtém um 20 em sua jogada de ataque com esta arma mágica, seu acerto crítico causa 2d6 de dano extra do tipo da arma.</description>
+</item>

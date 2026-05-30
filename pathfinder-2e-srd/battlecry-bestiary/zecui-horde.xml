@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="zecui-horde" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Cacique Horde</name>
+  <name-en>Zecui Horde</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>aberration</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

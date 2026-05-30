@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="mithral-armor" source="Livro do Jogador">
+  <name>Armadura de Mitral</name>
+  <summary>Armadura (média ou pesada), incomum</summary>
+  <metadata>
+    <category>Armadura (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Armadura (média ou pesada), incomum
+Mithral é um metal leve e flexível. Uma camisa ou peitoral de mitral pode ser usada sob roupas normais. Se a armadura normalmente exige manobra em testes de Destreza (Furtividade) ou tem um requisito de Força, a versão mitral da armadura não o faz.</description>
+</item>

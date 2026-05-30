@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="priests-pack" source="Livro do Jogador">
+  <name>Pacote do Sacerdote</name>
+  <summary>Item importado do SRD.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <cost>19 gp</cost>
+  </metadata>
+  <description>Sem descrição.</description>
+</item>

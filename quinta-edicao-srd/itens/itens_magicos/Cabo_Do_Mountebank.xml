@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="cape-of-the-mountebank" source="Livro do Jogador">
+  <name>Cabo do Mountebank</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Esta capa tem um leve cheiro de enxofre. Enquanto estiver usando, você pode usá-lo para lançar o feitiço porta dimensional como uma ação. Esta propriedade da capa não poderá ser usada novamente até o próximo amanhecer.
+Quando você desaparece, você deixa para trás uma nuvem de fumaça e aparece em uma nuvem de fumaça semelhante em seu destino. A fumaça obscurece levemente o espaço que você deixou e o espaço em que você aparece, e se dissipa no final do seu próximo turno. Um vento fraco ou mais forte dispersa a fumaça.</description>
+</item>

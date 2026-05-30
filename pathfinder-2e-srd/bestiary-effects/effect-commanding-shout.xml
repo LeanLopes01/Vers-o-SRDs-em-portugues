@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-commanding-shout" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Grito de Comando</name>
+  <name-en>Effect: Commanding Shout</name-en>
+  <descricao>
+    <p>O artilharia Gorumite aumenta as suas DCs de salvação para as ações de Cruzamento de Fogo! e Levanta Espadas! para DC 33, além de ganhar um bônus de status de +2 nas suas tentativas de salvação.</p>
+  </descricao>
+</item>

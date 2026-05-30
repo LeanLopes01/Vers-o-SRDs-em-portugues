@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="burning-hands" source="Player's Handbook">
+  <name>Leque Cromático</name>
+  <summary>Um feitiço de 1º nível que lança chamas em cone.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>Self (15-foot cone)</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Conforme você estende as mãos, um cone de chamas surge de suas mãos. Cada criatura na área deve fazer um teste de Destreza. Se falhar, sofre 3d6 de dano de fogo. Se passar, sofre metade.</description>
+
+  <notes>
+    <note>O dano aumenta quando você ganha níveis de feiticeiro</note>
+  </notes>
+</spell>

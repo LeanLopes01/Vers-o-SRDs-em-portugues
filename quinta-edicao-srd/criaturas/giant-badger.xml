@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="giant-badger">
+  <name>Teixugo Gigante</name>
+  <meta>Fera Média, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>10</armor-class>
+    <hit-points>13 (2d8 + 4)</hit-points>
+    <speed>9 m, escavação 3 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">13 (+1)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">5 (-3)</attribute>
+  </attributes>
+  <details>
+    <senses>visão no escuro 9 m, Percepção Passiva 11</senses>
+    <languages>—</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-smell">
+      <name>Olfato Aguçada</name>
+      <description> O coelho-rato tem vantagem em verificação de Percepção (Sabedoria) que dependem do cheiro. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O tatu não faz ataques corpo a corpo com arma, mas posso traduzir o texto fornecido:
+
+The badger makes two attacks: one with its bite and one with its claws.
+
+Tradução:
+O tatu faz dois ataques: um com sua mordida e outro com suas garras. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 4 (1d6 + 1) de dano perfurante. </description>
+    </action>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 6 (2d4 + 1) de dano cortante. </description>
+    </action>
+  </actions>
+</creature>

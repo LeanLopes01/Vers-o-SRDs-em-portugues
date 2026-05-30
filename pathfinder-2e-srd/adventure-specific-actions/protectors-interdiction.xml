@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="protectors-interdiction" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Proteção de Interdição</name>
+  <name-en>Protector's Interdiction</name-en>
+  <descricao>
+    <p>Desencadeador: 
+Um aliado adjacente é atingido ou críticamente atingido por um ataque. Efeito:
+Você se coloca entre o seu aliado e o ataque. O ataque atinge você em vez disso, ou atinge de forma crítica se o ataque crítico acertou o seu aliado.</p>
+  </descricao>
+</item>

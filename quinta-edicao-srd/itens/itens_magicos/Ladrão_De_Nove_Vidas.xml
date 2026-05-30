@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="nine-lives-stealer" source="Livro do Jogador">
+  <name>Ladrão de Nove Vidas</name>
+  <summary>Arma (qualquer espada), muito rara (requer sintonização)</summary>
+  <metadata>
+    <category>Arma (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Arma (qualquer espada), muito rara (requer sintonização)
+Você ganha um bônus de +2 nas jogadas de ataque e dano feitos com esta arma mágica.
+A espada tem 1d8 + 1 carga. Se você obtiver um certo crítico contra uma criatura que tenha menos de 100 pontos de vida, ela deverá ser bem sucedida em um teste de resistência da Constituição CD 15 ou será morta instantaneamente quando a espada arrancar sua força vital de seu corpo (um construído ou um morto-vivo é imune). A espada perde 1 carga se uma criatura for morta. Quando uma espada não tem mais cargas, ela perde esta propriedade.</description>
+</item>

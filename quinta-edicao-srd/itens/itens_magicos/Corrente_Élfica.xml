@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="elven-chain" source="Livro do Jogador">
+  <name>Corrente Élfica</name>
+  <summary>Armadura (camisa de corrente), rara</summary>
+  <metadata>
+    <category>Armor (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Armadura (camisa de corrente), rara
+Você ganha um bônus de +1 na CA enquanto usa esta armadura. Você é considerado proficiente com esta armadura mesmo que não tenha proficiência com armadura média.</description>
+</item>

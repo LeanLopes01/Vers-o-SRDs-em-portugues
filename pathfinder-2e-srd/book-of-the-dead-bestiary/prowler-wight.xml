@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="prowler-wight" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Deslizador Morte</name>
+  <name-en>Prowler Wight</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>lawful</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+    <trait>wight</trait>
+  </traits>
+</item>

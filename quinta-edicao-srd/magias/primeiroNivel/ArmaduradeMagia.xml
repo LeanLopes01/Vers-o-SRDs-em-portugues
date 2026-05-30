@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<spell id="armadura-mágica" source="Player's Handbook"><name>Armadura Mágica</name><summary>Você toca uma criatura. Se ela não usar armadura, sua CA se torna 13 + seu modificador de Destreza. ...</summary><metadata><level>1</level><school>Abjuração</school><classes><class>Wizard</class></classes></metadata><description>Você toca uma criatura. Se ela não usar armadura, sua CA se torna 13 + seu modificador de Destreza. O feitiço termina se a criatura colocar uma armadura.</description></spell>

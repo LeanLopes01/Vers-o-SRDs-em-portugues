@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="explorers-pack" source="Livro do Jogador">
+  <name>Pacote Explorador</name>
+  <summary>Equipamento essencial para aventureiros que exploram terras selvagens.</summary>
+  
+  <metadata>
+    <category>Pacote de equipamentos</category>
+    <weight>59</weight>
+    <cost>10 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <contents>
+    <item>Mochila</item>
+    <item>Saco de Dormir</item>
+    <item>Corda (50 pés)</item>
+    <item>Pino de Ferro (10)</item>
+    <item>Caixa de Isca</item>
+    <item>Tocha (10)</item>
+    <item>Cota de Malha (Improviso)</item>
+    <item>Odre de Água</item>
+    <item>Rações (10 dias)</item>
+    <item>Estojo de Componentes</item>
+  </contents>
+
+  <description>Um pacote completo para aventureiros que exploram masmorras e terras selvagens, incluindo equipamento para acampar e explorar.</description>
+</item>

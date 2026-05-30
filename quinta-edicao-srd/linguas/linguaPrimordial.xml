@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language id="primordial" source="Player's Handbook">
+  <name>Primordial</name>
+  <summary>A língua dos elementais, antiga e fundamental.</summary>
+  
+  <metadata>
+    <type>Exotic</type>
+    <speakers>Elementais</speakers>
+    <script>Dwarvish</script>
+    <origin>Plano Elementar</origin>
+  </metadata>
+
+  <description>Primordial é a língua dos elementais e seres do Plano Elementar. É uma linguagem antiga que ressoa com o poder dos elementos.</description>
+
+  <cultural-notes>
+    <note>Linguagem ancien e elemental</note>
+    <note>Sons que refletem os elementos</note>
+    <note>Conhecimento de magia elemental</note>
+  </cultural-notes>
+
+  <sample-words>
+    <word translation="Fogo">Fire</word>
+    <word translation="Água">Water</word>
+    <word translation="Terra">Earth</word>
+    <word translation="Ar">Air</word>
+  </sample-words>
+</language>

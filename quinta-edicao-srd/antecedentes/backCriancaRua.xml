@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<background id="urchin" source="Player's Handbook">
+  <name>Criança de Rua</name>
+  <summary>Você cresceu nas ruas de uma grande cidade, saqueando comida e evitando autoridades. Você sabe como sobreviver na pobreza e tem contatos na comunidade de rua.</summary>
+
+  <metadata>
+    <skill-proficiencies>
+      <skill>Sleight of Hand</skill>
+      <skill>Stealth</skill>
+    </skill-proficiencies>
+    <tool-proficiencies>
+      <tool>Thieves' tools</tool>
+      <tool>Disguise kit</tool>
+    </tool-proficiencies>
+    <languages>
+      <language>Thieves' cant</language>
+    </languages>
+    <starting-wealth>5 gp</starting-wealth>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <equipment>
+    <fixed>
+      <item>Uma faca</item>
+      <item>Um kit de disfarça</item>
+      <item>Ferramentas de ladrão</item>
+      <item>Roupas remendadas</item>
+      <item id="Ouro">5</item>
+    </fixed>
+  </equipment>
+
+  <feature id="city-secrets">
+    <name>Segredos da Cidade</name>
+    <description>
+      Você sabe como navegar as ruas da cidade onde cresceu. Você conhece becos secretos, rotas de fuga, e lugares seguros para se esconder. Você tem uma rede de contatos na comunidade de rua que podem ajudar com informações ou abrigo. Você sabe os segredos que a cidade não quer que saibam.
+    </description>
+  </feature>
+
+  <personality>
+    <traits>
+      <option>Sou desconfiado e sempre procuro uma saída.</option>
+      <option>Sou esperto e observador de pequenos detalhes.</option>
+      <option>Tenho um senso de humor sarcástico e escuro.</option>
+      <option>Sou protetor naturalmente dos fracos e vulneráveis.</option>
+      <option>Tenho maneirismos que revelam meu passado de rua.</option>
+      <option>Sou incapaz de resistir a um roubo fácil.</option>
+    </traits>
+
+    <ideals>
+      <option>Liberdade. Ninguém me controla; ganho minha liberdade. (Caótico)</option>
+      <option>Atitude. Não devo ser mantido pelos tabus da sociedade. (Caótico)</option>
+      <option>Comunidade. Protejo aqueles que sofrem como sofri. (Bom)</option>
+      <option>Poder. Devo ganhar poder para nunca mais ser impotente. (Qualquer)</option>
+      <option>Sobrevivência. Faço o que é necessário para viver. (Qualquer)</option>
+      <option>Justiça. Aqueles que exploraram crianças devem pagar. (Bom)</option>
+    </ideals>
+
+    <bonds>
+      <option>Uma criança específica na rua me lembra de quem eu era; a protejo.</option>
+      <option>Um mentor de rua me ensinou a sobreviver; sou leal a ele.</option>
+      <option>Sou motivado por vingança contra quem explorou crianças de rua.</option>
+      <option>Possuo um tesouro pequeno que peguei da rua; é meu.</option>
+      <option>Uma pessoa adulta mostrou-me bondade; não esqueci.</option>
+      <option>Sou determinado a deixar a vida de rua para trás.</option>
+    </bonds>
+
+    <flaws>
+      <option>Sou incapaz de confiar que alguém realmente se importa comigo.</option>
+      <option>Tenho dificuldade em controlar meu impulso de roubar.</option>
+      <option>Sou ressentido com aqueles que nunca sofreram como eu sofri.</option>
+      <option>Tenho pânico quando preso ou confinado.</option>
+      <option>Sou secretamente envergonhado por meu passado de rua.</option>
+      <option>Confundo gentileza com fraqueza e a desprezo.</option>
+    </flaws>
+  </personality>
+
+  <notes>
+    A criança de rua tem experiência em sobrevivência urbana e perspectiva única. Seu passado de privação molda suas ações e motivações.
+  </notes>
+</background>

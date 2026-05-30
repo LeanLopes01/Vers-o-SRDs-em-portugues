@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="achaekek-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Achaekel - Beneficio Moderado</name>
+  <name-en>Achaekek - Moderate Boon</name-en>
+  <descricao>
+    <p>Pode lançar uma vez por dia como um feitiço divino inerente; esse feitiço eleva automaticamente para um grau igual à metade do seu nível.</p>
+  </descricao>
+</item>

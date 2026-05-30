@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="extreme-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Extreme Curse</name>
+  <name-en>Extreme Curse</name-en>
+  <descricao>
+    <p>You have mastered a precarious balance between the conflicting divine powers of your mystery, allowing you to tolerate a perilous degree of divine curse. The maximum  value you can have increases from cursebound 3 to cursebound 4.</p>
+  </descricao>
+  <traits>
+    <trait>oracle</trait>
+  </traits>
+</item>

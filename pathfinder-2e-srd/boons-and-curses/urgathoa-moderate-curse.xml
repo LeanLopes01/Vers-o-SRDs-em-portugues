@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="urgathoa-moderate-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Cura Moderada de Urgathoa</name>
+  <name-en>Urgathoa - Moderate Curse</name-en>
+  <descricao>
+    <p>A feitiçaria Urgathoa corta a ligação à energia da vitalidade sem conceder-lhe o benefício do não-morte. Você é prejudicado por efeitos de vitalidade e não recupera pontos de vida deles, como se fosse um não-morto ou tivesse cura de vácuo, mas ainda assim você sofre com efeitos normais de vácuo.</p>
+  </descricao>
+</item>

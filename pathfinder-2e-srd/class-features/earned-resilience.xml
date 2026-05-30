@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="earned-resilience" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Earned Resilience</name>
+  <name-en>Earned Resilience</name-en>
+  <descricao>
+    <p>Your body is accustomed to physical hardship and resistant to a wide range of ailments. Your proficiency rank for Fortitude saves increases to master. When you roll a success on a Fortitude save, you get a critical success instead.</p>
+  </descricao>
+  <traits>
+    <trait>thaumaturge</trait>
+  </traits>
+</item>

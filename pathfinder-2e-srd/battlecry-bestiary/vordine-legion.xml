@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="vordine-legion" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Legião de Vordine</name>
+  <name-en>Vordine Legion</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>devil</trait>
+    <trait>fiend</trait>
+    <trait>troop</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

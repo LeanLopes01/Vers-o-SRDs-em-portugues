@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-push-my-luck-misfortune" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Empurre Meu Destino (Desfortuna)</name>
+  <name-en>Effect: Push My Luck (Misfortune)</name-en>
+  <descricao>
+    <p>Você deve jogar duas vezes e usar o resultado mais baixo para suas próximas 3 verificações.</p>
+  </descricao>
+</item>

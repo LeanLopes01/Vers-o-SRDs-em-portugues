@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="sleep" source="Player's Handbook">
+  <name>Sono</name>
+  <summary>Um feitiço de 1º nível que adormece criaturas próximas.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a pinch of fine sand, rose petals, or a cricket)</component>
+    </components>
+    <duration>1 minute</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>A mágica do sono adormece mágica encolhem sobre criaturas que você consegue ver no alcance. Rolhe 5d8 - o total é quantos de pontos de vida é distribuído entre as criaturas. Comece com a criatura que tem o menor número de pontos de vida.</description>
+
+  <notes>
+    <note>A mágica não afeta mortos-vivos, construtos ou criaturas imunes ao encantamento</note>
+  </notes>
+</spell>

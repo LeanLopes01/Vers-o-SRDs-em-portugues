@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="divine-defense" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Divine Defense</name>
+  <name-en>Divine Defense</name-en>
+  <descricao>
+    <p>Your training and your deity protect you from harm. Your proficiency rank in unarmored defense increases to expert.</p>
+  </descricao>
+  <traits>
+    <trait>cleric</trait>
+  </traits>
+</item>

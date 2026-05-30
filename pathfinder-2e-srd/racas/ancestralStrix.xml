@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="strix" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Strix</name>
+  <name-en>Strix</name-en>
+  <summary>Conhecidos como itarii em sua própria língua, os srix são seres humanoides de asas devotados às suas terras natais e às suas tribos. Eles defendem suas comunidades preciosas com asas largas e garras afiadas.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>DES</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>strix</language>
+    </languages>
+    <additional-languages count="0">
+      <language>diabolic</language>
+      <language>draconic</language>
+      <language>gnomish</language>
+      <language>jotun</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>strix</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Conhecidos como itarii em sua própria língua, os srix são seres humanoides de asas devotados às suas terras natais e às suas tribos. Eles defendem suas comunidades preciosas com asas largas e garras afiadas.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Wings">
+      <name>Ásas</name>
+      <name-en>Wings</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens Ancestry Guide</publication>
+</ancestry>

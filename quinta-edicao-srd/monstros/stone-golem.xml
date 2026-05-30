@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="stone-golem">
+  <name>Gólem de Pedra</name>
+  <meta>Constructo Grande, imparcial</meta>
+  <categories>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>178 (17d10 + 85)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">22 (+6)</attribute>
+    <attribute name="DEX">9 (-1)</attribute>
+    <attribute name="CON">20 (+5)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">1 (-5)</attribute>
+  </attributes>
+  <details>
+    <damage-immunities>veneno, psíquico; concussão, perfuração, e corte de ataques não-mágicos que aren’t adamantine</damage-immunities>
+    <condition-immunities>enfeitiçado, exaustão, assustado, paralisado, petrificado, envenenado</condition-immunities>
+    <senses>visão no escuro 36 m, Percepção Passiva 10</senses>
+    <languages>understands the idiomas of its creator but can’t speak</languages>
+    <challenge>10 (5.900 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="immutable-form">
+      <name>Forma Imutável</name>
+      <description> O golem é imune a qualquer feitiço ou efeito que altere sua forma. </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O golema tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+    <trait id="magic-weapons">
+      <name>Armas Mágicas</name>
+      <description> As armas de combate do golema são mágicas. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O golem faz dois ataques de chumbo. </description>
+    </action>
+    <action id="slam">
+      <name>Pancada</name>
+      <description> Ataque Corpo a Corpo com Arma: +10 para atingir, alcance 1,5 m, um alvo. Acerto: 19 (3d8 + 6) de dano de concussão. </description>
+    </action>
+    <action id="slow-recharge-56">
+      <name>Lento (Recarregar em 5-6 turnos) (Slow (Recharge 5–6))</name>
+      <description> O golem alvo um ou mais criaturas que ele possa ver dentro de 3 metros dele. Cada alvo deve fazer uma jogada de salvação de Sabedoria com DC 17 contra essa magia. Em um salva falha, um alvo não pode usar reações, sua velocidade é reduzida à metade e ele não pode fazer mais do que um ataque em seu turno. Além disso, o alvo pode tomar uma ação ou uma ação de bônus em seu turno, mas não ambas. Esses efeitos duram 1 minuto. Um alvo pode repetir a jogada de salvação no final de cada um dos seus turnos, encerrando o efeito sobre ele mesmo com sucesso. </description>
+    </action>
+  </actions>
+</monster>

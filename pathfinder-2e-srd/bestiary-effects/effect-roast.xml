@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-roast" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Assar</name>
+  <name-en>Effect: Roast</name-en>
+  <descricao>
+    <p>Criaturas que foram Asadas levam uma penalidade de circunstância -2 em Salvaguarda Fortitude contra Servir.</p>
+  </descricao>
+</item>

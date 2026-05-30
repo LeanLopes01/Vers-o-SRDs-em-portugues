@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="giant-eagle">
+  <name>Águia Gigante</name>
+  <meta>Fera Grande, Neutro e Bom</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Grande</category>
+    <category>Neutro e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>13</armor-class>
+    <hit-points>26 (4d10 + 4)</hit-points>
+    <speed>3 m, voo 24 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">17 (+3)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">8 (-1)</attribute>
+    <attribute name="WIS">14 (+2)</attribute>
+    <attribute name="CHA">10 (+0)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +4</skills>
+    <senses>Percepção Passiva 14</senses>
+    <languages>Gigante Eagle, understands Comum and Auran but can’t speak them</languages>
+    <challenge>1 (200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-sight">
+      <name>Visão Aguçada</name>
+      <description> O águia tem vantagem em verificação de Percepção (Sabedoria) que dependem da visão. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O águia faz dois ataques: um com o bico e outro com as garras. </description>
+    </action>
+    <action id="beak">
+      <name>Bico</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 6 (1d6 + 3) de dano perfurante. </description>
+    </action>
+    <action id="talons">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: +5 para atingir, alcance 1,5 m, um alvo. Acerto: 10 (2d6 + 3) de dano cortante. </description>
+    </action>
+  </actions>
+</creature>

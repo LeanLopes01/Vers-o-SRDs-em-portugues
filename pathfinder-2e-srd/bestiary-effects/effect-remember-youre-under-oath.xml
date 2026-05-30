@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-remember-youre-under-oath" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Lembre-se de que você está sob juramento</name>
+  <name-en>Effect: Remember, You're Under Oath</name-en>
+  <descricao>
+    <p>Você sofre uma penalidade de status nas verificações de Engano para Mentir.</p>
+  </descricao>
+</item>

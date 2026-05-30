@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="steal-keys" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Furta Chaves</name>
+  <name-en>Steal Keys</name-en>
+  <descricao>
+    <p>Requisito Os PCs notaram as chaves enquanto quebravam e entravam. Suplantar O PC roubou um anel de chaves capaz de abrir muitas das portas do manor. Sucesso Os PCs ganham 1 Ponto de Vantagem (Edge Point) aproveitável para abrir fechaduras.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+  </traits>
+</item>

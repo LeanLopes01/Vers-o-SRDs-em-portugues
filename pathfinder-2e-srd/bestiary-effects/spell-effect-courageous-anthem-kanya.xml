@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="spell-effect-courageous-anthem-kanya" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito de Feitiço: Hino de Coragem (Kanya)</name>
+  <name-en>Spell Effect: Courageous Anthem (Kanya)</name-en>
+  <descricao>
+    <p>Concedido por um Kanya, você ganha um bônus de status +2 para ataque, dano e salvos contra efeitos de medo.</p>
+  </descricao>
+</item>

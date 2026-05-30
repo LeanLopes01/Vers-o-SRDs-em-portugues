@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="deny-advantage" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Deny Advantage</name>
+  <name-en>Deny Advantage</name-en>
+  <descricao>
+    <p>As someone who takes advantage of openings, you are careful not to leave such gaps yourself. You aren't  to , , or flanking creatures of your level or lower, or creatures of your level or lower using surprise attack. However, they can still help their allies flank.</p>
+  </descricao>
+  <traits>
+    <trait>rogue</trait>
+  </traits>
+</item>

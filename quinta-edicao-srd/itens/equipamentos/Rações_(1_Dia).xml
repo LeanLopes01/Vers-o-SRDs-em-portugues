@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="rations-1-day" source="Livro do Jogador">
+  <name>Rações (1 dia)</name>
+  <summary>As rações consistem em alimentos secos adequados para viagens prolongadas, incluindo carne seca, frutas secas, biscoitos duros e nozes.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>2</weight>
+    <cost>5 sp</cost>
+  </metadata>
+  <description>As rações consistem em alimentos secos adequados para viagens prolongadas, incluindo carne seca, frutas secas, biscoitos duros e nozes.</description>
+</item>

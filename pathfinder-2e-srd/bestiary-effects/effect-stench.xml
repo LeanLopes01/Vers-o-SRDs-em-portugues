@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-stench" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fedor</name>
+  <name-en>Effect: Stench</name-en>
+  <descricao>
+    <p>A criatura recebe uma penalidade de circunstância de -2 nos lançamentos de salvamento contra doenças e para recuperar da condição.</p>
+  </descricao>
+</item>

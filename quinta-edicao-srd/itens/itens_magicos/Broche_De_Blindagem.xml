@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="brooch-of-shielding" source="Livro do Jogador">
+  <name>Broche de Blindagem</name>
+  <summary>Item maravilhoso, incomum (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (requer sintonização)
+Enquanto estiver usando este broche, você terá resistência a danos de força e imunidade a danos do feitiço Míssil Mágico.</description>
+</item>

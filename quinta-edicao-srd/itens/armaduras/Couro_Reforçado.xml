@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="studded-leather" source="Livro do Jogador">
+  <name>Armadura de Couro Reforçado</name>
+  <summary>Armadura leve com tachas de metal reforçadas.</summary>
+  
+  <metadata>
+    <category>armadura</category>
+    <subcategory>Armadura Leve</subcategory>
+    <weight>13</weight>
+    <cost>45 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <armor>
+    <armor-class>12</armor-class>
+    <armor-class-formula>12 + DEX modifier</armor-class-formula>
+    <dex-bonus>true</dex-bonus>
+    <strength-requirement>None</strength-requirement>
+    <stealth-disadvantage>false</stealth-disadvantage>
+    <armor-type>Light</armor-type>
+  </armor>
+
+  <description>Couro reforçado com tachas de metal, oferecendo melhor proteção que couro simples.</description>
+</item>

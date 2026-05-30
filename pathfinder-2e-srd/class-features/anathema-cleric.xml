@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="anathema-cleric" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Anátema (Sacerdote)</name>
+  <name-en>Anathema (Cleric)</name-en>
+  <descricao>
+    <p>Ações fundamentalmente opostas à alinhamento ou ideais de sua divindade são anátema para sua fé. Aprender ou lançar feitiços, cometer atos e usar itens que são anátema para sua divindade o afastam das boas graças de sua divindade. Lançar feitiços com a característica "maldoso" quase sempre é anátema para as divindades boas, e lançar feitiços bons é igualmente anátema para as divindades maldosas; da mesma forma, lançar feitiços caóticos é anátema para as divindades justas, e lançar feitiços justos é anátema para as divindades caóticas. Um clérigo neutro que adora uma divindade neutra não está limitado desta forma, mas sua alinhamento pode mudar ao longo do tempo se ele frequentemente lança feitiços ou usa habilidades com uma certa alinhamento. Da mesma forma, lançar feitiços que são anátema aos dogmas ou objetivos de sua fé poderia interferir em sua conexão com sua divindade. Por exemplo, lançar um feitiço para criar mortos-vivos seria anátema a , a deusa da morte. Para casos limítrofes, você e seu GM determinam quais atos são anátemas. Se você realizar o suficiente atos que são anátemas a sua divindade, ou se sua alinhamento mudar para um não permitido por sua divindade, você perde as habilidades mágicas que vêm de sua conexão com sua divindade. As características da classe que você perde são determinadas pelo GM, mas provavelmente incluem sua fonte divina e todo o lançamento de feitiços divinos. Essas habilidades podem ser recuperadas apenas se você demonstrar seu arrependimento realizando um ritual.</p>
+  </descricao>
+  <traits>
+    <trait>cleric</trait>
+  </traits>
+</item>

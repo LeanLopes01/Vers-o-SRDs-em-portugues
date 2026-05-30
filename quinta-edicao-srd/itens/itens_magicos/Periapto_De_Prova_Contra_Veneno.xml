@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="periapt-of-proof-against-poison" source="Livro do Jogador">
+  <name>Periapto de Prova contra Veneno</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Esta delicada corrente de prata tem um pingente de pedra preta com corte brilhante. Enquanto você o usa, os venenos não têm efeito sobre você. Você é imune à condição de envenenamento e tem imunidade a danos de veneno.</description>
+</item>

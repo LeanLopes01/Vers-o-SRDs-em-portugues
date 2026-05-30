@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="athlete" source="Player's Handbook">
+  <name>Aventureiro</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você tem treinamento atlético excepcional.</summary>
+  <metadata>
+    <category>Mobility</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>CON</attribute>
+      <attribute>INT</attribute>
+      <attribute>DEX</attribute>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Você tem desenvolvido uma força física excepcional e resistência atlética. Você ganha os seguintes benefícios:
+    
+    - Aumentar sua pontuação de Força ou Destreza em 1, até um máximo de 20.
+    - Quando você está em solo firme, o custo de movimento para subir não custa movimento extra.
+    - Quando você toma a ação de Desengajar, você ganha +10 pés de velocidade de movimento até o fim do turno.
+  </description>
+  <benefits>
+    <benefit type="attribute">+1 STR ou DEX</benefit>
+    <benefit type="misc">Subida sem custo extra</benefit>
+    <benefit type="bonus">+10 pés ao usar Desengajar</benefit>
+  </benefits>
+</feat>

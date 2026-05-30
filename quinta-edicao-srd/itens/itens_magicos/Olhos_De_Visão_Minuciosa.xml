@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="eyes-of-minute-seeing" source="Livro do Jogador">
+  <name>Olhos de visão minuciosa</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Essas lentes de cristal se ajustam aos olhos. Ao usá-los, você pode ver muito melhor do que o normal em um alcance de 30 centímetros. Você tem vantagem em testes de Inteligência (Investigação) que dependem da visão enquanto procura uma área ou estuda um objeto dentro desse alcance.</description>
+</item>

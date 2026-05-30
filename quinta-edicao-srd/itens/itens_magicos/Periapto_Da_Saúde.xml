@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="periapt-of-health" source="Livro do Jogador">
+  <name>Periapto da Saúde</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Incomum</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+Você está imune a qualquer doença enquanto usa este pingente. Se você já estiver infectado com uma doença, os efeitos da doença serão suprimidos enquanto você usar o pingente.</description>
+</item>

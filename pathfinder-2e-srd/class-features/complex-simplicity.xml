@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="complex-simplicity" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Complex Simplicity</name>
+  <name-en>Complex Simplicity</name-en>
+  <descricao>
+    <p>Increase your innovation's weapon damage die by one step (d4 to d6, d6 to d8, d8 to d10, d10 to d12). In addition, it gains two of the following traits of your choice: versatile B, versatile P, versatile S, or razing.</p>
+  </descricao>
+  <traits>
+    <trait>inventor</trait>
+  </traits>
+</item>

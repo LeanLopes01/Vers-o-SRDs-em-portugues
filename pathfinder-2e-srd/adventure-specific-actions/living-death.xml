@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="living-death" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Morte Viva</name>
+  <name-en>Living Death</name-en>
+  <descricao>
+    <p>Aspecto da Morte Você está na porta entre os vivos e os mortos. Se você tentar fazer uma jogada de salvação contra um efeito que lhe causaria dano vazio, como , seu resultado é um grau de sucesso melhor do que o número sorteado. Se você rolar um sucesso crítico e o efeito puder curar os mortos-vivos, você recupera Pontos de Vida iguais à metade do dano completo da feitiçaria. Qualquer feitiçaria ou efeito que lhe cause vida tem apenas a metade do efeito normal. Todos esses efeitos aplicam-se apenas se você for um ser vivo.</p>
+  </descricao>
+  <traits>
+    <trait>void</trait>
+  </traits>
+</item>

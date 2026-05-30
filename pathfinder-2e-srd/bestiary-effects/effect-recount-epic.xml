@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-recount-epic" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Contagem Épica</name>
+  <name-en>Effect: Recount Epic</name-en>
+  <descricao>
+    <p>Obtém um bônus de circunstância +1 em veredictos de Acrobacia, Atletismo e Desempenho.</p>
+  </descricao>
+</item>

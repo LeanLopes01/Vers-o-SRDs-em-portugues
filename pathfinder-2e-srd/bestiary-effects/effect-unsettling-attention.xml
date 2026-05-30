@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-unsettling-attention" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Atenção Desestabilizadora</name>
+  <name-en>Effect: Unsettling Attention</name-en>
+  <descricao>
+    <p>Falha
+A criatura fica desconfortável e sofre uma penalidade de -2 em todos os salvos contra efeitos de medo enquanto permanecer dentro do hexagono contendo a Candelária.</p>
+  </descricao>
+</item>

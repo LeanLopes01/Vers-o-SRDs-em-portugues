@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="wendlyn" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Não há texto para ser traduzido. O nome "Wendlyn" já está em português no contexto. Se você fornecer o texto a ser traduzido, ficarei feliz em ajudar!</name>
+  <name-en>Wendlyn</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>aiuvarin</trait>
+    <trait>chaotic</trait>
+    <trait>elf</trait>
+    <trait>good</trait>
+    <trait>human</trait>
+    <trait>humanoid</trait>
+  </traits>
+</item>

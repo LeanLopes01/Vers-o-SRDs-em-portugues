@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="quiver" source="Livro do Jogador">
+  <name>Aljava</name>
+  <summary>Uma aljava pode conter até 20 flechas.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>1</weight>
+    <cost>1 gp</cost>
+  </metadata>
+  <description>Uma aljava pode conter até 20 flechas.</description>
+</item>

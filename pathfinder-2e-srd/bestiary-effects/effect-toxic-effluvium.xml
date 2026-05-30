@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-toxic-effluvium" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Evacuação Tóxica</name>
+  <name-en>Effect: Toxic Effluvium</name-en>
+  <descricao>
+    <p>Os ataques de combate corpo a corpo de Kanker causam dano tóxico adicional de 2d6.</p>
+  </descricao>
+</item>

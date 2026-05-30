@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-fed-by-water" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Alimentado por Água</name>
+  <name-en>Effect: Fed by Water</name-en>
+  <descricao>
+    <p>Você ganha pontos de vida temporários.</p>
+  </descricao>
+</item>

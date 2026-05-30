@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="darkmantle">
+  <name>Manto Sombrio</name>
+  <meta>Monstruosidade Pequena, imparcial</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Pequeno</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>11</armor-class>
+    <hit-points>22 (5d6 + 5)</hit-points>
+    <speed>3 m, voo 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">12 (+1)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">5 (-3)</attribute>
+  </attributes>
+  <details>
+    <skills>Furtividade +3</skills>
+    <senses>percepção cega 18 m, Percepção Passiva 10</senses>
+    <languages>—</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="echolocation">
+      <name>Ecolocalização</name>
+      <description> O mantéla escura não pode usar sua visão cega enquanto estiver surdo. </description>
+    </trait>
+    <trait id="false-appearance">
+      <name>Aparência Falsa</name>
+      <description> Enquanto o darkmantle permanece imóvel, ele é indistinguível de uma formação rochosa como um estalactite ou estalagmite. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="crush">
+      <name>Destruir</name>
+      <description> Ataque Corpo a Corpo com Arma:* +5 para atingir, alcance 1,5 m, um criatura. *Acerto:* 6 (1d6 + 3) de dano de concussão, e o darkmantle se liga ao alvo. Se o alvo for Médio ou menor e o darkmantle tiver vantagem no lance de ataque, ele se liga engolindo a cabeça do alvo, e o alvo também fica cego e não pode respirar enquanto o darkmantle estiver preso dessa forma. </description>
+    </action>
+    <action id="darkness-aura-1day">
+      <name>Aura de Escuridão (1/Dia) (Darkness Aura (1/Day))</name>
+      <description> Uma área de raio de 4,5 metros de trevas mágicas se estende do darkmantle, se move com ele e se espalha em volta das esquinas. A treva dura enquanto o darkmantle mantém a concentração, até 10 minutos (como se concentrando em um feitiço). A visão noturna não pode penetrar nessa treva, e nenhum raio de luz natural pode iluminá-la. Se qualquer parte da treva coincidir com uma área de luz criada por um feitiço do 2º nível ou inferior, o feitiço que cria a luz é desfeito. </description>
+    </action>
+  </actions>
+</monster>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-defensive-slam" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Impacto Defensivo</name>
+  <name-en>Effect: Defensive Slam</name-en>
+  <descricao>
+    <p>O criatura ganha um bônus circunstancial de +2 em AC.</p>
+  </descricao>
+</item>

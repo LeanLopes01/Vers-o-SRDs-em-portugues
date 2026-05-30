@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<companion id="eagle" source="Player's Handbook" type="animal">
+  <name>Águia</name>
+  <category>Ranger Companion</category>
+  <summary>Uma águia robusta, fornecendo mobilidade aérea e visão alongada.</summary>
+
+  <description>
+    Uma águia grande e robusta que foi treinada para servir como companheiro de exploração e combate, oferecendo vantagens de visão aérea.
+  </description>
+
+  <attributes>
+    <size>Large</size>
+    <type>Beast</type>
+    <armor-class>13</armor-class>
+    <hit-points>26</hit-points>
+    <speed unit="ft">10</speed>
+    <fly-speed unit="ft">60</fly-speed>
+  </attributes>
+
+  <ability-scores>
+    <str>16</str>
+    <dex>17</dex>
+    <con>13</con>
+    <int>2</int>
+    <wis>14</wis>
+    <cha>10</cha>
+  </ability-scores>
+
+  <skills>
+    <skill name="Percepção">+4</skill>
+  </skills>
+
+  <special-traits>
+    <trait id="keen-sight">
+      <name>Visão Aguçada</name>
+      <description>A águia tem vantagem em testes de Percepção que dependem de visão.</description>
+    </trait>
+    <trait id="flying">
+      <name>Voo</name>
+      <description>A águia pode voar para cima de 60 pés durante seu movimento.</description>
+    </trait>
+  </special-traits>
+
+  <actions>
+    <action id="talons">
+      <name>Garras</name>
+      <attack-bonus>+5</attack-bonus>
+      <damage>1d6+3</damage>
+      <damage-type>Perfurante</damage-type>
+    </action>
+    <action id="beak">
+      <name>Bico</name>
+      <attack-bonus>+5</attack-bonus>
+      <damage>1d4+3</damage>
+      <damage-type>Perfurante</damage-type>
+    </action>
+  </actions>
+
+  <uses>
+    <use>Ranger - Companheiro Animal</use>
+    <use>Druida - Forma Selvagem</use>
+  </uses>
+
+  <notes>
+    Águias são companheiros de reconhecimento versáteis com grande mobilidade aérea e visão excepcional. Ideais para exploração e estratégia.
+  </notes>
+</companion>

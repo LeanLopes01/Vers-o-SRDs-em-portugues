@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="charau-ka-shrieker-crew" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Equipe de Maldição do Charrua-Ka</name>
+  <name-en>Charau-ka Shrieker Crew</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>charau-ka</trait>
+    <trait>humanoid</trait>
+    <trait>troop</trait>
+  </traits>
+</item>

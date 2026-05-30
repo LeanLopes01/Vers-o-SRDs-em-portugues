@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<antecedentes id="soldier" source="Player's Handbook">
+  <name>Soldado</name>
+  <summary>Você serviu em um exército, participando de campanhas, batalhas e possivelmente atrocidades. Você sabe disciplina militar, estratégia e como sobreviver à guerra.</summary>
+  <notes>O soldado é disciplinado e experiente em combate. Sua experiência marca ele e pode criar conflitos éticos ou emocionais.</notes>
+</antecedentes>

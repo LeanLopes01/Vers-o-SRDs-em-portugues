@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="kobold">
+  <name>Cobrador</name>
+  <meta>Humanoide (Kobold) Pequeno, Leal e Mau</meta>
+  <categories>
+    <category>Pequeno</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>5 (2d6 − 2)</hit-points>
+    <speed>9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">7 (-2)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">9 (-1)</attribute>
+    <attribute name="INT">8 (-1)</attribute>
+    <attribute name="WIS">7 (-2)</attribute>
+    <attribute name="CHA">8 (-1)</attribute>
+  </attributes>
+  <details>
+    <senses>visão no escuro 18 m, Percepção Passiva 8</senses>
+    <languages>Comum, Dracônico</languages>
+    <challenge>1/8 (25 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="sunlight-sensitivity">
+      <name>Sensibilidade à Luz do Sol</name>
+      <description> Enquanto estiver em luz solar, o kobold tem desvantagem nos lançamentos de ataque, bem como nas verificações de Sabedoria (Percepção) que dependem da visão. </description>
+    </trait>
+    <trait id="pack-tactics">
+      <name>Táticas de Matilha</name>
+      <description> O kobold tem vantagem em um lance de ataque contra uma criatura se, pelo menos, um dos aliados do kobold estiver dentro de 1,5 metros da criatura e o aliado não estiver incapacitado. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="dagger">
+      <name>Adaga</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. Acerto: 4 (1d4 + 2) de dano perfurante. </description>
+    </action>
+    <action id="sling">
+      <name>Funda</name>
+      <description> Ataque com Arma a Distância: +4 para atingir, alcance 9 m / 36 m, um alvo. Acerto: 4 (1d4 + 2) de dano de concussão. </description>
+    </action>
+  </actions>
+</monster>

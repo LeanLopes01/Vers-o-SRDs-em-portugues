@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-foxs-wager" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aposta da Raposa</name>
+  <name-en>Effect: Fox's Wager</name-en>
+  <descricao>
+    <p>O alvo ganha um bônus de status de +1 nos lançamentos de ataque e um bônus de status de +5 no dano contra construções, objetos e estruturas construídas por humanoides. Ele também ganha um bônus de status de +2 nos testes de Stealth contra humanóides.</p>
+  </descricao>
+</item>

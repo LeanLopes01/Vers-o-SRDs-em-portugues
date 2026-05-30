@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<background id="heroi-do-povo" source="Player's Handbook">
+  <name>Herói do Povo</name>
+  <summary>Um indivíduo comum que se destacou ao defender sua comunidade; inspira confiança e lealdade entre os humildes.</summary>
+
+  <metadata>
+    <skill-proficiencies>
+      <skill>Animal Handling</skill>
+      <skill>Survival</skill>
+    </skill-proficiencies>
+    <tool-proficiencies>
+      <tool>One type of artisan's tools</tool>
+      <tool>Land vehicles</tool>
+    </tool-proficiencies>
+    <languages>
+      <!-- normalmente nenhum, incluir se desejar -->
+    </languages>
+    <starting-wealth>5 gp</starting-wealth>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <equipment>
+    <fixed>
+      <item>Um conjunto de ferramentas do ofício (escolha)</item>
+      <item>Uma faca de cozinha</item>
+      <item>Um traje comum</item>
+      <item>Um símbolo simples da sua causa (banner, broche, etc.)</item>
+      <item id="Ouro">5</item>
+    </fixed>
+  </equipment>
+
+  <feature id="rustic-hospitality">
+    <name>Hospitalidade Rústica</name>
+    <description>
+      Você é bem-recebido entre os fazendeiros e moradores simples de pequenas vilas e povoados; eles
+      costumam oferecer comida e abrigo (mas não riquezas) e levam adiante notícias e favores em seu nome.
+      Autoridades locais podem desconfiar, mas a população comum tende a cooperar com alguém que já os protegeu.
+    </description>
+  </feature>
+
+  <personality>
+    <traits>
+      <option>Eu sou cortês com todos, mas me reservo com aqueles de status superior.</option>
+      <option>Faço piadas para manter o ânimo em momentos difíceis.</option>
+      <option>Sou obstinado e não desisto até ver justiça feita.</option>
+      <option>Prefiro agir antes de falar; minhas ações falam por mim.</option>
+      <option>Culto de família e tradições locais me definem.</option>
+      <option>Tenho um senso de humor rude que alguns consideram ofensivo.</option>
+    </traits>
+
+    <ideals>
+      <option>Comunidade. A segurança e bem-estar do meu povo vêm antes de tudo. (Leal)</option>
+      <option>Liberdade. Pessoas comuns não devem viver oprimidas. (Caótico)</option>
+      <option>Coragem. O medo é a maior praga; enfrentá-lo é um dever. (Bueno)</option>
+      <option>Responsabilidade. Quem tem poder deve proteger os indefesos. (Leal)</option>
+      <option>Tradição. Mantemos as práticas que nos sustentaram por gerações. (Neutro)</option>
+      <option>Justiça. Não suporto tiranos, nem que sejam elegantes. (Qualquer)</option>
+    </ideals>
+
+    <bonds>
+      <option>Minha família/povo depende de mim; os protegerei a qualquer custo.</option>
+      <option>Um ancião me confiou uma posse sagrada que devo recuperar se perdida.</option>
+      <option>Protegi alguém importante e agora a sua segurança é minha responsabilidade.</option>
+      <option>Tenho inimigos que ameaçam minha comunidade; acabarei com eles.</option>
+      <option>Quero devolver à minha vila a honra que recebi em campo.</option>
+      <option>Minha reputação entre os humildes é tudo para mim.</option>
+    </bonds>
+
+    <flaws>
+      <option>Sou vingativo e levo as ofensas muito a sério.</option>
+      <option>Confio demais nas pessoas simples e subestimo os poderosos.</option>
+      <option>Tenho orgulho excessivo das minhas origens e desprezo os "luxuosos".</option>
+      <option>Posso agir de forma precipitada para impressionar os outros.</option>
+      <option>Sou supersticioso e sigo rituais sem muito sentido.</option>
+      <option>Não consigo recusar um desafio público; isso já me trouxe problemas.</option>
+    </flaws>
+  </personality>
+
+  <notes>
+    Este antecedente espelha o "Folk Hero" clássico, adaptado para português. Ajuste proficiências, ferramentas e opções de personalidade conforme a campanha.
+  </notes>
+</background>

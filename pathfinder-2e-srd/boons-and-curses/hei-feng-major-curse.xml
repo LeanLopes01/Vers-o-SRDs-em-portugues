@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="hei-feng-major-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Cura Maior da Sombra</name>
+  <name-en>Hei Feng - Major Curse</name-en>
+  <descricao>
+    <p>O ira do Duque da Tempestade segue você em qualquer lugar que vá. O tempo dentro de um raio de 500 pés ao seu redor está sempre tempestuoso. Cerca de duas vezes a cada minuto que esteja fora, você é atingido por um raio de relâmpago que causa [dano] (salva).</p>
+  </descricao>
+</item>

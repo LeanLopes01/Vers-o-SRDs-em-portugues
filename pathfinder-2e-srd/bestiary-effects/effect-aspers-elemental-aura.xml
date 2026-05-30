@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-aspers-elemental-aura" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura Elementar de Áspar</name>
+  <name-en>Effect: Asper's Elemental Aura</name-en>
+  <descricao>
+    <p>Você ganha resistência 10 em dano do elemento escolhido (eletricidade para ar, fogo ou gelo para água). Se for ar, duplica sua velocidade. Se for fogo, qualquer criatura dentro de 30 pés de você que receber dano de fogo recebe um dano persistente adicional de 2d10 de fogo. Se for água, você ganha cura rápida 20.</p>
+  </descricao>
+</item>

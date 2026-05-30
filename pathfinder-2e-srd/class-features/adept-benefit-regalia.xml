@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="adept-benefit-regalia" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício de Adepto (Regalia)</name>
+  <name-en>Adept Benefit (Regalia)</name-en>
+  <descricao>
+    <p>Sua regalia adquire mais poder e habilidades. O bônus de circunstância em Decepção, Diplomacia e Intimidação aumenta para +2, desde que você tenha mestre habilidade em cada uma dessas habilidades. Quando outros utilizam Siga o Experto para seguir você, eles ganham um bônus de circunstância de +2 se você estiver habilitado, +3 se você tiver habilidade especialista ou +4 se você tiver habilidade mestre ou lendária. A coragem que sua aura inspira cresce mais forte. O bônus de status de +1 agora se aplica a todas as jogadas de resistência contra efeitos mentais, em vez apenas contra medo, e você e aliados dentro da área de influência de sua aura ganham um bônus de +2 nas rodadas de dano. Ao atingir o 11º nível, isso aumenta para um bônus de +3 nas rodadas de dano, e ao atingir o 17º nível, isso aumenta para um bônus de +4 nas rodadas de dano.</p>
+  </descricao>
+  <traits>
+    <trait>thaumaturge</trait>
+  </traits>
+</item>

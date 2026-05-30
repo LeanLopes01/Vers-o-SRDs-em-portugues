@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="nimble-dodge" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Fuga Agil</name>
+  <name-en>Nimble Dodge</name-en>
+  <descricao>
+    <p>O texto traduzido é o seguinte:</p>
+    <p>Gatilho Uma criatura mira você com um ataque e você pode ver o atacante. Requisitos Você não está encapotado Você se desvia habilidosamente do caminho, ganhando +2 de bonificação a AC contra o ataque que desencadeou.</p>
+  </descricao>
+</item>

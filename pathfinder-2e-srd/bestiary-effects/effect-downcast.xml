@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-downcast" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Abatimento</name>
+  <name-en>Effect: Downcast</name-en>
+  <descricao>
+    <p>A criatura sofre uma penalidade de status de -1 para jogadas de ataque</p>
+  </descricao>
+</item>

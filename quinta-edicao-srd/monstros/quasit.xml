@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="quasit">
+  <name>Quasit</name>
+  <meta>Corruptor (Demon Miúdo, shapechanger)</meta>
+  <categories>
+    <category>Miúdo</category>
+    <category>shapechanger)</category>
+  </categories>
+  <stats>
+    <armor-class>13</armor-class>
+    <hit-points>7 (3d4)</hit-points>
+    <speed>12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">5 (-3)</attribute>
+    <attribute name="DEX">17 (+3)</attribute>
+    <attribute name="CON">10 (+0)</attribute>
+    <attribute name="INT">7 (-2)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">10 (+0)</attribute>
+  </attributes>
+  <details>
+    <skills>Furtividade +5</skills>
+    <damage-resistances>frio, fogo, eletricidade; concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão no escuro 36 m, Percepção Passiva 10</senses>
+    <languages>Abissal, Comum</languages>
+    <challenge>1 (200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="shapechanger">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O quasit pode usar sua ação para polimorfar em uma forma de bicho que se assemelha a um morcego (velocidade 3 m, voar 12 m), uma centopeia (12 m, escalar 12 m), ou uma rã (12 m, nadar 12 m), ou voltar para sua verdadeira forma. Suas estatísticas são as mesmas em cada forma, exceto pelas alterações de velocidade mencionadas. Qualquer equipamento que esteja usando ou carregando não é transformado. Ele reverterá para sua verdadeira forma se morrer. </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O quasit tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="claws-bite-in-beast-form">
+      <name>Garras (Mordida na forma de Fera) (Claws (Bite in Beast Form))</name>
+      <description> Ataque Corpo a Corpo com Arma:* +4 para atingir, alcance 1,5 m, um alvo. *Acerto:* 5 (1d4 + 3) de dano perfurante, e o alvo deve ter sucesso em uma jogada de salvação de Constituição DC 10 ou tomar 5 (2d4) de dano de veneno e ficar envenenado por 1 minuto. O alvo pode repetir a jogada de salvação ao final de cada uma de suas rodadas, encerrando o efeito sobre si mesmo em um sucesso. </description>
+    </action>
+    <action id="scare-1day">
+      <name>Ameaçar (1/Vez) (Scare (1/Day))</name>
+      <description> Um criatura da escolha do quasit dentro de 6 metros dele deve ter sucesso em um lançamento de salvação de Sabedoria com DC 10 ou ficar assustado por 1 minuto. O alvo pode repetir o lançamento de salvação ao final de cada uma de suas rodadas, com desvantagem se o quasit estiver dentro da linha de visão, encerrando o efeito em si mesmo com um sucesso. </description>
+    </action>
+    <action id="invisibility">
+      <name>Invisibilidade</name>
+      <description> O quasit mágicamente se torna invisível até que ataque ou use o Medo, ou até que sua concentração termine (como se estivesse concentrando em um feitiço). Qualquer equipamento que o quasit use ou carregue fica invisível com ele. </description>
+    </action>
+  </actions>
+</monster>

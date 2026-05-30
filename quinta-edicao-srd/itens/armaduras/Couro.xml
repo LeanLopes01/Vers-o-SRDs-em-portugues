@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="leather-armor" source="Livro do Jogador">
+  <name>Armadura de Couro</name>
+  <summary>Armadura leve feita de couro trabalhado.</summary>
+  
+  <metadata>
+    <category>armadura</category>
+    <subcategory>Armadura Leve</subcategory>
+    <weight>10</weight>
+    <cost>10 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <armor>
+    <armor-class>11</armor-class>
+    <armor-class-formula>11 + DEX modifier</armor-class-formula>
+    <dex-bonus>true</dex-bonus>
+    <strength-requirement>None</strength-requirement>
+    <stealth-disadvantage>false</stealth-disadvantage>
+    <armor-type>Light</armor-type>
+  </armor>
+
+  <description>Armadura feita de couro natural, flexível mas durável. Oferece proteção básica contra ataques.</description>
+</item>

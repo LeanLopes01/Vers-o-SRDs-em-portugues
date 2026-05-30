@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-war-leader" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Líder de Guerra</name>
+  <name-en>Effect: War Leader</name-en>
+  <descricao>
+    <p>A criatura ganha um bônus de status de +1 em rolos de ataque e testes de habilidades.</p>
+  </descricao>
+</item>

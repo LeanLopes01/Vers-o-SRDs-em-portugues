@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="mesmerizing-performance" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Desempenho Hipnotizante</name>
+  <name-en>Mesmerizing Performance</name-en>
+  <descricao>
+    <p>Requisitos O ação do companheiro foi uma verificação de Desempenho bem-sucedida. O companheiro manteve sua apresentação para fascinar um alvo único dentro de 30 pés que testemunhou o desempenho bem-sucedido. O alvo deve tentar uma verificação de Vontade.</p>
+    <p>Sucesso O alvo não é afetado e fica temporariamente imune por 1 hora.</p>
+    <p>Falha O alvo está sob o fascínio do companheiro para sua próxima ação, e depois fica temporariamente imune por 1 hora.</p>
+    <p>Fracasso Crítico O alvo está fascinado pelo companheiro por 1 rodada. Enquanto ele permanecer fascinado, ele não pode usar reações.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>emotion</trait>
+  </traits>
+</item>

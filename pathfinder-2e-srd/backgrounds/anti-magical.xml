@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="anti-magical" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Antimagico</name>
+  <name-en>Anti-Magical</name-en>
+  <descricao>
+    <p>A magia nunca funcionou tão bem ao seu redor. Talvez você tenha se tornado um usuário de magia apesar disso, ou talvez você use sua habilidade única para lutar contra os usuários de magia. Escolha dois aprimos em atributos. Um deve ser para Constituição ou Sabedoria e o outro é um aprimoramento em atributo livre. Você está treinado em uma habilidade de Investigação de sua escolha, embora não possa ser sobre um assunto mágico (conforme determinado pelo GM se for incerto). Em todos os momentos em que você seria afetado por magia, mesmo sua própria magia ou a de um aliado, o criador do efeito deve tentar uma . Em caso de falha, a magia não o afeta (embora ainda tenha seus efeitos normais sobre qualquer outra pessoa). Em caso de sucesso, a magia o afeta e não há necessidade de realizar verificações planas adicionais para o mesmo efeito mágico, mesmo que o afete novamente mais tarde.</p>
+  </descricao>
+</item>

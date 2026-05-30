@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="archwizards-spellcraft" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Arquimago Artes Mágicas</name>
+  <name-en>Archwizard's Spellcraft</name-en>
+  <descricao>
+    <p>Comandando o mais poderoso magia arcana e podendo lançar um feitiço de verdadeira incrível força. Você ganha uma única vaga de magia 10º nível e pode preparar um feitiço em uma dessas vagas usando a magia dos feiticeiros. Diferente das outras vagas, você não pode usar vagas de 10º nível com habilidades que lhe dão mais vagas de magia ou lhe permitem lançar feitiços sem gastar vagas de magia. Você não ganha mais feitiços de 10º nível conforme aumenta seu nível, mas pode tomar o feito para ganhar uma segunda vaga.</p>
+  </descricao>
+  <traits>
+    <trait>wizard</trait>
+  </traits>
+</item>

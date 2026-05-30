@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-flying" source="Livro do Jogador">
+  <name>Poção de Voar</name>
+  <summary>Poção, muito rara</summary>
+  <metadata>
+    <category>Poção (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Poção, muito rara
+Ao beber esta poção, você ganha deslocamento de voo igual ao seu deslocamento de caminhada por 1 hora e pode emparelhar. Se você estiver no ar quando o efeito da poção passar, você cairá, a menos que tenha algum outro meio de permanecer no ar. O líquido transparente desta poção flutua no topo do recipiente e contém impurezas brancas e turvas.</description>
+</item>

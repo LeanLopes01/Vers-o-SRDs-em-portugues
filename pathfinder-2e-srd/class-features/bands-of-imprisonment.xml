@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bands-of-imprisonment" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bands of Imprisonment</name>
+  <name-en>Bands of Imprisonment</name-en>
+  <descricao>
+    <p>Usage worn anklets, bracers, or circlet (often a headband)
+These weighted bands don't enhance your power—rather, they keep your strength in check, honing your discipline.</p>
+    <p>Immanence The bands of imprisonment tighten, keeping your mind sharp. You gain a +1 status bonus to Will saving throws and resistance to mental damage equal to half your level.</p>
+    <p>Transcendence— 2 (transcendence)</p>
+  </descricao>
+  <traits>
+    <trait>ikon</trait>
+  </traits>
+</item>

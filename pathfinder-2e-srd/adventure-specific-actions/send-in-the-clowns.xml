@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="send-in-the-clowns" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Envie os Palhaços</name>
+  <name-en>Send in the Clowns</name-en>
+  <descricao>
+    <p>Requisitos Você ou outro artista falhou ou falhou criticamente em um teste de truque durante o ato atual. Você dá o sinal para a tropa de palhaços do circo entrarem no palco e salvarem uma mágica fracassada. Uma mágica falhada torna-se um sucesso ao invés disso, ou se foi uma falha crítica, é em vez disso uma falha. Os palhaços podem ser enviados apenas uma vez por ato, e apenas um teste de truque está afetado.</p>
+  </descricao>
+  <traits>
+    <trait>circus</trait>
+  </traits>
+</item>

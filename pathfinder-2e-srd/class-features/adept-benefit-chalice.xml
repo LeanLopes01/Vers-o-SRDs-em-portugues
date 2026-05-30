@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="adept-benefit-chalice" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício de Adepto (Cântaro)</name>
+  <name-en>Adept Benefit (Chalice)</name-en>
+  <descricao>
+    <p>A essência vital que é derramada com o sangue empodera sua taça. Se você ou um aliado dentro de 30 metros leva danos perfurantes ou cortantes de uma crítica de um adversário, tomar um gole da taça antes do fim de seu próximo turno concede ao criatura ferida restauração maior para compensar a perda vital dela. Em um trago, os pontos de dano temporários concedidos à criatura aumentam para duas vezes o seu nível. Quando a taça está vazia, ela cura a criatura 5 pontos de dano por cada nível que você tem.</p>
+  </descricao>
+  <traits>
+    <trait>thaumaturge</trait>
+  </traits>
+</item>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="haul-supplies" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Transportar Suprimentos</name>
+  <name-en>Haul Supplies</name-en>
+  <descricao>
+    <p>Você embala o máximo de suprimentos que pode carregar e volta para a Baía de Bazal com comida e água. Tente um verificação para determinar a quantidade e a qualidade da comida que você consegue levar e manter segura para não ser danificada na tempestade. Um personagem que usa magia poderosa (como teleport) para ajudar no transporte dos alimentos alcança automaticamente um resultado uma categoria mais alto do que o rolado.</p>
+    <p>Sucesso Crítico Você volta com 15 de peso em suprimentos.
+Sucesso Você volta com 10 de peso em suprimentos.
+Falha Alguns dos alimentos foram danificados durante a transportação e você retorna com apenas 5 de peso em suprimentos.
+Falha Crítica Todos os suprimentos que tentou transportar estão estragados.</p>
+  </descricao>
+  <traits>
+    <trait>exploration</trait>
+    <trait>move</trait>
+  </traits>
+</item>

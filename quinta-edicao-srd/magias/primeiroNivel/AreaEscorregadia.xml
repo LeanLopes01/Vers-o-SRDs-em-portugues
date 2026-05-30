@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="grease" source="Player's Handbook">
+  <name>Área Escorregadia</name>
+  <summary>Um feitiço de 1º nível que cria uma área escorregadia.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Conjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a bit of pork rind)</component>
+    </components>
+    <duration>1 minute</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você designa um espaço de 10 pés quadrados. Tudo naquele espaço fica coberto de graxa escorregadia. Para a duração, é difícil terreno e quaisquer criaturas que começam seu turno nele fazem um teste de Destreza ou caem no chão.</description>
+
+  <notes>
+    <note>Duração: 1 minuto com Concentração</note>
+  </notes>
+</spell>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bloodline-aesir" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bloodline: Aesir</name>
+  <name-en>Bloodline: Aesir</name-en>
+  <descricao>
+    <p>One of your ancestors was touched by an aesir, and now the ringing of steel against steel and the constant call to battle echo through your blood.</p>
+    <p>Tradition divine</p>
+    <p>Bloodline Skills Intimidation, Religion</p>
+    <p>Sorcerous Gifts cantrip: ; 1st: ; 2nd: ; 3rd: ; 4th: ; 5th: ; 6th: ; 7th: ; 8th: ; 9th:</p>
+    <p>Bloodline Spells initial: ; advanced: ; greater:</p>
+    <p>Blood Magic—Call the Storm You bring down a bolt of lightning to damage a foe or energize yourself. Either you gain a +2 status bonus to Reflex saving throws for 1 round, or a target takes 1 electricity damage per spell rank (if the spell already deals initial electricity damage, combine this with the spell's initial damage before determining weaknesses and resistances).</p>
+  </descricao>
+  <traits>
+    <trait>sorcerer</trait>
+  </traits>
+</item>

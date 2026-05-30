@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="warship" source="Livro do Jogador">
+  <name>Navio de guerra</name>
+  <summary>Item importado do SRD.</summary>
+  <metadata>
+    <category>Montaria ou Veículo</category>
+    <cost>25000 gp</cost>
+  </metadata>
+  <description>Sem descrição.</description>
+</item>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="boon-of-spell-recall" source="Player's Handbook">
+  <name>Dádiva da Lembrança de Magia</name>
+  <prerequisite>Nível 19+, Característica de Conjuração (Spellcasting)</prerequisite>
+  <summary>Sua proficiência mágica permite que magias não gastem espaços.</summary>
+  <metadata>
+    <category>Epic Boon</category>
+    <level-requirement>19</level-requirement>
+    <affected-attributes>
+      <attribute>INT</attribute>
+      <attribute>WIS</attribute>
+      <attribute>CHA</attribute>
+    </affected-attributes>
+    <affected-skills />
+    <modifiers>
+      <modifier type="stat_increase" target="INT_WIS_CHA" value="1"/>
+      <modifier type="magic" target="spell_slot_recovery" condition="cast_level_1_to_4" value="roll_1d4"/>
+    </modifiers>
+  </metadata>
+  <description>
+    Você ganha os seguintes benefícios:
+    - Aumento de Valor de Habilidade: Aumente seu valor de Inteligência, Sabedoria ou Carisma em 1, até um máximo de 30.
+    - Conjuração Livre: Sempre que você conjurar uma magia com um espaço de magia de nível 1 a 4, role 1d4. Se o número que você rolar for igual ao nível do espaço de magia utilizado, o espaço de magia não é gasto.
+  </description>
+  <benefits>
+    <benefit type="stat_increase">+1 Inteligência, Sabedoria ou Carisma (máx 30)</benefit>
+    <benefit type="magic">Chance de recuperar o uso de um espaço de magia do nível 1 ao 4</benefit>
+  </benefits>
+</feat>

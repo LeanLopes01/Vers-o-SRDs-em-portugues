@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-deceptive-heads" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Cabeças Enganosas</name>
+  <name-en>Effect: Deceptive Heads</name-en>
+  <descricao>
+    <p>O número de cabeças enganosas que o Tyrafdir tem atualmente.</p>
+  </descricao>
+</item>

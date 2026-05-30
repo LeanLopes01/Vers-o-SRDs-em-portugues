@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="centaur" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Centauro</name>
+  <name-en>Centaur</name-en>
+  <summary>Centauros são nômades orgulhosos que percorrem suas terras ancestrais em vasta extensão, protegendo seus domínios contra exploração e invasão. São sobreviventes que forjam laços apertados com família e comunidade, mantendo-se firmes frente ao perigo. Muitos são caçadores habilidosos, rastreadores e guerreiros que duelam com arco, espada e cascos. Valentes e obstinados, estão dispostos a enfrentar </summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">30</speed>
+    <size>Grande</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao no Escuro</vision>
+    <attribute-boosts>
+      <boost>FOR</boost>
+      <boost>SAB</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>CAR</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>fey</language>
+    </languages>
+    <additional-languages count="0">
+      <language>arboreal</language>
+      <language>cyclops</language>
+      <language>dwarven</language>
+      <language>elven</language>
+      <language>gnomish</language>
+      <language>halfling</language>
+      <language>jotun</language>
+    </additional-languages>
+    <traits>
+      <trait>beast</trait>
+      <trait>centaur</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Centauros são nômades orgulhosos que percorrem suas terras ancestrais em vasta extensão, protegendo seus domínios contra exploração e invasão. São sobreviventes que forjam laços apertados com família e comunidade, mantendo-se firmes frente ao perigo. Muitos são caçadores habilidosos, rastreadores e guerreiros que duelam com arco, espada e cascos. Valentes e obstinados, estão dispostos a enfrentar até os inimigos mais ferozes e as maiores forças para proteger suas casas, parentes e a terra dentro de seu domínio. Centauros</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Mount">
+      <name>Centauro</name>
+      <name-en>Mount</name-en>
+    </feature>
+    <feature level="1" uuid="Robust">
+      <name>Coragem</name>
+      <name-en>Robust</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Howl of the Wild</publication>
+</ancestry>

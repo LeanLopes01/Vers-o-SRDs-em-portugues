@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-gloom-aura" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aura de Trevas</name>
+  <name-en>Effect: Gloom Aura</name-en>
+  <descricao>
+    <p>A criatura leva uma penalidade de circunstância -1 nos lançamentos de salvaguarda feitos para resistir efeitos emocionais.</p>
+  </descricao>
+</item>

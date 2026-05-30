@@ -1,0 +1,1489 @@
+<?xml version='1.0' encoding='utf-8'?>
+<class id="warlock" source="Player's Handbook">
+  <name>Bruxo</name>
+  <summary>Um conjurador cuja magia deriva de uma barganha com uma entidade extra-terrena poderosa e misteriosa.</summary>
+  <metadata>
+    <hit-die>d8</hit-die>
+    <hp>
+      <description>Cálculo de PV da classe: no 1º nível use o valor máximo do dado de vida + modificador de Constituição; do 2º nível em diante use 1 dado de vida da classe (ou valor médio da mesa) + modificador de Constituição por nível.</description>
+      <formula id="1" when="level==1">hitDieMax+CON</formula>
+      <formula id="2" when="level!=1">hitDieRollOrAverage+CON</formula>
+    </hp>
+    <primary-abilities>
+      <ability>CHA</ability>
+    </primary-abilities>
+    <saving-throws>
+      <save>WIS</save>
+      <save>CHA</save>
+    </saving-throws>
+    <armor-proficiencies>
+      <armor>Light</armor>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon>Simple weapons</weapon>
+    </weapon-proficiencies>
+    <tool-proficiencies>
+      <tool>None</tool>
+    </tool-proficiencies>
+    <skill-choices count="2">
+      <option>Arcana</option>
+      <option>Deception</option>
+      <option>History</option>
+      <option>Intimidation</option>
+      <option>Investigation</option>
+      <option>Nature</option>
+      <option>Religion</option>
+    </skill-choices>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+  <equipment>
+    <choice text="(a) Uma besta ligeira e 20 virotes ou (b) Qualquer arma simples">
+      <option id="crossbow-light">Uma besta ligeira e 20 virotes</option>
+      <option id="simple-weapon">Qualquer arma simples</option>
+    </choice>
+    <choice text="(a) Uma bolsa de componentes ou (b) Um foco arcano">
+      <option id="component-pouch">Uma bolsa de componentes</option>
+      <option id="arcane-focus">Um foco arcano</option>
+    </choice>
+    <choice text="(a) Um pacote de estudioso ou (b) Um pacote de explorador">
+      <option id="scholar-pack">Um pacote de estudioso</option>
+      <option id="explorer-pack">Um pacote de explorador</option>
+    </choice>
+    <fixed>
+      <item>Armadura de couro, qualquer arma simples e duas adagas</item>
+    </fixed>
+  </equipment>
+  <features>
+    <feature id="otherworldly-patron">
+      <name>Patrono Extra-terreno</name>
+      <level>1</level>
+      <description>No 1º nível, você fez um pacto com um ser de outro mundo. Escolha entre O Corruptor, O Arquifada ou O Grande Antigo. A sua escolha concede-lhe características no 1º nível e novamente no 6º, 10º e 14º níveis.</description>
+    </feature>
+    <feature id="pact-magic">
+      <name>Magia de Pacto</name>
+      <level>1</level>
+      <description>A sua pesquisa arcana e a magia que lhe foi concedida pelo seu patrono deram-lhe facilidade com feitiços. Todos os seus espaços de magia (spell slots) são do mesmo nível, e você recupera todos os espaços gastos quando termina um descanso curto ou longo.</description>
+    </feature>
+    <feature id="eldritch-invocations">
+      <name>Invocações Místicas</name>
+      <level>2</level>
+      <description>No seu estudo de conhecimentos ocultos, você descobriu Invocações Místicas, fragmentos de conhecimento proibido que lhe concedem habilidades mágicas permanentes. Você ganha duas invocações no nível 2 e mais à medida que sobe de nível.</description>
+    </feature>
+    <feature id="pact-boon">
+      <name>Dádiva do Pacto</name>
+      <level>3</level>
+      <description>O seu patrono oferece-lhe uma dádiva pelos seus serviços leais. Você ganha uma das seguintes características: Pacto da Corrente (familiar), Pacto da Lâmina (arma mágica) ou Pacto do Tomo (livro de sombras com truques extra).</description>
+    </feature>
+    <feature id="mystic-arcanum">
+      <name>Arcanum Místico</name>
+      <level>11</level>
+      <description>O seu patrono concede-lhe um segredo mágico chamado arcanum. Escolha um feitiço de 6º nível da lista de bruxo. Você pode conjurá-lo uma vez sem gastar um espaço de magia. Você deve terminar um descanso longo para o fazer de novo. Você ganha novos arcanums de níveis superiores nos níveis 13, 15 e 17.</description>
+    </feature>
+    <feature id="eldritch-master">
+      <name>Mestre Místico</name>
+      <level>20</level>
+      <description>Você pode recorrer ao seu patrono para recuperar os seus espaços de magia consumidos. Pode passar 1 minuto a suplicar ao seu patrono para recuperar todos os seus espaços de Magia de Pacto de um descanso longo.</description>
+    </feature>
+
+    <feature id="ability-improvement">
+      <name>Melhoria de Atributo</name>
+      <level>4</level>
+      <description>Você pode aumentar um atributo em 2 pontos ou dois atributos em 1 ponto cada, ou escolha um talento. Não pode exceder 20 em nenhum atributo.</description>
+    </feature>
+  </features>
+  <spellcasting>
+    <spell-slots>
+      <level-1>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>1</spell-level-1>
+      </level-1>
+      <level-2>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>2</spell-level-1>
+      </level-2>
+      <level-3>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-2>2</spell-level-2>
+      </level-3>
+      <level-4>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-2>2</spell-level-2>
+      </level-4>
+      <level-5>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-3>2</spell-level-3>
+      </level-5>
+      <level-6>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-3>2</spell-level-3>
+      </level-6>
+      <level-7>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-4>2</spell-level-4>
+      </level-7>
+      <level-8>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-4>2</spell-level-4>
+      </level-8>
+      <level-9>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-5>2</spell-level-5>
+      </level-9>
+      <level-10>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-5>2</spell-level-5>
+      </level-10>
+      <level-11>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-5>3</spell-level-5>
+      </level-11>
+      <level-12>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-5>3</spell-level-5>
+      </level-12>
+      <level-13>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-5>3</spell-level-5>
+      </level-13>
+      <level-14>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-5>3</spell-level-5>
+      </level-14>
+      <level-15>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-5>3</spell-level-5>
+      </level-15>
+      <level-16>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-5>3</spell-level-5>
+      </level-16>
+      <level-17>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-5>4</spell-level-5>
+      </level-17>
+      <level-18>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-5>4</spell-level-5>
+      </level-18>
+      <level-19>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-5>4</spell-level-5>
+      </level-19>
+      <level-20>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-5>4</spell-level-5>
+      </level-20>
+    </spell-slots>
+    <spells-per-level>
+      <class-level-1>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-1>
+      <class-level-2>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-2>
+      <class-level-3>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-3>
+      <class-level-4>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-4>
+      <class-level-5>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-5>
+      <class-level-6>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-6>
+      <class-level-7>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-7>
+      <class-level-8>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-8>
+      <class-level-9>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-9>
+      <class-level-10>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-10>
+      <class-level-11>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-11>
+      <class-level-12>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-12>
+      <class-level-13>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-13>
+      <class-level-14>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-14>
+      <class-level-15>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-15>
+      <class-level-16>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-16>
+      <class-level-17>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-17>
+      <class-level-18>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-18>
+      <class-level-19>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-19>
+      <class-level-20>
+        <spell-level-1>
+          <spell name="Armadura de Agathys" />
+          <spell name="Perdição" />
+          <spell name="Raio de Bruxa" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Braços de Hadar" />
+          <spell name="Repreensão Infernal" />
+          <spell name="Retirada Expedita" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Imagem Espelho" />
+          <spell name="Invisibilidade" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cativar" />
+          <spell name="Coroa da Loucura" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Contramágica" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Porta Dimensional" />
+          <spell name="Porta Dimensional" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Contato com Plano" />
+          <spell name="Sonho" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Sugestão em Massa" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Mente em Branco" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Previsão" />
+          <spell name="Polimorfismo Verdadeiro" />
+        </spell-level-9>
+      </class-level-20>
+    </spells-per-level>
+    <all-available-spells>
+      <level-0>
+        <spell name="Amizade" />
+        <spell name="Ataque Certeiro" />
+        <spell name="Manipulação Menor" />
+        <spell name="Proteção contra Lâminas" />
+        <spell name="Rajada Mística" />
+        <spell name="Rajada de Veneno" />
+        <spell name="Toque Arrepiante" />
+      </level-0>
+      <level-1>
+        <spell name="Armadura de Agathys" />
+        <spell name="Braços de Hadar" />
+        <spell name="Perdição" />
+        <spell name="Proteção contra o Bem e Mal" />
+        <spell name="Raio de Bruxa" />
+        <spell name="Repreensão Infernal" />
+        <spell name="Retirada Expedita" />
+      </level-1>
+      <level-2>
+        <spell name="Cativar" />
+        <spell name="Coroa da Loucura" />
+        <spell name="Imagem Espelho" />
+        <spell name="Invisibilidade" />
+        <spell name="Prender Pessoa" />
+      </level-2>
+      <level-3>
+        <spell name="Amaldiçoar" />
+        <spell name="Contramágica" />
+        <spell name="Círculo Mágico" />
+        <spell name="Dissipar Magia" />
+      </level-3>
+      <level-4>
+        <spell name="Banimento" />
+        <spell name="Porta Dimensional" />
+        <spell name="Porta Dimensional" />
+      </level-4>
+      <level-5>
+        <spell name="Contato com Plano" />
+        <spell name="Sonho" />
+      </level-5>
+      <level-6>
+        <spell name="Sugestão em Massa" />
+      </level-6>
+      <level-7>
+        <spell name="Teleportação" />
+      </level-7>
+      <level-8>
+        <spell name="Mente em Branco" />
+      </level-8>
+      <level-9>
+        <spell name="Polimorfismo Verdadeiro" />
+        <spell name="Previsão" />
+      </level-9>
+    </all-available-spells>
+  </spellcasting>
+  <level-progression>
+    <level number="1">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="otherworldly-patron" />
+        <feature-ref id="pact-magic" />
+      </features>
+      <spell-slots>
+        <slot level="1">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>2</cantrips>
+        <spells-known>2</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="2">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="eldritch-invocations" />
+      </features>
+      <spell-slots>
+        <slot level="1">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>2</cantrips>
+        <spells-known>3</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="3">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="pact-boon" />
+      </features>
+      <spell-slots>
+        <slot level="2">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>2</cantrips>
+        <spells-known>4</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="4">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="2">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <spells-known>5</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="5">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="3">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <spells-known>6</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="6">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="otherworldly-patron" />
+      </features>
+      <spell-slots>
+        <slot level="3">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <spells-known>7</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="7">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="4">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <spells-known>8</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="8">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="4">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <spells-known>9</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="9">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="5">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <spells-known>10</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="10">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="otherworldly-patron" />
+      </features>
+      <spell-slots>
+        <slot level="5">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>10</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="11">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="mystic-arcanum" />
+      </features>
+      <spell-slots>
+        <slot level="5">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>11</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="12">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="5">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>11</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="13">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="mystic-arcanum" />
+      </features>
+      <spell-slots>
+        <slot level="5">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>12</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="14">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="otherworldly-patron" />
+      </features>
+      <spell-slots>
+        <slot level="5">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>12</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="15">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="mystic-arcanum" />
+      </features>
+      <spell-slots>
+        <slot level="5">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>13</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="16">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="5">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>13</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="17">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="mystic-arcanum" />
+      </features>
+      <spell-slots>
+        <slot level="5">4</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>14</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="18">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="5">4</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>14</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="19">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="5">4</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>15</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+    <level number="20">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="eldritch-master" />
+      </features>
+      <spell-slots>
+        <slot level="5">4</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <spells-known>15</spells-known>
+        <prepared>Todas</prepared>
+      </known-spells>
+    </level>
+  </level-progression>
+  <subclasses>
+    <subclass id="fiend">
+      <name>O Corruptor (The Fiend)</name>
+      <summary>Um pacto com uma entidade dos planos inferiores (demónios ou diabos) com um foco em destruição e fogo.</summary>
+      <level-gain>1</level-gain>
+      <features>
+        <feature id="dark-ones-blessing">
+          <name>Bênção do Obscuro</name>
+          <level>1</level>
+          <description>Quando você reduz uma criatura hostil a 0 pontos de vida, você ganha pontos de vida temporários iguais ao seu modificador de Carisma + seu nível de bruxo.</description>
+        </feature>
+        <feature id="dark-ones-own-luck">
+          <name>Sorte do Obscuro</name>
+          <level>6</level>
+          <description>Pode invocar o seu patrono para alterar o destino. Quando fizer um teste de habilidade ou salvaguarda, pode adicionar um d10 ao resultado. Pode fazê-lo depois da rolagem original, mas antes do efeito ocorrer.</description>
+        </feature>
+        <feature id="fiendish-resilience">
+          <name>Resistência Infernal</name>
+          <level>10</level>
+          <description>Pode escolher um tipo de dano quando termina um descanso curto ou longo. Você ganha resistência a esse dano até escolher um diferente, a menos que o dano seja causado por uma arma mágica ou prateada.</description>
+        </feature>
+        <feature id="hurl-through-hell">
+          <name>Arremessar através do Inferno</name>
+          <level>14</level>
+          <description>Quando você atinge uma criatura com um ataque, pode transportá-la para os planos inferiores até ao fim do seu próximo turno. Se não for um corruptor, a criatura sofre 10d10 de dano psíquico ao retornar.</description>
+        </feature>
+      </features>
+    </subclass>
+    <subclass id="great-old-one">
+      <name>O Grande Antigo (The Great Old One)</name>
+      <summary>O seu patrono é uma entidade misteriosa de muito além do tecido da realidade. A sua magia foca-se na mente e em segredos.</summary>
+      <level-gain>1</level-gain>
+      <features>
+        <feature id="awakened-mind">
+          <name>Mente Desperta</name>
+          <level>1</level>
+          <description>Pode comunicar telepaticamente com qualquer criatura que consiga ver a até 9 metros. Não precisam partilhar uma linguagem, desde que a criatura compreenda pelo menos uma linguagem.</description>
+        </feature>
+        <feature id="entropic-ward">
+          <name>Ala Entrópica</name>
+          <level>6</level>
+          <description>Quando uma criatura ataca você, pode usar a sua reação para impor desvantagem no ataque. Se o ataque falhar, você tem vantagem na sua próxima rolagem de ataque contra essa criatura.</description>
+        </feature>
+        <feature id="thought-shield">
+          <name>Escudo de Pensamentos</name>
+          <level>10</level>
+          <description>Os seus pensamentos não podem ser lidos e ganha resistência a dano psíquico. Sempre que uma criatura lhe causar dano psíquico, essa criatura sofre a mesma quantidade de dano.</description>
+        </feature>
+        <feature id="create-thrall">
+          <name>Criar Escravo</name>
+          <level>14</level>
+          <description>Pode usar a sua ação para tocar um humanoide incapacitado e enfeitiçá-lo telepaticamente. Até que a maldição seja removida, o alvo está enfeitiçado por você e ambos comunicam telepaticamente em qualquer distância, contanto que estejam no mesmo plano.</description>
+        </feature>
+      </features>
+    </subclass>
+  </subclasses>
+  <notes>
+    O Bruxo tem uma mecânica de conjuração completamente única (Magia de Pacto). Em vez de muitos espaços de magia fracos, eles têm poucos espaços que estão sempre no nível mais alto possível e que recarregam com Descansos Curtos, em vez de Descansos Longos. O Truque "Rajada Mística" (Eldritch Blast) costuma ser a principal fonte de dano constante da classe.
+  </notes>
+</class>

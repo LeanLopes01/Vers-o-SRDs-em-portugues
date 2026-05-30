@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="staff-of-withering" source="Livro do Jogador">
+  <name>Cajado do Murchamento</name>
+  <summary>Cajado, raro (requer iniciação de um clérigo, druida ou bruxo)</summary>
+  <metadata>
+    <category>Cajado (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Cajado, raro (requer iniciação de um clérigo, druida ou bruxo)
+Este cajado tem 3 cargas e recupera 1d3 cargas gastas diariamente ao amanhecer.
+O cajado pode ser manejado como um bordado mágico. Se acertar, ele causa dano como um borda normal, e você pode gastar 1 carga para causar 2d10 de dano necrótico extra ao alvo. Além disso, o alvo deve ser bem sucedido em um teste de resistência de Constituição CD 15 ou ter desvantagem por 1 hora em qualquer teste de habilidade ou teste de resistência que use Força ou Constituição.</description>
+</item>

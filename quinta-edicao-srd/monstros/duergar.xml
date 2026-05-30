@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="duergar">
+  <name>Duergar</name>
+  <meta>Humanoide (Dwarf) Médio, Leal e Mau</meta>
+  <categories>
+    <category>Médio</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>16 (scale mail, escudo)</armor-class>
+    <hit-points>26 (4d8 + 8)</hit-points>
+    <speed>7,5 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">14 (+2)</attribute>
+    <attribute name="DEX">11 (+0)</attribute>
+    <attribute name="CON">14 (+2)</attribute>
+    <attribute name="INT">11 (+0)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">9 (-1)</attribute>
+  </attributes>
+  <details>
+    <damage-resistances>veneno</damage-resistances>
+    <senses>visão no escuro 36 m, Percepção Passiva 10</senses>
+    <languages>Anão, Subcomum</languages>
+    <challenge>1 (200 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="duergar-resilience">
+      <name>Resistência dos Duergar</name>
+      <description> O duergar tem vantagem em jogos de salvação contra veneno, feitiços e ilusões, bem como para resistir a ser encantado ou paralisado. </description>
+    </trait>
+    <trait id="sunlight-sensitivity">
+      <name>Sensibilidade à Luz do Sol</name>
+      <description> Enquanto estiver em luz solar, o duergar tem desvantagem nos lançamentos de ataque, bem como nas verificações de Sabedoria (Percepção) que dependem da visão. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="enlarge-recharges-after-a-short-or-long-rest">
+      <name>Enlargir (Recarregável após uma Descanso Curto ou Longo)
+
+Nota: A tradução foi feita estritamente do texto fornecido, mantendo todas as tags originais. (Enlarge (Recharges after a Short or Long Rest))</name>
+      <description> Por 1 minuto, o duergar aumenta mágicamente de tamanho, juntamente com qualquer coisa que esteja usando ou carregando. Enquanto ampliado, o duergar é Grande, duplica seus dados de dano em ataques de armas baseados em Força (incluídos nos ataques), e faz verificações de Força e lançamentos de salvação de Força com vantagem. Se o duergar não tiver espaço para se tornar Grande, ele atinge o tamanho máximo possível no espaço disponível. </description>
+    </action>
+    <action id="war-pick">
+      <name>Punho de Guerra</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um alvo. *Acerto:* 6 (1d8 + 2) de dano perfurante, ou 11 (2d8 + 2) de dano perfurante enquanto aumentado. </description>
+    </action>
+    <action id="javelin">
+      <name>Azagaia</name>
+      <description> Ataque Corpo a Corpo ou Ataque de Arma de Fogo com Arma: +4 para atingir, alcance 1,5 m ou alcance 9/36 m, um alvo. *Acerto:* 5 (1d6 + 2) de dano perfurante, ou 9 (2d6 + 2) de dano perfurante enquanto aumentado. </description>
+    </action>
+    <action id="invisibility-recharges-after-a-short-or-long-rest">
+      <name>Invisibilidade (Recarrega após um Descanso Curto ou Largo) (Invisibility (Recharges after a Short or Long Rest))</name>
+      <description> O duergar mágicamente se torna invisível até que ataque, lance um feitiço ou use sua Ampliação, ou até que sua concentração seja interrompida, por até 1 hora (como se estivesse concentrando em um feitiço). Qualquer equipamento que o duergar esteja usando ou carregue fica invisível com ele. </description>
+    </action>
+  </actions>
+</monster>

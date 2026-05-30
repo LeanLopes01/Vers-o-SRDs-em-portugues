@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="vestments" source="Livro do Jogador">
+  <name>Vestimentas</name>
+  <summary>Roupas religiosas, normalmente encontradas na mochila do padre.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>0</weight>
+    <cost>0 cp</cost>
+  </metadata>
+  <description>Roupas religiosas, normalmente encontradas na mochila do padre.</description>
+</item>

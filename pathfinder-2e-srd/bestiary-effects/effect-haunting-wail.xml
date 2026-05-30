@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-haunting-wail" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Uivo Assombrante</name>
+  <name-en>Effect: Haunting Wail</name-en>
+  <descricao>
+    <p>Você ganha fraqueza sonora de 10.</p>
+  </descricao>
+</item>

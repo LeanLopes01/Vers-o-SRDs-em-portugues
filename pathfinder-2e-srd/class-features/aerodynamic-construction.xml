@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="aerodynamic-construction" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Construção Aerodinâmica</name>
+  <name-en>Aerodynamic Construction</name-en>
+  <descricao>
+    <p>Estrutura Aérea Você cuidadosamente engenharia a forma da sua arma para manter seu momento no ataque contra múltiplos alvos sucessivos. Seu invento adquire o traço de abrangência e o traço s versátil.</p>
+  </descricao>
+  <traits>
+    <trait>inventor</trait>
+  </traits>
+</item>

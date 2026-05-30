@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="giant-sea-horse">
+  <name>Cavalo-Marinho Gigante</name>
+  <meta>Fera Grande, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>13 (armadura natural)</armor-class>
+    <hit-points>16 (3d10)</hit-points>
+    <speed>0 m, natação 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">12 (+1)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">11 (+0)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">5 (-3)</attribute>
+  </attributes>
+  <details>
+    <senses>Percepção Passiva 11</senses>
+    <languages>—</languages>
+    <challenge>1/2 (100 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="charge">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> Se o cavalo-marinho se mover pelo menos 20 pés em linha reta para um alvo e então atingi-lo com um ataque de corneta na mesma rodada, o alvo leva um dano adicional de concussão de 7 (2d6). Se o alvo for uma criatura, ela deve fazer um lançamento de salva de Força DC 11 ou ser jogada no chão. </description>
+    </trait>
+    <trait id="water-breathing">
+      <name>Respiração Aquática</name>
+      <description> O cavalo-mar pode respirar apenas sob água. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="ram">
+      <name>Ram</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 4 (1d6 + 1) de dano de concussão. </description>
+    </action>
+  </actions>
+</creature>

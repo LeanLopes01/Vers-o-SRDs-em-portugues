@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<race id="dwarf" source="Player's Handbook">
+  <name>Anão</name>
+  <summary>Robustos e resilientes, os anões são mestres da pedra, metal e engenharia.</summary>
+
+  <metadata>
+    <size>Medium</size>
+    <speed unit="ft">25</speed>
+    <alignment>Tende a ser legal bom</alignment>
+    <age>Adulto aos 50, lifespan ~350 anos</age>
+    <average-height>3'8"-4'3"</average-height>
+    <average-weight>115-185 lbs</average-weight>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <appearance>
+    <description>Anões são baixos e robustos, com construção forte e musculosa. Frequentemente possuem barbas longas e cabelo espesso.</description>
+    <notable-features>
+      <feature>Construção robusta</feature>
+      <feature>Barbas longas</feature>
+      <feature>Pele clara a bronze</feature>
+    </notable-features>
+  </appearance>
+
+  <languages>
+    <language>Comum</language>
+    <language>Anão</language>
+  </languages>
+
+  <ability_scores>
+    <ability name="CON" mod="2"/>
+  </ability_scores>
+
+  <proficiencies>
+    <skill>Insight</skill>
+    <weapon>Machado de Batalha</weapon>
+    <weapon>Martelo de Guerra</weapon>
+    <weapon>Clava</weapon>
+    <tool>Ferramentas de Ferreiro</tool>
+    <tool>Ferramentas de Carpinteiro</tool>
+    <tool>Ferramentas de Pedreiro</tool>
+  </proficiencies>
+
+  <traits>
+    <trait id="darkvision">
+      <name>Visão Noturna</name>
+      <description>Você consegue enxergar na penumbra até 60 pés como se fosse luz fraca, e na escuridão como se fosse penumbra.</description>
+      <mechanics>
+        <range unit="ft">60</range>
+      </mechanics>
+    </trait>
+
+    <trait id="stone-cunning">
+      <name>Astúcia de Pedra</name>
+      <description>Sempre que você fazer um teste de Inteligência (Investigação) relacionado a pedra, você é considerado como proficiente em perícia de Investigação.</description>
+    </trait>
+
+    <trait id="dwarven-resilience">
+      <name>Resiliência Anã</name>
+      <description>Você tem vantagem em testes de salvaguarda contra veneno e resistência a dano de veneno.</description>
+    </trait>
+
+    <trait id="dwarven-combat">
+      <name>Combate Anão</name>
+      <description>Quando você sofre um ataque crítico de um inimigo que está em 5 pés de você, você pode usar sua reação para fazer um ataque corpo-a-corpo contra esse inimigo.</description>
+    </trait>
+  </traits>
+
+  <subraces>
+    <subrace id="dwarf-mountain">
+      <name>Anão da Montanha</name>
+      <summary>Anões da montanha são guerreiros fortes e experts em combate.</summary>
+      <ability_scores>
+        <ability name="STR" mod="2"/>
+      </ability_scores>
+      <features>
+        <feature id="armor-training">
+          <name>Treinamento com Armadura</name>
+          <description>Você tem proficiência com armaduras leves e médias.</description>
+        </feature>
+      </features>
+    </subrace>
+
+    <subrace id="dwarf-hill">
+      <name>Anão da Colina</name>
+      <summary>Anões da colina são mais sábios e inteligentes, experts em magia e liderança.</summary>
+      <ability_scores>
+        <ability name="WIS" mod="1"/>
+      </ability_scores>
+      <features>
+        <feature id="tool-proficiency">
+          <name>Proficiência de Ferramentas</name>
+          <description>Você obtém proficiência com ferramentas de artesão de sua escolha.</description>
+        </feature>
+        <feature id="stonecutting">
+          <name>Trabalho em Pedra</name>
+          <description>Quando você trabalha com pedra, leva metade do tempo normal.</description>
+        </feature>
+      </features>
+    </subrace>
+  </subraces>
+
+  <notes>
+    Anões são conhecidos por sua bravura, honra e capacidade de trabalho. Sua longa vida permite que acumulem sabedoria e riqueza significativas. São frequentemente encontrados em montanhas, minas e fortalezas subterrâneas.
+  </notes>
+</race>

@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<class id="summoner" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Conjurador</name>
+  <name-en>Summoner</name-en>
+  <summary>Pode chamar mágica um ser poderoso chamado eidoalônicos ao seu lado, atuando como o conduto morto que anclara-o ao mundo. Independente de seu eidoalônico seja um amigo, servo ou até mesmo uma divindade pessoal, sua conexão a ele o marca como extraordinário, moldando dramaticamente o curso da vida. Sumonador</summary>
+  <metadata>
+    <hp-por-nivel>10</hp-por-nivel>
+    <key-abilities>
+      <ability>CAR</ability>
+    </key-abilities>
+    <saving-throws>
+      <save name="Fortitude" proficiency="especialista"/>
+      <save name="Reflexo" proficiency="treinado"/>
+      <save name="Vontade" proficiency="especialista"/>
+    </saving-throws>
+    <perception proficiency="treinado"/>
+    <armor-proficiencies>
+      <armor name="Armadura Pesada" proficiency="sem-treinamento"/>
+      <armor name="Armadura Leve" proficiency="sem-treinamento"/>
+      <armor name="Armadura Média" proficiency="sem-treinamento"/>
+      <armor name="Sem Armadura" proficiency="treinado"/>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon name="Armas Avançadas" proficiency="sem-treinamento"/>
+      <weapon name="Armas Marciais" proficiency="sem-treinamento"/>
+      <weapon name="Armas Simples" proficiency="treinado"/>
+      <weapon name="Desarmado" proficiency="treinado"/>
+    </weapon-proficiencies>
+    <trained-skills additional="3"/>
+    <spellcasting proficiency="treinado"/>
+  </metadata>
+  <descricao>
+    <p>Pode chamar mágica um ser poderoso chamado eidoalônicos ao seu lado, atuando como o conduto morto que anclara-o ao mundo. Independente de seu eidoalônico seja um amigo, servo ou até mesmo uma divindade pessoal, sua conexão a ele o marca como extraordinário, moldando dramaticamente o curso da vida. Sumonador</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Eidolon">
+      <name>Eidolão</name>
+      <name-en>Eidolon</name-en>
+    </feature>
+    <feature level="1" uuid="Evolution Feat">
+      <name>Feito de Evolução</name>
+      <name-en>Evolution Feat</name-en>
+    </feature>
+    <feature level="1" uuid="Summoner Spellcasting">
+      <name>Castinge Feitiços de Convocação</name>
+      <name-en>Summoner Spellcasting</name-en>
+    </feature>
+    <feature level="1" uuid="Spell Repertoire">
+      <name>Biblioteca de Feitiços</name>
+      <name-en>Spell Repertoire</name-en>
+    </feature>
+    <feature level="1" uuid="Link Spells">
+      <name>Conectar Feitiços</name>
+      <name-en>Link Spells</name-en>
+    </feature>
+    <feature level="3" uuid="Shared Vigilance">
+      <name>Atenção Conjunta</name>
+      <name-en>Shared Vigilance</name-en>
+    </feature>
+    <feature level="3" uuid="Unlimited Signature Spells">
+      <name>Feitiços Signatúra Ilimitados</name>
+      <name-en>Unlimited Signature Spells</name-en>
+    </feature>
+    <feature level="5" uuid="Eidolon Unarmed Expertise">
+      <name>Eidolão Especialista em Desarmado</name>
+      <name-en>Eidolon Unarmed Expertise</name-en>
+    </feature>
+    <feature level="7" uuid="Eidolon Symbiosis">
+      <name>Símbiose do Eidolão</name>
+      <name-en>Eidolon Symbiosis</name-en>
+    </feature>
+    <feature level="7" uuid="Eidolon Weapon Specialization">
+      <name>Especialização em Arma do Eidolão</name>
+      <name-en>Eidolon Weapon Specialization</name-en>
+    </feature>
+    <feature level="9" uuid="Expert Spellcaster">
+      <name>Mestre Arcanista</name>
+      <name-en>Expert Spellcaster</name-en>
+    </feature>
+    <feature level="9" uuid="Shared Reflexes">
+      <name>Reflexos Compartilhados</name>
+      <name-en>Shared Reflexes</name-en>
+    </feature>
+    <feature level="11" uuid="Eidolon Defensive Expertise">
+      <name>Mestre Defensivo de Eidolão</name>
+      <name-en>Eidolon Defensive Expertise</name-en>
+    </feature>
+    <feature level="11" uuid="Twin Juggernauts">
+      <name>Gêmeos Jograis</name>
+      <name-en>Twin Juggernauts</name-en>
+    </feature>
+    <feature level="11" uuid="Simple Weapon Expertise">
+      <name>Habilidades de Arma Simples</name>
+      <name-en>Simple Weapon Expertise</name-en>
+    </feature>
+    <feature level="13" uuid="Weapon Specialization">
+      <name>Especialização de Arma</name>
+      <name-en>Weapon Specialization</name-en>
+    </feature>
+    <feature level="13" uuid="Eidolon Unarmed Mastery">
+      <name>Mestria Desarmada do Eidolão</name>
+      <name-en>Eidolon Unarmed Mastery</name-en>
+    </feature>
+    <feature level="13" uuid="Defensive Robes">
+      <name>Roupas Defensivas</name>
+      <name-en>Defensive Robes</name-en>
+    </feature>
+    <feature level="15" uuid="Shared Resolve">
+      <name>Resolução Compartilhada</name>
+      <name-en>Shared Resolve</name-en>
+    </feature>
+    <feature level="15" uuid="Greater Eidolon Specialization">
+      <name>Especialização Eidolão Maior</name>
+      <name-en>Greater Eidolon Specialization</name-en>
+    </feature>
+    <feature level="17" uuid="Master Spellcaster">
+      <name>Mestre Arcanista</name>
+      <name-en>Master Spellcaster</name-en>
+    </feature>
+    <feature level="17" uuid="Eidolon Transcendence">
+      <name>Transcendência do Eidolão</name>
+      <name-en>Eidolon Transcendence</name-en>
+    </feature>
+    <feature level="19" uuid="Instant Manifestation">
+      <name>Manifestação Instantânea</name>
+      <name-en>Instant Manifestation</name-en>
+    </feature>
+    <feature level="19" uuid="Eidolon Defensive Mastery">
+      <name>Mestre Defensivo do Eidolão</name>
+      <name-en>Eidolon Defensive Mastery</name-en>
+    </feature>
+  </features>
+  <feat-levels>
+    <feat-type type="ancestry" levels="1,5,9,13,17"/>
+    <feat-type type="class" levels="2,4,6,8,10,12,14,16,18,20"/>
+    <feat-type type="general" levels="3,7,11,15,19"/>
+    <feat-type type="skill" levels="2,4,6,8,10,12,14,16,18,20"/>
+  </feat-levels>
+  <skill-increase-levels>3,5,7,9,11,13,15,17,19</skill-increase-levels>
+  <publication>Pathfinder Secrets of Magic</publication>
+</class>

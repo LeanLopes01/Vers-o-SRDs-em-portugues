@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="tentacle-of-hadar" source="Player's Handbook">
+  <name>Braços de Hadar</name>
+  <summary>Um feitiço de 1º nível que ataca com tentáculos de um Antigo.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Conjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>Self (5-foot radius)</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Warlock</class>
+    </classes>
+  </metadata>
+
+  <description>Tentáculos escuros aparecem em um espaço que você escolher no alcance. Cada criatura naquele espaço deve fazer um teste de Força. Se falhar, ela recebe 3d6 de dano de força e é puxada até 5 pés na sua direção. Se passar, recebe metade do dano e não é puxada.</description>
+
+  <notes>
+    <note>O dano aumenta quando você ganha canalizar de feiticeiro de maior nível</note>
+  </notes>
+</spell>

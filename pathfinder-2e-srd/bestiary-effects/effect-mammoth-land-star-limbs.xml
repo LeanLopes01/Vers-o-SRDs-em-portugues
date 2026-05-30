@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-mammoth-land-star-limbs" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Braços Estelares da Terra Gigante</name>
+  <name-en>Effect: Mammoth Land Star Limbs</name-en>
+  <descricao>
+    <p>O número de membros que o estrela terrestre-mamute tem atualmente.</p>
+  </descricao>
+</item>

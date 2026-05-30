@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="alms-box" source="Livro do Jogador">
+  <name>Caixa de esmolas</name>
+  <summary>Uma pequena caixa para esmolas, normalmente encontrada na mochila do padre.</summary>
+  <metadata>
+    <category>Equipamento de Aventura</category>
+    <weight>0</weight>
+    <cost>0 cp</cost>
+  </metadata>
+  <description>Uma pequena caixa para esmolas, normalmente encontrada na mochila do padre.</description>
+</item>

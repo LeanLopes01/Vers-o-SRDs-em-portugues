@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="cloak-of-protection" source="Livro do Jogador">
+  <name>Manto de Proteção</name>
+  <summary>Item maravilhoso, incomum (requer sintonização)</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum (requer sintonização)
+Você ganha um bônus de +1 na CA e nos testes de resistência enquanto usa esta capa.</description>
+</item>

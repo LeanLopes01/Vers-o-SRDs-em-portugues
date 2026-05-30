@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="roper">
+  <name>Roper</name>
+  <meta>Monstruosidade Grande, Neutro e Mau</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Grande</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>20 (armadura natural)</armor-class>
+    <hit-points>93 (11d10 + 33)</hit-points>
+    <speed>3 m, escalada 3 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">8 (-1)</attribute>
+    <attribute name="CON">17 (+3)</attribute>
+    <attribute name="INT">7 (-2)</attribute>
+    <attribute name="WIS">16 (+3)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +6, Furtividade +5</skills>
+    <senses>visão no escuro 18 m, Percepção Passiva 16</senses>
+    <languages>—</languages>
+    <challenge>5 (1.800 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="false-appearance">
+      <name>Aparência Falsa</name>
+      <description> Enquanto o ropor permanece imóvel, ele é indistinguível de uma formação cavernícola normal, como um estalactite. </description>
+    </trait>
+    <trait id="grasping-tendrils">
+      <name>Tentáculos de Atenção</name>
+      <description> O aranha pode ter até seis tentáculos ao mesmo tempo. Cada tentáculo pode ser atacado (DC 20; 10 pontos de vida; imunidade a dano por veneno e psíquico). Destruir um tentáculo não causa dano à aranha, que pode extrudir um novo tentáculo em sua próxima vez de ação. Além disso, um tentáculo pode ser quebrado se uma criatura tomar uma ação e tiver sucesso em um teste de Força com DC 15 contra ele. </description>
+    </trait>
+    <trait id="spider-climb">
+      <name>Escalada de Aranha</name>
+      <description> O aranha pode escalar superfícies difíceis, incluindo para cima em teto, sem precisar fazer um teste de habilidade. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O ropor faz quatro ataques com suas garras, usa Reel e faz um ataque com sua mordida. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 22 (4d8 + 4) de dano perfurante. </description>
+    </action>
+    <action id="tendril">
+      <name>Tentáculo</name>
+      <description> Ataque Corpo a Corpo com Arma:* +7 para atingir, alcance 15 m, um criatura. *Acerto:* O alvo é agarrado (DC de escape 15). Até que o agarre acabe, o alvo está restringido e tem desvantagem em verificativas de Força e arremessos de Força, e o roper não pode usar a mesma haste em outro alvo. </description>
+    </action>
+    <action id="reel">
+      <name>Câmera de Filme</name>
+      <description> O aranha-pulsa puxa cada criatura agarrada por ela até 7,6 metros retos em direção a si. </description>
+    </action>
+  </actions>
+</monster>

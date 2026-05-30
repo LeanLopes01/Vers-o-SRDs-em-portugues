@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-grab-debris" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Agarrar Detritos</name>
+  <name-en>Effect: Grab Debris</name-en>
+  <descricao>
+    <p>O feixe de escarneção ganha acesso às habilidades listadas até que ele use Pedras Solta para descartar os detritos ou até que ele Lançar os detritos. O feixe de escarneação não pode usar o ataque do bico enquanto está usando o bico para Agarrar Detritos. 
+Osciladores de Armadura
+O feixe de escarneação ganha um bônus circunstancial +2 ao seu CA. 
+Lâmina Partida 
+O feixe de escarneação ganha um golpe de lâmina quebrada ataque de melee com um modificador de ataque +12, que causa 2d10+6 danos cortantes. 
+Bomba não Explodida
+Quando o feixe de escarneação lança isso com Pedras Solta, todos os danos são fogo e a bomba também faz 3 danos de faísca de fogo. 
+Varinha Defeituosa 
+O feixe de escarneação ganha um ataque mágico de bolinhas a distância com um modificador de ataque +14, que causa 2d6+6 dano de força.</p>
+  </descricao>
+</item>

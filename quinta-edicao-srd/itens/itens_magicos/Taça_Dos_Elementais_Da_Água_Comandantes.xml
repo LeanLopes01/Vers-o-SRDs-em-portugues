@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="bowl-of-commanding-water-elementals" source="Livro do Jogador">
+  <name>Taça dos Elementais da Água Comandantes</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Enquanto esta tigela estiver cheia de água, você pode usar uma ação para falar a palavra de comando da tigela e invocar um elemental da água, como se você tivesse lançado a magia conjurar elemental. A tigela não poderá ser usada desta forma novamente até o próximo amanhecer.
+A tigela tem cerca de 30 centímetros de diâmetro e metade da profundidade. Ele pesa 3 libras e comporta cerca de 3 galões.</description>
+</item>

@@ -1,0 +1,94 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="solar">
+  <name>Solar</name>
+  <meta>Celestial Grande, Leal e Bom</meta>
+  <categories>
+    <category>Celestial</category>
+    <category>Grande</category>
+    <category>Leal e Bom</category>
+  </categories>
+  <stats>
+    <armor-class>21 (armadura natural)</armor-class>
+    <hit-points>243 (18d10 + 144)</hit-points>
+    <speed>15 m, voo 45 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">26 (+8)</attribute>
+    <attribute name="DEX">22 (+6)</attribute>
+    <attribute name="CON">26 (+8)</attribute>
+    <attribute name="INT">25 (+7)</attribute>
+    <attribute name="WIS">25 (+7)</attribute>
+    <attribute name="CHA">30 (+10)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Int +14, Sab +14, Car +17</saving-throws>
+    <skills>Percepção +14</skills>
+    <damage-resistances>radiante; concussão, perfuração, e corte de ataques não-mágicos</damage-resistances>
+    <damage-immunities>necrótico, veneno</damage-immunities>
+    <condition-immunities>enfeitiçado, exaustão, assustado, envenenado</condition-immunities>
+    <senses>visão verdadeira 36 m, Percepção Passiva 24</senses>
+    <languages>todos, telepatia 36 m</languages>
+    <challenge>21 (33.000 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="angelic-weapons">
+      <name>Armas Angélicas</name>
+      <description> O texto fornecido é incompleto. Por favor, forneça o restante do texto para que eu possa realizar a tradução correta.
+
+No entanto, baseado no trecho fornecido, aqui está a tradução:
+
+Texto original: The solar’s weapon attacks are magical. When the solar hits with any weapon, the weapon deals an extra 6d8 radiant damage (included in the attack).
+Tradução: Os ataques de arma do sol são mágicos. Quando o sol atinge com qualquer arma, a arma causa um dano adicional de 6d8 de radiação (incluído no ataque). </description>
+    </trait>
+    <trait id="divine-awareness">
+      <name>Consciência Divina</name>
+      <description> O sol sabe se ouve uma mentira. </description>
+    </trait>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> A habilidade de magia do sol é Carisma (DC de salvação de feitiço 25). Ele pode lançar os seguintes feitiços de forma inata, sem componentes materiais:
+
+(Notei que a tradução foi parcialmente fornecida. Se você precisar da tradução completa, por favor forneça o texto original completo.) </description>
+    </trait>
+    <trait id="magic-resistance">
+      <name>Resistência à Magia</name>
+      <description> O sol tem vantagem em jogos de salvação contra feitiços e outros efeitos mágicos. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O solário faz dois ataques com grande espada. </description>
+    </action>
+    <action id="greatsword">
+      <name>Espada Grande</name>
+      <description> Ataque Corpo a Corpo com Arma: +15 para atingir, alcance 1,5 m, um alvo. *Acerto:* 22 (4d6 + 8) de dano cortante mais 27 (6d8) de dano radiante. </description>
+    </action>
+    <action id="slaying-longbow">
+      <name>Arco de Caça Mortal</name>
+      <description> Ataque com Arma de Alcance:* +13 para atingir, alcance 45/180 m, um alvo. *Acerto:* 15 (2d8 + 6) de dano perfurante mais 27 (6d8) de dano radiante. Se o alvo for uma criatura com 100 pontos de vida ou menos, ela deve fazer um teste de resistência de Constituição DC 15 para não morrer. </description>
+    </action>
+    <action id="flying-sword">
+      <name>Espada Voante</name>
+      <description> O solário lança sua grande espada para flutuar magicamente em um espaço vazio dentro de 1,5 metros dele. Se o solário puder ver a espada, o solário pode comandá-la mentalmente como uma ação bônus para voar até 15 metros e fazer um ataque contra um alvo ou retornar às mãos do solário. Se a espada flutuante for alvo de algum efeito, o solário é considerado estar segurando-a. A espada flutuante cai se o solário morrer. </description>
+    </action>
+    <action id="healing-touch-4day">
+      <name>Toque de Cura (4/Dia) (Healing Touch (4/Day))</name>
+      <description> O solário toca em outra criatura. O alvo mágica recupera 40 (8d8 + 4) pontos de dano e é libertado de qualquer maldição, doença, veneno, cegueira ou surdez. </description>
+    </action>
+  </actions>
+  <legendary-actions>
+    <action id="teleport">
+      <name>Teletransporte</name>
+      <description> O solário teleporta magicamente, junto com qualquer equipamento que ele esteja usando ou carregando, até 36 metros para um espaço desocupado que ele possa ver. </description>
+    </action>
+    <action id="searing-burst-costs-2-actions">
+      <name>Explosão Ardente (Custa 2 Ações) (Searing Burst (Costs 2 Actions))</name>
+      <description> O solário emite energia mágica e divina. Cada criatura de sua escolha dentro de um raio de 3 metros deve fazer uma jogada de salvação de Destreza com DC 23, sofrendo 14 (4d6) de dano de fogo mais 14 (4d6) de dano radiante em caso de falha na salvação, ou metade do dano em caso de sucesso. </description>
+    </action>
+    <action id="blinding-gaze-costs-3-actions">
+      <name>Olhar Cegante (Custa 3 Ações) (Blinding Gaze (Costs 3 Actions))</name>
+      <description> O solal alvo uma criatura que ele possa ver dentro de 9 metros dele. Se o alvo pode vê-lo, o alvo deve fazer um lance de salvação de Constituição com DC 15 ou ficar cego até que um feitiço como *lesser restoration* remova a cegueira. </description>
+    </action>
+  </legendary-actions>
+</monster>

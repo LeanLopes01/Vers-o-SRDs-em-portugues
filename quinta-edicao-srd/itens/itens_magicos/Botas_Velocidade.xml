@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="boots-speed" source="Livro do Jogador">
+  <name>Botas da Velocidade</name>
+  <summary>Botas mágicas que aumentam a velocidade do portador.</summary>
+  
+  <metadata>
+    <category>Wondrous Item (Item Mágico)</category>
+    <type>Wondrous Item</type>
+    <weight>1</weight>
+    <cost>100 gp</cost>
+    <rarity>Uncommon</rarity>
+    <requires-attunement>true</requires-attunement>
+  </metadata>
+
+  <properties>
+    <effect>Aumenta a velocidade em 30 pés por rodada</effect>
+    <duration>Até 8 horas por dia</duration>
+    <uses-per-day>Recarrega no amanhecer</uses-per-day>
+  </properties>
+
+  <description>Botas encantadas que permitem ao portador se mover muito mais rapidamente.</description>
+</item>

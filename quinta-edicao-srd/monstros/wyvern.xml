@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="wyvern">
+  <name>Wyvern</name>
+  <meta>Dragão Grande, imparcial</meta>
+  <categories>
+    <category>Dragão</category>
+    <category>Grande</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>13 (armadura natural)</armor-class>
+    <hit-points>110 (13d10 + 39)</hit-points>
+    <speed>6 m, voo 24 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">19 (+4)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">5 (-3)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">6 (-2)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +4</skills>
+    <senses>visão no escuro 18 m, Percepção Passiva 14</senses>
+    <languages>—</languages>
+    <challenge>6 (2.300 XP)</challenge>
+  </details>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O wyvern faz dois ataques: um com sua mordida e outro com seu ferrão. Enquanto voa, ele pode usar suas garras em lugar de outro ataque. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 3 m, um criatura.* Acerto:* 11 (2d6 + 4) de dano perfurante. </description>
+    </action>
+    <action id="claws">
+      <name>Garras</name>
+      <description> Ataque Corpo a Corpo com Arma: *+7 para atingir, alcance 1,5 m, um alvo. Acerto: 13 (2d8 + 4) de dano cortante. </description>
+    </action>
+    <action id="stinger">
+      <name>Furacão</name>
+      <description> Ataque Corpo a Corpo com Arma:* +7 para atingir, alcance 3 m, um criatura. *Acerto:* 11 (2d6 + 4) de dano perfurante. O alvo deve fazer uma jogada de salva de Constituição DC 15, tomando 24 (7d6) de dano de veneno em caso de falha na salva ou metade desse dano em caso de sucesso. </description>
+    </action>
+  </actions>
+</monster>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="disintegrate" source="Player's Handbook">
+  <name>Desintegração</name>
+  <summary>Um feitiço de 6º nível que desintegra um alvo.</summary>
+  
+  <metadata>
+    <level>6</level>
+    <school>Evocation</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a lodestone and a pinch of dust)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Um raio de fogo concentrado surge da sua mão em um alvo que você consegue ver no alcance. O alvo deve fazer um teste de Destreza. Apenas desintegra completamente.</description>
+
+  <notes>
+    <note>Uma das magias mais poderosas</note>
+  </notes>
+</spell>

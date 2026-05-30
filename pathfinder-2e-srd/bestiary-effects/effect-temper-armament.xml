@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-temper-armament" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Aquecer Arma</name>
+  <name-en>Effect: Temper Armament</name-en>
+  <descricao>
+    <p>Aquecendo armadura ou escudo aumenta sua Dureza em 1. Aquecer uma arma concede à arma um bônus de circunstância de +1 para rodadas de dano.</p>
+  </descricao>
+</item>

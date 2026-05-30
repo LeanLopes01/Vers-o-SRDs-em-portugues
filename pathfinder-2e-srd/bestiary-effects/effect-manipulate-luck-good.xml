@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-manipulate-luck-good" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Manipular Sorte (Bom)</name>
+  <name-en>Effect: Manipulate Luck (Good)</name-en>
+  <descricao>
+    <p>O criatura afetada pode fazer uma rolagem dupla em um dado de 20 num momento dentro dos próximos 60 segundos e usar o resultado mais alto.</p>
+  </descricao>
+</item>

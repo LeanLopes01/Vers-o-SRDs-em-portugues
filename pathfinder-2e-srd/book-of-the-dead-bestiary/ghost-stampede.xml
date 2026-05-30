@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="ghost-stampede" type="hazard" source="Pathfinder 2e" lang="pt-br">
+  <name>Tromba Fantasmagórica</name>
+  <name-en>Ghost Stampede</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>haunt</trait>
+  </traits>
+</item>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-protection" source="Livro do Jogador">
+  <name>Anel de Proteção</name>
+  <summary>Anel, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Anel (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Anel, raro (requer sintonização)
+Você ganha um bônus de +1 na CA e nos testes de resistência enquanto usa este anel.</description>
+</item>

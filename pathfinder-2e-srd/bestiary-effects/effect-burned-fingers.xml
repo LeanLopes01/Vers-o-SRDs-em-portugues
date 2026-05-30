@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-burned-fingers" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Dedos Queimados</name>
+  <name-en>Effect: Burned Fingers</name-en>
+  <descricao>
+    <p>Você sofre em -1 penalidade de circunstância nos testes de Ladração.</p>
+  </descricao>
+</item>

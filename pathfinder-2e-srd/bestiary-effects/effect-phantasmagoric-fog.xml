@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-phantasmagoric-fog" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Nebulosa Fantasmagórica</name>
+  <name-en>Effect: Phantasmagoric Fog</name-en>
+  <descricao>
+    <p>A sala se enche de nevoa violeta que impõe uma penalidade circunstancial de -2 em verificações de Percepção para todas as criaturas dentro dela e expõe a qualquer um que a ela entre à névoa fantasmagórica.</p>
+  </descricao>
+</item>

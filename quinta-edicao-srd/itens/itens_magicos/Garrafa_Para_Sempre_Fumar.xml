@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="eversmoking-bottle" source="Livro do Jogador">
+  <name>Garrafa para sempre fumar</name>
+  <summary>Item maravilhoso, incomum</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Item maravilhoso, incomum
+A fumaça vaza da boca com rolha de chumbo desta garrafa de latão, que pesa meio quilo. Quando você usa uma ação para remover a rolha, uma nuvem de fumaça espessa sai em um raio de 18 metros da garrafa. A área da nuvem está fortemente obscurecida. A cada minuto que a garrafa permanece aberta e dentro da nuvem, o raio aumenta em 3 metros até atingir seu raio máximo de 36 metros.
+A nuvem persiste enquanto a garrafa estiver aberta. Fechar a garrafa exige que você fale a palavra de comando como uma ação. Assim que o frasco é fechado, a nuvem se dispersa após 10 minutos. Um vento moderado (18 a 32 quilômetros por hora) também pode dispersar a fumaça após 1 minuto, e um vento forte (34 ou mais quilômetros por hora) pode fazê-lo após 1 rodada.</description>
+</item>

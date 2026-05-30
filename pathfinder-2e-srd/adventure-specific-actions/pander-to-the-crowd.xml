@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="pander-to-the-crowd" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Ceder ao Público</name>
+  <name-en>Pander to the Crowd</name-en>
+  <descricao>
+    <p>Requisito Isso é sua primeira ação em uma luta gladiatória, ou você danificou ou impediu visivelmente um inimigo enquanto lutava uma luta gladiatória. Com um gesto de desprezo, uma florescente triunfante ou um desafio ousado, inspira o público a te elogiar. Tente um teste de Acrobacias, Atletismo, Intimidação ou Performance, com um DC típico definido pelo nível da ocasião. As multidões se aborrecem com repetição e tentar Pander to the Crowd usando a mesma habilidade que foi usada na última vez que alguém usou essa ação impõe uma penalidade de circunstância -2 no teste. Se você tiver um sucesso crítico em uma rolagem de ataque nesse turno, ganhe uma bonificação de circunstância +2 ao seu Pander to the Crowd tentativa.</p>
+    <p>Sucesso Crítico O público está louco! Você pode dar a si mesmo uma bonificação de status +3 para rolagens de ataque, rolagens de dano, jogos de salvação e testes de habilidade até o final do seu próximo turno ou dar a você e seus aliados uma bonificação de status +2 para as mesmas rolagens até o final do seu próximo turno.</p>
+    <p>Sucesso Você apela ao público. Como Sucesso Crítico, mas a bonificação é apenas +2 apenas para você, ou +1 para você e seus aliados.</p>
+    <p>Falha Você não fez uma impressão.</p>
+    <p>Sucesso Crítico Seu pandegamento é risível, e o público começa a favoritar os inimigos de você. A próxima criatura hostil a você que tenta Pander to the Crowd ganhará uma bonificação de circunstância +4 no teste.</p>
+  </descricao>
+  <traits>
+    <trait>auditory</trait>
+    <trait>concentrate</trait>
+    <trait>emotion</trait>
+    <trait>visual</trait>
+  </traits>
+</item>

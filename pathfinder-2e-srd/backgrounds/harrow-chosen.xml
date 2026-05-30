@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="harrow-chosen" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Escolhido pelo Harrow</name>
+  <name-en>Harrow-Chosen</name-en>
+  <descricao>
+    <p>Desconhecendo de você, uma poderosa divinação confirmou que você está destinado à grandeza. Essa divinação sugere um grande potencial que você só está começando a entender agora. Selecione uma das cartas do baralho Harrow e note o seu naipe e alinhamento. O naipe está conectado a uma habilidade específica (martelos [Força], chaves [Agi], escudos [Constituição], livros [Inteligência], estrelas [Sabedoria], coroas [Carisma]). Escolha dois aumentos de atributo. Um deve ser para o atributo de habilidade ligado ao naipe da sua carta e o outro é um aumento de atributo livre. Você ganha a capacidade de lançar um cantrip oculto inato comum de escolha, podendo lançá-lo sem restrições. O cantrip pode ser aumentado para um grau de magia igual à metade do seu nível arredondada para cima.</p>
+    <p>Quando você lança o cantrip, pode empoderá-lo como uma ação gratuita, acessando a potência do Harrow e concedendo benefícios adicionais ao sacar uma carta do baralho Harrow durante as ações necessárias para lançar o Cantrip. Esse benefício é determinado pelo alinhamento da carta que você saca do baralho.</p>
+    <p>A carta pode corresponder aos dois componentes de alinhamento seus (match verdadeiro), corresponder a um componente de alinhamento seu (match parcial), não corresponder nenhum dos componentes de alinhamento (sem correspondência) ou ter um alinhamento diametralmente oposto ao seu (desalinhado).</p>
+    <p>Se você empoderar o cantrip dessa forma, não pode lançá-lo novamente até as próximas preparações diárias. Match verdadeiro: Ganha um bônus de circunstância +1 a uma resistência de sua escolha (Fortitude, Reflex ou Will) por 1 minuto. Match parcial: Ganha resistência a um tipo de energia (ácido, frio, elétrico, fogo ou som) igual ao seu nível por 1 minuto. Sem correspondência: Ganha pontos de dano temporários iguais ao dobro do seu nível. Os pontos de dano temporários permanecem por 1 minuto. Desalinhado: Ganha um bônus de circunstância +5 a sua Velocidade para 1 minuto.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-drain-life-wight-spell-sniper" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Desgaste de Vida (Feitiço de Caçador de Noite de Wight)</name>
+  <name-en>Effect: Drain Life (Wight Spell Sniper)</name-en>
+  <descricao>
+    <p>Você ganha 2d6 pontos de vida temporários.</p>
+  </descricao>
+</item>

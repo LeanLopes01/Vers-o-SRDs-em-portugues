@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="compelled-duel" source="Player's Handbook">
+  <name>Duelo Compelido</name>
+  <summary>Um feitiço de 1º nível que o torna o foco de um adversário.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Enchantment</school>
+    <casting-time>1 bonus action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Paladin</class>
+    </classes>
+  </metadata>
+
+  <description>Você força uma criatura que você consegue ver no alcance a fazer um duelo wits. A próxima vez que esta criatura tentar atacar outra criatura que não você, ela tem desvantagem. A criatura pode fazer um teste de Sabedoria para terminar o feitiço no seu próximo turno.</description>
+
+  <notes>
+    <note>Requer concentração até 1 minuto</note>
+  </notes>
+</spell>

@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="nightmare">
+  <name>Pesadelo</name>
+  <meta>Corruptor Grande, Neutro e Mau</meta>
+  <categories>
+    <category>Grande</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>13 (armadura natural)</armor-class>
+    <hit-points>68 (8d10 + 24)</hit-points>
+    <speed>18 m, voo 27 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">18 (+4)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">10 (+0)</attribute>
+    <attribute name="WIS">13 (+1)</attribute>
+    <attribute name="CHA">15 (+2)</attribute>
+  </attributes>
+  <details>
+    <damage-immunities>fogo</damage-immunities>
+    <senses>Percepção Passiva 11</senses>
+    <languages>understands Abissal, Comum, and Infernal but can’t speak</languages>
+    <challenge>3 (700 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="confer-fire-resistance">
+      <name>Confer Resistência ao Fogo</name>
+      <description> O pesadelo pode conceder resistência a danos de fogo a qualquer pessoa montando-o. </description>
+    </trait>
+    <trait id="illumination">
+      <name>Iluminação</name>
+      <description> O pesadelo emite luz brilhante em um raio de 3 metros e luz difusa para mais 3 metros. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="hooves">
+      <name>Cascos</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. *Acerto:* 13 (2d8 + 4) de dano de concussão mais 7 (2d6) de dano de fogo. </description>
+    </action>
+    <action id="ethereal-stride">
+      <name>Passeio Eteral</name>
+      <description> O pesadelo e até três criaturas dispostas dentro de 1,5 m dele magicamente entram no Plano Eteral do Plano Material, ou vice-versa. </description>
+    </action>
+  </actions>
+</monster>

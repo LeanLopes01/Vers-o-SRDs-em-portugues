@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-flammable" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Inflamável</name>
+  <name-en>Effect: Flammable</name-en>
+  <descricao>
+    <p>Enquanto queimando, os golpes de um bakeneko infligem um dano adicional de fogo de 1d6.</p>
+  </descricao>
+</item>

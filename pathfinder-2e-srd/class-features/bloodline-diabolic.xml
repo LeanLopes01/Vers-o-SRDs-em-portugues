@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bloodline-diabolic" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bloodline: Diabolic</name>
+  <name-en>Bloodline: Diabolic</name-en>
+  <descricao>
+    <p>Devils are evil with a silver tongue, and one of your ancestors dallied in darkness or made an infernal pact.</p>
+    <p>Spell List divine</p>
+    <p>Bloodline Skills Deception, Religion</p>
+    <p>Sorcerous Gifts cantrip , 1st: , 2nd: , 3rd: , 4th: , 5th: , 6th: , 7th: , 8th: , 9th:</p>
+    <p>Bloodline Spells initial: , advanced: , greater:</p>
+    <p>Blood Magic—Tongue of Flame Your tongue becomes laced with the fires of Hell, and you can either lash out at a foe with it or swallow it to make your lies more palatable. Either a target takes 1 fire damage per spell rank (if the spell already deals initial fire damage, combine this with the spell's initial damage before determining weaknesses and resistances), or you gain a +2 status bonus to Deception checks for 1 round.</p>
+  </descricao>
+  <traits>
+    <trait>sorcerer</trait>
+  </traits>
+</item>

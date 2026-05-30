@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-queen-sorshens-aid-aid-ally" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Ajuda da Rainha Sorshen (Apoiar Aliado)</name>
+  <name-en>Effect: Queen Sorshen's Aid (Aid Ally)</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância de +4 em jogadas de ataque.</p>
+  </descricao>
+</item>

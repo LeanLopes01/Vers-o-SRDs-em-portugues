@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="shelyn-moderate-curse" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Feitiço de Maldição Moderada da Shelyn</name>
+  <name-en>Shelyn - Moderate Curse</name-en>
+  <descricao>
+    <p>Outros reconhecem inconscientemente suas traições passadas. Em cada vez que você tenta uma habilidade de persuasão e rola um fracasso, ele se torna um fracasso crítico em vez disso, e se você rolar um sucesso crítico, ele se torna um sucesso.</p>
+  </descricao>
+</item>

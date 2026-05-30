@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-stone-flesh-weakened" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Pele de Pedra (Dinamizada)</name>
+  <name-en>Effect: Stone Flesh (Weakened)</name-en>
+  <descricao>
+    <p>Você perde sua resistência ao dano físico.</p>
+  </descricao>
+</item>

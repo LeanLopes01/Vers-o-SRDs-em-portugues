@@ -1,0 +1,2079 @@
+<?xml version='1.0' encoding='utf-8'?>
+<class id="cleric" source="Player's Handbook">
+  <name>Clérigo</name>
+  <summary>Um campeão sacerdotal que empunha magia divina ao serviço de um poder superior.</summary>
+  <metadata>
+    <hit-die>d8</hit-die>
+    <hp>
+      <description>Cálculo de PV da classe: no 1º nível use o valor máximo do dado de vida + modificador de Constituição; do 2º nível em diante use 1 dado de vida da classe (ou valor médio da mesa) + modificador de Constituição por nível.</description>
+      <formula id="1" when="level==1">hitDieMax+CON</formula>
+      <formula id="2" when="level!=1">hitDieRollOrAverage+CON</formula>
+    </hp>
+    <primary-abilities>
+      <ability>WIS</ability>
+    </primary-abilities>
+    <saving-throws>
+      <save>WIS</save>
+      <save>CHA</save>
+    </saving-throws>
+    <armor-proficiencies>
+      <armor>Light</armor>
+      <armor>Medium</armor>
+      <armor>Shield</armor>
+    </armor-proficiencies>
+    <weapon-proficiencies>
+      <weapon>Simple weapons</weapon>
+    </weapon-proficiencies>
+    <tool-proficiencies>
+      <tool>None</tool>
+    </tool-proficiencies>
+    <skill-choices count="2">
+      <option>History</option>
+      <option>Insight</option>
+      <option>Medicine</option>
+      <option>Persuasion</option>
+      <option>Religion</option>
+    </skill-choices>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+  <equipment>
+    <choice text="(a) Uma maça ou (b) Um martelo de guerra (se tiver proficiência)">
+      <option id="mace">Uma maça</option>
+      <option id="warhammer">Um martelo de guerra (se tiver proficiência)</option>
+    </choice>
+    <choice text="(a) Cota de malhas, (b) Armadura de cabedal ou (c) Cota de malha (se tiver proficiência)">
+      <option id="chain-mail">Cota de malhas</option>
+      <option id="leather-armor">Armadura de cabedal</option>
+      <option id="chain-mail">Cota de malha (se tiver proficiência)</option>
+    </choice>
+    <choice text="(a) Uma besta ligeira e 20 virotes ou (b) Qualquer arma simples">
+      <option id="crossbow-light">Uma besta ligeira e 20 virotes</option>
+      <option id="simple-weapon">Qualquer arma simples</option>
+    </choice>
+    <choice text="(a) Um pacote de sacerdote ou (b) Um pacote de explorador">
+      <option id="priests-pack">Um pacote de sacerdote</option>
+      <option id="explorer-pack">Um pacote de explorador</option>
+    </choice>
+    <fixed>
+      <item>Um escudo e um símbolo sagrado</item>
+    </fixed>
+  </equipment>
+  <features>
+    <feature id="spellcasting">
+      <name>Conjuração (Spellcasting)</name>
+      <level>1</level>
+      <description>Como um canal para o poder divino, você pode conjurar magias de clérigo. O seu atributo de conjuração é a Sabedoria, pois a sua magia provém da sua devoção e ligação à sua divindade. Você usa um símbolo sagrado como foco de conjuração.</description>
+    </feature>
+    <feature id="divine-domain">
+      <name>Domínio Divino</name>
+      <level>1</level>
+      <description>Escolha um domínio relacionado à sua divindade, como o Domínio da Vida ou o Domínio da Luz. A sua escolha concede-lhe magias de domínio e outras características no 1º nível, e também no 2º, 6º, 8º e 17º níveis.</description>
+    </feature>
+    <feature id="channel-divinity">
+      <name>Canalizar Divindade</name>
+      <level>2</level>
+      <description>Você pode canalizar a energia divina da sua divindade para alimentar efeitos mágicos. Começa com o efeito "Afastar Mortos-Vivos" e um efeito adicional determinado pelo seu domínio. Pode usá-lo uma vez por descanso curto ou longo (duas vezes no nível 6, três vezes no nível 18).</description>
+      <usage>
+        <type>ShortRest</type>
+        <limit>Varia por nível</limit>
+      </usage>
+    </feature>
+    <feature id="turn-undead">
+      <name>Canalizar Divindade: Afastar Mortos-Vivos</name>
+      <level>2</level>
+      <description>Como uma ação, você apresenta o seu símbolo sagrado. Cada morto-vivo que o possa ver ou ouvir num raio de 9 metros tem de fazer uma salvaguarda de Sabedoria. Se falhar, é afastado por 1 minuto ou até sofrer dano.</description>
+    </feature>
+    <feature id="destroy-undead">
+      <name>Destruir Mortos-Vivos</name>
+      <level>5</level>
+      <description>Quando um morto-vivo falha na salvaguarda contra a sua característica Afastar Mortos-Vivos, a criatura é instantaneamente destruída se o seu Nível de Desafio (CR) for igual ou inferior a um certo limite (CR 1/2 no nível 5, CR 1 no nível 8, CR 2 no nível 11, CR 3 no nível 14, CR 4 no nível 17).</description>
+    </feature>
+    <feature id="divine-intervention">
+      <name>Intervenção Divina</name>
+      <level>10</level>
+      <description>Você pode implorar à sua divindade por ajuda. Como uma ação, descreva a assistência que procura e role um d100. Se rolar um número igual ou inferior ao seu nível de clérigo, a sua divindade intervém. Se a sua divindade intervir, não pode usar esta característica de novo durante 7 dias. Caso contrário, pode usá-la de novo após um descanso longo.</description>
+    </feature>
+    <feature id="divine-intervention-improvement">
+      <name>Melhoria de Intervenção Divina</name>
+      <level>20</level>
+      <description>O seu pedido de Intervenção Divina tem sucesso automático, não sendo necessário rolar os dados.</description>
+    </feature>
+
+    <feature id="ability-improvement">
+      <name>Melhoria de Atributo</name>
+      <level>4</level>
+      <description>Você pode aumentar um atributo em 2 pontos ou dois atributos em 1 ponto cada, ou escolha um talento. Não pode exceder 20 em nenhum atributo.</description>
+    </feature>
+  </features>
+  <spellcasting>
+    <spell-slots>
+      <level-1>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>2</spell-level-1>
+      </level-1>
+      <level-2>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>3</spell-level-1>
+      </level-2>
+      <level-3>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>3</spell-level-1>
+        <spell-level-2>2</spell-level-2>
+      </level-3>
+      <level-4>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+      </level-4>
+      <level-5>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>2</spell-level-3>
+      </level-5>
+      <level-6>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+      </level-6>
+      <level-7>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>1</spell-level-4>
+      </level-7>
+      <level-8>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>2</spell-level-4>
+      </level-8>
+      <level-9>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>1</spell-level-5>
+      </level-9>
+      <level-10>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+      </level-10>
+      <level-11>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+      </level-11>
+      <level-12>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+      </level-12>
+      <level-13>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+      </level-13>
+      <level-14>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+      </level-14>
+      <level-15>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+      </level-15>
+      <level-16>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+      </level-16>
+      <level-17>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>2</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+        <spell-level-9>1</spell-level-9>
+      </level-17>
+      <level-18>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>3</spell-level-5>
+        <spell-level-6>1</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+        <spell-level-9>1</spell-level-9>
+      </level-18>
+      <level-19>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>3</spell-level-5>
+        <spell-level-6>2</spell-level-6>
+        <spell-level-7>1</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+        <spell-level-9>1</spell-level-9>
+      </level-19>
+      <level-20>
+        <spell-level-0>0</spell-level-0>
+        <spell-level-1>4</spell-level-1>
+        <spell-level-2>3</spell-level-2>
+        <spell-level-3>3</spell-level-3>
+        <spell-level-4>3</spell-level-4>
+        <spell-level-5>3</spell-level-5>
+        <spell-level-6>2</spell-level-6>
+        <spell-level-7>2</spell-level-7>
+        <spell-level-8>1</spell-level-8>
+        <spell-level-9>1</spell-level-9>
+      </level-20>
+    </spell-slots>
+    <spells-per-level>
+      <class-level-1>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-1>
+      <class-level-2>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-2>
+      <class-level-3>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-3>
+      <class-level-4>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-4>
+      <class-level-5>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-5>
+      <class-level-6>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-6>
+      <class-level-7>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-7>
+      <class-level-8>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-8>
+      <class-level-9>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-9>
+      <class-level-10>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-10>
+      <class-level-11>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-11>
+      <class-level-12>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-12>
+      <class-level-13>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-13>
+      <class-level-14>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-14>
+      <class-level-15>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-15>
+      <class-level-16>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-16>
+      <class-level-17>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-17>
+      <class-level-18>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-18>
+      <class-level-19>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-19>
+      <class-level-20>
+        <spell-level-1>
+          <spell name="Bênção" />
+          <spell name="Purificar Alimentos e Bebidas" />
+          <spell name="Detectar Veneno e Doença" />
+          <spell name="Infligir Ferimentos" />
+          <spell name="Proteção contra o Bem e Mal" />
+          <spell name="Palavra Curativa" />
+          <spell name="Detectar o Bem e Mal" />
+          <spell name="Auxílio Divino" />
+          <spell name="Identificar" />
+          <spell name="Curar Ferimentos" />
+          <spell name="Santuário" />
+          <spell name="Comando" />
+          <spell name="Escudo da Fé" />
+          <spell name="Raio Guiador" />
+        </spell-level-1>
+        <spell-level-2>
+          <spell name="Arma Mágica" />
+          <spell name="Acalmar Emoções" />
+          <spell name="Localizar Animais ou Plantas" />
+          <spell name="Zona da Verdade" />
+          <spell name="Detectar Armadilhas" />
+          <spell name="Localizar Objeto" />
+          <spell name="Prender Pessoa" />
+          <spell name="Cegueira/Surdez" />
+          <spell name="Vínculo Protetor" />
+          <spell name="Chama Contínua" />
+          <spell name="Arma Espiritual" />
+        </spell-level-2>
+        <spell-level-3>
+          <spell name="Dissipar Magia" />
+          <spell name="Amaldiçoar" />
+          <spell name="Círculo Mágico" />
+          <spell name="Animar Mortos" />
+          <spell name="Andar na Água" />
+          <spell name="Falar com Mortos" />
+        </spell-level-3>
+        <spell-level-4>
+          <spell name="Adivinhação" />
+          <spell name="Banimento" />
+        </spell-level-4>
+        <spell-level-5>
+          <spell name="Conhecimento Lendário" />
+          <spell name="Despertar" />
+          <spell name="Restauração Maior" />
+        </spell-level-5>
+        <spell-level-6>
+          <spell name="Visão da Verdade" />
+        </spell-level-6>
+        <spell-level-7>
+          <spell name="Teleportação" />
+          <spell name="Ressurreição" />
+        </spell-level-7>
+        <spell-level-8>
+          <spell name="Raio Solar" />
+          <spell name="Aura Sagrada" />
+          <spell name="Terremoto" />
+          <spell name="Controlar o Clima" />
+        </spell-level-8>
+        <spell-level-9>
+          <spell name="Ressurreição Verdadeira" />
+          <spell name="Ressurreição" />
+        </spell-level-9>
+      </class-level-20>
+    </spells-per-level>
+    <all-available-spells>
+      <level-0>
+        <spell name="Chama Sagrada" />
+        <spell name="Estabilizar" />
+        <spell name="Luz" />
+        <spell name="Resistência" />
+        <spell name="Taumaturgia" />
+      </level-0>
+      <level-1>
+        <spell name="Auxílio Divino" />
+        <spell name="Bênção" />
+        <spell name="Comando" />
+        <spell name="Curar Ferimentos" />
+        <spell name="Detectar Veneno e Doença" />
+        <spell name="Detectar o Bem e Mal" />
+        <spell name="Escudo da Fé" />
+        <spell name="Identificar" />
+        <spell name="Infligir Ferimentos" />
+        <spell name="Palavra Curativa" />
+        <spell name="Proteção contra o Bem e Mal" />
+        <spell name="Purificar Alimentos e Bebidas" />
+        <spell name="Raio Guiador" />
+        <spell name="Santuário" />
+      </level-1>
+      <level-2>
+        <spell name="Acalmar Emoções" />
+        <spell name="Arma Espiritual" />
+        <spell name="Arma Mágica" />
+        <spell name="Cegueira/Surdez" />
+        <spell name="Chama Contínua" />
+        <spell name="Detectar Armadilhas" />
+        <spell name="Localizar Animais ou Plantas" />
+        <spell name="Localizar Objeto" />
+        <spell name="Prender Pessoa" />
+        <spell name="Vínculo Protetor" />
+        <spell name="Zona da Verdade" />
+      </level-2>
+      <level-3>
+        <spell name="Amaldiçoar" />
+        <spell name="Andar na Água" />
+        <spell name="Animar Mortos" />
+        <spell name="Círculo Mágico" />
+        <spell name="Dissipar Magia" />
+        <spell name="Falar com Mortos" />
+      </level-3>
+      <level-4>
+        <spell name="Adivinhação" />
+        <spell name="Banimento" />
+      </level-4>
+      <level-5>
+        <spell name="Conhecimento Lendário" />
+        <spell name="Despertar" />
+        <spell name="Restauração Maior" />
+      </level-5>
+      <level-6>
+        <spell name="Visão da Verdade" />
+      </level-6>
+      <level-7>
+        <spell name="Ressurreição" />
+        <spell name="Teleportação" />
+      </level-7>
+      <level-8>
+        <spell name="Aura Sagrada" />
+        <spell name="Controlar o Clima" />
+        <spell name="Raio Solar" />
+        <spell name="Terremoto" />
+      </level-8>
+      <level-9>
+        <spell name="Ressurreição" />
+        <spell name="Ressurreição Verdadeira" />
+      </level-9>
+    </all-available-spells>
+  </spellcasting>
+  <level-progression>
+    <level number="1">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="spellcasting" />
+        <feature-ref id="divine-domain" />
+      </features>
+      <spell-slots>
+        <slot level="1">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="2">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="channel-divinity" />
+        <feature-ref id="turn-undead" />
+      </features>
+      <spell-slots>
+        <slot level="1">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="3">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>3</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="4">
+      <proficiency-bonus>+2</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="5">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="destroy-undead" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="6">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="channel-divinity" />
+        <feature-ref id="divine-domain" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="7">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="8">
+      <proficiency-bonus>+3</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+        <feature-ref id="destroy-undead" />
+        <feature-ref id="divine-domain" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="9">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>4</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="10">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="divine-intervention" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="11">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="destroy-undead" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="12">
+      <proficiency-bonus>+4</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="13">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="14">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="destroy-undead" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="15">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features />
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="16">
+      <proficiency-bonus>+5</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="17">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="destroy-undead" />
+        <feature-ref id="divine-domain" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">2</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+        <slot level="9">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="18">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="channel-divinity" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">3</slot>
+        <slot level="6">1</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+        <slot level="9">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="19">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="ability-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">3</slot>
+        <slot level="6">2</slot>
+        <slot level="7">1</slot>
+        <slot level="8">1</slot>
+        <slot level="9">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+    <level number="20">
+      <proficiency-bonus>+6</proficiency-bonus>
+      <features>
+        <feature-ref id="divine-intervention-improvement" />
+      </features>
+      <spell-slots>
+        <slot level="1">4</slot>
+        <slot level="2">3</slot>
+        <slot level="3">3</slot>
+        <slot level="4">3</slot>
+        <slot level="5">3</slot>
+        <slot level="6">2</slot>
+        <slot level="7">2</slot>
+        <slot level="8">1</slot>
+        <slot level="9">1</slot>
+      </spell-slots>
+      <known-spells>
+        <cantrips>5</cantrips>
+        <prepared>SAB + Nível de Clérigo</prepared>
+      </known-spells>
+    </level>
+  </level-progression>
+  <subclasses>
+    <subclass id="life-domain">
+      <name>Domínio da Vida (Life Domain)</name>
+      <summary>O domínio da Vida foca-se na energia vibrante e positiva - uma das forças fundamentais do universo - que sustenta toda a existência.</summary>
+      <level-gain>1</level-gain>
+      <features>
+        <feature id="bonus-proficiency-life">
+          <name>Proficiência Adicional</name>
+          <level>1</level>
+          <description>Você ganha proficiência com armaduras pesadas.</description>
+        </feature>
+        <feature id="disciple-of-life">
+          <name>Discípulo da Vida</name>
+          <level>1</level>
+          <description>As suas magias de cura são mais eficazes. Sempre que conjurar uma magia de 1º nível ou superior para restaurar pontos de vida de uma criatura, ela recupera pontos de vida adicionais iguais a 2 + o nível da magia.</description>
+        </feature>
+        <feature id="preserve-life">
+          <name>Canalizar Divindade: Preservar a Vida</name>
+          <level>2</level>
+          <description>Como uma ação, você apresenta o seu símbolo sagrado e invoca energia curativa que pode restaurar um número de pontos de vida igual a 5 vezes o seu nível de clérigo. Escolha qualquer criatura a até 9 metros e distribua esses pontos. Esta característica não pode curar uma criatura além de metade dos seus pontos de vida máximos e não afeta mortos-vivos ou constructos.</description>
+        </feature>
+        <feature id="blessed-healer">
+          <name>Curandeiro Abençoado</name>
+          <level>6</level>
+          <description>As magias de cura que conjurar nos outros também curam você. Quando conjurar uma magia de 1º nível ou superior que restaura pontos de vida a uma criatura diferente de si, você recupera pontos de vida iguais a 2 + o nível da magia.</description>
+        </feature>
+        <feature id="divine-strike-life">
+          <name>Ataque Divino</name>
+          <level>8</level>
+          <description>Uma vez por turno, quando atingir uma criatura com um ataque de arma, pode fazer com que o ataque cause 1d8 de dano radiante extra. Quando atinge o 14º nível, o dano extra aumenta para 2d8.</description>
+        </feature>
+        <feature id="supreme-healing">
+          <name>Cura Suprema</name>
+          <level>17</level>
+          <description>Quando normalmente rolaria um ou mais dados para restaurar pontos de vida com uma magia, use o maior número possível em cada dado.</description>
+        </feature>
+      </features>
+    </subclass>
+    <subclass id="light-domain">
+      <name>Domínio da Luz (Light Domain)</name>
+      <summary>Deuses da luz promovem os ideais de renascimento e renovação, verdade, vigilância e beleza. Os seus clérigos são almas iluminadas focadas na purificação através do fogo.</summary>
+      <level-gain>1</level-gain>
+      <features>
+        <feature id="bonus-cantrip-light">
+          <name>Truque Adicional</name>
+          <level>1</level>
+          <description>Você aprende o truque Luz (Light) caso ainda não o conheça.</description>
+        </feature>
+        <feature id="warding-flare">
+          <name>Clarão Protetor</name>
+          <level>1</level>
+          <description>Pode interpor a luz divina entre si e um inimigo. Quando for atacado por uma criatura a até 9 metros que consiga ver, pode usar a sua reação para impor desvantagem na rolagem de ataque, causando um clarão de luz diante do atacante antes que ele acerte ou falhe.</description>
+        </feature>
+        <feature id="radiance-of-the-dawn">
+          <name>Canalizar Divindade: Resplendor do Amanhecer</name>
+          <level>2</level>
+          <description>Como uma ação, você emite luz do seu símbolo sagrado. Dissipa qualquer escuridão mágica e cada criatura hostil a até 9 metros tem de fazer uma salvaguarda de Constituição, sofrendo 2d10 + o seu nível de clérigo em dano radiante se falhar, ou metade se for bem-sucedida.</description>
+        </feature>
+        <feature id="improved-flare">
+          <name>Clarão Protetor Aprimorado</name>
+          <level>6</level>
+          <description>Pode usar a sua característica Clarão Protetor quando uma criatura que consiga ver a até 9 metros de si ataca uma criatura que não seja você.</description>
+        </feature>
+        <feature id="potent-spellcasting">
+          <name>Conjuração Potente</name>
+          <level>8</level>
+          <description>Você adiciona o seu modificador de Sabedoria ao dano que causar com qualquer truque de clérigo.</description>
+        </feature>
+        <feature id="corona-of-light">
+          <name>Coroa de Luz</name>
+          <level>17</level>
+          <description>Como uma ação, você emana uma aura de luz brilhante de 18 metros de raio durante 1 minuto. Inimigos dentro desta aura têm desvantagem em salvaguardas contra magias de fogo ou radiantes.</description>
+        </feature>
+      </features>
+    </subclass>
+  </subclasses>
+  <notes>
+    O Clérigo é frequentemente associado ao papel de curandeiro, mas na realidade é uma das classes mais robustas e versáteis do jogo. A depender do Domínio Divino escolhido (que é selecionado logo no 1º nível, diferente de muitas outras classes), um clérigo pode ser um guerreiro formidável na linha da frente, um conjurador de magias de fogo devastadoras, ou um mestre das ilusões e da natureza.
+  </notes>
+</class>

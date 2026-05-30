@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="air-gate" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Portão do Ar</name>
+  <name-en>Air Gate</name-en>
+  <descricao>
+    <p>Porto Aéreo (feat)</p>
+    <p>Juntura Crítica da Explosão de Ar Empuxe o alvo até 10 pés.
+Resistência Elemental: ar, eletricidade
+Juntura do Impulso Antes ou depois dos outros efeitos do impulso, você pode fazer uma Maratona até a metade da sua Velocidade ou um Passo. Se tiver velocidade de voo, você pode Voar até a metade da velocidade de voo ao invés disso.
+Juntura da Aura Você e qualquer aliado que começa a rodada dentro da aura recebem um bônus de status de +10 pés à Velocidade de Terra até o fim dessa rodada, e à Velocidade de Voo se aplicável
+Juntura do Habilismo Furtividade</p>
+  </descricao>
+</item>

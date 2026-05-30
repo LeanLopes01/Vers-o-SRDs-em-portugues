@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-invigorating-spores-resistance" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Póres Revitalizantes (Resistência)</name>
+  <name-en>Effect: Invigorating Spores (Resistance)</name-en>
+  <descricao>
+    <p>Você ganha resistência a danos de martelo, perfuração e cortante igual à metade do seu nível.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="brigh-moderate-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Moderado de Brigh</name>
+  <name-en>Brigh - Moderate Boon</name-en>
+  <descricao>
+    <p>Você se torna uma fonte de invenção. Você ganha o feito, mesmo que você não atenda às suas pré-requisitos, e quando você rolar um check de Confecção para o Feito do Inventor, você usa o resultado um grau de sucesso melhor do que o resultado que rolou.</p>
+  </descricao>
+</item>

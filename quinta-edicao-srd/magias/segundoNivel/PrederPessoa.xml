@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="hold-person" source="Player's Handbook">
+  <name>Prender Pessoa</name>
+  <summary>Um feitiço que paralisa humanoides.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Enchantment</school>
+    <casting-time>1 action</casting-time>
+    <range>60 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (a small straight piece of iron)</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Cleric</class>
+      <class>Druid</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Escolha um humanoide que você possa ver no alcance. O alvo deve ter sucesso em uma salvaguarda de Sabedoria ou fica paralisado pela duração. Uma criatura paralisada pode fazer uma salvaguarda de Sabedoria novamente se alguém gastar uma ação no turno do alvo.</description>
+
+  <notes>
+    <note>Requer concentração</note>
+    <note>Apenas afeta humanoides</note>
+    <note>Paralisa completamente o alvo</note>
+  </notes>
+</spell>

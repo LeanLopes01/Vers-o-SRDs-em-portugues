@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="dematerialize" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Desmaterializar</name>
+  <name-en>Dematerialize</name-en>
+  <descricao>
+    <p>Frequência: uma vez por dia Você faz seu corpo brilhar e desaparecer, tornando-se realmente fantasioso em aparência e não podendo tocar ou ser tocado por sua vez. Você se torna incorpóreo por 1 turno e pode Manter este efeito por até 5 turnos.</p>
+  </descricao>
+  <traits>
+    <trait>occult</trait>
+  </traits>
+</item>

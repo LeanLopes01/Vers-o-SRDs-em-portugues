@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-vomit-tar" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Vómito de Borracha</name>
+  <name-en>Effect: Vomit Tar</name-en>
+  <descricao>
+    <p>A criatura é retardada 1 e ganha fraqueza a fogo 5.</p>
+  </descricao>
+</item>

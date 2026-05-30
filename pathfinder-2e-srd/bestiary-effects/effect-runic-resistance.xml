@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-runic-resistance" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Resistência Runica</name>
+  <name-en>Effect: Runic Resistance</name-en>
+  <descricao>
+    <p>O criatura ganha resistência 5 a um tipo de dano.</p>
+  </descricao>
+</item>

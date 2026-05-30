@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-guard-charge" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Carregamento de Defesa</name>
+  <name-en>Effect: Guard Charge</name-en>
+  <descricao>
+    <p>Você ganha um bônus de circunstância de +2 para sua Defesa, Salves Reflexas e salvas contra o medo quando você está adjacentes à Guarda Vikinga.</p>
+  </descricao>
+</item>

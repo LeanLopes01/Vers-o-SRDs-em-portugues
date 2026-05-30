@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="feral-claws" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Garras Selvagens</name>
+  <name-en>Feral Claws</name-en>
+  <descricao>
+    <p>Aspecto animal Pré-requisito O relicário é um item desgastado Ativar 1 (concentrar) Efeito Suas mãos transformam-se em uma par de garras. Essas lhe concedem um ataque corpo-a-corpo sem armas que causa d6 de danos cortantes e possui as qualidades ágil e elegância. Isso dura até você Desfazer o efeito.</p>
+  </descricao>
+  <traits>
+    <trait>morph</trait>
+  </traits>
+</item>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-animal-influence" source="Livro do Jogador">
+  <name>Anel de Influência Animal</name>
+  <summary>Anel, raro</summary>
+  <metadata>
+    <category>Anel (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Anel, raro
+Este anel tem 3 cargas e recupera 1d3 cargas gastas diariamente ao amanhecer. Enquanto estiver usando o anel, você pode usar uma ação para gastar 1 de suas cargas para lançar um dos seguintes feitiços:
+Animal Amizade (pomada CD 13)
+Medo (CD de resistência 13), movendo apenas feras que possuem inteligência 3 ou inferior
+Fale com animais</description>
+</item>

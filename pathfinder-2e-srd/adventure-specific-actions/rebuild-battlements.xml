@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="rebuild-battlements" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Reconstruir Muralhas</name>
+  <name-en>Rebuild Battlements</name-en>
+  <descricao>
+    <p>Requisitos Artesanato (perito) ou especialidade em arquitetura de pedra, ou contratar alguém com essa habilidade; mão-de-obra organizada Você reconstroi e restaura as torres colapsadas ao longo da parte norte da torre central. Este trabalho leva 28 dias de trabalho e uma verificação.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

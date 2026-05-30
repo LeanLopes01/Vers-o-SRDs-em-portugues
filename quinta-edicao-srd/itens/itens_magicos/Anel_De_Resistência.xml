@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-resistance" source="Livro do Jogador">
+  <name>Anel de Resistência</name>
+  <summary>Anel, raro (requer sintonização)</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Anel, raro (requer sintonização)
+Você tem resistência a um tipo de dano enquanto usa este anel. A gema no anel indica o tipo que o Mestre escolhe ou determina aleatoriamente.
+| d10 | Tipo de dano | Gema |
+|---|---|---|
+| 1 | Ácido | Pérola |
+| 2 | Frio | Turmalina |
+| 3 | Fogo | Granada |
+| 4 | Força | Safira |
+| 5 | Relâmpago | Citrino |
+| 6 | Necrótico | Jato |
+| 7 | Veneno | Ametista |
+| 8 | Psíquico | Jade |
+| 9 | Radiante | Topázio |
+| 10 | Trovão | Espinélio |</description>
+</item>

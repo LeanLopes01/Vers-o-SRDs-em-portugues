@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="love" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Amor (feather)</name>
+  <name-en>Love</name-en>
+  <descricao>
+    <p>Um poderoso e todo-poderoso devotamento, o amor por outro pode ocasionalmente alcançar-lhes além da sepultura. O amor romântico, familiar ou platônico pode ser a força motriz por trás dessa concentração. Isso se expressa como uma aura de empatia para com animais, que são sensíveis aos seres oníricos e mais fáceis de influenciar pelas emoções ectoplásmicas do que criaturas mais lógicas. Você pode fazer perguntas a eles, receber respostas deles e usar o Habilidade de Diplomacia com animais. Quando você está dentro de 30 pés de um aliado confiável (como outro PC), você ganha um status +1 em jogos de rolagem de Vontade. Isso aumenta para um status +2 se um aliado confiável que você ama estiver nesse intervalo.</p>
+  </descricao>
+  <traits>
+    <trait>mental</trait>
+    <trait>occult</trait>
+  </traits>
+</item>

@@ -1,0 +1,76 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="aboleth">
+  <name>Aboleth</name>
+  <meta>Aberração Grande, Leal e Mau</meta>
+  <categories>
+    <category>Aberração</category>
+    <category>Grande</category>
+    <category>Leal e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>17 (armadura natural)</armor-class>
+    <hit-points>135 (18d10 + 36)</hit-points>
+    <speed>3 m, natação 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">21 (+5)</attribute>
+    <attribute name="DEX">9 (-1)</attribute>
+    <attribute name="CON">15 (+2)</attribute>
+    <attribute name="INT">18 (+4)</attribute>
+    <attribute name="WIS">15 (+2)</attribute>
+    <attribute name="CHA">18 (+4)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Con +6, Int +8, Sab +6</saving-throws>
+    <skills>História +12, Percepção +10</skills>
+    <senses>visão no escuro 36 m, Percepção Passiva 20</senses>
+    <languages>Fala Profunda, telepatia 36 m</languages>
+    <challenge>10 (5.900 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="amphibious">
+      <name>Anfíbio</name>
+      <description> O aboleth pode respirar ar e água. </description>
+    </trait>
+    <trait id="mucous-cloud">
+      <name>Nuvem de Muco</name>
+      <description> Enquanto estiver sob água, o aboleth está cercado por muco transformador. Uma criatura que tocar no aboleth ou que atingir com um ataque corpo a corpo enquanto estiver dentro de 1,5 metros dele deve fazer uma jogada de salvação de Constituição com DC 14. Em caso de falha, a criatura fica doente por 1d4 horas. A criatura doente pode respirar apenas sob água. </description>
+    </trait>
+    <trait id="probing-telepathy">
+      <name>Telepatia Investigativa</name>
+      <description> Se uma criatura se comunica telepaticamente com o aboleth, o aboleth aprende os desejos mais profundos da criatura, desde que o aboleth possa ver a criatura. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O aboleth faz três ataques com tentáculos. </description>
+    </action>
+    <action id="tentacle">
+      <name>Tentáculo</name>
+      <description> Ataque Corpo a Corpo com Arma:* +9 para atingir, alcance 3 m, um alvo. *Acerto:* 12 (2d6 + 5) de dano de concussão. Se o alvo for uma criatura, ela deve ter sucesso em uma jogada de salvação de Constituição com DC 14 ou ficar doente. A doença não tem efeito por 1 minuto e pode ser removida por qualquer magia que cure a doença. Após 1 minuto, a pele da criatura fica translúcida e viscosa, a criatura não pode recuperar pontos de vida a menos que esteja sob água, e a doença só pode ser removida por *cura* ou outra feitiçaria de cura de doenças do 6º nível ou superior. Quando a criatura está fora de um corpo de água, ela sofre 6 (1d12) de dano ácido a cada 10 minutos, a menos que seja aplicada umidade na pele antes que 10 minutos tenham passado. </description>
+    </action>
+    <action id="tail">
+      <name>Cauda</name>
+      <description> Ataque Corpo a Corpo com Arma: +9 para atingir, alcance 3 m, um alvo. Acerto: 15 (3d6 + 5) de dano de concussão. </description>
+    </action>
+    <action id="enslave-3day">
+      <name>Escravizar (3/Dia) (Enslave (3/Day))</name>
+      <description> O aboleth alvo um criatura que ele possa ver dentro de 9 metros dele. A criatura deve ter sucesso em uma jogada de salvação Inteligência com DC 14 ou ficar encantado magicamente pelo aboleth até o aboleth morrer ou até estar em um plano de existência diferente da criatura. O alvo encantado está sob o controle do aboleth e não pode tomar reações, e o aboleth e a criatura podem se comunicar telepaticamente entre si a qualquer distância. </description>
+    </action>
+  </actions>
+  <legendary-actions>
+    <action id="detect">
+      <name>Detectar</name>
+      <description> O aboleth faz um teste de Percepção (Sabedoria). </description>
+    </action>
+    <action id="tail-swipe">
+      <name>Golpe de Cauda</name>
+      <description> O aboleth faz um ataque com a cauda. </description>
+    </action>
+    <action id="psychic-drain-costs-2-actions">
+      <name>Dreno Psíquico (Custa 2 Ações) (Psychic Drain (Costs 2 Actions))</name>
+      <description> Um criatura encantada pelo aboleth sofre 10 (3d6) de dano psíquico e o aboleth recupera pontos de vida iguais ao dano que a criatura sofre. </description>
+    </action>
+  </legendary-actions>
+</monster>

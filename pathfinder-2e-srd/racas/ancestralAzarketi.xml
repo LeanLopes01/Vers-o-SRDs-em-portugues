@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="azarketi" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Azarketi</name>
+  <name-en>Azarketi</name-en>
+  <summary>Azarkétis, herdeiros da legado de um império desfeito, mantêm suas tradições orgulhosas ao pé da letra, mas ainda assim emergem para interagir com o resto do mundo.</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">20</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao com Pouca Luz</vision>
+    <attribute-boosts>
+      <boost>CAR</boost>
+      <boost>CON</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>SAB</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>alghollthu</language>
+      <language>common</language>
+    </languages>
+    <additional-languages count="0">
+      <language>aklo</language>
+      <language>azlanti</language>
+      <language>draconic</language>
+      <language>elven</language>
+      <language>thalassic</language>
+      <language>sakvroth</language>
+    </additional-languages>
+    <traits>
+      <trait>amphibious</trait>
+      <trait>azarketi</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Azarkétis, herdeiros da legado de um império desfeito, mantêm suas tradições orgulhosas ao pé da letra, mas ainda assim emergem para interagir com o resto do mundo.</p>
+    <p>Os humanóides aquáticos do Mar Interior compartilham uma história sombria e carregada. A maioria os refere a estes povos aquáticos como gillmen ou algumas vezes Low Azlanti, embora eles normalmente se referem a si mesmos como azarkétis, palavra em azlanti que traduz aproximadamente para "povos dos mares".</p>
+    <p>Após a queda da Terra, essas orgulhosas humanidades foram mutadas em servos aquáticos por seus inimigos alghollthu. Sentindo-se como se não pertencessem completamente ao seu povo humano nem àqueles mares que os ligam, muitos azarkétis lutam para encontrar um sentido de identidade e propósito.</p>
+    <p>Embora permaneçam desconfiados pelos moradores da superfície, os azarketis celebram sua linhagem única e o seu descendência da venerada cultura Azlanti.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Swim">
+      <name>Nadar</name>
+      <name-en>Swim</name-en>
+    </feature>
+    <feature level="1" uuid="Hydration">
+      <name>Aquecimento</name>
+      <name-en>Hydration</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Lost Omens Absalom, City of Lost Omens</publication>
+</ancestry>

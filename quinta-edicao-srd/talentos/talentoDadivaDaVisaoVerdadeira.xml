@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="boon-of-truesight" source="Player's Handbook">
+  <name>Dádiva da Visão Verdadeira</name>
+  <prerequisite>Nível 19+</prerequisite>
+  <summary>Uma dádiva divina concedendo uma visão além da realidade comum.</summary>
+  <metadata>
+    <category>Epic Boon</category>
+    <level-requirement>19</level-requirement>
+    <affected-attributes />
+    <affected-skills />
+    <modifiers>
+      <modifier type="stat_increase" target="any" value="1"/>
+      <modifier type="sense" target="truesight" value="60"/>
+    </modifiers>
+  </metadata>
+  <description>
+    Você ganha os seguintes benefícios:
+    - Aumento de Valor de Habilidade: Aumente um valor de habilidade à sua escolha em 1, até um máximo de 30.
+    - Visão Verdadeira: Você recebe Visão Verdadeira (Truesight) com um alcance de 18 metros (60 pés).
+  </description>
+  <benefits>
+    <benefit type="stat_increase">+1 em um Atributo (máx 30)</benefit>
+    <benefit type="misc">Visão Verdadeira (60 pés)</benefit>
+  </benefits>
+</feat>

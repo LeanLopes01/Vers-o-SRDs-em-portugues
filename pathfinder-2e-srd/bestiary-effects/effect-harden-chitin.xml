@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-harden-chitin" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Cápsula de Dureza de Escama</name>
+  <name-en>Effect: Harden Chitin</name-en>
+  <descricao>
+    <p>A multidão ganha resistência 10 a todos os danos (exceto mental e espiritual).</p>
+  </descricao>
+</item>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bloodline-phoenix" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bloodline: Phoenix</name>
+  <name-en>Bloodline: Phoenix</name-en>
+  <descricao>
+    <p>You have been blessed by a phoenix, perhaps via some magical interaction with a similarly blessed individual. Grant this new sorcerer bloodline to players who finish the Fists of the Ruby Phoenix Adventure Path. Players can then choose this bloodline for any new sorcerer characters they create for future campaigns.</p>
+    <p>Spell List primal</p>
+    <p>Bloodline Skills Diplomacy, Nature</p>
+    <p>Granted Spells cantrip: ; 1st: ; 2nd: ; 3rd: ; 4th: ; 5th: ; 6th: ; 7th: ; 8th: ; 9th:</p>
+    <p>Bloodline Spells initial: ; advanced: ; greater:</p>
+    <p>Blood Magic The primal fire of life and death flows through you or one target. Choose to have either you or a target of the spell gain temporary Hit Points equal to the spell's rank for 1 round, or to have a target of the spell take fire damage equal to the spell's rank (if the spell already deals initial fire damage, combine this with the spell's initial damage before determining weaknesses and resistances).</p>
+  </descricao>
+  <traits>
+    <trait>sorcerer</trait>
+  </traits>
+</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="armor-of-fury" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Armor of Fury</name>
+  <name-en>Armor of Fury</name-en>
+  <descricao>
+    <p>Your training and rage deepen your connection to your armor. Your proficiency ranks for light armor, medium armor, and unarmored defense increase to master.</p>
+  </descricao>
+  <traits>
+    <trait>barbarian</trait>
+  </traits>
+</item>

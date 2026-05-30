@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="vulture">
+  <name>Abutre</name>
+  <meta>Fera Média, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>10</armor-class>
+    <hit-points>5 (1d8 + 1)</hit-points>
+    <speed>3 m, voo 15 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">7 (-2)</attribute>
+    <attribute name="DEX">10 (+0)</attribute>
+    <attribute name="CON">13 (+1)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">4 (-3)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +3</skills>
+    <senses>Percepção Passiva 13</senses>
+    <languages>—</languages>
+    <challenge>0 (10 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="keen-sight-and-smell">
+      <name>Visão e Olfato Aguçados</name>
+      <description> O vulto tem vantagem em verificação de Percepção (Sabedoria) que dependem da visão ou do olfato. </description>
+    </trait>
+    <trait id="pack-tactics">
+      <name>Táticas de Matilha</name>
+      <description> O vulto tem vantagem em um lance de ataque contra uma criatura se, pelo menos, um dos aliados do vulto estiver a menos de 1,5 metros da criatura e o aliado não estiver incapacitado. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="beak">
+      <name>Bico</name>
+      <description> Ataque Corpo a Corpo com Arma: +2 para atingir, alcance 1,5 m, um alvo. Acerto: 2 (1d4) de dano perfurante. </description>
+    </action>
+  </actions>
+</creature>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="ring-of-djinni-summoning" source="Livro do Jogador">
+  <name>Anel de Invocação de Djinni</name>
+  <summary>Anel, lendário (requer sintonização)</summary>
+  <metadata>
+    <category>Ring (Item Mágico)</category>
+    <rarity>Legendary</rarity>
+  </metadata>
+  <description>Anel, lendário (requer sintonização)
+Enquanto estiver usando este anel, você pode falar sua palavra de comando como uma ação para invocar um djinni específico do Plano Elemental do Ar. O djinni aparece em um espaço desocupado, à sua escolha, a até 36 metros de você. Ele permanece enquanto você se concentrar (como se estivesse se concentrando em uma magia), até um máximo de 1 hora, ou até cair para 0 pontos de vida. Em seguida, ele retorna ao seu plano natal.
+Enquanto invocado, o djinni é amigável com você e seus companheiros. Ele obedece a qualquer comando que você der, não importa o idioma que você use. Se você falhar em comandá-lo, o djinni se defenderá dos atacantes, mas não realizará nenhuma outra ação.
+Depois que o djinni partir, ele não poderá ser invocado novamente por 24 horas, e o anel se tornará não-mágico se o djinni morrer.</description>
+</item>

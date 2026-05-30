@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="young-black-dragon">
+  <name>Young Black Dragon</name>
+  <meta>Dragão Grande, Caótico e Mau</meta>
+  <categories>
+    <category>Dragão</category>
+    <category>Grande</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>18 (armadura natural)</armor-class>
+    <hit-points>127 (15d10 + 45)</hit-points>
+    <speed>12 m, voo 24 m, natação 12 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">19 (+4)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">17 (+3)</attribute>
+    <attribute name="INT">12 (+1)</attribute>
+    <attribute name="WIS">11 (+0)</attribute>
+    <attribute name="CHA">15 (+2)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Des +5, Con +6, Sab +3, Car +5</saving-throws>
+    <skills>Percepção +6, Furtividade +5</skills>
+    <damage-immunities>ácido</damage-immunities>
+    <senses>percepção cega 9 m, visão no escuro 36 m, Percepção Passiva 16</senses>
+    <languages>Comum, Dracônico</languages>
+    <challenge>7 (2.900 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="amphibious">
+      <name>Anfíbio</name>
+      <description> O dragão pode respirar ar e água. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O dragão faz três ataques: um com a mordida e dois com as garras. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 3 m, um alvo. *Acerto:* 15 (2d10 + 4) de dano perfurante mais 4 (1d8) de dano ácido. </description>
+    </action>
+    <action id="claw">
+      <name>Garra</name>
+      <description> Ataque Corpo a Corpo com Arma: +7 para atingir, alcance 1,5 m, um alvo. Acerto: 11 (2d6 + 4) de dano cortante. </description>
+    </action>
+    <action id="acid-breath-recharge-56">
+      <name>Acid Breath (Recarga 5-6) (Acid Breath (Recharge 5–6))</name>
+      <description> O dragão expele ácido em uma linha de 9 metros que é 1,5 metro de largura. Cada criatura nessa linha deve fazer um teste de salvação de Destreza com DC 14, levando 245 (11d8) de dano de ácido em caso de falha ou metade disso em caso de sucesso. </description>
+    </action>
+  </actions>
+</monster>

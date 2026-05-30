@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="duty" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Obrigação</name>
+  <name-en>Duty</name-en>
+  <descricao>
+    <p>Essa foco de estoicismo ou simples obstinação é o seu cerne. Embora os mortos não possam exigir que sua carne persista além de seu tempo, eles ainda podem impor parte da sua determinação irrompida em outras pessoas. Essa foco se manifesta como a habilidade de sussurrar no ouvido dos vivos. Você sussurra para um alvo dentro de 30 metros que você pode ver. O alvo deve então tentar fazer uma tentativa de salvação, após o qual ele estará imune a essa potência.</p>
+    <p>**Sucesso Crítico**: O alvo ouve suas palavras sussurradas sem ser afetado de outra forma.</p>
+    <p>**Sucesso**: O alvo está desconfortável com as suas palavras sussurradas e se torna Aterrorizado 1.</p>
+    <p>**Falha**: O alvo ouve as suas palavras sussurradas e deve seguir o seu curso de ação sugerido por um minuto, até que ele tenha completado a tarefa, ou até que a tarefa se torne autodestrutiva ou tenha outros óbvios efeitos negativos. Sua sugestão de curso de ação deve ser feita em tal forma que pareça um curso lógico de ação para o alvo.</p>
+    <p>**Falha Crítica**: Como falha, mas a duração é 1 hora.</p>
+  </descricao>
+  <traits>
+    <trait>incapacitation</trait>
+    <trait>linguistic</trait>
+    <trait>mental</trait>
+    <trait>occult</trait>
+  </traits>
+</item>

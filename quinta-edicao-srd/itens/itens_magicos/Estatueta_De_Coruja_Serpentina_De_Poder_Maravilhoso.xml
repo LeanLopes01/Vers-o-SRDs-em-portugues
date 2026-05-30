@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="figurine-of-wondrous-power-serpentine-owl" source="Livro do Jogador">
+  <name>Estatueta de Coruja Serpentina de Poder Maravilhoso</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Cru</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Uma estatueta de poder maravilhosa é uma estatueta de uma fera pequena o suficiente para caber no bolso. Se você usar uma ação para falar a palavra de comando e jogar uma estatueta em um ponto no chão a até 18 metros de você, a estatueta se tornará uma criatura viva. Se o espaço onde uma criatura aparecer estará ocupado por outras criaturas ou objetos, ou se não houver espaço suficiente para uma criatura, a estatueta não se tornará uma criatura.
+A criatura é amigável com você e seus companheiros. Ele entende seus idiomas e obedece aos seus comandos falados. Se você não emitir nenhum comando, uma criatura se defenderá, mas não realizará outras ações.
+A criatura existe por um período específico para cada estatueta. Ao final da duração, a criatura volta à sua forma de estatueta. Ele reverte para uma estatueta mais cedo se cair para 0 pontos de vida ou se você usar uma ação para falar a palavra de comando novamente enquanto toca nele. Quando uma criatura se torna uma estatueta novamente, sua propriedade não pode ser usada novamente até que um certo tempo tenha passado, conforme especificado na descrição da estatueta.
+***Coruja Serpentina.*** Esta estatueta serpentina de uma coruja pode se tornar uma coruja gigante por até 8 horas. Depois de usado, não poderá ser usado novamente antes de corridos 2 dias. A coruja pode se comunicar telepaticamente com você a qualquer distância se você e ela estiverem no mesmo plano de existência.</description>
+</item>

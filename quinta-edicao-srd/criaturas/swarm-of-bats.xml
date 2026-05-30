@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="swarm-of-bats">
+  <name>Enxame de Batses</name>
+  <meta>Swarm Of Tiny Beasts Médio, imparcial</meta>
+  <categories>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>22 (5d8)</hit-points>
+    <speed>0 m, voo 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">5 (-3)</attribute>
+    <attribute name="DEX">15 (+2)</attribute>
+    <attribute name="CON">10 (+0)</attribute>
+    <attribute name="INT">2 (-4)</attribute>
+    <attribute name="WIS">12 (+1)</attribute>
+    <attribute name="CHA">4 (-3)</attribute>
+  </attributes>
+  <details>
+    <damage-resistances>concussão, perfuração, corte</damage-resistances>
+    <condition-immunities>enfeitiçado, assustado, agarrado, paralisado, petrificado, caído, impedido, atordoado</condition-immunities>
+    <senses>percepção cega 18 m, Percepção Passiva 11</senses>
+    <languages>—</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="echolocation">
+      <name>Ecolocalização</name>
+      <description> A enxame não pode usar sua visão cega enquanto está surda. </description>
+    </trait>
+    <trait id="keen-hearing">
+      <name>Audição Aguçada</name>
+      <description> O enxame tem vantagem em verificação de Percepção (Sabedoria) que dependem da audição. </description>
+    </trait>
+    <trait id="swarm">
+      <name>Estou pronto para traduzir o texto fornecido do inglês para o português do Brasil. Qual é o texto que precisa ser traduzido?</name>
+      <description> O enxame pode ocupar o espaço de outro criatura e vice-versa, e o enxame pode se mover através de qualquer abertura grande o suficiente para um morcego anão. O enxame não pode recuperar pontos de dano ou ganhar pontos de dano temporários. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bites">
+      <name>Mordidas</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 0 m, um criatura no espaço da nuvem. *Acerto:* 5 (2d4) de dano perfurante, ou 2 (1d4) de dano perfurante se a nuvem tiver metade dos pontos de vida ou menos. </description>
+    </action>
+  </actions>
+</creature>

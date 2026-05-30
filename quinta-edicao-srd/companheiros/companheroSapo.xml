@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<companion id="frog" source="Player's Handbook" type="animal">
+  <name>Sapo</name>
+  <category>Familiar Companion</category>
+  <summary>Um sapo mágico, frequentemente escolhido por feiticeiros e bruxos.</summary>
+
+  <description>
+    Um sapo pequeno e mágico, escolhido como familiar por feiticeiros e bruxos por sua natureza aquática e capacidades únicas.
+  </description>
+
+  <attributes>
+    <size>Tiny</size>
+    <type>Beast</type>
+    <armor-class>11</armor-class>
+    <hit-points>1</hit-points>
+    <speed unit="ft">20</speed>
+    <swim-speed unit="ft">40</swim-speed>
+  </attributes>
+
+  <ability-scores>
+    <str>1</str>
+    <dex>13</dex>
+    <con>11</con>
+    <int>2</int>
+    <wis>10</wis>
+    <cha>3</cha>
+  </ability-scores>
+
+  <special-traits>
+    <trait id="amphibious">
+      <name>Anfíbio</name>
+      <description>O sapo pode respirar ar e água.</description>
+    </trait>
+  </special-traits>
+
+  <actions>
+    <action id="tongue">
+      <name>Língua Pegajosa</name>
+      <attack-bonus>+3</attack-bonus>
+      <damage>Sem dano</damage>
+      <special>O alvo deve fazer uma salvaguarda de Força (DC 11) ou ser puxado até 5 pés de distância.</special>
+    </action>
+  </actions>
+
+  <uses>
+    <use>Feiticeiro - Familiar</use>
+    <use>Bruxo - Familiar</use>
+    <use>Mago - Familiar Especial</use>
+  </uses>
+
+  <notes>
+    Sapos são companheiros únicos com capacidades aquáticas. Sua capacidade de puxar presas é útil em combate próximo.
+  </notes>
+</companion>

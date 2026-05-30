@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="iron-bands-of-binding" source="Livro do Jogador">
+  <name>Bandas de Ferro de Ligação</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Esta esfera de ferro enferrujado mede 7 centímetros de diâmetro e pesa 1 quilo. Você pode usar uma ação para falar a palavra de comando e lançar a esfera em uma criatura Enorme ou menor que você possa ver a até 18 metros de você. À medida que a esfera se move pelo ar, ela se abre em um emaranhado de faixas metálicas.
+Faça uma jogada de ataque à distância com um bônus de ataque igual ao seu modificador de Destreza mais seu bônus de proficiência. Se acertar, o alvo fica contido até que você execute uma ação bônus para falar a palavra de comando novamente para liberá-lo. Fazer isso, ou errar o ataque, faz com que as bandas se contraiam e se tornem uma esfera mais uma vez.
+Uma criatura, incluindo aquela contida, pode usar uma ação para fazer um teste de Força CD 20 para quebrar as faixas de ferro. Se obtiver sucesso, o item é destruído e a criatura contida é libertada. Se o teste falhar, quaisquer outras tentativas feitas por aquela criatura falharão automaticamente até que 24 horas tenham se passado.
+Uma vez usadas as faixas, elas não poderão ser usadas novamente até a próxima madrugada.</description>
+</item>

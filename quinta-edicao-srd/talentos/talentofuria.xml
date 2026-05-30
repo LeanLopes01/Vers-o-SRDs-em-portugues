@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<feat id="great-weapon-fighting" source="Player's Handbook">
+  <name>Combate com Grandes Armas</name>
+  <prerequisite>Nenhuma</prerequisite>
+  <summary>Você é treinado em combate com grandes armas.</summary>
+  <metadata>
+    <category>Combat</category>
+    <level-requirement>0</level-requirement>
+    <affected-attributes>
+      <attribute>DEX</attribute>
+      <attribute>STR</attribute>
+    </affected-attributes>
+    <affected-skills />
+  </metadata>
+  <description>
+    Quando você luta com uma arma de melee com duas mãos, sempre que você rolar um 1 ou 2 em um dado de dano, você pode rolar novamente. Você deve usar o novo resultado, mesmo que seja um 1 ou 2. A arma deve ter a propriedade Two-Handed ou Versatile para você ganhar este benefício.
+  </description>
+  <benefits>
+    <benefit type="misc">Reroll 1s e 2s em dados de dano de grandes armas</benefit>
+  </benefits>
+</feat>

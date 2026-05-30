@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="searing-wave" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Onda Ardente</name>
+  <name-en>Searing Wave</name-en>
+  <descricao>
+    <p>Aspecto fogo Ativar 2 (concentrar, manipular) Efeito Você permite que uma porção do feitiço de fogo armazenado no seu relicário escape em uma direção escolhida. Você causa dano para cada 2 níveis do relicário a todos os criaturas em um círculo com raio de [ ]. Não pode usar onda inflamada novamente durante [[/r 1d4 #Recharge Searing Wave]] rodadas.</p>
+  </descricao>
+  <traits>
+    <trait>fire</trait>
+  </traits>
+</item>

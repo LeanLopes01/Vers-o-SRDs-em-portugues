@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-wolf-shape" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Forma de Lobo</name>
+  <name-en>Effect: Wolf Shape</name-en>
+  <descricao>
+    <p>O barghest ganha Velocidade 40 e suas mandíbulas ganham.</p>
+  </descricao>
+</item>

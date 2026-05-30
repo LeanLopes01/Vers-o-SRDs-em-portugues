@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="repair-crumbled-walls" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Reparar Muros Desmoronados</name>
+  <name-en>Repair Crumbled Walls</name-en>
+  <descricao>
+    <p>Requisitos: Feitura (especialista), Especialidade em Feitura (pedreiro) ou pedreiro contratado; trabalhadores organizados Você trabalha para reparar uma parede desmoronada em qualquer um dos seguintes locais: o salão de treinamento (área A8), a Corte do Prelo (Área A13) ou o escritório de registro (Área A17). Cada reparo leva 8 dias de trabalho e uma verificação.</p>
+  </descricao>
+  <traits>
+    <trait>downtime</trait>
+    <trait>manipulate</trait>
+  </traits>
+</item>

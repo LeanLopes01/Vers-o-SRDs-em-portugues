@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="frog">
+  <name>Rã</name>
+  <meta>Fera Miúda, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Miúdo</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>11</armor-class>
+    <hit-points>1 (1d4 − 1)</hit-points>
+    <speed>6 m, natação 6 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">1 (-5)</attribute>
+    <attribute name="DEX">13 (+1)</attribute>
+    <attribute name="CON">8 (-1)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">8 (-1)</attribute>
+    <attribute name="CHA">3 (-4)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +1, Furtividade +3</skills>
+    <senses>visão no escuro 9 m, Percepção Passiva 11</senses>
+    <languages>—</languages>
+    <challenge>0 (0 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="amphibious">
+      <name>Anfíbio</name>
+      <description> A rã pode respirar ar e água. </description>
+    </trait>
+    <trait id="standing-leap">
+      <name>Salto em Pulo</name>
+      <description> O salto longo da rã é até 3 metros e seu salto alto é até 1,5 metro, com ou sem partida de corrida. </description>
+    </trait>
+  </traits>
+</creature>

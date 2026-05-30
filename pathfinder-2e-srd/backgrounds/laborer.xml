@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="laborer" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Trabalhador</name>
+  <name-en>Laborer</name-en>
+  <descricao>
+    <p>Você passou anos realizando trabalho físico árduo. Foi uma vida difícil, mas de alguma forma sobreviveu. Você pode ter aceitado a aventura como um método mais fácil para se dar bem no mundo, ou ainda pode viajar em comandado por outra pessoa. Escolha dois aumentos de atributo. Um deve ser para Força ou Constituição, e outro é um aumento de atributo livre. É treinado na habilidade Atletismo e na habilidade Labor Lore. Ganha o feito de habilidade (Skill Feat).</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="prisoner" type="background" source="Pathfinder 2e" lang="pt-br">
+  <name>Preso</name>
+  <name-en>Prisoner</name-en>
+  <descricao>
+    <p>Você foi preso ou castigado por crimes (seja que fossem culpas suas ou não). Agora que sua sentença terminou ou você escapou, você aproveita ao máximo a liberdade recém-adquirida da vida de aventureiro. Escolha dois aumentos de atributos. Um deve ser para Força ou Constituição, e um é um aumento de atributo livre. Você está treinado nas habilidades Furtividade e Conhecimentos do Submundo. Ganhe o feito de habilidade.</p>
+  </descricao>
+</item>

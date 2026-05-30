@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-pain-frenzy" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Loucura da Dor</name>
+  <name-en>Effect: Pain Frenzy</name-en>
+  <descricao>
+    <p>O criado ganha um bônus de status de +2 nas rodadas de ataque e dano.</p>
+  </descricao>
+</item>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="druidcraft" source="Player's Handbook">
+  <name>Druidismo</name>
+  <summary>Um truque que lhe permite manipular a natureza de formas menores.</summary>
+  
+  <metadata>
+    <level>Cantrip</level>
+    <school>Transmutation</school>
+    <casting-time>1 action</casting-time>
+    <range>30 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Druid</class>
+    </classes>
+  </metadata>
+
+  <description>Dependendo da sua escolha, você pode causar um dos seguintes efeitos:
+- Prefazer o clima em 5 pés quadrados de espaço. Você pode fazer nuvens chover para molhar ou deixar seco um espaço, grama crescer para onde não havia, etc.
+- Instantaneamente extinguir ou inflamar uma pequena chama
+- Determinar o estado e saúde de até 3 plantas no alcance
+- Fazer uma flor desabrochar, tornando um espaço um prado de flores magicamente</description>
+
+  <notes>
+    <note>Não causa dano ou prejudica ninguém</note>
+  </notes>
+</spell>

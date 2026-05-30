@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="dancing-shadow" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Sombra Dançante</name>
+  <name-en>Dancing Shadow</name-en>
+  <descricao>
+    <p>Aspecto da Sombra Pré-requisitos A reliquia é uma arma. Ativar 2 comando, Interagir Frequência uma vez por hora Efeito A sombra da sua reliquia se separa dela e dança pelo ar para atacar um inimigo. Quando você Ativa a reliquia, designe um alvo. A sombra voa até 60 pés até estar ao lado desse inimigo e então faz um Golpe contra ele, causando [[/r 5d8]] de dano em caso de sucesso ou o dobro disso em caso de êxito crítico; o tipo de dano é qualquer que normalmente seria causado pela sua reliquia. A sombra usa seu bônus de ataque com a reliquia e utiliza e contribui para sua penalidade de ataque múltiplo. Enquanto essa ativação estiver em efeito, você pode usar uma única ação, que tem os traços de ataque e concentrar, para direcionar mentalmente a sombra para fazer outro Golpe contra o mesmo alvo. A sombra permanece até que o alvo seja reduzido a 0 pontos de vida, o alvo se afastar mais de 400 pés do você, ou o alvo se mover para uma área onde nenhuma sombra poderia ser projetada, como uma área de escuridão completa. A sombra não ocupa espaço, concede flanque, ou tem qualquer outra atributo que um criatura teria, e segue automaticamente o inimigo escolhido. A sombra não pode fazer nenhuma ação além do Golpe, e feitos ou feitiços que afetam armas não se aplicam a ela.</p>
+  </descricao>
+  <traits>
+    <trait>shadow</trait>
+  </traits>
+</item>

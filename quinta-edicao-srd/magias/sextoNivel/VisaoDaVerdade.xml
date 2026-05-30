@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="true-seeing" source="Player's Handbook">
+  <name>Visão da Verdade</name>
+  <summary>Um feitiço de 6º nível que permite você voir a verdade.</summary>
+  
+  <metadata>
+    <level>6</level>
+    <school>Divination</school>
+    <casting-time>1 action</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (an ointment for the eyes that costs 25 gp; made from mushroom powder, saffron, and fat; the spell consumes the ointment)</component>
+    </components>
+    <duration>1 hour</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Cleric</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você vê as coisas em sua verdadeira forma. Ilusões falham, forma mudança é revelada, e criaturas invisíveis se tornam visíveis.</description>
+
+  <notes>
+    <note>Duração: 1 hora</note>
+  </notes>
+</spell>

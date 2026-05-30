@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-breach-the-outer-rifts" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Reter os Fissuras Exteriores.</name>
+  <name-en>Effect: Breach the Outer Rifts</name-en>
+  <descricao>
+    <p>O arma causa um dano adicional de 2d6. Faça um dado de 20 para determinar o tipo: 1-7 ácido, 8-9 gelo, 10-11 eletricidade, 12-18 fogo, 19-20 vazio.</p>
+  </descricao>
+</item>

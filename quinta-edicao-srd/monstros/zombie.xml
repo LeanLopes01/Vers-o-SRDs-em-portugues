@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="zombie">
+  <name>Zumbi</name>
+  <meta>Morto-Vivo Médio, Neutro e Mau</meta>
+  <categories>
+    <category>Morto-vivo</category>
+    <category>Médio</category>
+    <category>Neutro e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>8</armor-class>
+    <hit-points>22 (3d8 + 9)</hit-points>
+    <speed>6 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">13 (+1)</attribute>
+    <attribute name="DEX">6 (-2)</attribute>
+    <attribute name="CON">16 (+3)</attribute>
+    <attribute name="INT">3 (-4)</attribute>
+    <attribute name="WIS">6 (-2)</attribute>
+    <attribute name="CHA">5 (-3)</attribute>
+  </attributes>
+  <details>
+    <saving-throws>Sab +0</saving-throws>
+    <damage-immunities>veneno</damage-immunities>
+    <condition-immunities>envenenado</condition-immunities>
+    <senses>visão no escuro 18 m, Percepção Passiva 8</senses>
+    <languages>understands the idiomas it knew in life but can’t speak</languages>
+    <challenge>1/4 (50 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="undead-fortitude">
+      <name>Resistência dos Mortos-Vivos</name>
+      <description> Se o dano reduzir o zumbi a 0 pontos de ataque, ele deve fazer uma jogada de resistência de Constituição com um DC de 5 + o dano recebido, a menos que o dano seja radiante ou provenha de um golpe crítico. Em caso de sucesso, o zumbi cai para 1 ponto de ataque em vez disso. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="slam">
+      <name>Pancada</name>
+      <description> Ataque Corpo a Corpo com Arma: +3 para atingir, alcance 1,5 m, um alvo. Acerto: 4 (1d6 + 1) de dano de concussão. </description>
+    </action>
+  </actions>
+</monster>

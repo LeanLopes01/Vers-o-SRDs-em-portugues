@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="bloodline-demonic" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Bloodline: Demonic</name>
+  <name-en>Bloodline: Demonic</name-en>
+  <descricao>
+    <p>Demons debase all they touch. One of your ancestors fell victim to their corruption, and you're burdened by that sin.</p>
+    <p>Tradition divine</p>
+    <p>Bloodline Skills Intimidation, Religion</p>
+    <p>Sorcerous Gifts cantrip: ; 1st: ; 2nd: ; 3rd: ; 4th: ; 5th: ; 6th: ; 7th: ; 8th: ; 9th:</p>
+    <p>Bloodline Spells initial: ; advanced: ; greater:</p>
+    <p>Blood Magic—Corruption of Sin You mentally broadcast brief glimpses into the darkest desires of the mind. Either a target takes a –1 status penalty to AC for 1 round, or you gain a +2 status bonus to Intimidation checks for 1 round.</p>
+  </descricao>
+  <traits>
+    <trait>sorcerer</trait>
+  </traits>
+</item>

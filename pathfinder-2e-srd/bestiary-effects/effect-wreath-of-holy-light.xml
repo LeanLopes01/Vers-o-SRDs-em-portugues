@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-wreath-of-holy-light" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Coroa da Luz Sagrada</name>
+  <name-en>Effect: Wreath of Holy Light</name-en>
+  <descricao>
+    <p>Você ganha o atributo santo, seus Ataques adicionam um dano de fogo extra de 1d10 e se você atingir crítico em um inimigo, ele também sofre um dano de fogo persistente de 1d6.</p>
+  </descricao>
+</item>

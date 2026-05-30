@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<language id="common" source="Player's Handbook">
+  <name>Comum</name>
+  <summary>A língua mais falada nos reinos, usada como idioma comum entre várias raças.</summary>
+  
+  <metadata>
+    <type>Standard</type>
+    <speakers>Humanos, Meio-Elfos, Meio-Orcs</speakers>
+    <script>Latin</script>
+    <origin>Humano</origin>
+  </metadata>
+
+  <description>Comum é a língua do comércio, diplomacia e vida cotidiana em muitas partes do mundo civilizado. A maioria dos aventureiros fala Comum como língua materna ou adquirida.</description>
+
+  <cultural-notes>
+    <note>Usada entre diferentes raças para comunicação</note>
+    <note>Língua oficial em muitos reinos humanos</note>
+    <note>Frequentemente segunda língua para outras raças</note>
+  </cultural-notes>
+
+  <sample-words>
+    <word translation="Olá">Hello</word>
+    <word translation="Adeus">Goodbye</word>
+    <word translation="Obrigado">Thank you</word>
+    <word translation="Ajuda">Help</word>
+  </sample-words>
+</language>

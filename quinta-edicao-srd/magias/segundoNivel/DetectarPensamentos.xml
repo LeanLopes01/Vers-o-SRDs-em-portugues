@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="detect-thoughts" source="Player's Handbook">
+  <name>Detectar Pensamentos</name>
+  <summary>Um feitiço de 2º nível que lê pensamentos de uma criatura.</summary>
+  
+  <metadata>
+    <level>2</level>
+    <school>Divination</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+    </components>
+    <duration>Concentration, up to 1 minute</duration>
+    <classes>
+      <class>Bard</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Por até 1 minuto, você consegue ler os pensamentos de uma criatura que você consegua ver no alcance de 30 pés. A criatura pode fazer um teste de Sabedoria para resistir.</description>
+
+  <notes>
+    <note>Requer concentração até 1 minuto</note>
+  </notes>
+</spell>

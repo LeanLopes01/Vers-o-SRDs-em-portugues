@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="automated-impediments" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Automated Impediments</name>
+  <name-en>Automated Impediments</name-en>
+  <descricao>
+    <p>Your armor uses electromagnetic fields, subharmonic distortions, or other techniques to make it difficult for those close to you to move unless you allow it. While wearing your armor, all spaces adjacent to you are difficult terrain for your enemies.</p>
+  </descricao>
+  <traits>
+    <trait>inventor</trait>
+  </traits>
+</item>

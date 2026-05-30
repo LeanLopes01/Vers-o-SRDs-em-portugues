@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="surki" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Surki</name>
+  <name-en>Surki</name-en>
+  <summary>Os Surkis são uma espécie insetícola que subsiste na magia latente em seu mundo ao redor. Como uma espécie subterrânea nativa das Cavernas Escuras, os surkis raramente são vistos na superfície e sempre com longos intervalos entre as históricas aparições. Isso é devido ao ciclo de vida dos surkis – prolongados dormência seguidos pelos chamados "cavões de geração", pois eles migram grandes distância</summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pes">25</speed>
+    <size>Medio</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao no Escuro</vision>
+    <attribute-boosts>
+      <boost>CON</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>surki</language>
+    </languages>
+    <additional-languages count="0">
+      <language>elven</language>
+      <language>fey</language>
+      <language>sakvroth</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>surki</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Os Surkis são uma espécie insetícola que subsiste na magia latente em seu mundo ao redor. Como uma espécie subterrânea nativa das Cavernas Escuras, os surkis raramente são vistos na superfície e sempre com longos intervalos entre as históricas aparições. Isso é devido ao ciclo de vida dos surkis – prolongados dormência seguidos pelos chamados "cavões de geração", pois eles migram grandes distâncias em resposta aos acontecimentos sob a terra. O alívio da Ferida do Mundo iniciou um dos maiores desses cavões na história deles, levando surkis para as cavernas e passagens da Cicatriz de Sarkoris e emergindo na superfície pela primeira vez em muitos anos. Desde sua emergência, vários pequenos assentamentos surkis foram estabelecidos em cantos isolados de Sarkoris, catalogando vorazmente a vida selvagem, magias e outros habitantes do local enquanto exploram o ambiente alienígena da superfície.</p>
+  </descricao>
+  <features>
+    <feature level="1" uuid="Magiphage">
+      <name>Ancestral (Surki) - Magifagia</name>
+      <name-en>Magiphage</name-en>
+    </feature>
+  </features>
+  <publication>Pathfinder Howl of the Wild</publication>
+</ancestry>

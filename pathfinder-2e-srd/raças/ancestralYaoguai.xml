@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="yaoguai" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Yaoguai</name>
+  <name-en>Yaoguai</name-en>
+  <summary>Yaoguiu geralmente começam como animais simples, plantas ou objetos antes de encontrar uma forma de se despertar para a sapiência, tornando-se criaturas transformistas estranhas no processo. Muitas vezes originários de uma infusão de energia ambiental na sua forma original, os yaoguiu atingem suas habilidades através da treinamento da magia inata. Cuidadoso para não expor a verdadeira aparência e </summary>
+  <metadata>
+    <hp>8</hp>
+    <speed unit="pés">25</speed>
+    <size>Médio</size>
+    <reach unit="pés">5</reach>
+    <vision>normal</vision>
+    <attribute-boosts>
+      <boost>CAR</boost>
+      <boost>CON</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>INT</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+    </languages>
+    <additional-languages count="0">
+      <language>aklo</language>
+      <language>draconic</language>
+      <language>elven</language>
+      <language>fey</language>
+      <language>kitsune</language>
+      <language>nagaji</language>
+      <language>sakvroth</language>
+      <language>tengu</language>
+      <language>ysoki</language>
+    </additional-languages>
+    <traits>
+      <trait>humanoid</trait>
+      <trait>yaoguai</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Yaoguiu geralmente começam como animais simples, plantas ou objetos antes de encontrar uma forma de se despertar para a sapiência, tornando-se criaturas transformistas estranhas no processo. Muitas vezes originários de uma infusão de energia ambiental na sua forma original, os yaoguiu atingem suas habilidades através da treinamento da magia inata. Cuidadoso para não expor a verdadeira aparência e natureza, os yaoguiu de mesmo origens ou espécie às vezes formam enclaves em que dedicam sua vida à afinar suas habilidades ou se envolvem em prazeres hedonistas—embora os dois não sejam mutuamente exclusivos. Os yaoguiu que faltam uma comunidade sólida, por outro lado, sentem-se compelidos a cultivar-se até ultrapassarem sua origem, o que pode lhes permitir se juntar à sociedade e experimentar um novo tipo de liberdade.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Lost Omens Tian Xia Character Guide</publication>
+</ancestry>

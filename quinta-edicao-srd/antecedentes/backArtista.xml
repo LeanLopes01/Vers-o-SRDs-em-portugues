@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<background id="entertainer" source="Player's Handbook">
+  <name>Artista</name>
+  <summary>Você passou sua vida se apresentando para o público: em teatros, circos, festas de nobres e carnavals. Você conhece como conquistar a atenção e fazer as pessoas se divertirem.</summary>
+
+  <metadata>
+    <skill-proficiencies>
+      <skill>Acrobatics</skill>
+      <skill>Performance</skill>
+    </skill-proficiencies>
+    <tool-proficiencies>
+      <tool>One type of musical instrument</tool>
+      <tool>Disguise kit</tool>
+    </tool-proficiencies>
+    <languages>
+    </languages>
+    <starting-wealth>15 gp</starting-wealth>
+    <origem>Livro do Jogador</origem>
+  </metadata>
+
+  <equipment>
+    <fixed>
+      <item>Roupas de performance vistosas</item>
+      <item>Um instrumento musical de sua escolha</item>
+      <item>Um kit de disfarce</item>
+      <item>Roupas comuns elegantes</item>
+      <item id="Ouro">15</item>
+    </fixed>
+  </equipment>
+
+  <feature id="by-popular-demand">
+    <name>Solicitação Popular</name>
+    <description>
+      Você é reconhecido em seu tipo de apresentação e sua reputação precede você. Quando você chegar a uma cidade na qual você tenha apresentado, há uma boa chance de que o anfitrião local o receba com hospitalidade e interesse. As pessoas desejam ouvir histórias sobre seus sucessos passados.
+    </description>
+  </feature>
+
+  <personality>
+    <traits>
+      <option>Sou nervoso quando não estou em um palco, mas seguro quando estou.</option>
+      <option>Adoro chamar atenção e soi o centro das atenções.</option>
+      <option>Sou excelente em ler uma multidão e saber o que eles querem.</option>
+      <option>Sou passionado minha arte e dedico meu corpo e alma a ela.</option>
+      <option>Sou facilmente entediado com a rotina e busco emoção constante.</option>
+      <option>Tenho um ego enorme e gosto de ser admirado.</option>
+    </traits>
+
+    <ideals>
+      <option>Belleza. A arte é a maior expressão da alma humana. (Bom)</option>
+      <option>Fama. Desejo me tornar tão famoso que meu nome será lembrado para sempre. (Qualquer)</option>
+      <option>Honesti. Devo sempre dar o melhor de mim na apresentação. (Leal)</option>
+      <option>Inspiação. Desejo tocar a alma das pessoas e transpormá-las. (Bom)</option>
+      <option>Tradição. As antigas artes devem ser preservadas e honradas. (Leal)</option>
+      <option>Prazer. A vida é uma grande performance; devo desfrutá-la. (Caótico)</option>
+    </ideals>
+
+    <bonds>
+      <option>Conheci alguém especial durante uma apresentação; nunca a esqueci.</option>
+      <option>Um mentor artistico me treinou; devo honrar suas lições.</option>
+      <option>Sou motivado por um rival que quer meu lugar como o melhor artista.</option>
+      <option>Debo minha carreira a alguém que acreditava em mim quando ninguém mais faria.</option>
+      <option>Possuo um instrumento único/máscara que é meu símbolo artístico.</option>
+      <option>Sou parte de uma companhia de artistas que considero minha família.</option>
+    </bonds>
+
+    <flaws>
+      <option>Sou incapaz de agir sem ser o centro da atenção.</option>
+      <option>Sou vaidoso e offendido fácilmente por críticas a meu trabalho.</option>
+      <option>Abandono amigos se eles não podem ajudar minha carreira.</option>
+      <option>Sou incapaz de manter um relacionamento que conflita com minha arte.</option>
+      <option>Exagero histórias sobre meus sucessos passados.</option>
+      <option>Tenho um segredo vergonhoso sobre meu passado artístico que tenteo esconder.</option>
+    </flaws>
+  </personality>
+
+  <notes>
+    O artista é alguém com talento e conexões sociais desenvolvidas. Sua fama pode ser uma bênção ou uma maldição dependendo de suas ações.
+  </notes>
+</background>

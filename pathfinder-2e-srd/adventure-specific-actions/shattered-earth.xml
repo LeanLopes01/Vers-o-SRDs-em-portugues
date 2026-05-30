@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="shattered-earth" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Terra Quebrada</name>
+  <name-en>Shattered Earth</name-en>
+  <descricao>
+    <p>Aspecto terra Ativar: 2 comandos, Frequência: uma vez por hora Efeito: Pulsações sismicas da sua relicária estalam através do solo próximo, fazendo surgir fragmentos afiados à superfície. Um patch de pedra ou terra em um raio de 10 pés dentro de 60 pés é transformado em terreno difícil. Se um criatura entra em uma área afetada durante a ação mover, ela deve fazer um check de Acrobacia ou salvar o Reflexo para evitar tomar ]dano; ela precisa apenas rolar uma vez por ação mover, mesmo que ela se mova através de várias áreas. A partir do 6° nível e a cada 4 níveis subsequentes, aumente o dano em + [[/r 1d6]].</p>
+  </descricao>
+  <traits>
+    <trait>earth</trait>
+  </traits>
+</item>

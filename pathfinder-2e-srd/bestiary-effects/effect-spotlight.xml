@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-spotlight" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Holofote</name>
+  <name-en>Effect: Spotlight</name-en>
+  <descricao>
+    <p>O alvo ganha um bônus de Status de +2 para os testes de Performance e resistência 10 à dano mental.</p>
+  </descricao>
+</item>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="debilitating-strike" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Debilitating Strike</name>
+  <name-en>Debilitating Strike</name-en>
+  <descricao>
+    <p>When taking advantage of an opening, you both hinder and harm your foe. You gain the  free action.</p>
+  </descricao>
+  <traits>
+    <trait>rogue</trait>
+  </traits>
+</item>

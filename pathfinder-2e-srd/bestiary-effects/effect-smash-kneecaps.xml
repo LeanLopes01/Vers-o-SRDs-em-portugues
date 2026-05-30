@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-smash-kneecaps" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Quebra as Tornozelhas</name>
+  <name-en>Effect: Smash Kneecaps</name-en>
+  <descricao>
+    <p>A velocidade da criatura é reduzida em 3 metros.</p>
+  </descricao>
+</item>

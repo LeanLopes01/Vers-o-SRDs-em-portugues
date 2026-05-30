@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-death-gasp" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Sopro da Morte</name>
+  <name-en>Effect: Death Gasp</name-en>
+  <descricao>
+    <p>O criatura ganha a característica de não morta e se torna imune à desidratação, afeitos da morte, doenças, paralisados, venenos e sono.</p>
+  </descricao>
+</item>

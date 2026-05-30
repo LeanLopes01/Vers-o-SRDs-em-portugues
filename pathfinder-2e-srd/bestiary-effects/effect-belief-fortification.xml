@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-belief-fortification" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Fortalecimento da Crença</name>
+  <name-en>Effect: Belief Fortification</name-en>
+  <descricao>
+    <p>Membros da facção dos garrholdions ganham um bônus de status de +1 em jogos de resistência contra efeitos emocionais, enquanto estão dentro da aura.</p>
+  </descricao>
+</item>

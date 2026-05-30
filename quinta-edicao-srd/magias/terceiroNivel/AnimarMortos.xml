@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="animate-dead" source="Player's Handbook">
+  <name>Animar Mortos</name>
+  <summary>Um feitiço de 3º nível que anima cadáveres.</summary>
+  
+  <metadata>
+    <level>3</level>
+    <school>Necromancy</school>
+    <casting-time>1 minute</casting-time>
+    <range>10 feet</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (one clay pot filled with grave dirt, one clay pot filled with brackish water, and one 150 gp black onyx stone for each corpse)</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Cleric</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Você escolhe um corpo humanóide morto no alcance. Uma criatura morta-viva é criada no corpo e segue suas ordens.</description>
+
+  <notes>
+    <note>Você pode animar múltiplos cadáveres</note>
+  </notes>
+</spell>

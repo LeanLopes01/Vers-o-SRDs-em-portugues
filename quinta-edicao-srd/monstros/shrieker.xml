@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="shrieker">
+  <name>Uma criatura que emite um som agudo e penetrante, causando dor nos ouvidos dos inimigos.</name>
+  <meta>Planta Média, imparcial</meta>
+  <categories>
+    <category>Planta</category>
+    <category>Médio</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>5</armor-class>
+    <hit-points>13 (3d8)</hit-points>
+    <speed>0 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">1 (-5)</attribute>
+    <attribute name="DEX">1 (-5)</attribute>
+    <attribute name="CON">10 (+0)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">3 (-4)</attribute>
+    <attribute name="CHA">1 (-5)</attribute>
+  </attributes>
+  <details>
+    <condition-immunities>cego, surdo, assustado</condition-immunities>
+    <senses>percepção cega 9 m (blind beyond this radius), Percepção Passiva 6</senses>
+    <languages>—</languages>
+    <challenge>0 (10 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="false-appearance">
+      <name>Aparência Falsa</name>
+      <description> Enquanto o gritador permanece imóvel, ele é indistinguível de um fungo comum. </description>
+    </trait>
+    <trait id="shriek">
+      <name>Uma grande gritaria.</name>
+      <description> Quando há luz intensa ou um criatura dentro de 9 metros do gritador, ele emite um grito audível a até 90 metros dele. O gritador continua a gritar até que o perturbador saia do alcance e por 1d4 dos turnos do gritador após isso. </description>
+    </trait>
+  </traits>
+</monster>

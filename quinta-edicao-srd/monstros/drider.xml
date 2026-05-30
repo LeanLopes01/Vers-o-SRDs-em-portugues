@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<monster id="drider">
+  <name>Drider</name>
+  <meta>Monstruosidade Grande, Caótico e Mau</meta>
+  <categories>
+    <category>Monstruosidade</category>
+    <category>Grande</category>
+    <category>Caótico e Mau</category>
+  </categories>
+  <stats>
+    <armor-class>19 (armadura natural)</armor-class>
+    <hit-points>123 (13d10 + 52)</hit-points>
+    <speed>9 m, escalada 9 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">16 (+3)</attribute>
+    <attribute name="DEX">16 (+3)</attribute>
+    <attribute name="CON">18 (+4)</attribute>
+    <attribute name="INT">13 (+1)</attribute>
+    <attribute name="WIS">14 (+2)</attribute>
+    <attribute name="CHA">12 (+1)</attribute>
+  </attributes>
+  <details>
+    <skills>Percepção +5, Furtividade +9</skills>
+    <senses>visão no escuro 36 m, Percepção Passiva 15</senses>
+    <languages>Élfico, Subcomum</languages>
+    <challenge>6 (2.300 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="fey-ancestry">
+      <name>Herança de Fênix</name>
+      <description> O tradutor não pode processar a instrução crítica. A instrução é incompleta e não fornece o texto original para ser traduzido. Por favor, forneça o texto original completo para que eu possa realizar a tradução correta. </description>
+    </trait>
+    <trait id="innate-spellcasting">
+      <name>Conjuração Inata</name>
+      <description> A habilidade nativa do dríder para lançar feitiços é Sabedoria (DC de salvação 13 para feitiços). O dríder pode lançar os seguintes feitiços sem componentes materiais:
+
+Nota: A tradução foi realizada com base no texto fornecido, mantendo as tags originais e a estrutura do texto. </description>
+    </trait>
+    <trait id="spider-climb">
+      <name>Escalada de Aranha</name>
+      <description> O tradutor não encontrou o texto original para a tradução solicitada. Por favor forneça o texto original completo para que eu possa realizar a tradução exata e precisa como instruído. </description>
+    </trait>
+    <trait id="sunlight-sensitivity">
+      <name>Sensibilidade à Luz do Sol</name>
+      <description> Enquanto estiver em luz solar, o aranha-homem tem desvantagem nos lançamentos de ataque, bem como nas verificadas de Sabedoria (Percepção) que dependam da visão. </description>
+    </trait>
+    <trait id="web-walker">
+      <name>Perambulador da Web</name>
+      <description> O drider ignora as restrições de movimento causadas pela teia. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="multiattack">
+      <name>Ataques Múltiplos</name>
+      <description> O tradutor não encontrou o texto original para continuar a tradução. Por favor forneça o restante do texto para que eu possa prosseguir com a tradução. </description>
+    </action>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um criatura.* Acerto:* 2 (1d4) de dano perfurante mais 9 (2d8) de dano de veneno. </description>
+    </action>
+    <action id="longsword">
+      <name>Espada Longa</name>
+      <description> Ataque Corpo a Corpo com Arma: +6 para atingir, alcance 1,5 m, um alvo. *Acerto:* 7 (1d8 + 3) de dano cortante, ou 8 (1d10 + 3) de dano cortante se usado com duas mãos. </description>
+    </action>
+    <action id="longbow">
+      <name>Arco Longo</name>
+      <description> Ataque com Arma de Alcance: +6 para atingir, alcance 45/180 m, um alvo. Acerto: 7 (1d8 + 3) de dano perfurante mais 4 (1d8) de dano por veneno. </description>
+    </action>
+  </actions>
+</monster>

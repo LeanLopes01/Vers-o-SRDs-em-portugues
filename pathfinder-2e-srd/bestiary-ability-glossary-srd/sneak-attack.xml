@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="sneak-attack" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Ataque Furtivo</name>
+  <name-en>Sneak Attack</name-en>
+  <descricao>
+    <p>As ataques da criatura causam um dano adicional de precisão igual a 1d6 para criaturas.</p>
+  </descricao>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-drink-life" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Beba Vida</name>
+  <name-en>Effect: Drink Life</name-en>
+  <descricao>
+    <p>Você ganha 25 HP temporários.</p>
+  </descricao>
+</item>

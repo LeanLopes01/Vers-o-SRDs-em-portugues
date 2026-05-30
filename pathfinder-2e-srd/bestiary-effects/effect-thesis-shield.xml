@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-thesis-shield" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Escudo da Tese</name>
+  <name-en>Effect: Thesis Shield</name-en>
+  <descricao>
+    <p>Você ganha um bônus circunstancial de +2 em AC e adquire o estado encoberto.</p>
+  </descricao>
+</item>

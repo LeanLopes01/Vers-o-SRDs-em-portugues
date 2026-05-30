@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="belt-of-giant-strength-cloud" source="Livro do Jogador">
+  <name>Cinto da Força do Gigante das Nuvens</name>
+  <summary>Item maravilhoso, lendário (solicite sintonização)</summary>
+  <metadata>
+    <category>Itens Maravilhosos (Item Mágico)</category>
+    <rarity>Lendário</rarity>
+  </metadata>
+  <description>Item maravilhoso, lendário (solicite sintonização)
+Enquanto estiver usando este cinto, seu valor de Força muda para 27. Se sua Força já for igual ou maior que o valor do cinto, o item não terá efeito sobre você.</description>
+</item>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="dimension-door" source="Player's Handbook">
+  <name>Porta Dimensional</name>
+  <summary>Um feitiço que cria uma porta para outro espaço.</summary>
+  
+  <metadata>
+    <level>4</level>
+    <school>Conjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>500 feet</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>1 round</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Bard</class>
+      <class>Druid</class>
+      <class>Sorcerer</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Uma porta dimensional mágica abre em um espaço que você consegue ver. Você e até 8 criaturas conseguem passar por ela para alcançar um destino que você consegua ver no alcance.</description>
+
+  <notes>
+    <note>Viagem rápida sem restrições visíveis</note>
+  </notes>
+</spell>

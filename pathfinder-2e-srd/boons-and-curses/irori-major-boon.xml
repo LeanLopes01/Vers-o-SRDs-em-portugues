@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="irori-major-boon" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício Maior de Irori</name>
+  <name-en>Irori - Major Boon</name-en>
+  <descricao>
+    <p>Você pode subir temporariamente para uma forma maior. Você pode lançar 1 vez por dia como feitiço oculto nativo de 8º rango. Quando você faz isso, sua forma aparece indiferente, em vez de vestida com armamentos poderosos.</p>
+  </descricao>
+</item>

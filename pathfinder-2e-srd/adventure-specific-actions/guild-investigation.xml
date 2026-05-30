@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="guild-investigation" type="action" source="Pathfinder 2e" lang="pt-br">
+  <name>Investigação da Guilda</name>
+  <name-en>Guild Investigation</name-en>
+  <descricao>
+    <p>A PC passa um dia e tenta uma verificação de habilidade com DC 30 para prosseguir a investigação sobre a guilda.</p>
+    <p>Sucesso Crítico: A investigação resulta em evidências convincentes que indicam que Brigven é o culpado pelos armamentos ruins, e revela a localização do seu estabelecimento ao PCs. 
+Essas evidências forçam Brigven a se render assim que os PCs o confrontarem no seu estabelecimento sem que seja necessário convencê-lo de uma confissão.</p>
+    <p>Sucesso: A investigação implica que Brigven está por trás dos armamentos ruins, e revela a localização do seu estabelecimento ao PCs.</p>
+    <p>Falha: A investigação não resultou em nada, mas não alerta Brigven sobre o perigo.</p>
+    <p>Falha Crítica: A investigação não resultou em nada, e Brigven aprende que os PCs estão atrás dele. Ele abandona o seu estabelecimento e foge para a Fornelaria Oculta para buscar refúgio com os outros cultistas de Droskar. Inclusive, os PCs podem encontrar Brigven na área D2, podendo representá-lo com as estatísticas de Thea nesse encontro.</p>
+  </descricao>
+  <traits>
+    <trait>concentrate</trait>
+    <trait>exploration</trait>
+    <trait>secret</trait>
+  </traits>
+</item>

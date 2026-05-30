@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-warded-casting" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Encantamento Marcado</name>
+  <name-en>Effect: Warded Casting</name-en>
+  <descricao>
+    <p>Emaliza ganha 20 pontos de dano temporário e resistência 20 a qualquer um dos tipos de dano ácido, frio, elétrico ou de fogo.</p>
+  </descricao>
+</item>

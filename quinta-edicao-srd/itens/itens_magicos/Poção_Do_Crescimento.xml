@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="potion-of-growth" source="Livro do Jogador">
+  <name>Poção do Crescimento</name>
+  <summary>Poção, incomum</summary>
+  <metadata>
+    <category>Potion (Item Mágico)</category>
+    <rarity>Uncommon</rarity>
+  </metadata>
+  <description>Poção, incomum
+Quando você bebe esta poção, você ganha o efeito “ampliar” do feitiço ampliar/reduzir por 1d4 horas (sem necessidade de concentração). O vermelho no líquido da poção se expande continuamente de uma pequena esfera para colorir o líquido transparente ao seu redor e então se contrai. Agitar a garrafa não interrompe esse processo.</description>
+</item>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="shield" source="Livro do Jogador">
+  <name>Escudo</name>
+  <summary>Um dispositivo defensivo que aumenta a armadura quando equipado.</summary>
+  
+  <metadata>
+    <category>Escudo</category>
+    <weight>6</weight>
+    <cost>10 gp</cost>
+    <rarity>Comum</rarity>
+  </metadata>
+
+  <armor>
+    <armor-class-bonus>2</armor-class-bonus>
+    <ac-text>+2 AC</ac-text>
+  </armor>
+
+  <description>Um escudo defensivo que oferece proteção adicional em combate.</description>
+</item>

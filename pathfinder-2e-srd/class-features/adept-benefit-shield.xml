@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="adept-benefit-shield" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Benefício de Adepto (Escudo)</name>
+  <name-en>Adept Benefit (Shield)</name-en>
+  <descricao>
+    <p>Quando tiver seu implemento de escudo erguido, você ganha um bônus de status às suas tentativas de salvar contra feitiços e outros efeitos mágicos igual ao seu bônus de circunstância ao AC do seu escudo. Além disso, danos que você leva como resultado de um feitiço ou efeito mágico enquanto o Escudo Está Erguido podem ativar sua ação de reação, mesmo que os danos não sejam físicos.</p>
+  </descricao>
+  <traits>
+    <trait>thaumaturge</trait>
+  </traits>
+</item>

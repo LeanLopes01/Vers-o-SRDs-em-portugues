@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="assured-evasion" type="feat" source="Pathfinder 2e" lang="pt-br">
+  <name>Assured Evasion</name>
+  <name-en>Assured Evasion</name-en>
+  <descricao>
+    <p>Your ability to elude danger is matchless. Your proficiency rank for Reflex saves increases to legendary. When you roll a critical failure on a Reflex save, you get a failure instead. When you roll a failure on a Reflex save against a damaging effect, you take half damage.</p>
+  </descricao>
+  <traits>
+    <trait>swashbuckler</trait>
+  </traits>
+</item>

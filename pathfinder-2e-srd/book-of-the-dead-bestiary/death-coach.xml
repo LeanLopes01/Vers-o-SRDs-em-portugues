@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="death-coach" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Cachoeira da Morte</name>
+  <name-en>Death Coach</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>incorporeal</trait>
+    <trait>spirit</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

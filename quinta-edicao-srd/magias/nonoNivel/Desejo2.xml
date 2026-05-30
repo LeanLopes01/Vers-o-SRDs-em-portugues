@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="wish" source="Player's Handbook">
+  <name>Desejo</name>
+  <summary>Um feitiço de 9º nível que concede um desejo limitado.</summary>
+  
+  <metadata>
+    <level>9</level>
+    <school>Conjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>Self</range>
+    <components>
+      <component type="verbal">V</component>
+    </components>
+    <duration>Instantaneous</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Sorcerer</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>A magia de 9º nível mais poderosa. Você pode alterar a realidade de formas limitadas. Cada vez que lança Desejo além da primeira, há 33% de chance de nunca poder lançar novamente.</description>
+
+  <notes>
+    <note>O feitiço mais poderoso do jogo</note>
+  </notes>
+</spell>

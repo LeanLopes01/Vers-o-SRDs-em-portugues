@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="oil-of-sharpness" source="Livro do Jogador">
+  <name>Óleo de Nitidez</name>
+  <summary>Poção, muito rara</summary>
+  <metadata>
+    <category>Poção (Item Mágico)</category>
+    <rarity>Muito Raro</rarity>
+  </metadata>
+  <description>Poção, muito rara
+Este óleo transparente e gelatinoso brilha com pequenos fragmentos de prata ultrafinos. O óleo pode cobrir uma arma cortante ou perfurante ou até 5 peças de munição cortante ou perfurante. A aplicação do óleo leva 1 minuto. Por 1 hora, o item revestido é mágico e tem bônus de +3 nas jogadas de ataque e dano.</description>
+</item>

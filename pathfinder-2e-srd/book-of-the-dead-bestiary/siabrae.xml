@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="siabrae" type="npc" source="Pathfinder 2e" lang="pt-br">
+  <name>Não há texto para traduzir. O texto original é apenas o nome do NPC, que permanece igual em português.</name>
+  <name-en>Siabrae</name-en>
+  <descricao>
+  </descricao>
+  <traits>
+    <trait>evil</trait>
+    <trait>undead</trait>
+    <trait>unholy</trait>
+  </traits>
+</item>

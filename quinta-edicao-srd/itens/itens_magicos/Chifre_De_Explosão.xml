@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<item id="horn-of-blasting" source="Livro do Jogador">
+  <name>Chifre de Explosão</name>
+  <summary>Item maravilhoso, raro</summary>
+  <metadata>
+    <category>Wondrous Items (Item Mágico)</category>
+    <rarity>Rare</rarity>
+  </metadata>
+  <description>Item maravilhoso, raro
+Você pode usar uma ação para falar a palavra de comando da buzina e então tocar a buzina, que emite uma explosão estrondosa em um cone de 9 metros que é audível a 180 metros de distância. Cada criatura no cone deve realizar um teste de resistência de Constituição CD 15. Se falhar na resistência, uma criatura sofre 5d6 de dano trovejante e fica surda por 1 minuto. Se obtiver sucesso, a criatura sofre metade do dano e não fica surda. Criaturas e objetos feitos de vidro ou cristal têm desvantagem no teste de resistência e sofrem 10d6 de dano trovejante em vez de 5d6.
+Cada uso da magia do chifre tem 20% de chance de fazer o chifre explodir. A explosão causa 10d6 de dano de fogo ao soprador e destrói a buzina.</description>
+</item>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<item id="effect-shielding-wing" type="effect" source="Pathfinder 2e" lang="pt-br">
+  <name>Efeito: Asa de Defesa</name>
+  <name-en>Effect: Shielding Wing</name-en>
+  <descricao>
+    <p>Você ganha um bônus circunstancial de +2 em AC contra o ataque que desencadeou esse efeito.</p>
+  </descricao>
+</item>

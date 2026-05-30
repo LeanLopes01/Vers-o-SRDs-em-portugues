@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<spell id="protection-from-good-and-evil" source="Player's Handbook">
+  <name>Proteção contra o Bem e Mal</name>
+  <summary>Um feitiço de 1º nível que protege contra criações específicas.</summary>
+  
+  <metadata>
+    <level>1</level>
+    <school>Abjuration</school>
+    <casting-time>1 action</casting-time>
+    <range>Touch</range>
+    <components>
+      <component type="verbal">V</component>
+      <component type="somatic">S</component>
+      <component type="material">M (holy water or powdered silver and iron)</component>
+    </components>
+    <duration>Concentration, up to 10 minutes</duration>
+    <classes>
+      <class>Artificer</class>
+      <class>Cleric</class>
+      <class>Paladin</class>
+      <class>Warlock</class>
+      <class>Wizard</class>
+    </classes>
+  </metadata>
+
+  <description>Até que você escolha outro alvo ou o feitiço termine, você protege uma criatura contra certas criaturas. A criatura ganha vantagem em testes de salvamento contra mágica desses tipos e contra testes de ataque de tais criaturas.</description>
+
+  <notes>
+    <note>Requer concentração até 10 minutos</note>
+  </notes>
+</spell>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ancestry id="goblin" source="Pathfinder Player Core" system="pf2e" lang="pt-br">
+  <name>Goblin</name>
+  <name-en>Goblin</name-en>
+  <summary>Histórias complicadas que as outras pessoas seguram firmemente não interessam aos goblins. Essas pequenas criaturas vivem no momento, preferindo histórias de tirar o fôlego a registros factuais. As guerras de algumas décadas atrás poderiam muito bem ser do passado antigo. Mal entendidos pelos outros, os goblins estão felizes como são. Virtudes dos goblins se resumem em estar presente, criar e ser </summary>
+  <metadata>
+    <hp>6</hp>
+    <speed unit="pes">25</speed>
+    <size>Pequeno</size>
+    <reach unit="pes">5</reach>
+    <vision>Visao no Escuro</vision>
+    <attribute-boosts>
+      <boost>CAR</boost>
+      <boost>DES</boost>
+      <boost type="livre"/>
+    </attribute-boosts>
+    <attribute-flaws>
+      <flaw>SAB</flaw>
+    </attribute-flaws>
+    <languages>
+      <language>common</language>
+      <language>goblin</language>
+    </languages>
+    <additional-languages count="0">
+      <language>draconic</language>
+      <language>dwarven</language>
+      <language>gnomish</language>
+      <language>halfling</language>
+      <language>kholo</language>
+      <language>orcish</language>
+    </additional-languages>
+    <traits>
+      <trait>goblin</trait>
+      <trait>humanoid</trait>
+    </traits>
+  </metadata>
+  <descricao>
+    <p>Histórias complicadas que as outras pessoas seguram firmemente não interessam aos goblins. Essas pequenas criaturas vivem no momento, preferindo histórias de tirar o fôlego a registros factuais. As guerras de algumas décadas atrás poderiam muito bem ser do passado antigo. Mal entendidos pelos outros, os goblins estão felizes como são. Virtudes dos goblins se resumem em estar presente, criar e ser honestos. Eles buscam viver vidas plenas, sem se preocupar com o fim de seus caminhos. Para contar histórias, não detalhar fatos. Ser pequeno, sonhar grande.</p>
+  </descricao>
+  <features>
+  </features>
+  <publication>Pathfinder Player Core</publication>
+</ancestry>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<creature id="spider">
+  <name>Aranha</name>
+  <meta>Fera Miúda, imparcial</meta>
+  <categories>
+    <category>Fera</category>
+    <category>Miúdo</category>
+    <category>imparcial</category>
+  </categories>
+  <stats>
+    <armor-class>12</armor-class>
+    <hit-points>1 (1d4 − 1)</hit-points>
+    <speed>6 m, escalada 6 m</speed>
+  </stats>
+  <attributes>
+    <attribute name="STR">2 (-4)</attribute>
+    <attribute name="DEX">14 (+2)</attribute>
+    <attribute name="CON">8 (-1)</attribute>
+    <attribute name="INT">1 (-5)</attribute>
+    <attribute name="WIS">10 (+0)</attribute>
+    <attribute name="CHA">2 (-4)</attribute>
+  </attributes>
+  <details>
+    <skills>Furtividade +4</skills>
+    <senses>visão no escuro 9 m, Percepção Passiva 10</senses>
+    <languages>—</languages>
+    <challenge>0 (10 XP)</challenge>
+  </details>
+  <traits>
+    <trait id="spider-climb">
+      <name>Escalada de Aranha</name>
+      <description> O aranha pode escalar superfícies difíceis, incluindo para cima em teto, sem precisar fazer um teste de habilidade. </description>
+    </trait>
+    <trait id="web-sense">
+      <name>Percepção da Web</name>
+      <description> Enquanto estiver em contato com uma teia, o aranha conhece exatamente a localização de qualquer outra criatura em contato com a mesma teia. </description>
+    </trait>
+    <trait id="web-walker">
+      <name>Perambulador da Web</name>
+      <description> A aranha ignora as restrições de movimento causadas pela teia. </description>
+    </trait>
+  </traits>
+  <actions>
+    <action id="bite">
+      <name>Mordida</name>
+      <description> Ataque Corpo a Corpo com Arma: +4 para atingir, alcance 1,5 m, um criatura. *Acerto:* 1 de dano perfurante, e o alvo deve ter sucesso em uma jogada de salvação de Constituição DC 9 ou tomar 2 (1d4) de dano de veneno. </description>
+    </action>
+  </actions>
+</creature>
